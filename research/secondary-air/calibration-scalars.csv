@@ -1,0 +1,29 @@
+address,width_bytes,stock_raw,role,bytes
+000085D4,1,29,Shared equipment bitfield: bit4 is not SAP-exclusive,1d
+000085D7,1,1,"SAP plausibility monitor gate, not pump enable",01
+000089F7,1,5,Extra shared-controller term selected by SAP phase bit6,05
+00008BC4,1,102,Excluded lambda high-byte interval upper bound,66
+00008BC5,1,82,Excluded lambda high-byte interval lower bound,52
+00009948,2,200,Post-timeout state extension; output already commanded off,00c8
+0000994A,1,145,Automatic controller RPM ceiling,91
+0000994B,1,5,RPM re-entry hysteresis,05
+0000994C,1,196,Automatic controller load ceiling,c4
+0000994D,1,26,Load re-entry hysteresis,1a
+0000994E,1,50,Automatic controller FF8374 ceiling,32
+0000994F,1,5,FF8374 re-entry hysteresis,05
+000099D0,1,80,"Monitor qualifying lean-sample lambda threshold, exclusive",50
+000099D2,2,23298,"Monitor FF8654 lower bound, exclusive",5b02
+000099D4,2,1450,"Monitor elapsed-counter lower bound, exclusive",05aa
+000099D6,2,2550,"Monitor elapsed-counter upper bound, exclusive",09f6
+000099D8,1,100,Minimum qualifying sample count for pass,64
+000099D9,1,200,Total sample limit for failure decision,c8
+000099DA,1,10,"Monitor RPM lower bound, exclusive",0a
+000099DB,1,28,"Monitor RPM upper bound, exclusive",1c
+000099DC,1,30,"Monitor load lower bound, exclusive",1e
+000099DD,1,83,"Monitor load upper bound, exclusive",53
+000099DE,1,20,Monitor settling count: must exceed this value,14
+000099DF,1,51,"Monitor IAT lower bound, exclusive",33
+000099E0,1,89,"Monitor coolant lower bound, exclusive",59
+0000AA15,1,20,Shared DTC-enable entry31hex and actuator availability gate,14
+0000AA16,1,20,Shared DTC-enable entry32hex and actuator availability gate,14
+0000AA17,1,0,"Shared DTC-enable entry33hex used by set_DTC, not a pump master switch",00

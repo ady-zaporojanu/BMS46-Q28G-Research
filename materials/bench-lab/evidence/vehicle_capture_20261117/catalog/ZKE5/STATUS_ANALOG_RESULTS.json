@@ -1,0 +1,593 @@
+{
+  "time": "2026-11-17T16:15:18.598314",
+  "ecu": "ZKE5",
+  "job": "_RESULTS",
+  "arguments": "STATUS_ANALOG",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.328,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "zke5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "32"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ZKE5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "table JobResult STATUS_TEXT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_V30E_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Spannung KL30E"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 25,5 [V]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_V30P_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Spannung KL30PULL"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 25,5 [V]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_IFFH_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Strom Fensterheber Fahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 61,2 [A]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_IFBH_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Strom Fensterheber Beifahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 61,2 [A]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_IFFHMAX_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anlaufstrom Fensterheber Fahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 61,2 [A]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_IFBHMAX_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anlaufstrom Fensterheber Beifahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 61,2 [A]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_IFHF_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Strom Fensterheber Fahrer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 61,2 [A]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_IFHB_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Strom Fensterheber Beifahrer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 61,2 [A]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_IFHFMAX_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anlaufstrom Fensterheber Fahrer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 61,2 [A]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_IFHBMAX_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anlaufstrom Fensterheber Beifahrer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 61,2 [A]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SWINT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Wischer-Intervall-Potistufenspannung"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 25,5 [V]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_I_ULQ_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Summenstrom IC17 (ULQ2003)"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 5,100 [A]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SPANNUNG_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit: Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_STROM_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit: Ampere"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KMH_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Geschwindigkeit ueber KBUS"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 510 [km/h]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KMH_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit: km/h"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GKL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Geschwindigkeitsklasse fuer Wisch/Wasch"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 5"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GKL_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit: 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_POTI_STUFE_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Potentiometer-Stufe Wischer-Intervall-Stufenschalter"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 5"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_POTI_STUFE_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit: 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EKSFT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einklemmschutz-Spannungs-Verhaeltnis Fahrertuer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 255"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EKSFT_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit: 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EKSBT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einklemmschutz-Spannungs-Verhaeltnis Beifahrertuer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 255"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EKSBT_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit: 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EKSFH_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einklemmschutz-Spannungs-Verhaeltnis Fahrertuer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 255"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EKSFH_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit: 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EKSBH_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einklemmschutz-Spannungs-Verhaeltnis Beifahrertuer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 255"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EKSBH_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit: 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_V_KL30_EKS_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Spannung Klemme 30 für Einklemmschutz"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 25,5 [V]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_V_VA1_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Spannung Verbraucherabschaltung 1"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 bis 25,5 [V]"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hex-Antwort von SG"
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "status": "INCOMPLETE_E1_DURING_WRITE_PREPARATION",
+  "partial_matches_full_range": "0x8000:0x10000",
+  "inputs_unchanged": true,
+  "quickflash_partial_write_observed": false,
+  "live_write_performed": false,
+  "runs": {
+    "run01": {
+      "executable": {
+        "bytes": 7899128,
+        "sha256": "a675257fa47712f3eab191da13f061c44fe9d709dfbbe65a6934482ab5c0ede9"
+      },
+      "fake_driver": {
+        "bytes": 276992,
+        "sha256": "af21e8877ce4836693f9b1b9b681b00dace68e2bb91bb2a68c323d2985307c50"
+      },
+      "log": {
+        "bytes": 393,
+        "sha256": "3b85467486167092d910f4a6a960f4403ae58a6c71d42640d2347cac0174bdaa"
+      },
+      "tx_frames": 0,
+      "enumerations": 0,
+      "opens": 0,
+      "command_counts": {}
+    },
+    "run02_baseline": {
+      "executable": {
+        "bytes": 7899128,
+        "sha256": "a675257fa47712f3eab191da13f061c44fe9d709dfbbe65a6934482ab5c0ede9"
+      },
+      "fake_driver": {
+        "bytes": 276992,
+        "sha256": "94000915c2e7c5962ef0b4e949a6ab548563088fcf9eabe3d02fb762ef5cc4aa"
+      },
+      "log": {
+        "bytes": 228,
+        "sha256": "df970c3fd5f919e4b1485af1c324636602ea8d6cc2a7887e503b18834f8045d9"
+      },
+      "tx_frames": 0,
+      "enumerations": 0,
+      "opens": 0,
+      "command_counts": {}
+    },
+    "run03": {
+      "executable": {
+        "bytes": 7902888,
+        "sha256": "c08337d979d225430a9353c1f7b8b09f36375861771d2a31d69489c6121b7eeb"
+      },
+      "fake_driver": {
+        "bytes": 276992,
+        "sha256": "af21e8877ce4836693f9b1b9b681b00dace68e2bb91bb2a68c323d2985307c50"
+      },
+      "log": {
+        "bytes": 147114,
+        "sha256": "992d31acd83beaee561f3d67f51dfa8589be978b2eb27850165dfca7ec5d5926"
+      },
+      "tx_frames": 9,
+      "enumerations": 1927,
+      "opens": 1,
+      "command_counts": {
+        "00": 3,
+        "0D": 3,
+        "06": 3
+      }
+    },
+    "run04": {
+      "executable": {
+        "bytes": 7902888,
+        "sha256": "c08337d979d225430a9353c1f7b8b09f36375861771d2a31d69489c6121b7eeb"
+      },
+      "fake_driver": {
+        "bytes": 276992,
+        "sha256": "94000915c2e7c5962ef0b4e949a6ab548563088fcf9eabe3d02fb762ef5cc4aa"
+      },
+      "log": {
+        "bytes": 465394,
+        "sha256": "ab73e3bee1ae66bae20e57dadf5420b5a3eb007215949a49673d2a02400d16b1"
+      },
+      "tx_frames": 321,
+      "enumerations": 2149,
+      "opens": 1,
+      "command_counts": {
+        "00": 3,
+        "0D": 3,
+        "06": 313,
+        "07": 2
+      },
+      "simulated_read_control": {
+        "captured_blocks": 310,
+        "captured_bytes": 29696,
+        "capture_gaps": [
+          [
+            "0x9bc0",
+            "0xa7c0"
+          ]
+        ],
+        "saved_bin": false,
+        "complete_capture": false
+      }
+    }
+  },
+  "limitations": [
+    "QuickFlash 1.06 displayed Update available with disabled controls.",
+    "Updated 1.07 identifies simulated ECU and loads partial, but Flash Tune stops with E1.",
+    "Both fast and standard write failed before programming commands in run03; prior FTDI profile also failed in run04.",
+    "Read Tune in run04 proceeded after E1 and displayed 100% and Save. Save was not completed.",
+    "Read-control trace has a gap 0x9bc0:0xa7c0. Log was inspected during transfer; logger silently drops lines if file cannot be opened. Cannot conclude whether this is acquisition or logging loss.",
+    "No write sequence or write acknowledgement was captured.",
+    "fake_write.cpp remains the read emulator with mutation commands blocked.",
+    "No conclusion about live flash safety or successful simulated flash is supported."
+  ]
+}

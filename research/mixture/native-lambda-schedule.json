@@ -1,0 +1,923 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "ticks": 2000,
+  "descriptors": [
+    {
+      "address": "000105D8",
+      "callback": "000107FA",
+      "period": 10,
+      "phase": 5,
+      "dispatches": 199
+    },
+    {
+      "address": "000105F6",
+      "callback": "0001096E",
+      "period": 98,
+      "phase": 1,
+      "dispatches": 20
+    }
+  ],
+  "events": [
+    {
+      "tick": 15,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 25,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 35,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 45,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 55,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 65,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 75,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 85,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 95,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 99,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 105,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 115,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 125,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 135,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 145,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 155,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 165,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 175,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 185,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 195,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 197,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 205,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 215,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 225,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 235,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 245,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 255,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 265,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 275,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 285,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 295,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 295,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 305,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 315,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 325,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 335,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 345,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 355,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 365,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 375,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 385,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 393,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 395,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 405,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 415,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 425,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 435,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 445,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 455,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 465,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 475,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 485,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 491,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 495,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 505,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 515,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 525,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 535,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 545,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 555,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 565,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 575,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 585,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 589,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 595,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 605,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 615,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 625,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 635,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 645,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 655,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 665,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 675,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 685,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 687,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 695,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 705,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 715,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 725,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 735,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 745,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 755,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 765,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 775,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 785,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 785,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 795,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 805,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 815,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 825,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 835,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 845,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 855,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 865,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 875,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 883,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 885,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 895,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 905,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 915,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 925,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 935,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 945,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 955,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 965,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 975,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 981,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 985,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 995,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1005,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1015,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1025,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1035,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1045,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1055,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1065,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1075,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1079,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 1085,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1095,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1105,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1115,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1125,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1135,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1145,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1155,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1165,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1175,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1177,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 1185,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1195,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1205,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1215,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1225,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1235,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1245,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1255,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1265,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1275,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 1275,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1285,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1295,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1305,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1315,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1325,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1335,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1345,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1355,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1365,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1373,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 1375,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1385,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1395,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1405,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1415,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1425,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1435,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1445,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1455,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1465,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1471,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 1475,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1485,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1495,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1505,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1515,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1525,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1535,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1545,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1555,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1565,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1569,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 1575,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1585,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1595,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1605,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1615,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1625,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1635,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1645,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1655,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1665,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1667,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 1675,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1685,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1695,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1705,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1715,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1725,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1735,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1745,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1755,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1765,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 1765,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1775,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1785,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1795,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1805,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1815,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1825,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1835,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1845,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1855,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1863,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 1865,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1875,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1885,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1895,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1905,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1915,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1925,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1935,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1945,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1955,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1961,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 1965,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1975,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1985,
+      "callback": "000107FA"
+    },
+    {
+      "tick": 1995,
+      "callback": "000107FA"
+    }
+  ],
+  "direct_calls": [
+    {
+      "site": "00010818",
+      "target": "0001D9CE"
+    },
+    {
+      "site": "00010A58",
+      "target": "0002AD0A"
+    },
+    {
+      "site": "00010A5E",
+      "target": "0002B212"
+    },
+    {
+      "site": "00010A64",
+      "target": "0002B2AE"
+    }
+  ],
+  "limits": [
+    "Original116C8 registration,117CC periodic loop,11300 enqueue and1138C dispatcher executed.",
+    "107B0 hardware helper and both callback bodies replaced by return-only recording hooks.",
+    "Only two descriptors registered; immediate dispatcher after each tick, no backlog/IRQ simulation.",
+    "Ticks are periodic service calls, not measured seconds; call order within callbacks checked statically."
+  ]
+}

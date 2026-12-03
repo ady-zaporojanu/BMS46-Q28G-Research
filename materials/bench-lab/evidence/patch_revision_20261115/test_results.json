@@ -1,0 +1,201 @@
+{
+  "all_assertions_passed": true,
+  "candidate_sha256": "6f1f45f1f9cb7c5d0f0481bfb69f39f906c37a9db545c53349f8a54b08d36f69",
+  "counts": {
+    "state_transitions": 4096,
+    "cold_initialization": 256,
+    "local_factor_truth_table": 4096,
+    "native_ignition_integration": 384,
+    "native_history_transition_cycles": 72,
+    "native_fuel_integration": 480
+  },
+  "total_execution_cases": 9384,
+  "branch_targets": [
+    {
+      "from": "02DF20",
+      "to": "02DF3E"
+    },
+    {
+      "from": "02DF28",
+      "to": "02DF3E"
+    },
+    {
+      "from": "02DF30",
+      "to": "02DF3E"
+    },
+    {
+      "from": "02DF38",
+      "to": "02DF3E"
+    },
+    {
+      "from": "02DF48",
+      "to": "02DF50"
+    },
+    {
+      "from": "02E026",
+      "to": "02E036"
+    },
+    {
+      "from": "02E034",
+      "to": "02E080"
+    },
+    {
+      "from": "02E03C",
+      "to": "02E04E"
+    },
+    {
+      "from": "02E044",
+      "to": "02E076"
+    },
+    {
+      "from": "02E04C",
+      "to": "02E05C"
+    },
+    {
+      "from": "02E054",
+      "to": "02E076"
+    },
+    {
+      "from": "02E060",
+      "to": "02E06E"
+    },
+    {
+      "from": "02E06C",
+      "to": "02E080"
+    },
+    {
+      "from": "02E074",
+      "to": "02E080"
+    },
+    {
+      "from": "02E07A",
+      "to": "02E080"
+    },
+    {
+      "from": "02E0AA",
+      "to": "02E0CA"
+    },
+    {
+      "from": "02E0B2",
+      "to": "02E0CA"
+    },
+    {
+      "from": "02E0BA",
+      "to": "02E0CA"
+    },
+    {
+      "from": "02E0C4",
+      "to": "02E0CA"
+    }
+  ],
+  "examples": [
+    {
+      "kind": "active_native_output",
+      "input_base": 80,
+      "saved_stock_baseline": 80,
+      "output": {
+        "common": 6,
+        "cylinders_and_average": "0808080808",
+        "tpu_parameters": "0000000052c000000000781a000000000000000034c000000000781a000000000000000070c000000000781a000000000000000016c000000000781a00000000"
+      }
+    },
+    {
+      "kind": "on_off_history",
+      "cycles": [
+        {
+          "cycle": 0,
+          "active": 1,
+          "closed": 1,
+          "override": true,
+          "stock_common": 80,
+          "common": 6,
+          "cylinders_and_average": "0707070707",
+          "tpu_parameters": "0000000052e000000000781a000000000000000034e000000000781a000000000000000070e000000000781a000000000000000016e000000000781a00000000"
+        },
+        {
+          "cycle": 1,
+          "active": 1,
+          "closed": 1,
+          "override": true,
+          "stock_common": 80,
+          "common": 6,
+          "cylinders_and_average": "0707070707",
+          "tpu_parameters": "0000000052e000000000781a000000000000000034e000000000781a000000000000000070e000000000781a000000000000000016e000000000781a00000000"
+        },
+        {
+          "cycle": 2,
+          "active": 1,
+          "closed": 1,
+          "override": true,
+          "stock_common": 80,
+          "common": 6,
+          "cylinders_and_average": "0707070707",
+          "tpu_parameters": "0000000052e000000000781a000000000000000034e000000000781a000000000000000070e000000000781a000000000000000016e000000000781a00000000"
+        },
+        {
+          "cycle": 3,
+          "active": 0,
+          "closed": 1,
+          "override": false,
+          "stock_common": 80,
+          "common": 80,
+          "cylinders_and_average": "5050505050",
+          "tpu_parameters": "0000000049c000000000781a00000000000000002bc000000000781a000000000000000067c000000000781a00000000000000000dc000000000781a00000000"
+        },
+        {
+          "cycle": 4,
+          "active": 0,
+          "closed": 1,
+          "override": false,
+          "stock_common": 80,
+          "common": 80,
+          "cylinders_and_average": "5050505050",
+          "tpu_parameters": "0000000049c000000000781a00000000000000002bc000000000781a000000000000000067c000000000781a00000000000000000dc000000000781a00000000"
+        },
+        {
+          "cycle": 5,
+          "active": 1,
+          "closed": 1,
+          "override": true,
+          "stock_common": 80,
+          "common": 6,
+          "cylinders_and_average": "0707070707",
+          "tpu_parameters": "0000000052e000000000781a000000000000000034e000000000781a000000000000000070e000000000781a000000000000000016e000000000781a00000000"
+        },
+        {
+          "cycle": 6,
+          "active": 1,
+          "closed": 0,
+          "override": false,
+          "stock_common": 80,
+          "common": 80,
+          "cylinders_and_average": "5050505050",
+          "tpu_parameters": "0000000049c000000000781a00000000000000002bc000000000781a000000000000000067c000000000781a00000000000000000dc000000000781a00000000"
+        },
+        {
+          "cycle": 7,
+          "active": 1,
+          "closed": 1,
+          "override": false,
+          "stock_common": 80,
+          "common": 80,
+          "cylinders_and_average": "5050505050",
+          "tpu_parameters": "0000000049c000000000781a00000000000000002bc000000000781a000000000000000067c000000000781a00000000000000000dc000000000781a00000000"
+        },
+        {
+          "cycle": 8,
+          "active": 0,
+          "closed": 1,
+          "override": false,
+          "stock_common": 80,
+          "common": 80,
+          "cylinders_and_average": "5050505050",
+          "tpu_parameters": "0000000049c000000000781a00000000000000002bc000000000781a000000000000000067c000000000781a00000000000000000dc000000000781a00000000"
+        }
+      ]
+    }
+  ],
+  "scope": "Offline M68020 common instruction subset, native stock routines; no CPU32 peripheral, interrupt or vehicle simulation.",
+  "flash_allowed": false,
+  "test_script_sha256": "4c9fc8fe0f75ec706b123e8be0a70eb1b428a5439c2b1df56df55f9c24ec916b"
+}

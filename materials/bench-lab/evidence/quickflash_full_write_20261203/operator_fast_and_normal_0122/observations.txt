@@ -1,0 +1,4 @@
+2026-12-03T01:24:20.5173086+02:00 USER FAST FULL: QuickFlash visible Flashing full; Fast write checked; Patch EWS unchecked; file Documents/WBA00000000000001_BMS46_1430940_fullread.bin. UIA progress is stale; screenshot used. No assistant input.
+2026-12-03T01:25:40.0874236+02:00 USER FAST FULL COMPLETE: screenshot and UI text Flash complete / Status Normal operation / Time 01:39. Fast write checked. Independent readback not yet performed; continuous capture kept running.
+2026-12-03T01:27:29.2159454+02:00 USER NORMAL FULL START: Flashing full visible; Fast write unchecked; Patch EWS unchecked; same Documents fullread.bin selected. No assistant input. Power cycle between operations was not independently observed.
+2026-12-03T01:33:43.8761960+02:00 USER NORMAL FULL COMPLETE: Flash complete / Status Normal operation / Time 06:28. Fast write unchecked; Patch EWS unchecked. No independent post-full readback yet.

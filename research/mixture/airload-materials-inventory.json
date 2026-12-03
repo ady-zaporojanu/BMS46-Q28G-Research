@@ -1,0 +1,108 @@
+{
+  "updates": [
+    {
+      "file": "materials/README.md",
+      "old_sha256": "003548614acfabfc3028934fcbe111c39d2cf4950a2250b1909005ca8caea420",
+      "sha256": "840ef79b4e092399e197d1a00904859870934fa4f89501217d555c58ef3dd6cd",
+      "reason": "Latest cumulative archive link updated"
+    },
+    {
+      "file": "materials/ghidra/Q28G_airload_annotated.gzf",
+      "sha256": "e342df5dd2e78eedc7de46c7bc7a0eb6ed0b1df0bd4db1b4c76b60453237f47c",
+      "source": "research/mixture/project-airload-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/Q28G_coolant_signals_annotated.gzf",
+      "sha256": "2f6a99210c87d595aac7907769b65baad777f8851ef032b41f25bf6826728849",
+      "source": "research/mixture/project-coolant-signals-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/Q28G_lambda_controller_annotated.gzf",
+      "sha256": "591c6d52f095a15d309c1c40f5e5e0f9029da309d855d95930a71c120b6dc1e2",
+      "source": "research/mixture/project-lambda-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/Q28G_lambda_parameters_annotated.gzf",
+      "sha256": "32d92637bfcb996f166ae116386ec51be8243936729a7fecad2395806d3cb596",
+      "source": "research/mixture/project-parameters-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/Q28G_lambda_permission_annotated.gzf",
+      "sha256": "8756a1d0a4c3d572f7a8fc21979bfd8ca5b89ed6025b43b8ef3b23edb25e7e15",
+      "source": "research/mixture/project-permission-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/Q28G_mixture_adaptation_annotated.gzf",
+      "sha256": "ff306d98fa2e4baa31c3ad49d2ac37f8c5c62f8e03de931b361a461e3210f338",
+      "source": "research/mixture/project-adaptation-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/Q28G_mixture_context_annotated.gzf",
+      "sha256": "7abbb09e25267c60da9697ca4159ce757d185c09a29ad85059b1fefa664d990f",
+      "source": "research/mixture/project-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/Q28G_overrun_sources_annotated.gzf",
+      "sha256": "a8f445167afc3d68b5b09e0ed26e7d1a7370ab5216070dfb05fdcc6b6f04b640",
+      "source": "research/mixture/project-overrun-sources-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/Q28G_overrun_trigger_annotated.gzf",
+      "sha256": "db0c866c982234acb47fe1a2a49bd808451632c8a97b7b15ce167aff79f0edef",
+      "source": "research/mixture/project-overrun-trigger-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/Q28G_rpm_signals_annotated.gzf",
+      "sha256": "c66fed881de89b64465c89ef5620a5ead15d89a73a540cf63b7b1a194e290032",
+      "source": "research/mixture/project-rpm-signals-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/Q28G_secondary_bias_annotated.gzf",
+      "sha256": "6bd9bfba0429e5f0a39e562b8f70a3d5eb763df0cffa689ee5bf9b81f4c6894c",
+      "source": "research/mixture/project-secondary-bias-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/Q28G_secondary_producers_annotated.gzf",
+      "sha256": "0942102f50e09a60729cc72d01fc72e2a62eee39a76164323cf377e2d09d2756",
+      "source": "research/mixture/project-secondary-producers-verification.json",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/ghidra/README.md",
+      "sha256": "c16ed30a0547c307410a5f6b0005ae6a6844660339dee309ad58606c42c2df04",
+      "source": "Cumulative archive index",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/library/tunerpro/BMS46_Q28G_GALLETTO32_Thermostat_VMAX_v1.1.xdf",
+      "sha256": "f3f43985cc4493ffb4a088f6d28d16497c369a9344c25bc099709fe15395f4da",
+      "source": "Existing multiformat research artifact; integrity recorded only, not revalidated in airflow stage",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/library/tunerpro/BMS46_Q28G_QUICKFLASH_FULL256_Thermostat_VMAX_v1.1.xdf",
+      "sha256": "d40a4c02998035aedbf1b8ef4b78fa12d2620c5747ff813953408e90e37dae34",
+      "source": "Existing multiformat research artifact; integrity recorded only, not revalidated in airflow stage",
+      "action": "added-to-integrity-inventory"
+    },
+    {
+      "file": "materials/library/tunerpro/BMS46_Q28G_QUICKFLASH_PARTIAL32_Thermostat_VMAX_v1.1.xdf",
+      "sha256": "eaf6ca62908087fb90239b02f5ecd041233091eef165063f2c0c5c8be228284d",
+      "source": "Existing multiformat research artifact; integrity recorded only, not revalidated in airflow stage",
+      "action": "added-to-integrity-inventory"
+    }
+  ],
+  "previous_entries_preserved": true,
+  "note": "Inventory reconciliation includes preceding unlisted stages; hashes for all added GZF archives match existing PASS preservation reports. XDFs are inventoried, not newly validated."
+}

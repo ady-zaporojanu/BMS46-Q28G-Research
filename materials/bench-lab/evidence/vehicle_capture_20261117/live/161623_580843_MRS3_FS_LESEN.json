@@ -1,0 +1,315 @@
+{
+  "time": "2026-11-17T16:16:23.580843",
+  "ecu": "MRS3",
+  "job": "FS_LESEN",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.438,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "mrs3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "3"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LESEN"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "MRS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "F_HFK": {
+        "type": 2,
+        "value": "2"
+      },
+      "F_ORT_NR": {
+        "type": 2,
+        "value": "9"
+      },
+      "F_UW1_NR": {
+        "type": 2,
+        "value": "1"
+      },
+      "F_UW2_NR": {
+        "type": 2,
+        "value": "2"
+      },
+      "F_UW_ANZ": {
+        "type": 2,
+        "value": "2"
+      },
+      "F_ART1_NR": {
+        "type": 2,
+        "value": "255"
+      },
+      "F_ART2_NR": {
+        "type": 2,
+        "value": "2"
+      },
+      "F_ART3_NR": {
+        "type": 2,
+        "value": "255"
+      },
+      "F_ART4_NR": {
+        "type": 2,
+        "value": "255"
+      },
+      "F_ART5_NR": {
+        "type": 2,
+        "value": "255"
+      },
+      "F_ART6_NR": {
+        "type": 2,
+        "value": "255"
+      },
+      "F_ART7_NR": {
+        "type": 2,
+        "value": "7"
+      },
+      "F_ART8_NR": {
+        "type": 2,
+        "value": "9"
+      },
+      "F_ART_ANZ": {
+        "type": 2,
+        "value": "8"
+      },
+      "F_UW_SATZ": {
+        "type": 2,
+        "value": "1"
+      },
+      "F_HEX_CODE": {
+        "type": 7,
+        "value": "09c201eef0adffffff"
+      },
+      "F_ORT_TEXT": {
+        "type": 6,
+        "value": "Zuendkreis ZK8 -> Kopfairbag (ITS) vorne links"
+      },
+      "F_UW1_EINH": {
+        "type": 6,
+        "value": "Sek."
+      },
+      "F_UW1_TEXT": {
+        "type": 6,
+        "value": "Beginnfehleruhr"
+      },
+      "F_UW1_WERT": {
+        "type": 4,
+        "value": "15659181"
+      },
+      "F_UW2_EINH": {
+        "type": 6,
+        "value": "Sek."
+      },
+      "F_UW2_TEXT": {
+        "type": 6,
+        "value": "Endefehleruhr"
+      },
+      "F_UW2_WERT": {
+        "type": 4,
+        "value": "16777215"
+      },
+      "F_ART1_TEXT": {
+        "type": 6,
+        "value": "--"
+      },
+      "F_ART2_TEXT": {
+        "type": 6,
+        "value": "Fehler zur Zeit aktiv"
+      },
+      "F_ART3_TEXT": {
+        "type": 6,
+        "value": "--"
+      },
+      "F_ART4_TEXT": {
+        "type": 6,
+        "value": "--"
+      },
+      "F_ART5_TEXT": {
+        "type": 6,
+        "value": "--"
+      },
+      "F_ART6_TEXT": {
+        "type": 6,
+        "value": "--"
+      },
+      "F_ART7_TEXT": {
+        "type": 6,
+        "value": "Widerstand zu gross"
+      },
+      "F_ART8_TEXT": {
+        "type": 6,
+        "value": "Fehler ist sporadisch"
+      }
+    },
+    {
+      "F_HFK": {
+        "type": 2,
+        "value": "2"
+      },
+      "F_ORT_NR": {
+        "type": 2,
+        "value": "26"
+      },
+      "F_UW1_NR": {
+        "type": 2,
+        "value": "1"
+      },
+      "F_UW2_NR": {
+        "type": 2,
+        "value": "2"
+      },
+      "F_UW_ANZ": {
+        "type": 2,
+        "value": "2"
+      },
+      "F_ART1_NR": {
+        "type": 2,
+        "value": "255"
+      },
+      "F_ART2_NR": {
+        "type": 2,
+        "value": "2"
+      },
+      "F_ART3_NR": {
+        "type": 2,
+        "value": "255"
+      },
+      "F_ART4_NR": {
+        "type": 2,
+        "value": "255"
+      },
+      "F_ART5_NR": {
+        "type": 2,
+        "value": "255"
+      },
+      "F_ART6_NR": {
+        "type": 2,
+        "value": "16"
+      },
+      "F_ART7_NR": {
+        "type": 2,
+        "value": "255"
+      },
+      "F_ART8_NR": {
+        "type": 2,
+        "value": "9"
+      },
+      "F_ART_ANZ": {
+        "type": 2,
+        "value": "8"
+      },
+      "F_UW_SATZ": {
+        "type": 2,
+        "value": "1"
+      },
+      "F_HEX_CODE": {
+        "type": 7,
+        "value": "1aa201eef0acffffff"
+      },
+      "F_ORT_TEXT": {
+        "type": 6,
+        "value": "Sitzbelegungserkennung 1 (SBE1)"
+      },
+      "F_UW1_EINH": {
+        "type": 6,
+        "value": "Sek."
+      },
+      "F_UW1_TEXT": {
+        "type": 6,
+        "value": "Beginnfehleruhr"
+      },
+      "F_UW1_WERT": {
+        "type": 4,
+        "value": "15659180"
+      },
+      "F_UW2_EINH": {
+        "type": 6,
+        "value": "Sek."
+      },
+      "F_UW2_TEXT": {
+        "type": 6,
+        "value": "Endefehleruhr"
+      },
+      "F_UW2_WERT": {
+        "type": 4,
+        "value": "16777215"
+      },
+      "F_ART1_TEXT": {
+        "type": 6,
+        "value": "--"
+      },
+      "F_ART2_TEXT": {
+        "type": 6,
+        "value": "Fehler zur Zeit aktiv"
+      },
+      "F_ART3_TEXT": {
+        "type": 6,
+        "value": "--"
+      },
+      "F_ART4_TEXT": {
+        "type": 6,
+        "value": "--"
+      },
+      "F_ART5_TEXT": {
+        "type": 6,
+        "value": "--"
+      },
+      "F_ART6_TEXT": {
+        "type": 6,
+        "value": "Unterbrechung Sitzmatte"
+      },
+      "F_ART7_TEXT": {
+        "type": 6,
+        "value": "--"
+      },
+      "F_ART8_TEXT": {
+        "type": 6,
+        "value": "Fehler ist sporadisch"
+      }
+    },
+    {
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      }
+    }
+  ]
+}

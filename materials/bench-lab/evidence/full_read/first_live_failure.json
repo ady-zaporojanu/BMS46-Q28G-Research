@@ -1,0 +1,29 @@
+{
+  "outcome": "STOP_NO_BIN",
+  "source": "LIVE ECU",
+  "log": "D:\\BMW Lab\\logs\\identify_20261115_130756_754_a1a40e.log",
+  "exe_sha256": "c39876853d2de09a19d146716100b7f6653d7679a9a18ad72e21923991de4e3d",
+  "failed_address": "014AE0",
+  "completed_blocks": 679,
+  "requested_body_bytes": 98,
+  "received_body_bytes": 84,
+  "final_native_reads": [
+    84,
+    0,
+    0
+  ],
+  "retries": 0,
+  "ft_close": 0,
+  "uart_error_samples": 0,
+  "comparison_source": "offline Q28G reference; not proof of all live bytes",
+  "reference_alignment": [
+    {
+      "operation": "delete",
+      "expected_start": 69,
+      "expected_end": 83,
+      "observed_start": 69,
+      "observed_end": 69
+    }
+  ],
+  "root_cause": "NOT ESTABLISHED"
+}

@@ -1,0 +1,2233 @@
+{
+  "time": "2026-11-17T16:14:17.148364",
+  "ecu": "C_GM5",
+  "job": "_RESULTS",
+  "arguments": "STATUS_DIGITAL",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.844,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "c_gm5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "150"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "C_GM5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "table JobResult STATUS_TEXT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SIB"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter Innenbeleuchtung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOEHK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Taster Entriegeln Heckklappe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TZV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Taster Centerlock"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOEHS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Taster Entriegeln Heckscheibe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOEHKI"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Taster Entriegeln Heckklappe innen"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_HKK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Heckklappen-Kontakt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ERHK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Entriegeln Heckklappe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_RSK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Rueckstellkontakt Wischer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFFA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter Fensterheber Fahrer auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFFZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter Fensterheber Fahrer zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFBA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter Fensterheber Beifahrer auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFBZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter Fensterheber Beifahrer zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SW2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Wischerschalter 2"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KISI"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Kindersicherung Fensterheber hinten"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MHK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Motorhauben-Kontakt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_HFK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Handschuhfach-Kontakt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_HSK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Heckscheiben-Kontakt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_INRS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Innenraumschutz"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NG"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Neigungsgeber"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_INRS2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Innenraumschutz 2"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KL_R_HW"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Klemme R (Hardware)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_REE1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Reserve 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_REE3"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Reserve 3"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_CS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Crash-Sensor"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KL30BTS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Versorgung fuer IB, WP, MERHK und VA"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KL30ZV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Versorgung fuer Zentralverriegelung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KL30FHV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Versorgung fuer Klemme 30 Fensterheber vorne"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFFHA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter Fensterheber Fahrer hinten auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFFHZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter Fensterheber Fahrer hinten zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFBHA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter Fensterheber Beifahrer hinten auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFBHZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter Fensterheber Beifahrer hinten zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFFHA2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter 2 Fensterheber Fahrer hinten auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFFHZ2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter 2 Fensterheber Fahrer hinten zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFBHA2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter 2 Fensterheber Beifahrer hinten auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFBHZ2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter 2 Fensterheber Beifahrer hinten zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_REE2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Reserve 2"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VRHK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Verriegeln Heckklappe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SWA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter Waschen"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SW1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Schalter Wischerstufe 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DMVR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Diagnose Verriegeln"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DMER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Diagnose Entriegeln"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DMZS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Diagnose Sichern"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DMVRFT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Diagnose Verriegeln Fahrertuer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TKFT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Tuerkontakt Fahrertuer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TKBT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Tuerkontakt Beifahrertuer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TKFH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Tuerkontakt Fahrertuer hinten"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TKBH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Tuerkontakt Beifahrertuer hinten"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VRFT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Verriegeln Fahrertuer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ERFT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Entriegeln Fahrertuer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VRBT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Verriegeln Beifahrertuer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ERBT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Entriegeln Beifahrertuer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DSTDWA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Diagnose Status DWA"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FZV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Funkfernbedienung Zentralverriegelung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DERHK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Diagnose Entriegeln Heckklappe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DWP"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Diagnose Waschpumpe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DVA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Diagnose Verbraucherabschaltung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DIB"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang: Diagnose Innenbeleuchtung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFF"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Fensterheber Fahrer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Werte: 0=AUS, 1=AUF, 2=ZU, 3=AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFF_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Fensterheber Fahrer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Texte: AUS, AUF, ZU, AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFB"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Fensterheber Beifahrer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Werte: 0=AUS, 1=AUF, 2=ZU, 3=AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFB_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Fensterheber Beifahrer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Texte: AUS, AUF, ZU, AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFFH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Fensterheber Fahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Werte: 0=AUS, 1=AUF, 2=ZU, 3=AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFFH_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Fensterheber Fahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Texte: AUS, AUF, ZU, AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFBH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Fensterheber Beifahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Werte: 0=AUS, 1=AUF, 2=ZU, 3=AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFBH_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Fensterheber Beifahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Texte: AUS, AUF, ZU, AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFFH2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter 2 Fensterheber Fahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Werte: 0=AUS, 1=AUF, 2=ZU, 3=AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFFH2_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter 2 Fensterheber Fahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Texte: AUS, AUF, ZU, AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFBH2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter 2 Fensterheber Beifahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Werte: 0=AUS, 1=AUF, 2=ZU, 3=AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SFBH2_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter 2 Fensterheber Beifahrer hinten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Texte: AUS, AUF, ZU, AUTOMATIK"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SW"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Wischer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Werte: 0=AUS, 1=INTERVALL, 2=STUFE1, 3=STUFE2"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SW_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Wischer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Texte: AUS, INTERVALL, STUFE1, STUFE2"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VERFT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Verriegeln / Entriegeln Fahrertuer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Werte: 0=RUHE, 1=VERRIEGELN, 2=ENTRIEGELN, 3=FEHLER"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VERFT_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Verriegeln / Entriegeln Fahrertuer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Texte: RUHE, ENTRIEGELN, VERRIEGELN, FEHLER"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VERBT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Verriegeln / Entriegeln Beifahrertuer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Werte: 0=RUHE, 1=VERRIEGELN, 2=ENTRIEGELN, 3=FEHLER"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VERBT_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Verriegeln / Entriegeln Beifahrertuer"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Texte: RUHE, ENTRIEGELN, VERRIEGELN, FEHLER"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MFFHA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Fensterheber Fahrer hinten auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MFFHZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Fensterheber Fahrer hinten zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MFBHZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Fensterheber Beifahrer hinten zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MFBHA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Fensterheber Beifahrer hinten auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Entriegeln"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MZS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Sichern"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MVRFT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Verriegeln Fahrertuer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_REA3"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Reserve 3"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WI1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Wischerrelais Stufe 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WI2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Wischerrelais Stufe 2"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SRA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Relais Scheinwerferreinigung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_RERHS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Relais Entriegeln Heckscheibe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SIRENE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Sirene bzw. Alarmhorn"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DWAL"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: DWA-LED"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MVR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Verriegeln"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MFFA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Fensterheber Fahrer auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MFFZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Fensterheber Fahrer zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MFBA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Fensterheber Beifahrer auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MFBZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Fensterheber Beifahrer zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_STDWA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Status Diebstahlwarnanlage"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ENEKS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Einklemmschutz-Versorgung aktiv"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ENPU"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Enable Pull Up"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_REA1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Reserve 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_REA2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Reserve 2"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ENANGR1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Enable Analogsignale Gruppe 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_IB"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Innenbeleuchtung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Verbraucherabschaltung EIN"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WP"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Waschpumpe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MERHK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgang: Motor Entriegeln Heckklappe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KL_R"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Klemme R"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KL15"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Klemme 15"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KL58"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Klemme 58"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EWS_FREE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: EWS freigeschaltet"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EWS_KEY"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: gueltiger Schluessel steckt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_CSMODE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: System im Crash-Mode"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DIAGMOD"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: System im Diagnosemode"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: ZV ist verriegelt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: ZV ist gesichert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Selektiv entriegelt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WB"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Crash-Warnblinken, DWA-Quittierung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_OA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Optischer Alarm"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ES"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: ZV ist entsichert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_QFFZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Quittierung Fensterheber Fahrer ist zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_QFBZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Quittierung Fensterheber Beifahrer ist zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_QFFHZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Quittierung Fensterheber Fahrer hinten ist zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_QFBHZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Quittierung Fensterheber Beifahrer hinten ist zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SOFTON"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: IB-Lampe ist an oder Ansteuerung laeuft"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KB_FSHD"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Schiebe-Hebedach-Handbedienung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KB_KOE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Komfortfunktion Oeffnen"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KB_KS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Komfortfunktion Schliessen"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FB_BAT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Fernbedien-Sender Batterie schwach"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FB_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Gueltige FB-Nr. liegt vor (Personalisierung)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FB_SEND_L"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Sender-Nr. Low-Bit, bei dem zuletzt ER-Taste gedrueckt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FB_SEND_H"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: Sender-Nr. High-Bit, bei dem zuletzt ER-Taste gedrueckt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FB_VR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: VR-Taste gedrueckt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FB_ER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: ER-Taste gedrueckt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FB_HK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-Bus: HK-Taste gedrueckt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SEND_L"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Sender-Nummer (Low-Bit)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SEND_H"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Sender-Nummer (High-Bit)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FZVSIG"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Funksignal empfangen"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FZVKEY"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Funkschluesselsignale empfangen"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TASTE1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Fernbedienung Taste 1 betaetigt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TASTE2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Fernbedienung Taste 2 betaetigt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TASTE3"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Fernbedienung Taste 3 betaetigt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FUINIT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Initialisierung Funkschluessel moeglich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LOBAT1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Schluessel Sender 1 Batterie schwach"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LOBAT2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Schluessel Sender 2 Batterie schwach"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LOBAT3"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Schluessel Sender 3 Batterie schwach"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LOBAT4"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Schluessel Sender 4 Batterie schwach"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FSIB"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: FS IB-Befehl"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FSAHK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: Heckklappentaste Entriegeln Heckklappe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZV1FS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: ZV-Befehl entriegeln"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZV0FS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Eingang Funk: ZV-Befehl verriegeln"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hex-Antwort von SG"
+      }
+    }
+  ]
+}

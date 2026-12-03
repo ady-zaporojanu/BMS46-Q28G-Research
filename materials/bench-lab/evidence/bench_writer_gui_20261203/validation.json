@@ -1,0 +1,45 @@
+{
+  "Version": "0.8",
+  "Utc": "2026-12-02T22:41:34.9546381Z",
+  "OfflineAssertionsPassed": 2360,
+  "LiveWritePerformedThisChange": false,
+  "LiveReadPerformedThisChange": false,
+  "UI": [
+    "Writer opens from MainForm without ECU access",
+    "Partial Q28G file validates CRC and calibration hash",
+    "Saved real write session loads for readback without repeating write",
+    "Reset checkbox required before verification",
+    "Disabled controls readable in dark mode"
+  ],
+  "HardwareScope": "Earlier CLI trial: unchanged calibration, standard mode, BMS46 Q28G 0000001 only",
+  "Artifacts": [
+    {
+      "Path": "src\\BenchWrite.cs",
+      "SHA256": "a2a15b6140fffd0befb06e5977ca837281f7eaa63856499dd3425c367eee75e0"
+    },
+    {
+      "Path": "src\\BenchWriteForm.cs",
+      "SHA256": "eefab81ba5f5b664796d119275b5501a58e9952fb5312e7e7c1d84d9742de39f"
+    },
+    {
+      "Path": "src\\BenchVerification.cs",
+      "SHA256": "d185aebdd1ff12494d8b2a5cfdc79d4744b3a33454e86f498cfa14cd9f10906f"
+    },
+    {
+      "Path": "src\\MainForm.cs",
+      "SHA256": "ed9fa29e758f094cc05292d20ba8171efcf744a1d850c238fbd2a1846bb37faa"
+    },
+    {
+      "Path": "tests\\BenchVerificationTests.cs",
+      "SHA256": "75ed13926278acf535dced903d2cc6b095239ed8e4521f903874c4969ad90873"
+    },
+    {
+      "Path": "tests\\results.txt",
+      "SHA256": "b628d228d826012ca8e658a7ae518e1057b65edd6e04797cdb8084a75184810e"
+    },
+    {
+      "Path": "BMW Lab Identifier.exe",
+      "SHA256": "bf031f7ca0fac59038ab0e5a896ff4dd80d7f899dc15fc1daeb66668b950aa99"
+    }
+  ]
+}

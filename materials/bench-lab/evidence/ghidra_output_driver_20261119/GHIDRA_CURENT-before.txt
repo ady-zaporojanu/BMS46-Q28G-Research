@@ -1,0 +1,26 @@
+PROIECT GHIDRA CURENT — Q28G — 19.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_output_chain_20261119/project/Q28G_Output_Chain.gpr
+Păstrează alături directorul Q28G_Output_Chain.rep.
+Program intern: Q28G_start_factor_counter_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhivă cumulativă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_output_chain_annotated.gzf
+SHA-256 arhivă: e4c83a05a8e0fcab91c4edf4ce87e5dde70a91ca6580c8f2281623dd72f89a25
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/output-correction-chain.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/project-output-chain-verification.json
+
+Etapă: calculul complet din 1C346, corecții, măști de eroare, limitări,
+conversie și trimiterea valorilor către cele patru canale.
+76.239 cazuri native/model PASS; toate cele 206 instrucțiuni din 1C346 atinse.
+12 note noi, o funcție redenumită cu aliasul vechi păstrat.
+758 funcții, 45.168 instrucțiuni și 4.695 comentarii anterioare păstrate.
+Exportul și reimportul într-un proiect separat au trecut verificarea.
+Validare repository: 354 fișiere sursă / 369 materiale PASS; git diff --check PASS.
+ROM canonic nemodificat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Limite: funcțiile apelate pentru evenimente și ieșirile finale sunt simulate
+în aceste teste; șase excluderi din interpolarea canonică sunt documentate.
+Nu reprezintă validare electrică, calibrare pentru scriere sau unități fizice confirmate.
+Fără acces ECU și fără scriere firmware. Nimic publicat în acest pas.
+Următorul pas: rutinele 1A250 și 1A05E, temporizarea și conversia ieșirilor.

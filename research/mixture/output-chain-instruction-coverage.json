@@ -1,0 +1,26 @@
+{
+  "native_result": "native-output-chain.json",
+  "native_result_sha256": "4eb592800c276a90ef2e7aac7f86bc400edc41f5373a384bd068d38acb2eae2d",
+  "coverage": [
+    {
+      "function": "0001C346",
+      "instructions": 206,
+      "executed": 206,
+      "missing": []
+    },
+    {
+      "function": "00015ABC",
+      "instructions": 45,
+      "executed": 39,
+      "missing": [
+        "00015aea",
+        "00015aee",
+        "00015b06",
+        "00015b1c",
+        "00015b1e",
+        "00015b30"
+      ]
+    }
+  ],
+  "scope": "Complete1C346 body with documented external-call stubs and six canonical lookup exclusions; reachability is not exhaustive state-space proof"
+}

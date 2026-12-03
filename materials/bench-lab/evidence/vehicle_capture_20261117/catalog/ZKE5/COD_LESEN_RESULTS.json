@@ -1,0 +1,677 @@
+{
+  "time": "2026-11-17T16:15:17.930662",
+  "ecu": "ZKE5",
+  "job": "_RESULTS",
+  "arguments": "COD_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.39,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "zke5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "44"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ZKE5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "table JobResult STATUS_TEXT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_DWA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Diebstahlwarnanlage"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_AUST"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Elektrische Ausstellfenster hinten"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_FH_V"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fensterheber vorne"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_FH_H"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fensterheber hinten"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_FB"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Funkfernbedienung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_FIS1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Funkinnenraumschutz 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_FIS2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Funkinnenraumschutz 2"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_IR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Infrarot-Fernbedienung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_NG"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Neigungsgeber"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_SRA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Scheinwerferreinigungsanlage"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_OHNE_SWPOTI"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Wischer: ohne Wischer-Poti"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_OHNE_RSCHALT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Wischer: nicht rueckschalten im Stand"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_AIC"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Wischer: mit Regensensor"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_OHNE_FH_NACH_KLR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fensterheber1: FH deaktiv nach Kl.R aus"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_OHNE_FH_TUER_AUF"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fensterheber1: FH deaktiv nach Tuere auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_FH_TUER_VO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fensterheber1: FH aktiv bei Tuere vorne offen"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_EKS_VO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fensterheber2: FH mit EKS vorne"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_EKS_HI"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fensterheber2: FH mit EKS hinten"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TIPA_FT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "FH Tippfunktionen: Tipp auf FT moeglich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TIPZ_FT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "FH Tippfunktionen: Tipp zu FT moeglich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TIPA_BT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "FH Tippfunktionen: Tipp auf BT moeglich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TIPZ_BT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "FH Tippfunktionen: Tipp zu BT moeglich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TIPA_HI"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "FH Tippfunktionen: Tipp auf hinten moeglich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TIPZ_HI"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "FH Tippfunktionen: Tipp zu hinten moeglich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TIPA_ZS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "FH Tippfunktionen: Tipp auf Zentralschalter moeglich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TIPZ_ZS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "FH Tippfunktionen: Tipp zu Zentralschalter moeglich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_SEL_ER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "ZV: mit selektiv Entriegeln"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_AUT_VR4KMH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "ZV: mit automatischem Verriegeln ab 4km/h"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_AUT_VR2MIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "ZV: mit automatischem Verriegeln ab 2min"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_OHNE_IB_ENTRIEGELN_UEBER_SCHLOSS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "IB: Nicht einschalten bei Entriegeln ueber Schloss"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_OHNE_IB_KLR_AUS_NACH_KL58"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "IB: Nicht Ein bei Kl. R deaktivieren, Kl. 58 war aktiv"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_SCHARF_NUR_FB"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "DWA Funktionen: Schaerfen/Entschaerfen nur ueber Fernbedienung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_DAUERTON"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "DWA Funktionen: Sirene Dauerton (0=Intervall)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_HEULTON"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "DWA Funktionen: Sirene Heulton (US)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_OPTISCHER_ALARM_WARNBLINKER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "DWA Funktionen: mit optischem Alarm ueber Warnblinker"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_OPTISCHER_ALARM_ABBLENDLICHT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "DWA Funktionen: mit optischem Alarm ueber Abblendlicht"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_OPTISCHER_ALARM_FERNLICHT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "DWA Funktionen: mit optischem Alarm ueber Fernlicht"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_KOMFORTOEFFNEN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "FB Funktionen: mit Komfortoeffnung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_MIT_KOMFORTSCHLIESSEN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "FB Funktionen: mit Komfortschliessung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_DATEN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "alle Codierdaten als reine Datenbytes"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "DATENSICHERUNG_BLOCK_0"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Datensicherungsbyte fuer Block 0"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "DATENSICHERUNG_BLOCK_1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Datensicherungsbyte fuer Block 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    }
+  ]
+}

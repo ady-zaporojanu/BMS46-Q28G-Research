@@ -1,0 +1,34 @@
+PROIECT GHIDRA CURENT — Q28G — 20.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_sap_reset_dispatch_20261120/project/Q28G_SAP_Reset_Dispatch.gpr
+Păstrează alături directorul Q28G_SAP_Reset_Dispatch.rep.
+Program intern: Q28G_SAP_counter_lifecycle_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_SAP_reset_dispatch_annotated.gzf
+SHA-256 arhivă: dcbd411a85f82517102d201e5a734adb0146556247ac1643d57d5c2afc0ae2de
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-reset-dispatch.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-reset-dispatch-project-verification.json
+Situația SAP: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-coverage-and-open-items.md
+
+3.406 cazuri PASS și un control fără confirmarea perifericului:
+36 variante resetare completă, 3.072 cazuri dispatcher, 288 limite watchdog,
+10 secvențe de numărătoare. 4.008 invocări de nivel superior, cu funcțiile copil originale.
+Șapte comentarii noi; 758 funcții, 45.168 instrucțiuni și 4.748 comentarii precedente păstrate.
+Export/reimport separat PASS. Repository: 478 fișiere sursă / 382 materiale PASS.
+git diff --check PASS. ROM neschimbat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Confirmări:
+- Dispatcherul1B7D6: selecție setup local/resetare completă după prioritățile canalelor,
+  cu a doua decizie bazată pe efectele primei. Toate63 de instrucțiuni atinse.
+- Watchdog1B636: prioritate ramurii833B.bit7; altfel8276.bit5 cu bit6 liber.
+  Resetarea apare la apelulN+1 pentru contor inițialN fără reîncărcări. Toate38 instrucțiuni atinse.
+- Recuperarea1BC48 rulează complet, toate60 instrucțiuni, inclusiv setupurile și1B8D4 final.
+- Ramura fallback saturează82CE și9847 la255; cealaltă ramură nu face această contabilizare.
+- Fără confirmarea perifericului, execuția se blochează înaintea curățării SAP:
+  acumulator33760 și factor143 rămân neschimbate în controlul limitat.
+
+Limite: prioritățile sunt câmpuri de configurare, nu măsurători fizice.
+TPU este modelat, porturile sunt memorie, CPU M68020 în harness; fără acces ECU.
+Nu sunt executate complet10C26, ceilalți apelanți ai1BC48 sau temporizarea întreruperilor.
+Urmează sursele/reîncărcările8360 și82D8, scrierile833B.bit7 și integrarea lor cu watchdogul.
+Fezabilitatea fizică a secvenței de plafonare a rampei rămâne nedovedită.

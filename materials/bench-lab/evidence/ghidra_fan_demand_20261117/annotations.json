@@ -1,0 +1,65 @@
+{
+  "schema": "bmwlab-fan-demand-v1",
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "language": "68000:BE:32:CPU32_STATUS_V2",
+  "marker": "[BMWLAB_FAN_DEMAND_20261117]",
+  "annotations": [
+    {
+      "address": "000351cc",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nTen-byte record index7 from35186: ID0615, callback00033CFA. Native32DBA dispatch reaches33CFA with context index7, controller slot8, record351CC and stateFF89CE. Setup32C7E encodes descriptor ID at32D4E..32D66. Wire reception is not emulated. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "00033cfa",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nReceiver associated with descriptor ID0615. Decode slice33D5A..33DE4: FF8804=payload[1]>>4, range0..15. Payload[1].bit0 separately controls FF846A.bit4; payload[0] low5 bits ->FF85DE, bits5/6/7 ->FF8554.bit4/FF85D0.bit7/FF85D1.bit0. FF96A4.bit30 skips decoding and preserves prior request. Error handling can return before clearing FF8804 when set_DTC returns0; not every error path forces zero. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "00033dde",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nUpper nibble of received local payload byte1 is stored toFF8804; clear.l/zero extension before asr4 prevents sign extension. Tested all256 byte values across four unrelated-bit patterns. This is a level0..15, not the A/C switch Boolean or a directly measured percent. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "00ff8804",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nReceived request level0..15 from handler33CFA, payload byte1 upper nibble. Producer33DDE, conditional clear33E6E; decode inhibited by FF96A4.bit30. Consumer descriptor8198 yields FF8812 thenFF8805. Physical transmitter identity and unit beyond this nibble level are not newly established. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "00008198",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nCurve: inputFF8804, outputFF8812; axis [0,1,2,3,5,7,9,11,13,15], data [0,97,113,128,156,187,215,251,255,255]. Caller23C16 copies result toFF8805. All256 input byte values checked against native lookup, including endpoint clamp and integer rounding. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "000081b6",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nCurve inputFF8328 ->FF8813 ->FF8806; contributes a second demand to max selection. Raw-byte input is not assigned degrees here. All256 input values checked against native interpolation. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "000081d4",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nSpeed-related curve inputFF832D ->FF8814: axis[0,20,160,170], values[205,255,255,0]. Demand is multiplied by this result then shifted8: denominator256, so coefficient255 is not exactly unity. Physical speed units are not asserted by these tests. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "00023bd2",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nCanonical ROM85D4.bit3=1 selects interpolated branch: max(curve8198,curve81B6,optional81EA whenFF96A4.bit23), speed coefficient/256, two-state hysteresis, filtered command, voltage normalization, final bounds. 4096 complete native demand+output cases with real callees match independent model. Inactive FF8A40.bit0 or nonzeroFF84A2 clears FF880C/D/E but preserves hysteresis historyFF8815/16; 768 gate cases. Alternate bit3-clear branch not validated in this stage. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "00023c96",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nOrdered hysteresis on raw x=FF8809, high=FF8815, low=FF8816, band37. If x>=high: high=x, low=max(0,x-37). Then independently if x<=low: low=x, high=min(255,x+37); x=0 forces high0. Both comparisons can execute. History survives disabled/suppressed normal-demand calls. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "00023d0c",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nNative17E66 filter called with targetFF880A, previousFF880D, stock coefficient2. Signed step=floor((2*(target-previous)+128)/256). If step0 with unequal values, force +1/-1 toward target; otherwise add step. Sequential native cases use task-call counts only, not a physical time constant. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "00ff832c",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nRaw voltage-normalization input read at23D30, distinct from diagnostic battery byteFF832A. Divisor is (unsigned byte+1), guaranteeing nonzero divisor. No conversion to volts is established here. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "00023d1c",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nFor filtered byte f and raw voltage v: n=min(255,f*146//(v+1)); t=(153*n)//128; b=max(0,t-76). FF880B=b. FF880E=0 if b<3, otherwise clamp(b,29,228). All65536(f,v) pairs executed on native normalization slice; 169 distinct outputs including0, with nonzero outputs bounded29..228. Integer scaling skips32 values within those bounds; see normalization_output_domain.json. Values are raw command units, not percentage. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "00ff880e",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nBounded normal command from23BD2: 0 or29..228 under canonical interpolated configuration. Consumed by23EF2, subject to gate/suppression/diagnostic override. FF8818 is final staged byte exposed by DS1 as c*0.39062[%]. Raw requested levelFF8804 is several transformations upstream. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    },
+    {
+      "address": "00033e6e",
+      "text": "[BMWLAB_FAN_DEMAND_20261117]\nConditional reset of received requestFF8804. This address is reached after error/status handling; set_DTC returning0 at33E6A..33E6C exits before reset. Do not generalize this write to every receive error. Evidence: native_evidence.asm, calibration_curves.json, test_results.json; canonical ROM d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side tests, no live CAN/TPU or waveform proof."
+    }
+  ],
+  "fields": []
+}

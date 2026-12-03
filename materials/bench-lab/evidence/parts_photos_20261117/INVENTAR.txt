@@ -1,0 +1,66 @@
+INVENTAR FOTO PIESE BMW - 17.11.2026
+46 fotografii examinate. Identificare vizuala, fara test hardware.
+
+ECU Bosch, identificat contextual ca BMS46
+Poze: 45
+Eticheta Bosch DME 1 430 940; cablu K+DCAN USB si cablaj de banc.
+Certitudine: Codul BMW este lizibil; identitatea functionala trebuie corelata cu citirea acelui exemplar.
+Utilitate: Identificare, diagnoza si repetarea testelor de citire BIN pe banc.
+
+Al doilea calculator Siemens
+Poze: 45
+Carcasa Siemens cu mufe multiple; modelul exact nu este lizibil.
+Certitudine: Producator vizibil, model neconfirmat.
+Utilitate: Posibil al doilea modul de test; nu se aplica automat pinoutul Bosch.
+
+Placa ECU Bosch deschisa
+Poze: 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 32
+Flash AMD AM29F200BB-90SI; alte circuite Bosch/ST si conector multipin. Fotografia nu stabileste singura de la care carcasa provine.
+Certitudine: Marcajul Flash este clar in fotografiile 23 si 32.
+Utilitate: Corelare hardware cu analiza firmware; identificarea Flash ajuta cercetarea geometriei, dar nu valideaza scrierea sau backupul integral.
+
+Placa ceasuri MotoMeter
+Poze: 26, 27, 28, 29, 30, 31, 33, 41
+MOTOMETER 1 038 313 031-5, KW49/98. Circuite Siemens/NEC, motoare indicatoare, buzzer, doua mufe. Lipseste eticheta BMW exterioara in fotografiile examinate.
+Certitudine: Marca si cod PCB clare; varianta NCS si cod piesa BMW neconfirmate.
+Utilitate: Testare identificare, diagnoza si citire codare dupa identificarea alimentarii/pinoutului. Ulterior teste afisaj/indicatoare daca placa este functionala.
+
+Placa ESP32-S3 N16R8
+Poze: 7, 8, 24, 25
+Marcaj ESP32-S3-N16R8, doua USB-C. Imaginile pot reprezenta aceeasi placa; nu se deduce cantitatea.
+Certitudine: Familie si marcaj lizibile.
+Utilitate: Controler pentru logger sau interfata USB/Wi-Fi/BLE; necesita firmware si etaje electrice adecvate.
+
+MCP2562-E/P
+Poze: 5, 6, 8
+Circuit DIP8 cu marcaj MCP2562 E/P.
+Certitudine: Marcaj lizibil in fotografia 6.
+Utilitate: Transceiver CAN, nu controler de protocol si nu transceiver K-line.
+
+L9637D
+Poze: 1, 2, 3, 4, 5, 6
+Circuit ST SO8 marcat L9637D.
+Certitudine: Marcaj citit dupa rotirea fotografiei 3.
+Utilitate: Etaj de interfata ISO9141/K-line; necesita verificarea alimentarii si nivelurilor logice fata de ESP32.
+
+Adaptor SO8/TSSOP8 la DIP si accesorii
+Poze: 5, 6, 7, 8, 24, 25
+Adaptor verde cu marcaj 0.65mm pe fata vizibila, breadboard, fire, rezistente, condensatoare.
+Certitudine: Vizual; cantitati si toate valorile nu sunt determinate.
+Utilitate: Prototipare. Pasul capsulei trebuie potrivit cu fata corecta a adaptorului; circuitele asezate pe breadboard nu dovedesc contact electric.
+
+Adaptor Bluetooth HH OBD Advanced
+Poze: 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 46
+Placa cu cip JL, LM393, cristal 24.000 si placa perpendiculara de LED-uri. Model exact JL neconfirmat.
+Certitudine: Etichete si arhitectura vizibila; corespondenta cu adaptorul testat anterior este probabila, nu demonstrata prin fotografie.
+Utilitate: Daca este acelasi exemplar din testele anterioare, are limitarile documentate cu bytes FF lipsa; nu este referinta pentru toate raspunsurile.
+
+LIMITE
+Nu sunt 46 piese distincte; multe poze sunt unghiuri ale aceleiasi piese.
+Functionalitatea, continuitatea, alimentarea si pinoutul nu sunt confirmate din fotografii.
+Nu se conecteaza magistralele auto sau 12V direct la GPIO ESP32.
+Placa MotoMeter de pe banc nu se considera automat identica cu modulul KMB citit azi din masina.
+
+Fisiere: photo_index.json leaga fiecare numar de original si SHA256.
+contact_1.jpg ... contact_4.jpg contin toate fotografiile numerotate.
+inventory.json contine inventarul structurat si sursele tehnice.

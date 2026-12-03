@@ -1,0 +1,229 @@
+{
+  "time": "2026-11-17T16:13:52.538631",
+  "ecu": "ZKE5",
+  "job": "_RESULTS",
+  "arguments": "HERSTELLDATEN_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.11,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "zke5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "12"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ZKE5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "table JobResult STATUS_TEXT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bereich: 0-255 bzw. 0x00-0xFF"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bereich: 0-255 bzw. 0x00-0xFF"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE3"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bereich: 0-255 bzw. 0x00-0xFF"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE4"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bereich: 0-255 bzw. 0x00-0xFF"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE5"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bereich: 0-255 bzw. 0x00-0xFF"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE6"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bereich: 0-255 bzw. 0x00-0xFF"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE7"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bereich: 0-255 bzw. 0x00-0xFF"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE8"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bereich: 0-255 bzw. 0x00-0xFF"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE9"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bereich: 0-255 bzw. 0x00-0xFF"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE10"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bereich: 0-255 bzw. 0x00-0xFF"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hex-Antwort von SG"
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "time": "2026-11-17T16:14:08.296207",
+  "ecu": "EWS3",
+  "job": "_RESULTS",
+  "arguments": "C_FG_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.172,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ews3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "3"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "EWS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, ERROR_.."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "FG_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fahrgestellnummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    }
+  ]
+}

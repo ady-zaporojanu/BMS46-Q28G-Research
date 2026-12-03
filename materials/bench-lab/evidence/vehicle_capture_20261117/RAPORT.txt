@@ -1,0 +1,40 @@
+COLECTARE BMW E46 - 17 noiembrie 2026
+
+Conexiunea cu masina a fost inchisa dupa ultimul export NCS.
+Date salvate local: 10 module identificate, 8 exporturi native NCS FSW/PSW
+si NETTODAT, VIN/ZCS, memorii de erori, valori cu contact pus si motor oprit,
+raspunsuri brute si urme de comunicatie EDIABAS.
+
+Pentru dezvoltare offline:
+  offline/vehicle_fixture.json - setul complet pentru reluarea raspunsurilor in aplicatie
+  offline/coding_parameters.json - parametrii cititi din cele 8 module
+  offline/inventory.csv - inventar usor de consultat
+  offline/faults.json - erorile cu descrierile si starile originale
+  offline/validation.json - verificari si citiri nereusite
+  live/ - raspunsurile originale, nemodificate
+  ncs/ - exporturi originale per modul, cu variante si amprente SHA256
+  references/ - definitiile instalate corespunzatoare, pentru analiza locala
+  catalog/ - lista si descrierea comenzilor, obtinute offline
+  traces/ - jurnale API/IFH; pot contine identificatori ai masinii
+  manifest_sha256.json - inventarul de integritate al pachetului
+
+Au fost efectuate doar citiri in aceasta colectare. Nu am schimbat codari,
+sters erori, resetat adaptari sau comandat actuatoare. Configuratia GM5
+citita acum este identica cu cea salvata la inceputul colectarii.
+
+Limite importante pentru implementare:
+- Avem un punct de pornire real pentru diagnoza, interfata de codare si teste
+  offline. Nu este un backup complet de firmware si nici o clona completa ISTA.
+- Testele cu motorul pornit, in mers, precum si validarea scrierii/codarii
+  necesita sesiuni separate. Nu mai este necesar contact pus acum.
+- Autodetectia d_motor a esuat; identificarea directa BMS46DS1 a reusit.
+- ZKE5 COD_LESEN bloc 1 a returnat ERROR_ECU_PARAMETER. Nu se considera
+  succes doar fiindca API a terminat comanda. Exportul nativ GM5 este salvat.
+- Unele rezultate DME au nume corupte sau sunt marcate Dummy in definitii;
+  acestea raman in original, dar sunt excluse din setul normalizat.
+- SYSDATEN si alte urme auxiliare pot fi vechi; VIN/ZCS se iau din citirile
+  directe EWS/KOMBI, nu din aceste fisiere auxiliare.
+- Lipsa erorilor DME la acest moment nu demonstreaza repararea unei defectiuni.
+
+Erori memorate in aceasta captura: GM 7 (STDWA), MRS 9 (ITS fata stanga)
+si MRS 26/0x1A (SBE1). Detaliile originale sunt in offline/faults.json.

@@ -1,0 +1,683 @@
+!This program cannot be run in DOS mode.
+`Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+l$ VATAUAVAWH
+)|$pM
+H9\$0
+H9\$0H
+z'u%I
+(|$pH
+L$hH3
+A_A^A]A\^
+t$ WH
+t$ WH
+USWATAUAVAWH
+A_A^A]A\_[]
+@USVWAWH
+A__^[]
+t$ WAVAWH
+ A_A^_
+USVWATAUAVH
+]XI9O ~
+A^A]A\_^[]
+UWAVI
+L9t$0u
+t=L;%
+H9\$0u
+D$0H)
+Hxfff
+L9t$0u
+H9\$0u
+L$0L;
+H9\$0u
+t$0H9G
+\$@H9\$0u
+t$@E3
+L$0E3
+t/L;5
+t;L;%
+H9H0u
+|$ UATAUAVAWH
+u'9=hF
+D$hff
+I)4$H
+I)4$u
+I)4$u
+I)4$u
+I)4$u
+I)4$u
+I)4$u
+I)4$u
+I)4$u
+I)4$u
+A_A^A]A\]
+@UVAUH
+D$(x|H
+|$ E3
+@tZH;
+|$ AVH
+@tbH;
+|$ ATAVAWH
+ A_A^A\
+t$ ATAVAWH
+D$0E3
+T$8E3
+D$0H9
+A_A^A\
+L$ UVWATAUAVAWH
+L$pff
+tTH98tLH
+0A_A^A]A\_^]
+@UAVH
+I94$tNL
+)t$0H
+(t$0H
+UVWATAUAVAWH
+@A_A^A]A\_^]
+ _^]H
+@t*L;
+\$0E3
+|$ AVH
+|$ ATAVAWH
+0A_A^A\
+|$ UAVAWH
+@A_A^]
+VWATAVAWH
+0A_A^A\_^
+H;=Id
+L9Y A
+t$ WH
+|$H}AH;
+t$(E3
+UVWAVAWH
+)|$`H
+)t$pH
+H9t$ 
+H9|$ 
+H9|$ H
+z&u$I
+(t$pH
+L$XH3
+(|$`H
+A_A^_^]
+T$(E3
+(t$0H
+H;=:X
+@UVAVH
+ A^^]
+ A^^]
+ A^^]
+UVWATAUAVAWH
+uPH9B
+MPH;K
+MPH;K
+`A_A^A]A\_^]
+t$ AWH
+uWH9G
+@SVATAUAVH
+|$8H;
+|$pE3
+D$8H;
+L$`H3
+A^A]A\^[
+VATAUAWH
+HA_A]A\^
+l$@L#
+t$xfff
+HA_A]A\^
+@SUWH
+)t$0I;
+(t$0H
+\$ UVWATAWH
+ A_A\_^]
+ A_A\_^]
+SVWAUAVH
+`A^A]_^[
+`A^A]_^[
+`A^A]_^[
+\$ VH
+t$(E3
+t$ WH
+WATAUAVAWH
+}%9t/
+0A_A^A]A\_
+@VWAWH
+ A__^
+ A__^
+ A__^
+tyH;5D$
+T$ E3
+|$@E3
+tqH;-
+T$ E3
+\$PH9B
+T$(E3
+@SWAVH
+ A^_[
+H90t9H
+ A^_[
+@UWATAWH
+D$0E3
+L$`H3
+A_A\_]
+Fp9Cxu
+VWAUAVAWH
+A_A^A]_^
+AVAWH
+l$Ht1H
+(A_A^
+(A_A^
+|$8H;
+|$ AVH
+VWAVH
+@A^_^
+@SVWH
+t$ WH
+C:\Users\REDACTED\ronin-suite\read_tuning.c
+read_tuning.py
+max_frame_len
+read_tuning.ReadTuning.max_frame_len
+validate
+read_tuning.ReadTuning.validate
+resolve_read_tuning
+read_tuning.resolve_read_tuning
+ecu_id
+optimized_requested
+read_tuning.resolve_read_tuning.genexpr
+genexpr
+read_tuning.__pyx_scope_struct__genexpr
+read_tuning
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+__loader__
+loader
+__file__
+origin
+__package__
+parent
+__path__
+submodule_search_locations
+Module 'read_tuning' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+init read_tuning
+name '%U' is not defined
+ while calling a Python object
+NULL result without error in PyObject_Call
+%s() got multiple values for keyword argument '%U'
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+unsupported operand type(s) for %.3s: '%.200s' and '%.200s'
+Expected %.5s, got %.200s
+join() result is too long for a Python string
+raise: arg 3 must be a traceback or None
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)%s%U
+need more than %zd value%.1s to unpack
+too many values to unpack (expected %zd)
+'NoneType' object is not iterable
+dictionary changed size during iteration
+local variable '%s' referenced before assignment
+generator raised StopIteration
+Expected %.42s, got %.200s
+keywords must be strings
+cannot fit '%.200s' into an index-sized integer
+'%.200s' object is not subscriptable
+__float__ returned non-float (type %.200s)
+function
+strings are too large to concat
+cannot create %.200s instances
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+cannot import name %S
+_cython_3_3_0
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+__module__
+_cython_3_3_0._common_types_metatype
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+__defaults__ must be set to a tuple object
+changes to cyfunction.__defaults__ will not currently affect the values used in function calls
+__kwdefaults__ must be set to a dict object
+changes to cyfunction.__kwdefaults__ will not currently affect the values used in function calls
+__annotations__ must be set to a dict object
+ cyfunction __annotations__.__get__
+__annotate__ must return a dict
+cython __annotate__ called without 'self' argument
+ in cyfunction annotate
+__annotate__ cannot be deleted
+__annotate__ must be callable or None
+%.200s() %s (%zd given)
+%.200s() %s
+func_doc
+__doc__
+func_name
+__name__
+__qualname__
+func_dict
+__dict__
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__annotate__
+__dictoffset__
+__vectorcalloffset__
+__weaklistoffset__
+__annotate_cython__
+Placeholder __annotate__ function to allow 'functools.wraps' to work on Cython functions.
+__reduce__
+Bad call flags for CyFunction
+<cyfunction %U at %p>
+takes no arguments
+takes exactly one argument
+takes no keyword arguments
+unbound method %.200S() needs an argument
+needs an argument
+_cython_3_3_0.cython_function_or_method
+generator already executing
+generator ignored GeneratorExit
+throw takes between 1 and 3 positional arguments
+cannot pickle '%.200s' object
+send(arg) -> send 'arg' into generator,
+return next yielded value or raise StopIteration.
+throw
+throw(typ[,val[,tb]]) -> raise exception in generator,
+return next yielded value or raise StopIteration.
+close
+close() -> raise GeneratorExit inside generator.
+__reduce_ex__
+gi_yieldfrom
+object being iterated by 'yield from', or None
+gi_code
+name of the generator
+qualified name of the generator
+gi_frame
+Frame of the generator
+gi_running
+_cython_3_3_0.generator
+does not match
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+LZSS string data decompression failed
+    Return (tuning, notes). Production always gets the per-ECU known-good set
+    unless an ECU with verified optimized_read_profile capability explicitly
+    requests its ECU-specific optimized profile.
+    In DEV mode, RONIN_READ_* environment variables override single fields.
+    An invalid override is rejected with a note and the known-good value is kept.
+ (DS2 le
+ngth is 
+a single
+ byte; f
+rame = c
+hunk +  
+outside 
+1..' (EC
+U '; enf
+WN_GOOD 
+(64B @ 4
+0ms).'Re
+adTunY
+.); uc
+nown-goo
+, .. Not
+ hardwar
+e-verifi
+ed unles
+n docs/R
+EAD_PERF
+ORMANCE_
+AUDIT.md
+.0=?Acti
+ prof
+es nt
+it the p
+arser
+ce{il
+ .DEV=
+Ignor
+ RONIN_
+Cython
+eliberat
+ely stri
+than 
+PEP-484 
+!jects
+ subclas
+of bui
+ types
+. If you
+ation
+A dire
+False.
+Optim
+#suppor
+al[bool]
+oll in
+ must b}e
+@n-neg
+50 ms 
+aful8
+4Tuple[
+, List[
+]add_
+thin 0..
+BS_MAX_F
+RAME_LEN
+AnyBMS46
+_OPTIMI
+ZEDCANDI
+DATESDEF
+AULT(
+`SPONSE_
+OVERHEAD
+`ECU;
+_CHUNKE
+FLUSH
+CING_MS
+RETRI
+va?lidate
+NextRef_
+mai=n3
+meta&
+modulI
+prepar
+is_co
+routinea
+syncio.
+sbasebms
+capab
+ilities_
+apschan
+_120j
+traceba
+ckclose
+esdev_
+onexcf
+astfloat
+froze
+abellowe
+tnono_
+flushnorIm
+oll_1
+roperty
+@resol
+ocals>.g
+"return
+selfsend
+setdefau
+ltstr
+value
+swant
+Parser ceiling required for this chunk size (never below the historic 0x80).
+Ronin Suite: Read-path tuning profiles.
+Scope: READ operations only (PID 0x06 memory reads). Nothing in this module is
+consulted by erase, program, security access, actuator, EWS or any other write
+path. Write authorization is unchanged and lives in flasher.assert_write_authorized().
+KNOWN_GOOD reproduces the transport behaviour that delivered a bit-perfect
+524,288 byte MS43 read on physical hardware (64-byte chunks, 40 ms pacing,
+5 ms idle poll, flush enabled, 0x80 parser ceiling). It is the production
+default for every ECU and the fallback for any experimental set.
+Experimental values are honoured ONLY when the application runs in DEV mode and
+are applied for the duration of a read, then restored. They exist so a volunteer
+can change one variable at a time and read the measured effect from the
+transport statistics. No candidate is considered hardware-verified until the
+benchmark log says so (see docs/READ_PERFORMANCE_AUDIT.md).
+MbP?{
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.pdata
+.rsrc$01
+.rsrc$02
+read_tuning.cp311-win_amd64.pyd
+PyInit_read_tuning
+Py_GenericAlias
+PyBaseObject_Type
+_PyDict_NewPresized
+PyGC_Enable
+PyObject_SetAttr
+PyUnicode_InternFromString
+PyCFunction_Type
+PyOS_snprintf
+PyThreadState_Get
+PyExc_Exception
+PyException_GetTraceback
+PyErr_SetObject
+PyDict_SetDefault
+PyCode_NewEmpty
+PyErr_GivenExceptionMatches
+_PyObject_CallFunction_SizeT
+PyUnicode_Resize
+PyErr_WarnEx
+PyExc_RuntimeWarning
+PyThreadState_GetFrame
+PyFrame_New
+_Py_ascii_whitespace
+PyLong_AsSsize_t
+_PyDict_SetItem_KnownHash
+PyExc_KeyError
+Py_LeaveRecursiveCall
+PyBytes_AsString
+PyImport_ImportModuleLevelObject
+PyErr_NormalizeException
+PyObject_SelfIter
+PyDict_Update
+PyErr_Occurred
+PyArg_ValidateKeywordArguments
+PyLong_FromSsize_t
+PyUnicode_DecodeUTF8
+PyObject_GenericGetAttr
+PyUnicode_AsUTF8AndSize
+PyTraceBack_Here
+_PyThreadState_UncheckedGet
+PyExc_RuntimeError
+PyMethod_New
+PyObject_SetAttrString
+PyLong_FromLong
+PyObject_GC_UnTrack
+PyObject_Hash
+PyUnicode_Concat
+PyExc_UnboundLocalError
+PyErr_SetNone
+PyDict_GetItemWithError
+PyInterpreterState_GetID
+PyObject_GetAttr
+PyModule_GetName
+PyDict_Contains
+PyObject_HasAttr
+_Py_NoneStruct
+PyTuple_New
+PySequence_Contains
+PyObject_GenericSetDict
+PyDict_SetItemString
+PyDict_Size
+PyFloat_FromDouble
+PyGC_Disable
+PyExc_AttributeError
+PyTuple_GetSlice
+PyUnicode_New
+PyErr_SetString
+PyIter_Next
+PyErr_WriteUnraisable
+PyObject_GetIter
+PyNumber_Add
+PyExc_ValueError
+PyUnicode_InternInPlace
+PyDict_Next
+PyErr_Format
+PyDict_Type
+PyObject_RichCompare
+PyBool_Type
+PyTuple_Type
+_Py_FalseStruct
+PyImport_GetModule
+PyFloat_Type
+PyOS_string_to_double
+PyModule_NewObject
+PyMethod_Type
+PyLong_Type
+PyType_IsSubtype
+PyNumber_Subtract
+PyUnicode_Join
+PyExc_OverflowError
+PyCode_NewWithPosOnlyArgs
+_Py_Dealloc
+PyTuple_GetItem
+PyImport_GetModuleDict
+PyModule_GetDict
+PyObject_Format
+PyErr_ExceptionMatches
+PyUnicode_FindChar
+PyObject_GC_Del
+PyObject_GenericGetDict
+PyObject_ClearWeakRefs
+PyObject_Init
+PyObject_Vectorcall
+PyUnicode_FromFormat
+Py_Version
+PyList_New
+PyObject_GC_IsFinalized
+PyImport_AddModule
+PyType_Ready
+PyObject_GetAttrString
+PyErr_Clear
+PyList_Append
+PyBytes_Type
+PyObject_RichCompareBool
+PyLong_AsDouble
+PyException_SetTraceback
+_PyObject_GenericGetAttrWithDict
+PyObject_VectorcallDict
+PyDict_SetItem
+PyDict_New
+PyUnicode_Type
+_PyUnicode_IsWhitespace
+PyObject_CallFinalizerFromDealloc
+_PyDict_GetItem_KnownHash
+PyObject_VectorcallMethod
+PyNumber_Index
+PyMem_Free
+PyExc_StopIteration
+PyCMethod_New
+PyList_Type
+PyErr_NoMemory
+PyDict_GetItemString
+PyObject_GetItem
+PyModuleDef_Init
+PyObject_GC_Track
+PyBytes_FromStringAndSize
+_Py_NotImplementedStruct
+PyNumber_Check
+PyDict_DelItem
+PyNumber_Long
+PyUnicode_Compare
+PyObject_IsSubclass
+PyExc_TypeError
+PyType_FromModuleAndSpec
+PyMem_Realloc
+PyObject_IsTrue
+PyExc_NameError
+PyTuple_Pack
+_PyByteArray_empty_string
+_PyUnicode_Ready
+PyCallable_Check
+PyMem_Malloc
+PyExc_IndexError
+Py_EnterRecursiveCall
+PyExc_ImportError
+_Py_TrueStruct
+PyExc_SystemError
+_PyUnicode_FastCopyCharacters
+PyObject_SetItem
+_PyObject_GC_New
+PyException_SetCause
+PyType_Modified
+PyTraceBack_Type
+PyExc_GeneratorExit
+PyUnicode_FromString
+PyObject_Call
+PyByteArray_Type
+PyType_Type
+PyUnicode_Substring
+PyUnicode_FromStringAndSize
+PyFloat_FromString
+PyIter_Check
+python311.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+IsProcessorFeaturePresent
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+DisableThreadLibraryCalls
+InitializeSListHead
+IsDebuggerPresent
+KERNEL32.dll
+strrchr
+__C_specific_handler
+__std_type_info_destroy_list
+memset
+VCRUNTIME140.dll
+_initterm
+_initterm_e
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_execute_onexit_table
+_cexit
+api-ms-win-crt-runtime-l1-1-0.dll
+memcmp
+memcpy
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+</assembly>

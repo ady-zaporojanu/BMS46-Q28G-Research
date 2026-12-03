@@ -1,0 +1,7472 @@
+[
+  {
+    "name": "struct",
+    "kind": "m",
+    "packed": 248,
+    "unpacked": 344
+  },
+  {
+    "name": "pyimod01_archive",
+    "kind": "m",
+    "packed": 2932,
+    "unpacked": 5443
+  },
+  {
+    "name": "pyimod02_importers",
+    "kind": "m",
+    "packed": 14020,
+    "unpacked": 34069
+  },
+  {
+    "name": "pyimod03_ctypes",
+    "kind": "m",
+    "packed": 2860,
+    "unpacked": 7018
+  },
+  {
+    "name": "pyimod04_pywin32",
+    "kind": "m",
+    "packed": 1035,
+    "unpacked": 1923
+  },
+  {
+    "name": "pyiboot01_bootstrap",
+    "kind": "s",
+    "packed": 1059,
+    "unpacked": 1821
+  },
+  {
+    "name": "pyi_rth_inspect",
+    "kind": "s",
+    "packed": 1547,
+    "unpacked": 3044
+  },
+  {
+    "name": "pyi_rth_cryptography_openssl",
+    "kind": "s",
+    "packed": 334,
+    "unpacked": 458
+  },
+  {
+    "name": "pyi_rth_pkgutil",
+    "kind": "s",
+    "packed": 963,
+    "unpacked": 1652
+  },
+  {
+    "name": "pyi_rth_multiprocessing",
+    "kind": "s",
+    "packed": 1137,
+    "unpacked": 2031
+  },
+  {
+    "name": "pyi_rth__tkinter",
+    "kind": "s",
+    "packed": 677,
+    "unpacked": 1125
+  },
+  {
+    "name": "app",
+    "kind": "s",
+    "packed": 329,
+    "unpacked": 417
+  },
+  {
+    "name": "PIL\\_avif.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 4286219,
+    "unpacked": 7828992
+  },
+  {
+    "name": "PIL\\_imaging.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 1005314,
+    "unpacked": 2586624
+  },
+  {
+    "name": "PIL\\_imagingcms.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 120480,
+    "unpacked": 270336
+  },
+  {
+    "name": "PIL\\_imagingft.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 999757,
+    "unpacked": 2170368
+  },
+  {
+    "name": "PIL\\_imagingmath.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 9481,
+    "unpacked": 25088
+  },
+  {
+    "name": "PIL\\_imagingtk.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 6991,
+    "unpacked": 14848
+  },
+  {
+    "name": "PIL\\_webp.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 209794,
+    "unpacked": 410112
+  },
+  {
+    "name": "VCRUNTIME140.dll",
+    "kind": "b",
+    "packed": 52741,
+    "unpacked": 98736
+  },
+  {
+    "name": "VCRUNTIME140_1.dll",
+    "kind": "b",
+    "packed": 21074,
+    "unpacked": 38304
+  },
+  {
+    "name": "_asyncio.pyd",
+    "kind": "b",
+    "packed": 29753,
+    "unpacked": 63864
+  },
+  {
+    "name": "_bz2.pyd",
+    "kind": "b",
+    "packed": 44681,
+    "unpacked": 83328
+  },
+  {
+    "name": "_cffi_backend.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 81068,
+    "unpacked": 178688
+  },
+  {
+    "name": "_ctypes.pyd",
+    "kind": "b",
+    "packed": 57253,
+    "unpacked": 123768
+  },
+  {
+    "name": "_decimal.pyd",
+    "kind": "b",
+    "packed": 120722,
+    "unpacked": 251768
+  },
+  {
+    "name": "_elementtree.pyd",
+    "kind": "b",
+    "packed": 57424,
+    "unpacked": 126848
+  },
+  {
+    "name": "_hashlib.pyd",
+    "kind": "b",
+    "packed": 29052,
+    "unpacked": 63872
+  },
+  {
+    "name": "_lzma.pyd",
+    "kind": "b",
+    "packed": 87709,
+    "unpacked": 158080
+  },
+  {
+    "name": "_multiprocessing.pyd",
+    "kind": "b",
+    "packed": 18422,
+    "unpacked": 33144
+  },
+  {
+    "name": "_overlapped.pyd",
+    "kind": "b",
+    "packed": 25249,
+    "unpacked": 49536
+  },
+  {
+    "name": "_queue.pyd",
+    "kind": "b",
+    "packed": 17270,
+    "unpacked": 31104
+  },
+  {
+    "name": "_socket.pyd",
+    "kind": "b",
+    "packed": 37622,
+    "unpacked": 78200
+  },
+  {
+    "name": "_ssl.pyd",
+    "kind": "b",
+    "packed": 65578,
+    "unpacked": 159616
+  },
+  {
+    "name": "_tcl_data\\auto.tcl",
+    "kind": "b",
+    "packed": 6667,
+    "unpacked": 21523
+  },
+  {
+    "name": "_tcl_data\\clock.tcl",
+    "kind": "b",
+    "packed": 30322,
+    "unpacked": 133439
+  },
+  {
+    "name": "_tcl_data\\encoding\\ascii.enc",
+    "kind": "b",
+    "packed": 301,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\big5.enc",
+    "kind": "b",
+    "packed": 32229,
+    "unpacked": 94389
+  },
+  {
+    "name": "_tcl_data\\encoding\\cns11643.enc",
+    "kind": "b",
+    "packed": 20938,
+    "unpacked": 98634
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1250.enc",
+    "kind": "b",
+    "packed": 553,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1251.enc",
+    "kind": "b",
+    "packed": 545,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1252.enc",
+    "kind": "b",
+    "packed": 532,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1253.enc",
+    "kind": "b",
+    "packed": 535,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1254.enc",
+    "kind": "b",
+    "packed": 537,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1255.enc",
+    "kind": "b",
+    "packed": 529,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1256.enc",
+    "kind": "b",
+    "packed": 557,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1257.enc",
+    "kind": "b",
+    "packed": 551,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1258.enc",
+    "kind": "b",
+    "packed": 544,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp437.enc",
+    "kind": "b",
+    "packed": 543,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp737.enc",
+    "kind": "b",
+    "packed": 535,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp775.enc",
+    "kind": "b",
+    "packed": 550,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp850.enc",
+    "kind": "b",
+    "packed": 544,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp852.enc",
+    "kind": "b",
+    "packed": 550,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp855.enc",
+    "kind": "b",
+    "packed": 555,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp857.enc",
+    "kind": "b",
+    "packed": 546,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp860.enc",
+    "kind": "b",
+    "packed": 544,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp861.enc",
+    "kind": "b",
+    "packed": 548,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp862.enc",
+    "kind": "b",
+    "packed": 535,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp863.enc",
+    "kind": "b",
+    "packed": 545,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp864.enc",
+    "kind": "b",
+    "packed": 552,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp865.enc",
+    "kind": "b",
+    "packed": 543,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp866.enc",
+    "kind": "b",
+    "packed": 543,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp869.enc",
+    "kind": "b",
+    "packed": 541,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp874.enc",
+    "kind": "b",
+    "packed": 528,
+    "unpacked": 1110
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp932.enc",
+    "kind": "b",
+    "packed": 18489,
+    "unpacked": 49008
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp936.enc",
+    "kind": "b",
+    "packed": 51529,
+    "unpacked": 134671
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp949.enc",
+    "kind": "b",
+    "packed": 40836,
+    "unpacked": 132551
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp950.enc",
+    "kind": "b",
+    "packed": 31779,
+    "unpacked": 93330
+  },
+  {
+    "name": "_tcl_data\\encoding\\dingbats.enc",
+    "kind": "b",
+    "packed": 540,
+    "unpacked": 1113
+  },
+  {
+    "name": "_tcl_data\\encoding\\ebcdic.enc",
+    "kind": "b",
+    "packed": 503,
+    "unpacked": 1073
+  },
+  {
+    "name": "_tcl_data\\encoding\\euc-cn.enc",
+    "kind": "b",
+    "packed": 18649,
+    "unpacked": 86971
+  },
+  {
+    "name": "_tcl_data\\encoding\\euc-jp.enc",
+    "kind": "b",
+    "packed": 17543,
+    "unpacked": 83890
+  },
+  {
+    "name": "_tcl_data\\encoding\\euc-kr.enc",
+    "kind": "b",
+    "packed": 20599,
+    "unpacked": 95451
+  },
+  {
+    "name": "_tcl_data\\encoding\\gb12345.enc",
+    "kind": "b",
+    "packed": 18747,
+    "unpacked": 88033
+  },
+  {
+    "name": "_tcl_data\\encoding\\gb1988.enc",
+    "kind": "b",
+    "packed": 450,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\gb2312-raw.enc",
+    "kind": "b",
+    "packed": 18340,
+    "unpacked": 85912
+  },
+  {
+    "name": "_tcl_data\\encoding\\gb2312.enc",
+    "kind": "b",
+    "packed": 18649,
+    "unpacked": 86971
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso2022-jp.enc",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 204
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso2022-kr.enc",
+    "kind": "b",
+    "packed": 117,
+    "unpacked": 122
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso2022.enc",
+    "kind": "b",
+    "packed": 159,
+    "unpacked": 240
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-1.enc",
+    "kind": "b",
+    "packed": 515,
+    "unpacked": 1114
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-10.enc",
+    "kind": "b",
+    "packed": 544,
+    "unpacked": 1115
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-11.enc",
+    "kind": "b",
+    "packed": 526,
+    "unpacked": 1115
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-13.enc",
+    "kind": "b",
+    "packed": 542,
+    "unpacked": 1115
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-14.enc",
+    "kind": "b",
+    "packed": 542,
+    "unpacked": 1115
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-15.enc",
+    "kind": "b",
+    "packed": 527,
+    "unpacked": 1115
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-16.enc",
+    "kind": "b",
+    "packed": 546,
+    "unpacked": 1115
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-2.enc",
+    "kind": "b",
+    "packed": 546,
+    "unpacked": 1114
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-3.enc",
+    "kind": "b",
+    "packed": 541,
+    "unpacked": 1114
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-4.enc",
+    "kind": "b",
+    "packed": 545,
+    "unpacked": 1114
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-5.enc",
+    "kind": "b",
+    "packed": 525,
+    "unpacked": 1114
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-6.enc",
+    "kind": "b",
+    "packed": 478,
+    "unpacked": 1114
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-7.enc",
+    "kind": "b",
+    "packed": 530,
+    "unpacked": 1114
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-8.enc",
+    "kind": "b",
+    "packed": 466,
+    "unpacked": 1114
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-9.enc",
+    "kind": "b",
+    "packed": 522,
+    "unpacked": 1114
+  },
+  {
+    "name": "_tcl_data\\encoding\\jis0201.enc",
+    "kind": "b",
+    "packed": 450,
+    "unpacked": 1112
+  },
+  {
+    "name": "_tcl_data\\encoding\\jis0208.enc",
+    "kind": "b",
+    "packed": 17103,
+    "unpacked": 81772
+  },
+  {
+    "name": "_tcl_data\\encoding\\jis0212.enc",
+    "kind": "b",
+    "packed": 14202,
+    "unpacked": 72133
+  },
+  {
+    "name": "_tcl_data\\encoding\\koi8-r.enc",
+    "kind": "b",
+    "packed": 542,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\koi8-u.enc",
+    "kind": "b",
+    "packed": 545,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\ksc5601.enc",
+    "kind": "b",
+    "packed": 20286,
+    "unpacked": 94393
+  },
+  {
+    "name": "_tcl_data\\encoding\\macCentEuro.enc",
+    "kind": "b",
+    "packed": 559,
+    "unpacked": 1116
+  },
+  {
+    "name": "_tcl_data\\encoding\\macCroatian.enc",
+    "kind": "b",
+    "packed": 565,
+    "unpacked": 1116
+  },
+  {
+    "name": "_tcl_data\\encoding\\macCyrillic.enc",
+    "kind": "b",
+    "packed": 562,
+    "unpacked": 1116
+  },
+  {
+    "name": "_tcl_data\\encoding\\macDingbats.enc",
+    "kind": "b",
+    "packed": 546,
+    "unpacked": 1116
+  },
+  {
+    "name": "_tcl_data\\encoding\\macGreek.enc",
+    "kind": "b",
+    "packed": 554,
+    "unpacked": 1113
+  },
+  {
+    "name": "_tcl_data\\encoding\\macIceland.enc",
+    "kind": "b",
+    "packed": 564,
+    "unpacked": 1115
+  },
+  {
+    "name": "_tcl_data\\encoding\\macJapan.enc",
+    "kind": "b",
+    "packed": 17898,
+    "unpacked": 48813
+  },
+  {
+    "name": "_tcl_data\\encoding\\macRoman.enc",
+    "kind": "b",
+    "packed": 565,
+    "unpacked": 1113
+  },
+  {
+    "name": "_tcl_data\\encoding\\macRomania.enc",
+    "kind": "b",
+    "packed": 566,
+    "unpacked": 1115
+  },
+  {
+    "name": "_tcl_data\\encoding\\macThai.enc",
+    "kind": "b",
+    "packed": 546,
+    "unpacked": 1112
+  },
+  {
+    "name": "_tcl_data\\encoding\\macTurkish.enc",
+    "kind": "b",
+    "packed": 569,
+    "unpacked": 1115
+  },
+  {
+    "name": "_tcl_data\\encoding\\macUkraine.enc",
+    "kind": "b",
+    "packed": 562,
+    "unpacked": 1115
+  },
+  {
+    "name": "_tcl_data\\encoding\\shiftjis.enc",
+    "kind": "b",
+    "packed": 17090,
+    "unpacked": 42552
+  },
+  {
+    "name": "_tcl_data\\encoding\\symbol.enc",
+    "kind": "b",
+    "packed": 568,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\encoding\\tis-620.enc",
+    "kind": "b",
+    "packed": 478,
+    "unpacked": 1112
+  },
+  {
+    "name": "_tcl_data\\history.tcl",
+    "kind": "b",
+    "packed": 2615,
+    "unpacked": 8235
+  },
+  {
+    "name": "_tcl_data\\http1.0\\http.tcl",
+    "kind": "b",
+    "packed": 3074,
+    "unpacked": 10066
+  },
+  {
+    "name": "_tcl_data\\http1.0\\pkgIndex.tcl",
+    "kind": "b",
+    "packed": 423,
+    "unpacked": 746
+  },
+  {
+    "name": "_tcl_data\\init.tcl",
+    "kind": "b",
+    "packed": 8025,
+    "unpacked": 25633
+  },
+  {
+    "name": "_tcl_data\\msgs\\af.msg",
+    "kind": "b",
+    "packed": 322,
+    "unpacked": 1038
+  },
+  {
+    "name": "_tcl_data\\msgs\\af_za.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\ar.msg",
+    "kind": "b",
+    "packed": 451,
+    "unpacked": 2018
+  },
+  {
+    "name": "_tcl_data\\msgs\\ar_in.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 265
+  },
+  {
+    "name": "_tcl_data\\msgs\\ar_jo.msg",
+    "kind": "b",
+    "packed": 342,
+    "unpacked": 1851
+  },
+  {
+    "name": "_tcl_data\\msgs\\ar_lb.msg",
+    "kind": "b",
+    "packed": 341,
+    "unpacked": 1851
+  },
+  {
+    "name": "_tcl_data\\msgs\\ar_sy.msg",
+    "kind": "b",
+    "packed": 346,
+    "unpacked": 1851
+  },
+  {
+    "name": "_tcl_data\\msgs\\be.msg",
+    "kind": "b",
+    "packed": 493,
+    "unpacked": 2157
+  },
+  {
+    "name": "_tcl_data\\msgs\\bg.msg",
+    "kind": "b",
+    "packed": 450,
+    "unpacked": 1871
+  },
+  {
+    "name": "_tcl_data\\msgs\\bn.msg",
+    "kind": "b",
+    "packed": 414,
+    "unpacked": 2335
+  },
+  {
+    "name": "_tcl_data\\msgs\\bn_in.msg",
+    "kind": "b",
+    "packed": 164,
+    "unpacked": 265
+  },
+  {
+    "name": "_tcl_data\\msgs\\ca.msg",
+    "kind": "b",
+    "packed": 350,
+    "unpacked": 1152
+  },
+  {
+    "name": "_tcl_data\\msgs\\cs.msg",
+    "kind": "b",
+    "packed": 405,
+    "unpacked": 1354
+  },
+  {
+    "name": "_tcl_data\\msgs\\da.msg",
+    "kind": "b",
+    "packed": 363,
+    "unpacked": 1208
+  },
+  {
+    "name": "_tcl_data\\msgs\\de.msg",
+    "kind": "b",
+    "packed": 385,
+    "unpacked": 1276
+  },
+  {
+    "name": "_tcl_data\\msgs\\de_at.msg",
+    "kind": "b",
+    "packed": 295,
+    "unpacked": 847
+  },
+  {
+    "name": "_tcl_data\\msgs\\de_be.msg",
+    "kind": "b",
+    "packed": 381,
+    "unpacked": 1276
+  },
+  {
+    "name": "_tcl_data\\msgs\\el.msg",
+    "kind": "b",
+    "packed": 501,
+    "unpacked": 2304
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_au.msg",
+    "kind": "b",
+    "packed": 170,
+    "unpacked": 307
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_be.msg",
+    "kind": "b",
+    "packed": 174,
+    "unpacked": 312
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_bw.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_ca.msg",
+    "kind": "b",
+    "packed": 169,
+    "unpacked": 295
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_gb.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 286
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_hk.msg",
+    "kind": "b",
+    "packed": 173,
+    "unpacked": 329
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_ie.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 286
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_in.msg",
+    "kind": "b",
+    "packed": 166,
+    "unpacked": 318
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_nz.msg",
+    "kind": "b",
+    "packed": 171,
+    "unpacked": 307
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_ph.msg",
+    "kind": "b",
+    "packed": 172,
+    "unpacked": 329
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_sg.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_za.msg",
+    "kind": "b",
+    "packed": 161,
+    "unpacked": 251
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_zw.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\eo.msg",
+    "kind": "b",
+    "packed": 392,
+    "unpacked": 1285
+  },
+  {
+    "name": "_tcl_data\\msgs\\es.msg",
+    "kind": "b",
+    "packed": 375,
+    "unpacked": 1232
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_ar.msg",
+    "kind": "b",
+    "packed": 157,
+    "unpacked": 248
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_bo.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_cl.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_co.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_cr.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_do.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_ec.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_gt.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_hn.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_mx.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_ni.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_pa.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_pe.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_pr.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_py.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_sv.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_uy.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_ve.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\et.msg",
+    "kind": "b",
+    "packed": 381,
+    "unpacked": 1258
+  },
+  {
+    "name": "_tcl_data\\msgs\\eu.msg",
+    "kind": "b",
+    "packed": 299,
+    "unpacked": 1032
+  },
+  {
+    "name": "_tcl_data\\msgs\\eu_es.msg",
+    "kind": "b",
+    "packed": 168,
+    "unpacked": 294
+  },
+  {
+    "name": "_tcl_data\\msgs\\fa.msg",
+    "kind": "b",
+    "packed": 382,
+    "unpacked": 1711
+  },
+  {
+    "name": "_tcl_data\\msgs\\fa_in.msg",
+    "kind": "b",
+    "packed": 452,
+    "unpacked": 2009
+  },
+  {
+    "name": "_tcl_data\\msgs\\fa_ir.msg",
+    "kind": "b",
+    "packed": 201,
+    "unpacked": 426
+  },
+  {
+    "name": "_tcl_data\\msgs\\fi.msg",
+    "kind": "b",
+    "packed": 375,
+    "unpacked": 1195
+  },
+  {
+    "name": "_tcl_data\\msgs\\fo.msg",
+    "kind": "b",
+    "packed": 328,
+    "unpacked": 1033
+  },
+  {
+    "name": "_tcl_data\\msgs\\fo_fo.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 286
+  },
+  {
+    "name": "_tcl_data\\msgs\\fr.msg",
+    "kind": "b",
+    "packed": 369,
+    "unpacked": 1257
+  },
+  {
+    "name": "_tcl_data\\msgs\\fr_be.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 286
+  },
+  {
+    "name": "_tcl_data\\msgs\\fr_ca.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 286
+  },
+  {
+    "name": "_tcl_data\\msgs\\fr_ch.msg",
+    "kind": "b",
+    "packed": 164,
+    "unpacked": 288
+  },
+  {
+    "name": "_tcl_data\\msgs\\ga.msg",
+    "kind": "b",
+    "packed": 364,
+    "unpacked": 1188
+  },
+  {
+    "name": "_tcl_data\\msgs\\ga_ie.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 286
+  },
+  {
+    "name": "_tcl_data\\msgs\\gl.msg",
+    "kind": "b",
+    "packed": 315,
+    "unpacked": 997
+  },
+  {
+    "name": "_tcl_data\\msgs\\gl_es.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\gv.msg",
+    "kind": "b",
+    "packed": 326,
+    "unpacked": 1084
+  },
+  {
+    "name": "_tcl_data\\msgs\\gv_gb.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\he.msg",
+    "kind": "b",
+    "packed": 426,
+    "unpacked": 1990
+  },
+  {
+    "name": "_tcl_data\\msgs\\hi.msg",
+    "kind": "b",
+    "packed": 365,
+    "unpacked": 1777
+  },
+  {
+    "name": "_tcl_data\\msgs\\hi_in.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\hr.msg",
+    "kind": "b",
+    "packed": 376,
+    "unpacked": 1171
+  },
+  {
+    "name": "_tcl_data\\msgs\\hu.msg",
+    "kind": "b",
+    "packed": 430,
+    "unpacked": 1381
+  },
+  {
+    "name": "_tcl_data\\msgs\\id.msg",
+    "kind": "b",
+    "packed": 294,
+    "unpacked": 961
+  },
+  {
+    "name": "_tcl_data\\msgs\\id_id.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\is.msg",
+    "kind": "b",
+    "packed": 391,
+    "unpacked": 1305
+  },
+  {
+    "name": "_tcl_data\\msgs\\it.msg",
+    "kind": "b",
+    "packed": 384,
+    "unpacked": 1294
+  },
+  {
+    "name": "_tcl_data\\msgs\\it_ch.msg",
+    "kind": "b",
+    "packed": 157,
+    "unpacked": 250
+  },
+  {
+    "name": "_tcl_data\\msgs\\ja.msg",
+    "kind": "b",
+    "packed": 536,
+    "unpacked": 1689
+  },
+  {
+    "name": "_tcl_data\\msgs\\kl.msg",
+    "kind": "b",
+    "packed": 322,
+    "unpacked": 1025
+  },
+  {
+    "name": "_tcl_data\\msgs\\kl_gl.msg",
+    "kind": "b",
+    "packed": 160,
+    "unpacked": 286
+  },
+  {
+    "name": "_tcl_data\\msgs\\ko.msg",
+    "kind": "b",
+    "packed": 393,
+    "unpacked": 1621
+  },
+  {
+    "name": "_tcl_data\\msgs\\ko_kr.msg",
+    "kind": "b",
+    "packed": 193,
+    "unpacked": 354
+  },
+  {
+    "name": "_tcl_data\\msgs\\kok.msg",
+    "kind": "b",
+    "packed": 403,
+    "unpacked": 1997
+  },
+  {
+    "name": "_tcl_data\\msgs\\kok_in.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 260
+  },
+  {
+    "name": "_tcl_data\\msgs\\kw.msg",
+    "kind": "b",
+    "packed": 325,
+    "unpacked": 1013
+  },
+  {
+    "name": "_tcl_data\\msgs\\kw_gb.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\lt.msg",
+    "kind": "b",
+    "packed": 416,
+    "unpacked": 1307
+  },
+  {
+    "name": "_tcl_data\\msgs\\lv.msg",
+    "kind": "b",
+    "packed": 403,
+    "unpacked": 1271
+  },
+  {
+    "name": "_tcl_data\\msgs\\mk.msg",
+    "kind": "b",
+    "packed": 468,
+    "unpacked": 2157
+  },
+  {
+    "name": "_tcl_data\\msgs\\mr.msg",
+    "kind": "b",
+    "packed": 361,
+    "unpacked": 1846
+  },
+  {
+    "name": "_tcl_data\\msgs\\mr_in.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\ms.msg",
+    "kind": "b",
+    "packed": 293,
+    "unpacked": 957
+  },
+  {
+    "name": "_tcl_data\\msgs\\ms_my.msg",
+    "kind": "b",
+    "packed": 163,
+    "unpacked": 265
+  },
+  {
+    "name": "_tcl_data\\msgs\\mt.msg",
+    "kind": "b",
+    "packed": 291,
+    "unpacked": 717
+  },
+  {
+    "name": "_tcl_data\\msgs\\nb.msg",
+    "kind": "b",
+    "packed": 362,
+    "unpacked": 1209
+  },
+  {
+    "name": "_tcl_data\\msgs\\nl.msg",
+    "kind": "b",
+    "packed": 349,
+    "unpacked": 1129
+  },
+  {
+    "name": "_tcl_data\\msgs\\nl_be.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 286
+  },
+  {
+    "name": "_tcl_data\\msgs\\nn.msg",
+    "kind": "b",
+    "packed": 364,
+    "unpacked": 1200
+  },
+  {
+    "name": "_tcl_data\\msgs\\pl.msg",
+    "kind": "b",
+    "packed": 406,
+    "unpacked": 1263
+  },
+  {
+    "name": "_tcl_data\\msgs\\pt.msg",
+    "kind": "b",
+    "packed": 370,
+    "unpacked": 1177
+  },
+  {
+    "name": "_tcl_data\\msgs\\pt_br.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 286
+  },
+  {
+    "name": "_tcl_data\\msgs\\ro.msg",
+    "kind": "b",
+    "packed": 394,
+    "unpacked": 1224
+  },
+  {
+    "name": "_tcl_data\\msgs\\ru.msg",
+    "kind": "b",
+    "packed": 498,
+    "unpacked": 2091
+  },
+  {
+    "name": "_tcl_data\\msgs\\ru_ua.msg",
+    "kind": "b",
+    "packed": 157,
+    "unpacked": 248
+  },
+  {
+    "name": "_tcl_data\\msgs\\sh.msg",
+    "kind": "b",
+    "packed": 373,
+    "unpacked": 1212
+  },
+  {
+    "name": "_tcl_data\\msgs\\sk.msg",
+    "kind": "b",
+    "packed": 388,
+    "unpacked": 1255
+  },
+  {
+    "name": "_tcl_data\\msgs\\sl.msg",
+    "kind": "b",
+    "packed": 381,
+    "unpacked": 1216
+  },
+  {
+    "name": "_tcl_data\\msgs\\sq.msg",
+    "kind": "b",
+    "packed": 409,
+    "unpacked": 1321
+  },
+  {
+    "name": "_tcl_data\\msgs\\sr.msg",
+    "kind": "b",
+    "packed": 468,
+    "unpacked": 2087
+  },
+  {
+    "name": "_tcl_data\\msgs\\sv.msg",
+    "kind": "b",
+    "packed": 371,
+    "unpacked": 1219
+  },
+  {
+    "name": "_tcl_data\\msgs\\sw.msg",
+    "kind": "b",
+    "packed": 319,
+    "unpacked": 1040
+  },
+  {
+    "name": "_tcl_data\\msgs\\ta.msg",
+    "kind": "b",
+    "packed": 375,
+    "unpacked": 1874
+  },
+  {
+    "name": "_tcl_data\\msgs\\ta_in.msg",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 257
+  },
+  {
+    "name": "_tcl_data\\msgs\\te.msg",
+    "kind": "b",
+    "packed": 387,
+    "unpacked": 2149
+  },
+  {
+    "name": "_tcl_data\\msgs\\te_in.msg",
+    "kind": "b",
+    "packed": 210,
+    "unpacked": 419
+  },
+  {
+    "name": "_tcl_data\\msgs\\th.msg",
+    "kind": "b",
+    "packed": 546,
+    "unpacked": 2359
+  },
+  {
+    "name": "_tcl_data\\msgs\\tr.msg",
+    "kind": "b",
+    "packed": 379,
+    "unpacked": 1183
+  },
+  {
+    "name": "_tcl_data\\msgs\\uk.msg",
+    "kind": "b",
+    "packed": 485,
+    "unpacked": 2165
+  },
+  {
+    "name": "_tcl_data\\msgs\\vi.msg",
+    "kind": "b",
+    "packed": 395,
+    "unpacked": 1471
+  },
+  {
+    "name": "_tcl_data\\msgs\\zh.msg",
+    "kind": "b",
+    "packed": 694,
+    "unpacked": 3385
+  },
+  {
+    "name": "_tcl_data\\msgs\\zh_cn.msg",
+    "kind": "b",
+    "packed": 190,
+    "unpacked": 319
+  },
+  {
+    "name": "_tcl_data\\msgs\\zh_hk.msg",
+    "kind": "b",
+    "packed": 288,
+    "unpacked": 780
+  },
+  {
+    "name": "_tcl_data\\msgs\\zh_sg.msg",
+    "kind": "b",
+    "packed": 185,
+    "unpacked": 347
+  },
+  {
+    "name": "_tcl_data\\msgs\\zh_tw.msg",
+    "kind": "b",
+    "packed": 191,
+    "unpacked": 354
+  },
+  {
+    "name": "_tcl_data\\opt0.4\\optparse.tcl",
+    "kind": "b",
+    "packed": 9909,
+    "unpacked": 33777
+  },
+  {
+    "name": "_tcl_data\\opt0.4\\pkgIndex.tcl",
+    "kind": "b",
+    "packed": 374,
+    "unpacked": 620
+  },
+  {
+    "name": "_tcl_data\\package.tcl",
+    "kind": "b",
+    "packed": 7190,
+    "unpacked": 23995
+  },
+  {
+    "name": "_tcl_data\\parray.tcl",
+    "kind": "b",
+    "packed": 456,
+    "unpacked": 844
+  },
+  {
+    "name": "_tcl_data\\safe.tcl",
+    "kind": "b",
+    "packed": 12768,
+    "unpacked": 42223
+  },
+  {
+    "name": "_tcl_data\\tclIndex",
+    "kind": "b",
+    "packed": 835,
+    "unpacked": 5617
+  },
+  {
+    "name": "_tcl_data\\tm.tcl",
+    "kind": "b",
+    "packed": 4464,
+    "unpacked": 12204
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Abidjan",
+    "kind": "b",
+    "packed": 138,
+    "unpacked": 147
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Accra",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 183
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Addis_Ababa",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Algiers",
+    "kind": "b",
+    "packed": 351,
+    "unpacked": 1080
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Asmara",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 184
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Asmera",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 184
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Bamako",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 184
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Bangui",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 178
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Banjul",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 184
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Bissau",
+    "kind": "b",
+    "packed": 152,
+    "unpacked": 176
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Blantyre",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 183
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Brazzaville",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 183
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Bujumbura",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 184
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Cairo",
+    "kind": "b",
+    "packed": 797,
+    "unpacked": 3852
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Casablanca",
+    "kind": "b",
+    "packed": 1178,
+    "unpacked": 5532
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Ceuta",
+    "kind": "b",
+    "packed": 1542,
+    "unpacked": 7536
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Conakry",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 185
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Dakar",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 183
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Dar_es_Salaam",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 191
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Djibouti",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 186
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Douala",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 178
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\El_Aaiun",
+    "kind": "b",
+    "packed": 1126,
+    "unpacked": 5235
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Freetown",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 186
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Gaborone",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 183
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Harare",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 181
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Johannesburg",
+    "kind": "b",
+    "packed": 185,
+    "unpacked": 309
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Juba",
+    "kind": "b",
+    "packed": 335,
+    "unpacked": 1127
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Kampala",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 185
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Khartoum",
+    "kind": "b",
+    "packed": 337,
+    "unpacked": 1131
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Kigali",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 181
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Kinshasa",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Lagos",
+    "kind": "b",
+    "packed": 172,
+    "unpacked": 235
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Libreville",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 182
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Lome",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 182
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Luanda",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 178
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Lubumbashi",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 185
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Lusaka",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 181
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Malabo",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 178
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Maputo",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 149
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Maseru",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 199
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Mbabane",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 200
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Mogadishu",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 187
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Monrovia",
+    "kind": "b",
+    "packed": 160,
+    "unpacked": 208
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Nairobi",
+    "kind": "b",
+    "packed": 182,
+    "unpacked": 277
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Ndjamena",
+    "kind": "b",
+    "packed": 164,
+    "unpacked": 208
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Niamey",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 178
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Nouakchott",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 188
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Ouagadougou",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Porto-Novo",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 182
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Sao_Tome",
+    "kind": "b",
+    "packed": 173,
+    "unpacked": 234
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Timbuktu",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 186
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Tripoli",
+    "kind": "b",
+    "packed": 316,
+    "unpacked": 954
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Tunis",
+    "kind": "b",
+    "packed": 338,
+    "unpacked": 1111
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Windhoek",
+    "kind": "b",
+    "packed": 456,
+    "unpacked": 1649
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Adak",
+    "kind": "b",
+    "packed": 1659,
+    "unpacked": 8447
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Anchorage",
+    "kind": "b",
+    "packed": 1672,
+    "unpacked": 8685
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Anguilla",
+    "kind": "b",
+    "packed": 149,
+    "unpacked": 202
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Antigua",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 201
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Araguaina",
+    "kind": "b",
+    "packed": 443,
+    "unpacked": 1782
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Buenos_Aires",
+    "kind": "b",
+    "packed": 517,
+    "unpacked": 2048
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Catamarca",
+    "kind": "b",
+    "packed": 523,
+    "unpacked": 2077
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\ComodRivadavia",
+    "kind": "b",
+    "packed": 156,
+    "unpacked": 242
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Cordoba",
+    "kind": "b",
+    "packed": 514,
+    "unpacked": 2043
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Jujuy",
+    "kind": "b",
+    "packed": 524,
+    "unpacked": 2041
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\La_Rioja",
+    "kind": "b",
+    "packed": 526,
+    "unpacked": 2106
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Mendoza",
+    "kind": "b",
+    "packed": 528,
+    "unpacked": 2077
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Rio_Gallegos",
+    "kind": "b",
+    "packed": 524,
+    "unpacked": 2080
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Salta",
+    "kind": "b",
+    "packed": 510,
+    "unpacked": 2011
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\San_Juan",
+    "kind": "b",
+    "packed": 527,
+    "unpacked": 2106
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\San_Luis",
+    "kind": "b",
+    "packed": 533,
+    "unpacked": 2081
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Tucuman",
+    "kind": "b",
+    "packed": 531,
+    "unpacked": 2105
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Ushuaia",
+    "kind": "b",
+    "packed": 520,
+    "unpacked": 2075
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Aruba",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 199
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Asuncion",
+    "kind": "b",
+    "packed": 1508,
+    "unpacked": 7944
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Atikokan",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 187
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Atka",
+    "kind": "b",
+    "packed": 138,
+    "unpacked": 177
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Bahia",
+    "kind": "b",
+    "packed": 480,
+    "unpacked": 2012
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Bahia_Banderas",
+    "kind": "b",
+    "packed": 1357,
+    "unpacked": 6847
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Barbados",
+    "kind": "b",
+    "packed": 262,
+    "unpacked": 648
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Belem",
+    "kind": "b",
+    "packed": 308,
+    "unpacked": 1031
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Belize",
+    "kind": "b",
+    "packed": 705,
+    "unpacked": 3284
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Blanc-Sablon",
+    "kind": "b",
+    "packed": 152,
+    "unpacked": 206
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Boa_Vista",
+    "kind": "b",
+    "packed": 339,
+    "unpacked": 1199
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Bogota",
+    "kind": "b",
+    "packed": 174,
+    "unpacked": 246
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Boise",
+    "kind": "b",
+    "packed": 1668,
+    "unpacked": 8605
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Buenos_Aires",
+    "kind": "b",
+    "packed": 150,
+    "unpacked": 239
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cambridge_Bay",
+    "kind": "b",
+    "packed": 1548,
+    "unpacked": 7739
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Campo_Grande",
+    "kind": "b",
+    "packed": 629,
+    "unpacked": 2918
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cancun",
+    "kind": "b",
+    "packed": 402,
+    "unpacked": 1412
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Caracas",
+    "kind": "b",
+    "packed": 185,
+    "unpacked": 284
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Catamarca",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 227
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cayenne",
+    "kind": "b",
+    "packed": 155,
+    "unpacked": 185
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cayman",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 185
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Chicago",
+    "kind": "b",
+    "packed": 2085,
+    "unpacked": 11372
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Chihuahua",
+    "kind": "b",
+    "packed": 1338,
+    "unpacked": 6814
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Coral_Harbour",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 192
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cordoba",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 219
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Costa_Rica",
+    "kind": "b",
+    "packed": 221,
+    "unpacked": 431
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Creston",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cuiaba",
+    "kind": "b",
+    "packed": 620,
+    "unpacked": 2912
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Curacao",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 201
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Danmarkshavn",
+    "kind": "b",
+    "packed": 350,
+    "unpacked": 1128
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Dawson",
+    "kind": "b",
+    "packed": 683,
+    "unpacked": 2967
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Dawson_Creek",
+    "kind": "b",
+    "packed": 484,
+    "unpacked": 1940
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Denver",
+    "kind": "b",
+    "packed": 1685,
+    "unpacked": 8920
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Detroit",
+    "kind": "b",
+    "packed": 1639,
+    "unpacked": 8430
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Dominica",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 202
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Edmonton",
+    "kind": "b",
+    "packed": 1648,
+    "unpacked": 8600
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Eirunepe",
+    "kind": "b",
+    "packed": 350,
+    "unpacked": 1230
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\El_Salvador",
+    "kind": "b",
+    "packed": 183,
+    "unpacked": 279
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Ensenada",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Fort_Nelson",
+    "kind": "b",
+    "packed": 927,
+    "unpacked": 4578
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Fort_Wayne",
+    "kind": "b",
+    "packed": 152,
+    "unpacked": 231
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Fortaleza",
+    "kind": "b",
+    "packed": 377,
+    "unpacked": 1423
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Glace_Bay",
+    "kind": "b",
+    "packed": 1603,
+    "unpacked": 8372
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Godthab",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Goose_Bay",
+    "kind": "b",
+    "packed": 2005,
+    "unpacked": 10353
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Grand_Turk",
+    "kind": "b",
+    "packed": 1471,
+    "unpacked": 7522
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Grenada",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 201
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Guadeloupe",
+    "kind": "b",
+    "packed": 150,
+    "unpacked": 204
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Guatemala",
+    "kind": "b",
+    "packed": 211,
+    "unpacked": 399
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Guayaquil",
+    "kind": "b",
+    "packed": 179,
+    "unpacked": 249
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Guyana",
+    "kind": "b",
+    "packed": 177,
+    "unpacked": 248
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Halifax",
+    "kind": "b",
+    "packed": 2027,
+    "unpacked": 11124
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Havana",
+    "kind": "b",
+    "packed": 1645,
+    "unpacked": 8729
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Hermosillo",
+    "kind": "b",
+    "packed": 255,
+    "unpacked": 616
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Indianapolis",
+    "kind": "b",
+    "packed": 1432,
+    "unpacked": 7230
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Knox",
+    "kind": "b",
+    "packed": 1665,
+    "unpacked": 8755
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Marengo",
+    "kind": "b",
+    "packed": 1432,
+    "unpacked": 7273
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Petersburg",
+    "kind": "b",
+    "packed": 1499,
+    "unpacked": 7611
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Tell_City",
+    "kind": "b",
+    "packed": 1404,
+    "unpacked": 7100
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Vevay",
+    "kind": "b",
+    "packed": 1306,
+    "unpacked": 6563
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Vincennes",
+    "kind": "b",
+    "packed": 1433,
+    "unpacked": 7226
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Winamac",
+    "kind": "b",
+    "packed": 1471,
+    "unpacked": 7410
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indianapolis",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 233
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Inuvik",
+    "kind": "b",
+    "packed": 1492,
+    "unpacked": 7638
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Iqaluit",
+    "kind": "b",
+    "packed": 1496,
+    "unpacked": 7671
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Jamaica",
+    "kind": "b",
+    "packed": 283,
+    "unpacked": 847
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Jujuy",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 211
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Juneau",
+    "kind": "b",
+    "packed": 1677,
+    "unpacked": 8682
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Kentucky\\Louisville",
+    "kind": "b",
+    "packed": 1867,
+    "unpacked": 9553
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Kentucky\\Monticello",
+    "kind": "b",
+    "packed": 1681,
+    "unpacked": 8558
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Knox_IN",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 204
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Kralendijk",
+    "kind": "b",
+    "packed": 151,
+    "unpacked": 204
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\La_Paz",
+    "kind": "b",
+    "packed": 169,
+    "unpacked": 218
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Lima",
+    "kind": "b",
+    "packed": 213,
+    "unpacked": 460
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Los_Angeles",
+    "kind": "b",
+    "packed": 1817,
+    "unpacked": 9726
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Louisville",
+    "kind": "b",
+    "packed": 149,
+    "unpacked": 228
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Lower_Princes",
+    "kind": "b",
+    "packed": 152,
+    "unpacked": 207
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Maceio",
+    "kind": "b",
+    "packed": 394,
+    "unpacked": 1539
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Managua",
+    "kind": "b",
+    "packed": 255,
+    "unpacked": 611
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Manaus",
+    "kind": "b",
+    "packed": 332,
+    "unpacked": 1166
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Marigot",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 201
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Martinique",
+    "kind": "b",
+    "packed": 179,
+    "unpacked": 251
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Matamoros",
+    "kind": "b",
+    "packed": 1311,
+    "unpacked": 6745
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Mazatlan",
+    "kind": "b",
+    "packed": 1331,
+    "unpacked": 6841
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Mendoza",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 219
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Menominee",
+    "kind": "b",
+    "packed": 1608,
+    "unpacked": 8410
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Merida",
+    "kind": "b",
+    "packed": 1279,
+    "unpacked": 6651
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Metlakatla",
+    "kind": "b",
+    "packed": 1332,
+    "unpacked": 6705
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Mexico_City",
+    "kind": "b",
+    "packed": 1370,
+    "unpacked": 7035
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Miquelon",
+    "kind": "b",
+    "packed": 1394,
+    "unpacked": 7080
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Moncton",
+    "kind": "b",
+    "packed": 1974,
+    "unpacked": 10507
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Monterrey",
+    "kind": "b",
+    "packed": 1301,
+    "unpacked": 6714
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Montevideo",
+    "kind": "b",
+    "packed": 669,
+    "unpacked": 2936
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Montreal",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Montserrat",
+    "kind": "b",
+    "packed": 149,
+    "unpacked": 204
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Nassau",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 188
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\New_York",
+    "kind": "b",
+    "packed": 2079,
+    "unpacked": 11373
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Nipigon",
+    "kind": "b",
+    "packed": 1558,
+    "unpacked": 8100
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Nome",
+    "kind": "b",
+    "packed": 1678,
+    "unpacked": 8680
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Noronha",
+    "kind": "b",
+    "packed": 367,
+    "unpacked": 1397
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\North_Dakota\\Beulah",
+    "kind": "b",
+    "packed": 1678,
+    "unpacked": 8557
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\North_Dakota\\Center",
+    "kind": "b",
+    "packed": 1673,
+    "unpacked": 8557
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\North_Dakota\\New_Salem",
+    "kind": "b",
+    "packed": 1679,
+    "unpacked": 8560
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Nuuk",
+    "kind": "b",
+    "packed": 1443,
+    "unpacked": 7429
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Ojinaga",
+    "kind": "b",
+    "packed": 1356,
+    "unpacked": 6843
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Panama",
+    "kind": "b",
+    "packed": 159,
+    "unpacked": 186
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Pangnirtung",
+    "kind": "b",
+    "packed": 1537,
+    "unpacked": 7736
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Paramaribo",
+    "kind": "b",
+    "packed": 183,
+    "unpacked": 253
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Phoenix",
+    "kind": "b",
+    "packed": 226,
+    "unpacked": 496
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Port-au-Prince",
+    "kind": "b",
+    "packed": 1305,
+    "unpacked": 6613
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Port_of_Spain",
+    "kind": "b",
+    "packed": 151,
+    "unpacked": 207
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Porto_Acre",
+    "kind": "b",
+    "packed": 149,
+    "unpacked": 201
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Porto_Velho",
+    "kind": "b",
+    "packed": 319,
+    "unpacked": 1051
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Puerto_Rico",
+    "kind": "b",
+    "packed": 187,
+    "unpacked": 283
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Punta_Arenas",
+    "kind": "b",
+    "packed": 810,
+    "unpacked": 3698
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Rainy_River",
+    "kind": "b",
+    "packed": 1567,
+    "unpacked": 8104
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Rankin_Inlet",
+    "kind": "b",
+    "packed": 1478,
+    "unpacked": 7614
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Recife",
+    "kind": "b",
+    "packed": 377,
+    "unpacked": 1420
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Regina",
+    "kind": "b",
+    "packed": 449,
+    "unpacked": 1781
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Resolute",
+    "kind": "b",
+    "packed": 1477,
+    "unpacked": 7610
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Rio_Branco",
+    "kind": "b",
+    "packed": 331,
+    "unpacked": 1112
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Rosario",
+    "kind": "b",
+    "packed": 150,
+    "unpacked": 219
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Santa_Isabel",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 194
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Santarem",
+    "kind": "b",
+    "packed": 323,
+    "unpacked": 1079
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Santiago",
+    "kind": "b",
+    "packed": 1683,
+    "unpacked": 8871
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Santo_Domingo",
+    "kind": "b",
+    "packed": 265,
+    "unpacked": 616
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Sao_Paulo",
+    "kind": "b",
+    "packed": 635,
+    "unpacked": 2900
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Scoresbysund",
+    "kind": "b",
+    "packed": 1481,
+    "unpacked": 6839
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Shiprock",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 187
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Sitka",
+    "kind": "b",
+    "packed": 1658,
+    "unpacked": 8651
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Barthelemy",
+    "kind": "b",
+    "packed": 153,
+    "unpacked": 207
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Johns",
+    "kind": "b",
+    "packed": 2161,
+    "unpacked": 11289
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Kitts",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 202
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Lucia",
+    "kind": "b",
+    "packed": 149,
+    "unpacked": 202
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Thomas",
+    "kind": "b",
+    "packed": 150,
+    "unpacked": 203
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Vincent",
+    "kind": "b",
+    "packed": 150,
+    "unpacked": 204
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Swift_Current",
+    "kind": "b",
+    "packed": 304,
+    "unpacked": 874
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Tegucigalpa",
+    "kind": "b",
+    "packed": 193,
+    "unpacked": 341
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Thule",
+    "kind": "b",
+    "packed": 1330,
+    "unpacked": 6890
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Thunder_Bay",
+    "kind": "b",
+    "packed": 1607,
+    "unpacked": 8330
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Tijuana",
+    "kind": "b",
+    "packed": 1661,
+    "unpacked": 8755
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Toronto",
+    "kind": "b",
+    "packed": 2061,
+    "unpacked": 11248
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Tortola",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 201
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Vancouver",
+    "kind": "b",
+    "packed": 1830,
+    "unpacked": 9815
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Virgin",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 200
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Whitehorse",
+    "kind": "b",
+    "packed": 686,
+    "unpacked": 2971
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Winnipeg",
+    "kind": "b",
+    "packed": 1810,
+    "unpacked": 9695
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Yakutat",
+    "kind": "b",
+    "packed": 1657,
+    "unpacked": 8683
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Yellowknife",
+    "kind": "b",
+    "packed": 1521,
+    "unpacked": 7737
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Casey",
+    "kind": "b",
+    "packed": 215,
+    "unpacked": 478
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Davis",
+    "kind": "b",
+    "packed": 184,
+    "unpacked": 324
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\DumontDUrville",
+    "kind": "b",
+    "packed": 158,
+    "unpacked": 214
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Macquarie",
+    "kind": "b",
+    "packed": 1605,
+    "unpacked": 8447
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Mawson",
+    "kind": "b",
+    "packed": 152,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\McMurdo",
+    "kind": "b",
+    "packed": 150,
+    "unpacked": 195
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Palmer",
+    "kind": "b",
+    "packed": 581,
+    "unpacked": 2613
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Rothera",
+    "kind": "b",
+    "packed": 138,
+    "unpacked": 151
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\South_Pole",
+    "kind": "b",
+    "packed": 153,
+    "unpacked": 198
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Syowa",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 178
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Troll",
+    "kind": "b",
+    "packed": 1183,
+    "unpacked": 5370
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Vostok",
+    "kind": "b",
+    "packed": 137,
+    "unpacked": 150
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Arctic\\Longyearbyen",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 181
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Aden",
+    "kind": "b",
+    "packed": 138,
+    "unpacked": 171
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Almaty",
+    "kind": "b",
+    "packed": 437,
+    "unpacked": 1637
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Amman",
+    "kind": "b",
+    "packed": 1429,
+    "unpacked": 7301
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Anadyr",
+    "kind": "b",
+    "packed": 553,
+    "unpacked": 2086
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Aqtau",
+    "kind": "b",
+    "packed": 457,
+    "unpacked": 1665
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Aqtobe",
+    "kind": "b",
+    "packed": 455,
+    "unpacked": 1666
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ashgabat",
+    "kind": "b",
+    "packed": 303,
+    "unpacked": 878
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ashkhabad",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 182
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Atyrau",
+    "kind": "b",
+    "packed": 457,
+    "unpacked": 1666
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Baghdad",
+    "kind": "b",
+    "packed": 434,
+    "unpacked": 1702
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Bahrain",
+    "kind": "b",
+    "packed": 138,
+    "unpacked": 171
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Baku",
+    "kind": "b",
+    "packed": 535,
+    "unpacked": 2149
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Bangkok",
+    "kind": "b",
+    "packed": 151,
+    "unpacked": 181
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Barnaul",
+    "kind": "b",
+    "packed": 544,
+    "unpacked": 2117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Beirut",
+    "kind": "b",
+    "packed": 1559,
+    "unpacked": 8024
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Bishkek",
+    "kind": "b",
+    "packed": 451,
+    "unpacked": 1669
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Brunei",
+    "kind": "b",
+    "packed": 153,
+    "unpacked": 182
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Calcutta",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 178
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Chita",
+    "kind": "b",
+    "packed": 533,
+    "unpacked": 2086
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Choibalsan",
+    "kind": "b",
+    "packed": 447,
+    "unpacked": 1619
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Chongqing",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 182
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Chungking",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 182
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Colombo",
+    "kind": "b",
+    "packed": 212,
+    "unpacked": 369
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Dacca",
+    "kind": "b",
+    "packed": 137,
+    "unpacked": 169
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Damascus",
+    "kind": "b",
+    "packed": 1597,
+    "unpacked": 8311
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Dhaka",
+    "kind": "b",
+    "packed": 205,
+    "unpacked": 364
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Dili",
+    "kind": "b",
+    "packed": 165,
+    "unpacked": 235
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Dubai",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 148
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Dushanbe",
+    "kind": "b",
+    "packed": 288,
+    "unpacked": 820
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Famagusta",
+    "kind": "b",
+    "packed": 1500,
+    "unpacked": 7597
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Gaza",
+    "kind": "b",
+    "packed": 1673,
+    "unpacked": 8427
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Harbin",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 179
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Hebron",
+    "kind": "b",
+    "packed": 1663,
+    "unpacked": 8402
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ho_Chi_Minh",
+    "kind": "b",
+    "packed": 215,
+    "unpacked": 395
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Hong_Kong",
+    "kind": "b",
+    "packed": 515,
+    "unpacked": 2226
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Hovd",
+    "kind": "b",
+    "packed": 418,
+    "unpacked": 1583
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Irkutsk",
+    "kind": "b",
+    "packed": 538,
+    "unpacked": 2089
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Istanbul",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 187
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Jakarta",
+    "kind": "b",
+    "packed": 212,
+    "unpacked": 370
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Jayapura",
+    "kind": "b",
+    "packed": 168,
+    "unpacked": 213
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Jerusalem",
+    "kind": "b",
+    "packed": 1621,
+    "unpacked": 8135
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kabul",
+    "kind": "b",
+    "packed": 151,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kamchatka",
+    "kind": "b",
+    "packed": 540,
+    "unpacked": 2060
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Karachi",
+    "kind": "b",
+    "packed": 229,
+    "unpacked": 457
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kashgar",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 174
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kathmandu",
+    "kind": "b",
+    "packed": 156,
+    "unpacked": 185
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Katmandu",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 184
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Khandyga",
+    "kind": "b",
+    "packed": 561,
+    "unpacked": 2119
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kolkata",
+    "kind": "b",
+    "packed": 202,
+    "unpacked": 336
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Krasnoyarsk",
+    "kind": "b",
+    "packed": 537,
+    "unpacked": 2062
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kuala_Lumpur",
+    "kind": "b",
+    "packed": 223,
+    "unpacked": 375
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kuching",
+    "kind": "b",
+    "packed": 255,
+    "unpacked": 669
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kuwait",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 173
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Macao",
+    "kind": "b",
+    "packed": 134,
+    "unpacked": 169
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Macau",
+    "kind": "b",
+    "packed": 536,
+    "unpacked": 2217
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Magadan",
+    "kind": "b",
+    "packed": 535,
+    "unpacked": 2088
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Makassar",
+    "kind": "b",
+    "packed": 175,
+    "unpacked": 243
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Manila",
+    "kind": "b",
+    "packed": 214,
+    "unpacked": 421
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Muscat",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 170
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Nicosia",
+    "kind": "b",
+    "packed": 1493,
+    "unpacked": 7625
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Novokuznetsk",
+    "kind": "b",
+    "packed": 542,
+    "unpacked": 2063
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Novosibirsk",
+    "kind": "b",
+    "packed": 551,
+    "unpacked": 2121
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Omsk",
+    "kind": "b",
+    "packed": 527,
+    "unpacked": 2055
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Oral",
+    "kind": "b",
+    "packed": 460,
+    "unpacked": 1664
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Phnom_Penh",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Pontianak",
+    "kind": "b",
+    "packed": 213,
+    "unpacked": 369
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Pyongyang",
+    "kind": "b",
+    "packed": 180,
+    "unpacked": 273
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Qatar",
+    "kind": "b",
+    "packed": 150,
+    "unpacked": 176
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Qostanay",
+    "kind": "b",
+    "packed": 459,
+    "unpacked": 1668
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Qyzylorda",
+    "kind": "b",
+    "packed": 459,
+    "unpacked": 1670
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Rangoon",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 174
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Riyadh",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 148
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Saigon",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 188
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Sakhalin",
+    "kind": "b",
+    "packed": 550,
+    "unpacked": 2117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Samarkand",
+    "kind": "b",
+    "packed": 309,
+    "unpacked": 879
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Seoul",
+    "kind": "b",
+    "packed": 315,
+    "unpacked": 985
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Shanghai",
+    "kind": "b",
+    "packed": 306,
+    "unpacked": 981
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Singapore",
+    "kind": "b",
+    "packed": 215,
+    "unpacked": 372
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Srednekolymsk",
+    "kind": "b",
+    "packed": 535,
+    "unpacked": 2064
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Taipei",
+    "kind": "b",
+    "packed": 366,
+    "unpacked": 1344
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tashkent",
+    "kind": "b",
+    "packed": 300,
+    "unpacked": 878
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tbilisi",
+    "kind": "b",
+    "packed": 469,
+    "unpacked": 1729
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tehran",
+    "kind": "b",
+    "packed": 1315,
+    "unpacked": 7250
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tel_Aviv",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 184
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Thimbu",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 176
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Thimphu",
+    "kind": "b",
+    "packed": 154,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tokyo",
+    "kind": "b",
+    "packed": 196,
+    "unpacked": 388
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tomsk",
+    "kind": "b",
+    "packed": 541,
+    "unpacked": 2116
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ujung_Pandang",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 186
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ulaanbaatar",
+    "kind": "b",
+    "packed": 429,
+    "unpacked": 1590
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ulan_Bator",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 192
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Urumqi",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 149
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ust-Nera",
+    "kind": "b",
+    "packed": 538,
+    "unpacked": 2058
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Vientiane",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 179
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Vladivostok",
+    "kind": "b",
+    "packed": 539,
+    "unpacked": 2062
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Yakutsk",
+    "kind": "b",
+    "packed": 531,
+    "unpacked": 2058
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Yangon",
+    "kind": "b",
+    "packed": 171,
+    "unpacked": 244
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Yekaterinburg",
+    "kind": "b",
+    "packed": 549,
+    "unpacked": 2095
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Yerevan",
+    "kind": "b",
+    "packed": 519,
+    "unpacked": 2029
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Azores",
+    "kind": "b",
+    "packed": 2023,
+    "unpacked": 9879
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Bermuda",
+    "kind": "b",
+    "packed": 1678,
+    "unpacked": 8784
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Canary",
+    "kind": "b",
+    "packed": 1478,
+    "unpacked": 6856
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Cape_Verde",
+    "kind": "b",
+    "packed": 176,
+    "unpacked": 246
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Faeroe",
+    "kind": "b",
+    "packed": 138,
+    "unpacked": 186
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Faroe",
+    "kind": "b",
+    "packed": 1464,
+    "unpacked": 6796
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Jan_Mayen",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Madeira",
+    "kind": "b",
+    "packed": 2048,
+    "unpacked": 9709
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Reykjavik",
+    "kind": "b",
+    "packed": 519,
+    "unpacked": 2035
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\South_Georgia",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 160
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\St_Helena",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Stanley",
+    "kind": "b",
+    "packed": 548,
+    "unpacked": 2256
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\ACT",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Adelaide",
+    "kind": "b",
+    "packed": 1586,
+    "unpacked": 8372
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Brisbane",
+    "kind": "b",
+    "packed": 256,
+    "unpacked": 674
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Broken_Hill",
+    "kind": "b",
+    "packed": 1613,
+    "unpacked": 8437
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Canberra",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 195
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Currie",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 193
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Darwin",
+    "kind": "b",
+    "packed": 209,
+    "unpacked": 437
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Eucla",
+    "kind": "b",
+    "packed": 267,
+    "unpacked": 759
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Hobart",
+    "kind": "b",
+    "packed": 1630,
+    "unpacked": 8734
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\LHI",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 199
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Lindeman",
+    "kind": "b",
+    "packed": 283,
+    "unpacked": 824
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Lord_Howe",
+    "kind": "b",
+    "packed": 1474,
+    "unpacked": 7764
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Melbourne",
+    "kind": "b",
+    "packed": 1568,
+    "unpacked": 8341
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\NSW",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\North",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 192
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Perth",
+    "kind": "b",
+    "packed": 269,
+    "unpacked": 739
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Queensland",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 203
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\South",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 198
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Sydney",
+    "kind": "b",
+    "packed": 1564,
+    "unpacked": 8338
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Tasmania",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 195
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Victoria",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 204
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\West",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 188
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Yancowinna",
+    "kind": "b",
+    "packed": 151,
+    "unpacked": 212
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Brazil\\Acre",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 194
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Brazil\\DeNoronha",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Brazil\\East",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 191
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Brazil\\West",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 182
+  },
+  {
+    "name": "_tcl_data\\tzdata\\CET",
+    "kind": "b",
+    "packed": 1523,
+    "unpacked": 7736
+  },
+  {
+    "name": "_tcl_data\\tzdata\\CST6CDT",
+    "kind": "b",
+    "packed": 1601,
+    "unpacked": 8505
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Atlantic",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Central",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 191
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\East-Saskatchewan",
+    "kind": "b",
+    "packed": 152,
+    "unpacked": 195
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Eastern",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 188
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Mountain",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 192
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Newfoundland",
+    "kind": "b",
+    "packed": 151,
+    "unpacked": 196
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Pacific",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 194
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Saskatchewan",
+    "kind": "b",
+    "packed": 149,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Yukon",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 195
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Chile\\Continental",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 194
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Chile\\EasterIsland",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Cuba",
+    "kind": "b",
+    "packed": 138,
+    "unpacked": 175
+  },
+  {
+    "name": "_tcl_data\\tzdata\\EET",
+    "kind": "b",
+    "packed": 1442,
+    "unpacked": 7440
+  },
+  {
+    "name": "_tcl_data\\tzdata\\EST",
+    "kind": "b",
+    "packed": 113,
+    "unpacked": 111
+  },
+  {
+    "name": "_tcl_data\\tzdata\\EST5EDT",
+    "kind": "b",
+    "packed": 1606,
+    "unpacked": 8505
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Egypt",
+    "kind": "b",
+    "packed": 137,
+    "unpacked": 170
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Eire",
+    "kind": "b",
+    "packed": 137,
+    "unpacked": 172
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT",
+    "kind": "b",
+    "packed": 111,
+    "unpacked": 110
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+0",
+    "kind": "b",
+    "packed": 132,
+    "unpacked": 159
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+1",
+    "kind": "b",
+    "packed": 119,
+    "unpacked": 116
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+10",
+    "kind": "b",
+    "packed": 121,
+    "unpacked": 118
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+11",
+    "kind": "b",
+    "packed": 121,
+    "unpacked": 118
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+12",
+    "kind": "b",
+    "packed": 121,
+    "unpacked": 118
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+2",
+    "kind": "b",
+    "packed": 118,
+    "unpacked": 116
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+3",
+    "kind": "b",
+    "packed": 120,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+4",
+    "kind": "b",
+    "packed": 120,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+5",
+    "kind": "b",
+    "packed": 120,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+6",
+    "kind": "b",
+    "packed": 120,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+7",
+    "kind": "b",
+    "packed": 119,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+8",
+    "kind": "b",
+    "packed": 119,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+9",
+    "kind": "b",
+    "packed": 120,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-0",
+    "kind": "b",
+    "packed": 132,
+    "unpacked": 159
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-1",
+    "kind": "b",
+    "packed": 118,
+    "unpacked": 115
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-10",
+    "kind": "b",
+    "packed": 120,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-11",
+    "kind": "b",
+    "packed": 120,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-12",
+    "kind": "b",
+    "packed": 120,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-13",
+    "kind": "b",
+    "packed": 120,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-14",
+    "kind": "b",
+    "packed": 120,
+    "unpacked": 117
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-2",
+    "kind": "b",
+    "packed": 117,
+    "unpacked": 115
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-3",
+    "kind": "b",
+    "packed": 119,
+    "unpacked": 116
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-4",
+    "kind": "b",
+    "packed": 119,
+    "unpacked": 116
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-5",
+    "kind": "b",
+    "packed": 119,
+    "unpacked": 116
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-6",
+    "kind": "b",
+    "packed": 119,
+    "unpacked": 116
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-7",
+    "kind": "b",
+    "packed": 119,
+    "unpacked": 116
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-8",
+    "kind": "b",
+    "packed": 119,
+    "unpacked": 116
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-9",
+    "kind": "b",
+    "packed": 119,
+    "unpacked": 116
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT0",
+    "kind": "b",
+    "packed": 132,
+    "unpacked": 158
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\Greenwich",
+    "kind": "b",
+    "packed": 138,
+    "unpacked": 163
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\UCT",
+    "kind": "b",
+    "packed": 133,
+    "unpacked": 157
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\UTC",
+    "kind": "b",
+    "packed": 111,
+    "unpacked": 110
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\Universal",
+    "kind": "b",
+    "packed": 137,
+    "unpacked": 163
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\Zulu",
+    "kind": "b",
+    "packed": 135,
+    "unpacked": 158
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Amsterdam",
+    "kind": "b",
+    "packed": 1830,
+    "unpacked": 9102
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Andorra",
+    "kind": "b",
+    "packed": 1407,
+    "unpacked": 6927
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Astrakhan",
+    "kind": "b",
+    "packed": 535,
+    "unpacked": 2063
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Athens",
+    "kind": "b",
+    "packed": 1582,
+    "unpacked": 7954
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Belfast",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 182
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Belgrade",
+    "kind": "b",
+    "packed": 1473,
+    "unpacked": 7309
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Berlin",
+    "kind": "b",
+    "packed": 1608,
+    "unpacked": 8020
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Bratislava",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 185
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Brussels",
+    "kind": "b",
+    "packed": 1866,
+    "unpacked": 9223
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Bucharest",
+    "kind": "b",
+    "packed": 1558,
+    "unpacked": 7974
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Budapest",
+    "kind": "b",
+    "packed": 1647,
+    "unpacked": 8287
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Busingen",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 183
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Chisinau",
+    "kind": "b",
+    "packed": 1636,
+    "unpacked": 8096
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Copenhagen",
+    "kind": "b",
+    "packed": 1556,
+    "unpacked": 7722
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Dublin",
+    "kind": "b",
+    "packed": 2099,
+    "unpacked": 9810
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Gibraltar",
+    "kind": "b",
+    "packed": 1925,
+    "unpacked": 9509
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Guernsey",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 183
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Helsinki",
+    "kind": "b",
+    "packed": 1469,
+    "unpacked": 7368
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Isle_of_Man",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 186
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Istanbul",
+    "kind": "b",
+    "packed": 812,
+    "unpacked": 3683
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Jersey",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 181
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Kaliningrad",
+    "kind": "b",
+    "packed": 636,
+    "unpacked": 2512
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Kiev",
+    "kind": "b",
+    "packed": 1515,
+    "unpacked": 7453
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Kirov",
+    "kind": "b",
+    "packed": 522,
+    "unpacked": 2029
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Lisbon",
+    "kind": "b",
+    "packed": 2078,
+    "unpacked": 9878
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Ljubljana",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\London",
+    "kind": "b",
+    "packed": 2130,
+    "unpacked": 10211
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Luxembourg",
+    "kind": "b",
+    "packed": 1851,
+    "unpacked": 9139
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Madrid",
+    "kind": "b",
+    "packed": 1717,
+    "unpacked": 8517
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Malta",
+    "kind": "b",
+    "packed": 1705,
+    "unpacked": 8724
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Mariehamn",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Minsk",
+    "kind": "b",
+    "packed": 577,
+    "unpacked": 2177
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Monaco",
+    "kind": "b",
+    "packed": 1869,
+    "unpacked": 9186
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Moscow",
+    "kind": "b",
+    "packed": 638,
+    "unpacked": 2430
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Nicosia",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 179
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Oslo",
+    "kind": "b",
+    "packed": 1586,
+    "unpacked": 7922
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Paris",
+    "kind": "b",
+    "packed": 1871,
+    "unpacked": 9152
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Podgorica",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Prague",
+    "kind": "b",
+    "packed": 1617,
+    "unpacked": 8038
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Riga",
+    "kind": "b",
+    "packed": 1565,
+    "unpacked": 7658
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Rome",
+    "kind": "b",
+    "packed": 1724,
+    "unpacked": 8813
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Samara",
+    "kind": "b",
+    "packed": 541,
+    "unpacked": 2118
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\San_Marino",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 179
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Sarajevo",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Saratov",
+    "kind": "b",
+    "packed": 529,
+    "unpacked": 2061
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Simferopol",
+    "kind": "b",
+    "packed": 617,
+    "unpacked": 2389
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Skopje",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 187
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Sofia",
+    "kind": "b",
+    "packed": 1530,
+    "unpacked": 7654
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Stockholm",
+    "kind": "b",
+    "packed": 1482,
+    "unpacked": 7308
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Tallinn",
+    "kind": "b",
+    "packed": 1542,
+    "unpacked": 7549
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Tirane",
+    "kind": "b",
+    "packed": 1539,
+    "unpacked": 7675
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Tiraspol",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Ulyanovsk",
+    "kind": "b",
+    "packed": 553,
+    "unpacked": 2119
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Uzhgorod",
+    "kind": "b",
+    "packed": 1523,
+    "unpacked": 7541
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Vaduz",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Vatican",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 176
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Vienna",
+    "kind": "b",
+    "packed": 1579,
+    "unpacked": 7930
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Vilnius",
+    "kind": "b",
+    "packed": 1544,
+    "unpacked": 7485
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Volgograd",
+    "kind": "b",
+    "packed": 546,
+    "unpacked": 2123
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Warsaw",
+    "kind": "b",
+    "packed": 1738,
+    "unpacked": 8662
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Zagreb",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 187
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Zaporozhye",
+    "kind": "b",
+    "packed": 1535,
+    "unpacked": 7490
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Zurich",
+    "kind": "b",
+    "packed": 1475,
+    "unpacked": 7305
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GB",
+    "kind": "b",
+    "packed": 136,
+    "unpacked": 170
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GB-Eire",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 175
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GMT",
+    "kind": "b",
+    "packed": 129,
+    "unpacked": 153
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GMT+0",
+    "kind": "b",
+    "packed": 132,
+    "unpacked": 155
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GMT-0",
+    "kind": "b",
+    "packed": 132,
+    "unpacked": 155
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GMT0",
+    "kind": "b",
+    "packed": 131,
+    "unpacked": 154
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Greenwich",
+    "kind": "b",
+    "packed": 136,
+    "unpacked": 159
+  },
+  {
+    "name": "_tcl_data\\tzdata\\HST",
+    "kind": "b",
+    "packed": 113,
+    "unpacked": 111
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Hongkong",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 179
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Iceland",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Antananarivo",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Chagos",
+    "kind": "b",
+    "packed": 153,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Christmas",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 154
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Cocos",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 152
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Comoro",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 184
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Kerguelen",
+    "kind": "b",
+    "packed": 137,
+    "unpacked": 149
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Mahe",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 149
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Maldives",
+    "kind": "b",
+    "packed": 153,
+    "unpacked": 183
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Mauritius",
+    "kind": "b",
+    "packed": 176,
+    "unpacked": 272
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Mayotte",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 185
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Reunion",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 152
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Iran",
+    "kind": "b",
+    "packed": 134,
+    "unpacked": 166
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Israel",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 177
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Jamaica",
+    "kind": "b",
+    "packed": 135,
+    "unpacked": 181
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Japan",
+    "kind": "b",
+    "packed": 135,
+    "unpacked": 164
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Kwajalein",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Libya",
+    "kind": "b",
+    "packed": 138,
+    "unpacked": 176
+  },
+  {
+    "name": "_tcl_data\\tzdata\\MET",
+    "kind": "b",
+    "packed": 1524,
+    "unpacked": 7736
+  },
+  {
+    "name": "_tcl_data\\tzdata\\MST",
+    "kind": "b",
+    "packed": 113,
+    "unpacked": 111
+  },
+  {
+    "name": "_tcl_data\\tzdata\\MST7MDT",
+    "kind": "b",
+    "packed": 1605,
+    "unpacked": 8505
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Mexico\\BajaNorte",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Mexico\\BajaSur",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 191
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Mexico\\General",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 200
+  },
+  {
+    "name": "_tcl_data\\tzdata\\NZ",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 179
+  },
+  {
+    "name": "_tcl_data\\tzdata\\NZ-CHAT",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 181
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Navajo",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 177
+  },
+  {
+    "name": "_tcl_data\\tzdata\\PRC",
+    "kind": "b",
+    "packed": 138,
+    "unpacked": 171
+  },
+  {
+    "name": "_tcl_data\\tzdata\\PST8PDT",
+    "kind": "b",
+    "packed": 1599,
+    "unpacked": 8505
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Apia",
+    "kind": "b",
+    "packed": 317,
+    "unpacked": 909
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Auckland",
+    "kind": "b",
+    "packed": 1663,
+    "unpacked": 8772
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Bougainville",
+    "kind": "b",
+    "packed": 192,
+    "unpacked": 280
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Chatham",
+    "kind": "b",
+    "packed": 1516,
+    "unpacked": 8165
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Chuuk",
+    "kind": "b",
+    "packed": 193,
+    "unpacked": 305
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Easter",
+    "kind": "b",
+    "packed": 1574,
+    "unpacked": 8203
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Efate",
+    "kind": "b",
+    "packed": 274,
+    "unpacked": 789
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Enderbury",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 188
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Fakaofo",
+    "kind": "b",
+    "packed": 159,
+    "unpacked": 185
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Fiji",
+    "kind": "b",
+    "packed": 1137,
+    "unpacked": 5636
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Funafuti",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 154
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Galapagos",
+    "kind": "b",
+    "packed": 174,
+    "unpacked": 247
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Gambier",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 155
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Guadalcanal",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 157
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Guam",
+    "kind": "b",
+    "packed": 285,
+    "unpacked": 733
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Honolulu",
+    "kind": "b",
+    "packed": 202,
+    "unpacked": 344
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Johnston",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 193
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Kanton",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 208
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Kiritimati",
+    "kind": "b",
+    "packed": 170,
+    "unpacked": 219
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Kosrae",
+    "kind": "b",
+    "packed": 220,
+    "unpacked": 394
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Kwajalein",
+    "kind": "b",
+    "packed": 199,
+    "unpacked": 304
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Majuro",
+    "kind": "b",
+    "packed": 202,
+    "unpacked": 333
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Marquesas",
+    "kind": "b",
+    "packed": 146,
+    "unpacked": 159
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Midway",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 194
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Nauru",
+    "kind": "b",
+    "packed": 174,
+    "unpacked": 244
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Niue",
+    "kind": "b",
+    "packed": 155,
+    "unpacked": 184
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Norfolk",
+    "kind": "b",
+    "packed": 1063,
+    "unpacked": 5139
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Noumea",
+    "kind": "b",
+    "packed": 185,
+    "unpacked": 326
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Pago_Pago",
+    "kind": "b",
+    "packed": 158,
+    "unpacked": 188
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Palau",
+    "kind": "b",
+    "packed": 155,
+    "unpacked": 183
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Pitcairn",
+    "kind": "b",
+    "packed": 155,
+    "unpacked": 188
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Pohnpei",
+    "kind": "b",
+    "packed": 204,
+    "unpacked": 338
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Ponape",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 188
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Port_Moresby",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 190
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Rarotonga",
+    "kind": "b",
+    "packed": 313,
+    "unpacked": 969
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Saipan",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 179
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Samoa",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 193
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Tahiti",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 154
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Tarawa",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 152
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Tongatapu",
+    "kind": "b",
+    "packed": 223,
+    "unpacked": 451
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Truk",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Wake",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 150
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Wallis",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 152
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Yap",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 179
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Poland",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 174
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Portugal",
+    "kind": "b",
+    "packed": 141,
+    "unpacked": 176
+  },
+  {
+    "name": "_tcl_data\\tzdata\\ROC",
+    "kind": "b",
+    "packed": 135,
+    "unpacked": 165
+  },
+  {
+    "name": "_tcl_data\\tzdata\\ROK",
+    "kind": "b",
+    "packed": 136,
+    "unpacked": 162
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Singapore",
+    "kind": "b",
+    "packed": 137,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\AST4",
+    "kind": "b",
+    "packed": 154,
+    "unpacked": 201
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\AST4ADT",
+    "kind": "b",
+    "packed": 152,
+    "unpacked": 192
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\CST6",
+    "kind": "b",
+    "packed": 149,
+    "unpacked": 186
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\CST6CDT",
+    "kind": "b",
+    "packed": 152,
+    "unpacked": 192
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\EST5",
+    "kind": "b",
+    "packed": 154,
+    "unpacked": 204
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\EST5EDT",
+    "kind": "b",
+    "packed": 156,
+    "unpacked": 195
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\HST10",
+    "kind": "b",
+    "packed": 152,
+    "unpacked": 193
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\MST7",
+    "kind": "b",
+    "packed": 150,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\MST7MDT",
+    "kind": "b",
+    "packed": 152,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\PST8",
+    "kind": "b",
+    "packed": 149,
+    "unpacked": 192
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\PST8PDT",
+    "kind": "b",
+    "packed": 156,
+    "unpacked": 204
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\YST9",
+    "kind": "b",
+    "packed": 149,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\YST9YDT",
+    "kind": "b",
+    "packed": 153,
+    "unpacked": 198
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Turkey",
+    "kind": "b",
+    "packed": 140,
+    "unpacked": 180
+  },
+  {
+    "name": "_tcl_data\\tzdata\\UCT",
+    "kind": "b",
+    "packed": 131,
+    "unpacked": 153
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Alaska",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 189
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Aleutian",
+    "kind": "b",
+    "packed": 142,
+    "unpacked": 176
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Arizona",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 184
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Central",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 184
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\East-Indiana",
+    "kind": "b",
+    "packed": 149,
+    "unpacked": 228
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Eastern",
+    "kind": "b",
+    "packed": 147,
+    "unpacked": 187
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Hawaii",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 186
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Indiana-Starke",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 206
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Michigan",
+    "kind": "b",
+    "packed": 145,
+    "unpacked": 185
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Mountain",
+    "kind": "b",
+    "packed": 144,
+    "unpacked": 182
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Pacific",
+    "kind": "b",
+    "packed": 148,
+    "unpacked": 196
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Pacific-New",
+    "kind": "b",
+    "packed": 152,
+    "unpacked": 200
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Samoa",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 188
+  },
+  {
+    "name": "_tcl_data\\tzdata\\UTC",
+    "kind": "b",
+    "packed": 129,
+    "unpacked": 153
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Universal",
+    "kind": "b",
+    "packed": 135,
+    "unpacked": 159
+  },
+  {
+    "name": "_tcl_data\\tzdata\\W-SU",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 172
+  },
+  {
+    "name": "_tcl_data\\tzdata\\WET",
+    "kind": "b",
+    "packed": 1462,
+    "unpacked": 6945
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Zulu",
+    "kind": "b",
+    "packed": 132,
+    "unpacked": 154
+  },
+  {
+    "name": "_tcl_data\\word.tcl",
+    "kind": "b",
+    "packed": 1340,
+    "unpacked": 5030
+  },
+  {
+    "name": "_tk_data\\bgerror.tcl",
+    "kind": "b",
+    "packed": 3270,
+    "unpacked": 8806
+  },
+  {
+    "name": "_tk_data\\button.tcl",
+    "kind": "b",
+    "packed": 3218,
+    "unpacked": 21612
+  },
+  {
+    "name": "_tk_data\\choosedir.tcl",
+    "kind": "b",
+    "packed": 3093,
+    "unpacked": 9960
+  },
+  {
+    "name": "_tk_data\\clrpick.tcl",
+    "kind": "b",
+    "packed": 5969,
+    "unpacked": 22112
+  },
+  {
+    "name": "_tk_data\\comdlg.tcl",
+    "kind": "b",
+    "packed": 2892,
+    "unpacked": 8690
+  },
+  {
+    "name": "_tk_data\\console.tcl",
+    "kind": "b",
+    "packed": 9024,
+    "unpacked": 33942
+  },
+  {
+    "name": "_tk_data\\dialog.tcl",
+    "kind": "b",
+    "packed": 2394,
+    "unpacked": 5988
+  },
+  {
+    "name": "_tk_data\\entry.tcl",
+    "kind": "b",
+    "packed": 4666,
+    "unpacked": 18401
+  },
+  {
+    "name": "_tk_data\\focus.tcl",
+    "kind": "b",
+    "packed": 1678,
+    "unpacked": 5035
+  },
+  {
+    "name": "_tk_data\\fontchooser.tcl",
+    "kind": "b",
+    "packed": 4312,
+    "unpacked": 16467
+  },
+  {
+    "name": "_tk_data\\iconlist.tcl",
+    "kind": "b",
+    "packed": 4884,
+    "unpacked": 17421
+  },
+  {
+    "name": "_tk_data\\icons.tcl",
+    "kind": "b",
+    "packed": 7795,
+    "unpacked": 11037
+  },
+  {
+    "name": "_tk_data\\images\\README",
+    "kind": "b",
+    "packed": 206,
+    "unpacked": 329
+  },
+  {
+    "name": "_tk_data\\images\\logo.eps",
+    "kind": "b",
+    "packed": 10511,
+    "unpacked": 34991
+  },
+  {
+    "name": "_tk_data\\images\\logo100.gif",
+    "kind": "b",
+    "packed": 2083,
+    "unpacked": 2341
+  },
+  {
+    "name": "_tk_data\\images\\logo64.gif",
+    "kind": "b",
+    "packed": 1385,
+    "unpacked": 1670
+  },
+  {
+    "name": "_tk_data\\images\\logoLarge.gif",
+    "kind": "b",
+    "packed": 10804,
+    "unpacked": 11000
+  },
+  {
+    "name": "_tk_data\\images\\logoMed.gif",
+    "kind": "b",
+    "packed": 3532,
+    "unpacked": 3889
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo.eps",
+    "kind": "b",
+    "packed": 9042,
+    "unpacked": 29706
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo100.gif",
+    "kind": "b",
+    "packed": 1560,
+    "unpacked": 1615
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo150.gif",
+    "kind": "b",
+    "packed": 2440,
+    "unpacked": 2489
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo175.gif",
+    "kind": "b",
+    "packed": 2932,
+    "unpacked": 2981
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo200.gif",
+    "kind": "b",
+    "packed": 3438,
+    "unpacked": 3491
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo75.gif",
+    "kind": "b",
+    "packed": 1126,
+    "unpacked": 1171
+  },
+  {
+    "name": "_tk_data\\images\\tai-ku.gif",
+    "kind": "b",
+    "packed": 5400,
+    "unpacked": 5473
+  },
+  {
+    "name": "_tk_data\\license.terms",
+    "kind": "b",
+    "packed": 1209,
+    "unpacked": 2307
+  },
+  {
+    "name": "_tk_data\\listbox.tcl",
+    "kind": "b",
+    "packed": 3697,
+    "unpacked": 15255
+  },
+  {
+    "name": "_tk_data\\megawidget.tcl",
+    "kind": "b",
+    "packed": 3082,
+    "unpacked": 9862
+  },
+  {
+    "name": "_tk_data\\menu.tcl",
+    "kind": "b",
+    "packed": 10331,
+    "unpacked": 39499
+  },
+  {
+    "name": "_tk_data\\mkpsenc.tcl",
+    "kind": "b",
+    "packed": 10662,
+    "unpacked": 30840
+  },
+  {
+    "name": "_tk_data\\msgbox.tcl",
+    "kind": "b",
+    "packed": 4211,
+    "unpacked": 16786
+  },
+  {
+    "name": "_tk_data\\msgs\\cs.msg",
+    "kind": "b",
+    "packed": 1137,
+    "unpacked": 4235
+  },
+  {
+    "name": "_tk_data\\msgs\\da.msg",
+    "kind": "b",
+    "packed": 1034,
+    "unpacked": 3987
+  },
+  {
+    "name": "_tk_data\\msgs\\de.msg",
+    "kind": "b",
+    "packed": 1289,
+    "unpacked": 4914
+  },
+  {
+    "name": "_tk_data\\msgs\\el.msg",
+    "kind": "b",
+    "packed": 1559,
+    "unpacked": 8784
+  },
+  {
+    "name": "_tk_data\\msgs\\en.msg",
+    "kind": "b",
+    "packed": 653,
+    "unpacked": 3377
+  },
+  {
+    "name": "_tk_data\\msgs\\en_gb.msg",
+    "kind": "b",
+    "packed": 67,
+    "unpacked": 66
+  },
+  {
+    "name": "_tk_data\\msgs\\eo.msg",
+    "kind": "b",
+    "packed": 1091,
+    "unpacked": 3991
+  },
+  {
+    "name": "_tk_data\\msgs\\es.msg",
+    "kind": "b",
+    "packed": 1038,
+    "unpacked": 4024
+  },
+  {
+    "name": "_tk_data\\msgs\\fr.msg",
+    "kind": "b",
+    "packed": 992,
+    "unpacked": 3877
+  },
+  {
+    "name": "_tk_data\\msgs\\hu.msg",
+    "kind": "b",
+    "packed": 1186,
+    "unpacked": 4678
+  },
+  {
+    "name": "_tk_data\\msgs\\it.msg",
+    "kind": "b",
+    "packed": 976,
+    "unpacked": 3765
+  },
+  {
+    "name": "_tk_data\\msgs\\nl.msg",
+    "kind": "b",
+    "packed": 1159,
+    "unpacked": 4557
+  },
+  {
+    "name": "_tk_data\\msgs\\pl.msg",
+    "kind": "b",
+    "packed": 1337,
+    "unpacked": 4932
+  },
+  {
+    "name": "_tk_data\\msgs\\pt.msg",
+    "kind": "b",
+    "packed": 1044,
+    "unpacked": 3987
+  },
+  {
+    "name": "_tk_data\\msgs\\ru.msg",
+    "kind": "b",
+    "packed": 1361,
+    "unpacked": 7289
+  },
+  {
+    "name": "_tk_data\\msgs\\sv.msg",
+    "kind": "b",
+    "packed": 1009,
+    "unpacked": 3908
+  },
+  {
+    "name": "_tk_data\\obsolete.tcl",
+    "kind": "b",
+    "packed": 1685,
+    "unpacked": 5772
+  },
+  {
+    "name": "_tk_data\\optMenu.tcl",
+    "kind": "b",
+    "packed": 794,
+    "unpacked": 1629
+  },
+  {
+    "name": "_tk_data\\palette.tcl",
+    "kind": "b",
+    "packed": 2992,
+    "unpacked": 8418
+  },
+  {
+    "name": "_tk_data\\panedwindow.tcl",
+    "kind": "b",
+    "packed": 1446,
+    "unpacked": 5370
+  },
+  {
+    "name": "_tk_data\\pkgIndex.tcl",
+    "kind": "b",
+    "packed": 231,
+    "unpacked": 376
+  },
+  {
+    "name": "_tk_data\\safetk.tcl",
+    "kind": "b",
+    "packed": 2807,
+    "unpacked": 7632
+  },
+  {
+    "name": "_tk_data\\scale.tcl",
+    "kind": "b",
+    "packed": 2247,
+    "unpacked": 8056
+  },
+  {
+    "name": "_tk_data\\scrlbar.tcl",
+    "kind": "b",
+    "packed": 3210,
+    "unpacked": 13188
+  },
+  {
+    "name": "_tk_data\\spinbox.tcl",
+    "kind": "b",
+    "packed": 4173,
+    "unpacked": 16526
+  },
+  {
+    "name": "_tk_data\\tclIndex",
+    "kind": "b",
+    "packed": 2085,
+    "unpacked": 20523
+  },
+  {
+    "name": "_tk_data\\tearoff.tcl",
+    "kind": "b",
+    "packed": 1985,
+    "unpacked": 5309
+  },
+  {
+    "name": "_tk_data\\text.tcl",
+    "kind": "b",
+    "packed": 8400,
+    "unpacked": 34961
+  },
+  {
+    "name": "_tk_data\\tk.tcl",
+    "kind": "b",
+    "packed": 6857,
+    "unpacked": 24266
+  },
+  {
+    "name": "_tk_data\\tkfbox.tcl",
+    "kind": "b",
+    "packed": 12524,
+    "unpacked": 39613
+  },
+  {
+    "name": "_tk_data\\ttk\\altTheme.tcl",
+    "kind": "b",
+    "packed": 976,
+    "unpacked": 3713
+  },
+  {
+    "name": "_tk_data\\ttk\\aquaTheme.tcl",
+    "kind": "b",
+    "packed": 1090,
+    "unpacked": 3838
+  },
+  {
+    "name": "_tk_data\\ttk\\button.tcl",
+    "kind": "b",
+    "packed": 1251,
+    "unpacked": 3014
+  },
+  {
+    "name": "_tk_data\\ttk\\clamTheme.tcl",
+    "kind": "b",
+    "packed": 1123,
+    "unpacked": 4809
+  },
+  {
+    "name": "_tk_data\\ttk\\classicTheme.tcl",
+    "kind": "b",
+    "packed": 1043,
+    "unpacked": 3864
+  },
+  {
+    "name": "_tk_data\\ttk\\combobox.tcl",
+    "kind": "b",
+    "packed": 4102,
+    "unpacked": 12718
+  },
+  {
+    "name": "_tk_data\\ttk\\cursors.tcl",
+    "kind": "b",
+    "packed": 1938,
+    "unpacked": 4827
+  },
+  {
+    "name": "_tk_data\\ttk\\defaults.tcl",
+    "kind": "b",
+    "packed": 1070,
+    "unpacked": 4553
+  },
+  {
+    "name": "_tk_data\\ttk\\entry.tcl",
+    "kind": "b",
+    "packed": 5284,
+    "unpacked": 17617
+  },
+  {
+    "name": "_tk_data\\ttk\\fonts.tcl",
+    "kind": "b",
+    "packed": 1769,
+    "unpacked": 5732
+  },
+  {
+    "name": "_tk_data\\ttk\\menubutton.tcl",
+    "kind": "b",
+    "packed": 2152,
+    "unpacked": 6641
+  },
+  {
+    "name": "_tk_data\\ttk\\notebook.tcl",
+    "kind": "b",
+    "packed": 1862,
+    "unpacked": 5825
+  },
+  {
+    "name": "_tk_data\\ttk\\panedwindow.tcl",
+    "kind": "b",
+    "packed": 704,
+    "unpacked": 2290
+  },
+  {
+    "name": "_tk_data\\ttk\\progress.tcl",
+    "kind": "b",
+    "packed": 445,
+    "unpacked": 1138
+  },
+  {
+    "name": "_tk_data\\ttk\\scale.tcl",
+    "kind": "b",
+    "packed": 763,
+    "unpacked": 2787
+  },
+  {
+    "name": "_tk_data\\ttk\\scrollbar.tcl",
+    "kind": "b",
+    "packed": 1098,
+    "unpacked": 3285
+  },
+  {
+    "name": "_tk_data\\ttk\\sizegrip.tcl",
+    "kind": "b",
+    "packed": 945,
+    "unpacked": 2503
+  },
+  {
+    "name": "_tk_data\\ttk\\spinbox.tcl",
+    "kind": "b",
+    "packed": 1646,
+    "unpacked": 5003
+  },
+  {
+    "name": "_tk_data\\ttk\\treeview.tcl",
+    "kind": "b",
+    "packed": 2848,
+    "unpacked": 10180
+  },
+  {
+    "name": "_tk_data\\ttk\\ttk.tcl",
+    "kind": "b",
+    "packed": 1723,
+    "unpacked": 4993
+  },
+  {
+    "name": "_tk_data\\ttk\\utils.tcl",
+    "kind": "b",
+    "packed": 2949,
+    "unpacked": 8624
+  },
+  {
+    "name": "_tk_data\\ttk\\vistaTheme.tcl",
+    "kind": "b",
+    "packed": 1835,
+    "unpacked": 9710
+  },
+  {
+    "name": "_tk_data\\ttk\\winTheme.tcl",
+    "kind": "b",
+    "packed": 809,
+    "unpacked": 2865
+  },
+  {
+    "name": "_tk_data\\ttk\\xpTheme.tcl",
+    "kind": "b",
+    "packed": 612,
+    "unpacked": 2103
+  },
+  {
+    "name": "_tk_data\\unsupported.tcl",
+    "kind": "b",
+    "packed": 2547,
+    "unpacked": 10521
+  },
+  {
+    "name": "_tk_data\\xmfbox.tcl",
+    "kind": "b",
+    "packed": 6971,
+    "unpacked": 27064
+  },
+  {
+    "name": "_tkinter.pyd",
+    "kind": "b",
+    "packed": 31600,
+    "unpacked": 62840
+  },
+  {
+    "name": "_uuid.pyd",
+    "kind": "b",
+    "packed": 14146,
+    "unpacked": 23936
+  },
+  {
+    "name": "base_library.zip",
+    "kind": "b",
+    "packed": 411160,
+    "unpacked": 1439447
+  },
+  {
+    "name": "bcrypt\\_bcrypt.pyd",
+    "kind": "b",
+    "packed": 140181,
+    "unpacked": 305152
+  },
+  {
+    "name": "bms46_table_db.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 169891,
+    "unpacked": 353280
+  },
+  {
+    "name": "bms46_table_db.json",
+    "kind": "b",
+    "packed": 23719,
+    "unpacked": 349653
+  },
+  {
+    "name": "bootloader_detector.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 42299,
+    "unpacked": 87552
+  },
+  {
+    "name": "certifi-2026.1.4.dist-info\\INSTALLER",
+    "kind": "b",
+    "packed": 12,
+    "unpacked": 4
+  },
+  {
+    "name": "certifi-2026.1.4.dist-info\\METADATA",
+    "kind": "b",
+    "packed": 987,
+    "unpacked": 2473
+  },
+  {
+    "name": "certifi-2026.1.4.dist-info\\RECORD",
+    "kind": "b",
+    "packed": 585,
+    "unpacked": 1017
+  },
+  {
+    "name": "certifi-2026.1.4.dist-info\\WHEEL",
+    "kind": "b",
+    "packed": 98,
+    "unpacked": 91
+  },
+  {
+    "name": "certifi-2026.1.4.dist-info\\licenses\\LICENSE",
+    "kind": "b",
+    "packed": 580,
+    "unpacked": 989
+  },
+  {
+    "name": "certifi-2026.1.4.dist-info\\top_level.txt",
+    "kind": "b",
+    "packed": 16,
+    "unpacked": 8
+  },
+  {
+    "name": "certifi\\__init__.py",
+    "kind": "b",
+    "packed": 87,
+    "unpacked": 94
+  },
+  {
+    "name": "certifi\\__main__.py",
+    "kind": "b",
+    "packed": 155,
+    "unpacked": 243
+  },
+  {
+    "name": "certifi\\cacert.pem",
+    "kind": "b",
+    "packed": 148131,
+    "unpacked": 270954
+  },
+  {
+    "name": "certifi\\core.py",
+    "kind": "b",
+    "packed": 911,
+    "unpacked": 3394
+  },
+  {
+    "name": "certifi\\py.typed",
+    "kind": "b",
+    "packed": 8,
+    "unpacked": 0
+  },
+  {
+    "name": "cffi-2.0.0.dist-info\\INSTALLER",
+    "kind": "b",
+    "packed": 12,
+    "unpacked": 4
+  },
+  {
+    "name": "cffi-2.0.0.dist-info\\METADATA",
+    "kind": "b",
+    "packed": 1007,
+    "unpacked": 2627
+  },
+  {
+    "name": "cffi-2.0.0.dist-info\\RECORD",
+    "kind": "b",
+    "packed": 1625,
+    "unpacked": 3269
+  },
+  {
+    "name": "cffi-2.0.0.dist-info\\WHEEL",
+    "kind": "b",
+    "packed": 104,
+    "unpacked": 101
+  },
+  {
+    "name": "cffi-2.0.0.dist-info\\entry_points.txt",
+    "kind": "b",
+    "packed": 67,
+    "unpacked": 75
+  },
+  {
+    "name": "cffi-2.0.0.dist-info\\licenses\\AUTHORS",
+    "kind": "b",
+    "packed": 173,
+    "unpacked": 208
+  },
+  {
+    "name": "cffi-2.0.0.dist-info\\licenses\\LICENSE",
+    "kind": "b",
+    "packed": 640,
+    "unpacked": 1123
+  },
+  {
+    "name": "cffi-2.0.0.dist-info\\top_level.txt",
+    "kind": "b",
+    "packed": 24,
+    "unpacked": 19
+  },
+  {
+    "name": "checksum.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 167080,
+    "unpacked": 370688
+  },
+  {
+    "name": "cryptography-43.0.1.dist-info\\INSTALLER",
+    "kind": "b",
+    "packed": 12,
+    "unpacked": 4
+  },
+  {
+    "name": "cryptography-43.0.1.dist-info\\METADATA",
+    "kind": "b",
+    "packed": 1753,
+    "unpacked": 5440
+  },
+  {
+    "name": "cryptography-43.0.1.dist-info\\RECORD",
+    "kind": "b",
+    "packed": 4954,
+    "unpacked": 15579
+  },
+  {
+    "name": "cryptography-43.0.1.dist-info\\REQUESTED",
+    "kind": "b",
+    "packed": 8,
+    "unpacked": 0
+  },
+  {
+    "name": "cryptography-43.0.1.dist-info\\WHEEL",
+    "kind": "b",
+    "packed": 102,
+    "unpacked": 94
+  },
+  {
+    "name": "cryptography-43.0.1.dist-info\\license_files\\LICENSE",
+    "kind": "b",
+    "packed": 143,
+    "unpacked": 197
+  },
+  {
+    "name": "cryptography-43.0.1.dist-info\\license_files\\LICENSE.APACHE",
+    "kind": "b",
+    "packed": 3957,
+    "unpacked": 11360
+  },
+  {
+    "name": "cryptography-43.0.1.dist-info\\license_files\\LICENSE.BSD",
+    "kind": "b",
+    "packed": 800,
+    "unpacked": 1532
+  },
+  {
+    "name": "cryptography\\__about__.py",
+    "kind": "b",
+    "packed": 285,
+    "unpacked": 445
+  },
+  {
+    "name": "cryptography\\__init__.py",
+    "kind": "b",
+    "packed": 230,
+    "unpacked": 364
+  },
+  {
+    "name": "cryptography\\exceptions.py",
+    "kind": "b",
+    "packed": 468,
+    "unpacked": 1087
+  },
+  {
+    "name": "cryptography\\fernet.py",
+    "kind": "b",
+    "packed": 1741,
+    "unpacked": 6696
+  },
+  {
+    "name": "cryptography\\hazmat\\__init__.py",
+    "kind": "b",
+    "packed": 300,
+    "unpacked": 455
+  },
+  {
+    "name": "cryptography\\hazmat\\_oid.py",
+    "kind": "b",
+    "packed": 3244,
+    "unpacked": 15201
+  },
+  {
+    "name": "cryptography\\hazmat\\backends\\__init__.py",
+    "kind": "b",
+    "packed": 237,
+    "unpacked": 361
+  },
+  {
+    "name": "cryptography\\hazmat\\backends\\openssl\\__init__.py",
+    "kind": "b",
+    "packed": 211,
+    "unpacked": 305
+  },
+  {
+    "name": "cryptography\\hazmat\\backends\\openssl\\backend.py",
+    "kind": "b",
+    "packed": 2318,
+    "unpacked": 9648
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\__init__.py",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 180
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust.pyd",
+    "kind": "b",
+    "packed": 2919936,
+    "unpacked": 7900672
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\__init__.pyi",
+    "kind": "b",
+    "packed": 381,
+    "unpacked": 737
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\_openssl.pyi",
+    "kind": "b",
+    "packed": 164,
+    "unpacked": 230
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\asn1.pyi",
+    "kind": "b",
+    "packed": 224,
+    "unpacked": 354
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\exceptions.pyi",
+    "kind": "b",
+    "packed": 289,
+    "unpacked": 640
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\ocsp.pyi",
+    "kind": "b",
+    "packed": 376,
+    "unpacked": 868
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\__init__.pyi",
+    "kind": "b",
+    "packed": 591,
+    "unpacked": 1368
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\aead.pyi",
+    "kind": "b",
+    "packed": 373,
+    "unpacked": 2553
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\ciphers.pyi",
+    "kind": "b",
+    "packed": 384,
+    "unpacked": 1301
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\cmac.pyi",
+    "kind": "b",
+    "packed": 316,
+    "unpacked": 564
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\dh.pyi",
+    "kind": "b",
+    "packed": 497,
+    "unpacked": 1564
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\dsa.pyi",
+    "kind": "b",
+    "packed": 428,
+    "unpacked": 1299
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\ec.pyi",
+    "kind": "b",
+    "packed": 514,
+    "unpacked": 1691
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\ed25519.pyi",
+    "kind": "b",
+    "packed": 265,
+    "unpacked": 493
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\ed448.pyi",
+    "kind": "b",
+    "packed": 262,
+    "unpacked": 475
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\hashes.pyi",
+    "kind": "b",
+    "packed": 321,
+    "unpacked": 573
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\hmac.pyi",
+    "kind": "b",
+    "packed": 346,
+    "unpacked": 662
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\kdf.pyi",
+    "kind": "b",
+    "packed": 285,
+    "unpacked": 544
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\keys.pyi",
+    "kind": "b",
+    "packed": 340,
+    "unpacked": 872
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\poly1305.pyi",
+    "kind": "b",
+    "packed": 266,
+    "unpacked": 540
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\rsa.pyi",
+    "kind": "b",
+    "packed": 472,
+    "unpacked": 1364
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\x25519.pyi",
+    "kind": "b",
+    "packed": 266,
+    "unpacked": 484
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\openssl\\x448.pyi",
+    "kind": "b",
+    "packed": 263,
+    "unpacked": 466
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\pkcs12.pyi",
+    "kind": "b",
+    "packed": 524,
+    "unpacked": 1394
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\pkcs7.pyi",
+    "kind": "b",
+    "packed": 377,
+    "unpacked": 972
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\test_support.pyi",
+    "kind": "b",
+    "packed": 424,
+    "unpacked": 936
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\_rust\\x509.pyi",
+    "kind": "b",
+    "packed": 863,
+    "unpacked": 3551
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\openssl\\__init__.py",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 180
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\openssl\\_conditional.py",
+    "kind": "b",
+    "packed": 1387,
+    "unpacked": 5163
+  },
+  {
+    "name": "cryptography\\hazmat\\bindings\\openssl\\binding.py",
+    "kind": "b",
+    "packed": 1626,
+    "unpacked": 4042
+  },
+  {
+    "name": "cryptography\\hazmat\\decrepit\\__init__.py",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 216
+  },
+  {
+    "name": "cryptography\\hazmat\\decrepit\\ciphers\\__init__.py",
+    "kind": "b",
+    "packed": 162,
+    "unpacked": 216
+  },
+  {
+    "name": "cryptography\\hazmat\\decrepit\\ciphers\\algorithms.py",
+    "kind": "b",
+    "packed": 613,
+    "unpacked": 2520
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\__init__.py",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 180
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\_asymmetric.py",
+    "kind": "b",
+    "packed": 334,
+    "unpacked": 532
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\_cipheralgorithm.py",
+    "kind": "b",
+    "packed": 643,
+    "unpacked": 1495
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\_serialization.py",
+    "kind": "b",
+    "packed": 1244,
+    "unpacked": 5142
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\__init__.py",
+    "kind": "b",
+    "packed": 139,
+    "unpacked": 180
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\dh.py",
+    "kind": "b",
+    "packed": 805,
+    "unpacked": 3420
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\dsa.py",
+    "kind": "b",
+    "packed": 991,
+    "unpacked": 3945
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\ec.py",
+    "kind": "b",
+    "packed": 2382,
+    "unpacked": 10428
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\ed25519.py",
+    "kind": "b",
+    "packed": 838,
+    "unpacked": 3423
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\ed448.py",
+    "kind": "b",
+    "packed": 857,
+    "unpacked": 3456
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\padding.py",
+    "kind": "b",
+    "packed": 946,
+    "unpacked": 2885
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\rsa.py",
+    "kind": "b",
+    "packed": 2467,
+    "unpacked": 7637
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\types.py",
+    "kind": "b",
+    "packed": 724,
+    "unpacked": 2996
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\utils.py",
+    "kind": "b",
+    "packed": 387,
+    "unpacked": 790
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\x25519.py",
+    "kind": "b",
+    "packed": 852,
+    "unpacked": 3341
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\asymmetric\\x448.py",
+    "kind": "b",
+    "packed": 864,
+    "unpacked": 3374
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\ciphers\\__init__.py",
+    "kind": "b",
+    "packed": 303,
+    "unpacked": 680
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\ciphers\\aead.py",
+    "kind": "b",
+    "packed": 305,
+    "unpacked": 634
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\ciphers\\algorithms.py",
+    "kind": "b",
+    "packed": 898,
+    "unpacked": 4223
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\ciphers\\base.py",
+    "kind": "b",
+    "packed": 1279,
+    "unpacked": 4211
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\ciphers\\modes.py",
+    "kind": "b",
+    "packed": 1796,
+    "unpacked": 8192
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\cmac.py",
+    "kind": "b",
+    "packed": 232,
+    "unpacked": 338
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\constant_time.py",
+    "kind": "b",
+    "packed": 269,
+    "unpacked": 422
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\hashes.py",
+    "kind": "b",
+    "packed": 1159,
+    "unpacked": 5091
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\hmac.py",
+    "kind": "b",
+    "packed": 269,
+    "unpacked": 423
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\kdf\\__init__.py",
+    "kind": "b",
+    "packed": 394,
+    "unpacked": 750
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\kdf\\concatkdf.py",
+    "kind": "b",
+    "packed": 1064,
+    "unpacked": 3686
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\kdf\\hkdf.py",
+    "kind": "b",
+    "packed": 894,
+    "unpacked": 3015
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\kdf\\kbkdf.py",
+    "kind": "b",
+    "packed": 2146,
+    "unpacked": 9146
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\kdf\\pbkdf2.py",
+    "kind": "b",
+    "packed": 769,
+    "unpacked": 1950
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\kdf\\scrypt.py",
+    "kind": "b",
+    "packed": 892,
+    "unpacked": 2354
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\kdf\\x963kdf.py",
+    "kind": "b",
+    "packed": 797,
+    "unpacked": 1992
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\keywrap.py",
+    "kind": "b",
+    "packed": 1561,
+    "unpacked": 5650
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\padding.py",
+    "kind": "b",
+    "packed": 1149,
+    "unpacked": 5518
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\poly1305.py",
+    "kind": "b",
+    "packed": 237,
+    "unpacked": 355
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\serialization\\__init__.py",
+    "kind": "b",
+    "packed": 484,
+    "unpacked": 1653
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\serialization\\base.py",
+    "kind": "b",
+    "packed": 260,
+    "unpacked": 615
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\serialization\\pkcs12.py",
+    "kind": "b",
+    "packed": 1223,
+    "unpacked": 4492
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\serialization\\pkcs7.py",
+    "kind": "b",
+    "packed": 2843,
+    "unpacked": 11141
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\serialization\\ssh.py",
+    "kind": "b",
+    "packed": 10106,
+    "unpacked": 51915
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\twofactor\\__init__.py",
+    "kind": "b",
+    "packed": 194,
+    "unpacked": 258
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\twofactor\\hotp.py",
+    "kind": "b",
+    "packed": 1202,
+    "unpacked": 2976
+  },
+  {
+    "name": "cryptography\\hazmat\\primitives\\twofactor\\totp.py",
+    "kind": "b",
+    "packed": 622,
+    "unpacked": 1450
+  },
+  {
+    "name": "cryptography\\py.typed",
+    "kind": "b",
+    "packed": 8,
+    "unpacked": 0
+  },
+  {
+    "name": "cryptography\\utils.py",
+    "kind": "b",
+    "packed": 1367,
+    "unpacked": 3925
+  },
+  {
+    "name": "cryptography\\x509\\__init__.py",
+    "kind": "b",
+    "packed": 1945,
+    "unpacked": 7980
+  },
+  {
+    "name": "cryptography\\x509\\base.py",
+    "kind": "b",
+    "packed": 5201,
+    "unpacked": 37081
+  },
+  {
+    "name": "cryptography\\x509\\certificate_transparency.py",
+    "kind": "b",
+    "packed": 776,
+    "unpacked": 2261
+  },
+  {
+    "name": "cryptography\\x509\\extensions.py",
+    "kind": "b",
+    "packed": 9714,
+    "unpacked": 67370
+  },
+  {
+    "name": "cryptography\\x509\\general_name.py",
+    "kind": "b",
+    "packed": 1322,
+    "unpacked": 7836
+  },
+  {
+    "name": "cryptography\\x509\\name.py",
+    "kind": "b",
+    "packed": 4259,
+    "unpacked": 14830
+  },
+  {
+    "name": "cryptography\\x509\\ocsp.py",
+    "kind": "b",
+    "packed": 3254,
+    "unpacked": 20003
+  },
+  {
+    "name": "cryptography\\x509\\oid.py",
+    "kind": "b",
+    "packed": 373,
+    "unpacked": 885
+  },
+  {
+    "name": "cryptography\\x509\\verification.py",
+    "kind": "b",
+    "packed": 365,
+    "unpacked": 796
+  },
+  {
+    "name": "definitions\\BMS46_D100Q20F_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 7554,
+    "unpacked": 132610
+  },
+  {
+    "name": "definitions\\BMS46_EF00Q20G.xdf",
+    "kind": "b",
+    "packed": 16845,
+    "unpacked": 368957
+  },
+  {
+    "name": "definitions\\BMS46_EF00Q20G_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9782,
+    "unpacked": 156767
+  },
+  {
+    "name": "definitions\\BMS46_F000O2AG.xdf",
+    "kind": "b",
+    "packed": 16750,
+    "unpacked": 368771
+  },
+  {
+    "name": "definitions\\BMS46_F000O2AG_DUALMAP_MAP1+MAP2.xdf",
+    "kind": "b",
+    "packed": 11347,
+    "unpacked": 187931
+  },
+  {
+    "name": "definitions\\BMS46_F000O2AG_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9780,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000P24I.xdf",
+    "kind": "b",
+    "packed": 9780,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000P24I_DUALMAP_MAP1+MAP2.xdf",
+    "kind": "b",
+    "packed": 11347,
+    "unpacked": 187931
+  },
+  {
+    "name": "definitions\\BMS46_F000P24I_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9780,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000P24I_partial.xdf",
+    "kind": "b",
+    "packed": 16544,
+    "unpacked": 364115
+  },
+  {
+    "name": "definitions\\BMS46_F000P2AG.xdf",
+    "kind": "b",
+    "packed": 16749,
+    "unpacked": 368771
+  },
+  {
+    "name": "definitions\\BMS46_F000P2AG_DUALMAP_MAP1+MAP2.xdf",
+    "kind": "b",
+    "packed": 11347,
+    "unpacked": 187931
+  },
+  {
+    "name": "definitions\\BMS46_F000P2AG_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9780,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000P2FG.xdf",
+    "kind": "b",
+    "packed": 16749,
+    "unpacked": 368771
+  },
+  {
+    "name": "definitions\\BMS46_F000P2FG_DUALMAP_MAP1+MAP2.xdf",
+    "kind": "b",
+    "packed": 11347,
+    "unpacked": 187931
+  },
+  {
+    "name": "definitions\\BMS46_F000P2FG_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9780,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000Q20I.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000Q20I_DUALMAP_MAP1+MAP2.xdf",
+    "kind": "b",
+    "packed": 11348,
+    "unpacked": 187931
+  },
+  {
+    "name": "definitions\\BMS46_F000Q20I_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000Q22I.xdf",
+    "kind": "b",
+    "packed": 16847,
+    "unpacked": 368958
+  },
+  {
+    "name": "definitions\\BMS46_F000Q22I_DUALMAP_MAP1+MAP2.xdf",
+    "kind": "b",
+    "packed": 11348,
+    "unpacked": 187931
+  },
+  {
+    "name": "definitions\\BMS46_F000Q22I_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000Q23I.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000Q23I_DUALMAP_MAP1+MAP2.xdf",
+    "kind": "b",
+    "packed": 11348,
+    "unpacked": 187931
+  },
+  {
+    "name": "definitions\\BMS46_F000Q23I_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000Q28G.xdf",
+    "kind": "b",
+    "packed": 16730,
+    "unpacked": 359530
+  },
+  {
+    "name": "definitions\\BMS46_F000Q28G_DUALMAP_MAP1+MAP2.xdf",
+    "kind": "b",
+    "packed": 11348,
+    "unpacked": 187931
+  },
+  {
+    "name": "definitions\\BMS46_F000Q28G_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000Q2AG.xdf",
+    "kind": "b",
+    "packed": 16848,
+    "unpacked": 368958
+  },
+  {
+    "name": "definitions\\BMS46_F000Q2AG_DUALMAP_MAP1+MAP2.xdf",
+    "kind": "b",
+    "packed": 11348,
+    "unpacked": 187931
+  },
+  {
+    "name": "definitions\\BMS46_F000Q2AG_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000Q2CG.xdf",
+    "kind": "b",
+    "packed": 16848,
+    "unpacked": 368958
+  },
+  {
+    "name": "definitions\\BMS46_F000Q2CG_DUALMAP_MAP1+MAP2.xdf",
+    "kind": "b",
+    "packed": 11348,
+    "unpacked": 187931
+  },
+  {
+    "name": "definitions\\BMS46_F000Q2CG_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000X28G.xdf",
+    "kind": "b",
+    "packed": 9779,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000X28G_DUALMAP_MAP1+MAP2.xdf",
+    "kind": "b",
+    "packed": 11348,
+    "unpacked": 187931
+  },
+  {
+    "name": "definitions\\BMS46_F000X28G_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9779,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_F000X28G_partial.xdf",
+    "kind": "b",
+    "packed": 16641,
+    "unpacked": 364302
+  },
+  {
+    "name": "definitions\\BMS46_O2AG_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9780,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_O2AG_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16750,
+    "unpacked": 368771
+  },
+  {
+    "name": "definitions\\BMS46_P24I_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9780,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_P24I_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16544,
+    "unpacked": 364115
+  },
+  {
+    "name": "definitions\\BMS46_P2AG_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9780,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_P2AG_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16749,
+    "unpacked": 368771
+  },
+  {
+    "name": "definitions\\BMS46_P2FG_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9780,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_P2FG_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16749,
+    "unpacked": 368771
+  },
+  {
+    "name": "definitions\\BMS46_Q20F_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 7553,
+    "unpacked": 132606
+  },
+  {
+    "name": "definitions\\BMS46_Q20G_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9782,
+    "unpacked": 156767
+  },
+  {
+    "name": "definitions\\BMS46_Q20G_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16845,
+    "unpacked": 368957
+  },
+  {
+    "name": "definitions\\BMS46_Q20I_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_Q20I_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16632,
+    "unpacked": 364300
+  },
+  {
+    "name": "definitions\\BMS46_Q22I_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_Q22I_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16847,
+    "unpacked": 368958
+  },
+  {
+    "name": "definitions\\BMS46_Q23I_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_Q23I_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16632,
+    "unpacked": 364300
+  },
+  {
+    "name": "definitions\\BMS46_Q23I_corrected.xdf",
+    "kind": "b",
+    "packed": 16632,
+    "unpacked": 364300
+  },
+  {
+    "name": "definitions\\BMS46_Q28G_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_Q28G_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16730,
+    "unpacked": 359530
+  },
+  {
+    "name": "definitions\\BMS46_Q2AG_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_Q2AG_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16848,
+    "unpacked": 368958
+  },
+  {
+    "name": "definitions\\BMS46_Q2CG_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9781,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_Q2CG_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16848,
+    "unpacked": 368958
+  },
+  {
+    "name": "definitions\\BMS46_X28G_PRO_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 9779,
+    "unpacked": 156769
+  },
+  {
+    "name": "definitions\\BMS46_X28G_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 16641,
+    "unpacked": 364302
+  },
+  {
+    "name": "dtc_definitions.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 52921,
+    "unpacked": 108032
+  },
+  {
+    "name": "ecu_profiles.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 71760,
+    "unpacked": 154112
+  },
+  {
+    "name": "export_transaction.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 66667,
+    "unpacked": 145920
+  },
+  {
+    "name": "flasher.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 420616,
+    "unpacked": 940544
+  },
+  {
+    "name": "icon.ico",
+    "kind": "b",
+    "packed": 89928,
+    "unpacked": 90034
+  },
+  {
+    "name": "icon.png",
+    "kind": "b",
+    "packed": 926629,
+    "unpacked": 926865
+  },
+  {
+    "name": "kline.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 128217,
+    "unpacked": 280064
+  },
+  {
+    "name": "libcrypto-1_1.dll",
+    "kind": "b",
+    "packed": 1314384,
+    "unpacked": 3441504
+  },
+  {
+    "name": "libffi-8.dll",
+    "kind": "b",
+    "packed": 19165,
+    "unpacked": 35064
+  },
+  {
+    "name": "libssl-1_1.dll",
+    "kind": "b",
+    "packed": 248438,
+    "unpacked": 702816
+  },
+  {
+    "name": "licensing.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 146978,
+    "unpacked": 315904
+  },
+  {
+    "name": "me92_memory.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 58529,
+    "unpacked": 131072
+  },
+  {
+    "name": "me92_protocol.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 52592,
+    "unpacked": 111104
+  },
+  {
+    "name": "me92_table_db.json",
+    "kind": "b",
+    "packed": 34344,
+    "unpacked": 349927
+  },
+  {
+    "name": "ms42_table_db.json",
+    "kind": "b",
+    "packed": 29541,
+    "unpacked": 394333
+  },
+  {
+    "name": "ms43_patch.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 39662,
+    "unpacked": 86016
+  },
+  {
+    "name": "ms43_table_db.json",
+    "kind": "b",
+    "packed": 35428,
+    "unpacked": 547386
+  },
+  {
+    "name": "numpy.libs\\libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll",
+    "kind": "b",
+    "packed": 10046151,
+    "unpacked": 38168576
+  },
+  {
+    "name": "numpy\\core\\_multiarray_tests.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 29674,
+    "unpacked": 65024
+  },
+  {
+    "name": "numpy\\core\\_multiarray_umath.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 963952,
+    "unpacked": 2836480
+  },
+  {
+    "name": "numpy\\fft\\_pocketfft_internal.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 51349,
+    "unpacked": 110080
+  },
+  {
+    "name": "numpy\\linalg\\_umath_linalg.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 41612,
+    "unpacked": 106496
+  },
+  {
+    "name": "numpy\\random\\_bounded_integers.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 114023,
+    "unpacked": 257024
+  },
+  {
+    "name": "numpy\\random\\_common.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 74428,
+    "unpacked": 175104
+  },
+  {
+    "name": "numpy\\random\\_generator.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 259548,
+    "unpacked": 695808
+  },
+  {
+    "name": "numpy\\random\\_mt19937.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 37120,
+    "unpacked": 75264
+  },
+  {
+    "name": "numpy\\random\\_pcg64.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 34043,
+    "unpacked": 83456
+  },
+  {
+    "name": "numpy\\random\\_philox.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 31328,
+    "unpacked": 70144
+  },
+  {
+    "name": "numpy\\random\\_sfc64.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 24167,
+    "unpacked": 50688
+  },
+  {
+    "name": "numpy\\random\\bit_generator.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 71683,
+    "unpacked": 163840
+  },
+  {
+    "name": "numpy\\random\\mtrand.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 205205,
+    "unpacked": 596992
+  },
+  {
+    "name": "psutil\\_psutil_windows.pyd",
+    "kind": "b",
+    "packed": 32747,
+    "unpacked": 70656
+  },
+  {
+    "name": "pyexpat.pyd",
+    "kind": "b",
+    "packed": 95906,
+    "unpacked": 198008
+  },
+  {
+    "name": "pyserial-3.5.dist-info\\DESCRIPTION.rst",
+    "kind": "b",
+    "packed": 199,
+    "unpacked": 320
+  },
+  {
+    "name": "pyserial-3.5.dist-info\\INSTALLER",
+    "kind": "b",
+    "packed": 12,
+    "unpacked": 4
+  },
+  {
+    "name": "pyserial-3.5.dist-info\\METADATA",
+    "kind": "b",
+    "packed": 589,
+    "unpacked": 1650
+  },
+  {
+    "name": "pyserial-3.5.dist-info\\RECORD",
+    "kind": "b",
+    "packed": 1935,
+    "unpacked": 4879
+  },
+  {
+    "name": "pyserial-3.5.dist-info\\REQUESTED",
+    "kind": "b",
+    "packed": 8,
+    "unpacked": 0
+  },
+  {
+    "name": "pyserial-3.5.dist-info\\WHEEL",
+    "kind": "b",
+    "packed": 101,
+    "unpacked": 110
+  },
+  {
+    "name": "pyserial-3.5.dist-info\\entry_points.txt",
+    "kind": "b",
+    "packed": 80,
+    "unpacked": 112
+  },
+  {
+    "name": "pyserial-3.5.dist-info\\metadata.json",
+    "kind": "b",
+    "packed": 643,
+    "unpacked": 1647
+  },
+  {
+    "name": "pyserial-3.5.dist-info\\top_level.txt",
+    "kind": "b",
+    "packed": 15,
+    "unpacked": 7
+  },
+  {
+    "name": "python3.dll",
+    "kind": "b",
+    "packed": 22403,
+    "unpacked": 65920
+  },
+  {
+    "name": "python311.dll",
+    "kind": "b",
+    "packed": 2275491,
+    "unpacked": 5758328
+  },
+  {
+    "name": "pywin32_system32\\pywintypes311.dll",
+    "kind": "b",
+    "packed": 54537,
+    "unpacked": 135168
+  },
+  {
+    "name": "read_tuning.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 52882,
+    "unpacked": 109056
+  },
+  {
+    "name": "select.pyd",
+    "kind": "b",
+    "packed": 16849,
+    "unpacked": 29056
+  },
+  {
+    "name": "serial\\__init__.py",
+    "kind": "b",
+    "packed": 1316,
+    "unpacked": 3212
+  },
+  {
+    "name": "serial\\__main__.py",
+    "kind": "b",
+    "packed": 46,
+    "unpacked": 45
+  },
+  {
+    "name": "serial\\rfc2217.py",
+    "kind": "b",
+    "packed": 12835,
+    "unpacked": 59700
+  },
+  {
+    "name": "serial\\rs485.py",
+    "kind": "b",
+    "packed": 1213,
+    "unpacked": 3305
+  },
+  {
+    "name": "serial\\serialcli.py",
+    "kind": "b",
+    "packed": 2470,
+    "unpacked": 9190
+  },
+  {
+    "name": "serial\\serialjava.py",
+    "kind": "b",
+    "packed": 2369,
+    "unpacked": 8480
+  },
+  {
+    "name": "serial\\serialposix.py",
+    "kind": "b",
+    "packed": 7973,
+    "unpacked": 35127
+  },
+  {
+    "name": "serial\\serialutil.py",
+    "kind": "b",
+    "packed": 5581,
+    "unpacked": 21797
+  },
+  {
+    "name": "serial\\serialwin32.py",
+    "kind": "b",
+    "packed": 5059,
+    "unpacked": 20284
+  },
+  {
+    "name": "serial\\threaded\\__init__.py",
+    "kind": "b",
+    "packed": 2701,
+    "unpacked": 9319
+  },
+  {
+    "name": "serial\\tools\\__init__.py",
+    "kind": "b",
+    "packed": 8,
+    "unpacked": 0
+  },
+  {
+    "name": "serial\\tools\\hexlify_codec.py",
+    "kind": "b",
+    "packed": 1351,
+    "unpacked": 3677
+  },
+  {
+    "name": "serial\\tools\\list_ports.py",
+    "kind": "b",
+    "packed": 1290,
+    "unpacked": 3389
+  },
+  {
+    "name": "serial\\tools\\list_ports_common.py",
+    "kind": "b",
+    "packed": 1327,
+    "unpacked": 3736
+  },
+  {
+    "name": "serial\\tools\\list_ports_linux.py",
+    "kind": "b",
+    "packed": 1466,
+    "unpacked": 4503
+  },
+  {
+    "name": "serial\\tools\\list_ports_osx.py",
+    "kind": "b",
+    "packed": 3225,
+    "unpacked": 11178
+  },
+  {
+    "name": "serial\\tools\\list_ports_posix.py",
+    "kind": "b",
+    "packed": 1325,
+    "unpacked": 4535
+  },
+  {
+    "name": "serial\\tools\\list_ports_windows.py",
+    "kind": "b",
+    "packed": 4287,
+    "unpacked": 16021
+  },
+  {
+    "name": "serial\\tools\\miniterm.py",
+    "kind": "b",
+    "packed": 9129,
+    "unpacked": 37840
+  },
+  {
+    "name": "serial\\urlhandler\\__init__.py",
+    "kind": "b",
+    "packed": 8,
+    "unpacked": 0
+  },
+  {
+    "name": "serial\\urlhandler\\protocol_alt.py",
+    "kind": "b",
+    "packed": 857,
+    "unpacked": 2033
+  },
+  {
+    "name": "serial\\urlhandler\\protocol_cp2110.py",
+    "kind": "b",
+    "packed": 2618,
+    "unpacked": 8540
+  },
+  {
+    "name": "serial\\urlhandler\\protocol_hwgrep.py",
+    "kind": "b",
+    "packed": 1315,
+    "unpacked": 3159
+  },
+  {
+    "name": "serial\\urlhandler\\protocol_loop.py",
+    "kind": "b",
+    "packed": 3098,
+    "unpacked": 10623
+  },
+  {
+    "name": "serial\\urlhandler\\protocol_rfc2217.py",
+    "kind": "b",
+    "packed": 230,
+    "unpacked": 317
+  },
+  {
+    "name": "serial\\urlhandler\\protocol_socket.py",
+    "kind": "b",
+    "packed": 3776,
+    "unpacked": 14299
+  },
+  {
+    "name": "serial\\urlhandler\\protocol_spy.py",
+    "kind": "b",
+    "packed": 2543,
+    "unpacked": 9130
+  },
+  {
+    "name": "serial\\win32.py",
+    "kind": "b",
+    "packed": 2981,
+    "unpacked": 11138
+  },
+  {
+    "name": "stock_me92_partial.bin",
+    "kind": "b",
+    "packed": 62593,
+    "unpacked": 262144
+  },
+  {
+    "name": "stock_ms42_partial.bin",
+    "kind": "b",
+    "packed": 21080,
+    "unpacked": 32768
+  },
+  {
+    "name": "stock_ms43_partial.bin",
+    "kind": "b",
+    "packed": 31646,
+    "unpacked": 65536
+  },
+  {
+    "name": "stock_partial.bin",
+    "kind": "b",
+    "packed": 7870,
+    "unpacked": 32768
+  },
+  {
+    "name": "tcl86t.dll",
+    "kind": "b",
+    "packed": 906250,
+    "unpacked": 1867160
+  },
+  {
+    "name": "tcl8\\8.4\\platform-1.0.18.tm",
+    "kind": "b",
+    "packed": 3730,
+    "unpacked": 11423
+  },
+  {
+    "name": "tcl8\\8.4\\platform\\shell-1.1.4.tm",
+    "kind": "b",
+    "packed": 2071,
+    "unpacked": 6218
+  },
+  {
+    "name": "tcl8\\8.5\\msgcat-1.6.1.tm",
+    "kind": "b",
+    "packed": 10037,
+    "unpacked": 35136
+  },
+  {
+    "name": "tcl8\\8.5\\tcltest-2.5.3.tm",
+    "kind": "b",
+    "packed": 27810,
+    "unpacked": 107041
+  },
+  {
+    "name": "tcl8\\8.6\\http-2.9.5.tm",
+    "kind": "b",
+    "packed": 30220,
+    "unpacked": 115215
+  },
+  {
+    "name": "tk86t.dll",
+    "kind": "b",
+    "packed": 708216,
+    "unpacked": 1542552
+  },
+  {
+    "name": "unicodedata.pyd",
+    "kind": "b",
+    "packed": 416693,
+    "unpacked": 1138040
+  },
+  {
+    "name": "win32\\win32pdh.pyd",
+    "kind": "b",
+    "packed": 15440,
+    "unpacked": 34816
+  },
+  {
+    "name": "xdf_parser.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 81362,
+    "unpacked": 169472
+  },
+  {
+    "name": "xdfs\\ME92_770115XE_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 1297,
+    "unpacked": 5943
+  },
+  {
+    "name": "xdfs\\ME92_N42_E46_EN.xdf",
+    "kind": "b",
+    "packed": 116059,
+    "unpacked": 1707809
+  },
+  {
+    "name": "xdfs\\ME92_N42_E46_G_EN.xdf",
+    "kind": "b",
+    "packed": 116173,
+    "unpacked": 1705411
+  },
+  {
+    "name": "xdfs\\ME92_N46B18_0087160H_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 1870,
+    "unpacked": 12173
+  },
+  {
+    "name": "xdfs\\ME92_N46B20_0087160G_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 1758,
+    "unpacked": 11710
+  },
+  {
+    "name": "xdfs\\ME92_N46B20_0087160H570B_VERIFIED.xdf",
+    "kind": "b",
+    "packed": 1757,
+    "unpacked": 11708
+  },
+  {
+    "name": "yaml\\_yaml.cp311-win_amd64.pyd",
+    "kind": "b",
+    "packed": 112787,
+    "unpacked": 258560
+  },
+  {
+    "name": "pyi-contents-directory _internal",
+    "kind": "o",
+    "packed": 0,
+    "unpacked": 0
+  },
+  {
+    "name": "PYZ.pyz",
+    "kind": "z",
+    "packed": 5532069,
+    "unpacked": 5532069
+  }
+]

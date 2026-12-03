@@ -1,0 +1,477 @@
+{
+  "time": "2026-11-17T16:15:33.038181",
+  "ecu": "IHKA46",
+  "job": "_RESULTS",
+  "arguments": "STATUS_REGLERGROESSEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.219,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ihka46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "30"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "IHKA46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SOLL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Sollwert Temperatur"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SOLL_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad Celsius"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TINNEN_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Innentemperatur"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TINNEN_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad Celsius"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TAUSSEN_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Aussentemperatur"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TAUSSEN_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad Celsius"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Waermetauscherfuehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WT_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad Celsius"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SOLL_KORRIGIERT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Sollwert Temperatur korregiert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SOLL_KORRIGIERT_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad Celsius"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FUEHR_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fuehrungsgroesse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FUEHR_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "%"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GEBLAESE_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Geblaesesteuerspannung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GEBLAESE_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "%"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TINNEN_VERZOEGERT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Innentemperatur verzoegert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TINNEN_VERZOEGERT_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad Celsius"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_Y_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Stellgroesse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_Y_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "%"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WTSOLL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Waermetauscher Solltemperatur"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WTSOLL_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad Celsius"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_YWT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Stellgroesse Waermetauscher"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_YWT_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "%"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WASSERVENTIL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Wasserventiloeffnungszeit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WASSERVENTIL_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "ms"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GESCHWINDIGKEIT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fahrzeuggeschwindigkeit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GESCHWINDIGKEIT_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "km/h"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DREHZAHL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Motordrehzahl"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DREHZAHL_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1/min"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "TELEGRAMM"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    }
+  ]
+}

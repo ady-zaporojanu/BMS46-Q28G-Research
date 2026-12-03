@@ -1,0 +1,140 @@
+[
+  {
+    "ecu": "ZKE5",
+    "source": "live/161614_842363_ZKE5_FS_LESEN.json",
+    "time": "2026-11-17T16:16:14.842363",
+    "faults": [
+      {
+        "F_HFK": "1",
+        "F_ORT_NR": "7",
+        "F_UW_ANZ": "0",
+        "F_ART1_NR": "1",
+        "F_ART_ANZ": "1",
+        "F_HEX_CODE": "0721",
+        "F_ORT_TEXT": "Diebstahlwarnanlage: Sirene, Funkinnenraumschutz, Neigungsgeber oder Leitung STDWA Kurzschluss gegen Masse oder Leitungsunterbrechung",
+        "F_ART1_TEXT": "statischer Fehler"
+      }
+    ]
+  },
+  {
+    "ecu": "BMS46DS1",
+    "source": "live/161616_197742_BMS46DS1_FS_LESEN.json",
+    "time": "2026-11-17T16:16:16.197742",
+    "faults": []
+  },
+  {
+    "ecu": "KOMBI46",
+    "source": "live/161621_234824_KOMBI46_FS_LESEN.json",
+    "time": "2026-11-17T16:16:21.234824",
+    "faults": []
+  },
+  {
+    "ecu": "LSZ",
+    "source": "live/161621_996003_LSZ_FS_LESEN.json",
+    "time": "2026-11-17T16:16:21.996003",
+    "faults": []
+  },
+  {
+    "ecu": "EWS3",
+    "source": "live/161622_703664_EWS3_FS_LESEN.json",
+    "time": "2026-11-17T16:16:22.703664",
+    "faults": []
+  },
+  {
+    "ecu": "MRS3",
+    "source": "live/161623_580843_MRS3_FS_LESEN.json",
+    "time": "2026-11-17T16:16:23.580843",
+    "faults": [
+      {
+        "F_HFK": "2",
+        "F_ORT_NR": "9",
+        "F_UW1_NR": "1",
+        "F_UW2_NR": "2",
+        "F_UW_ANZ": "2",
+        "F_ART1_NR": "255",
+        "F_ART2_NR": "2",
+        "F_ART3_NR": "255",
+        "F_ART4_NR": "255",
+        "F_ART5_NR": "255",
+        "F_ART6_NR": "255",
+        "F_ART7_NR": "7",
+        "F_ART8_NR": "9",
+        "F_ART_ANZ": "8",
+        "F_UW_SATZ": "1",
+        "F_HEX_CODE": "09c201eef0adffffff",
+        "F_ORT_TEXT": "Zuendkreis ZK8 -> Kopfairbag (ITS) vorne links",
+        "F_UW1_EINH": "Sek.",
+        "F_UW1_TEXT": "Beginnfehleruhr",
+        "F_UW1_WERT": "15659181",
+        "F_UW2_EINH": "Sek.",
+        "F_UW2_TEXT": "Endefehleruhr",
+        "F_UW2_WERT": "16777215",
+        "F_ART1_TEXT": "--",
+        "F_ART2_TEXT": "Fehler zur Zeit aktiv",
+        "F_ART3_TEXT": "--",
+        "F_ART4_TEXT": "--",
+        "F_ART5_TEXT": "--",
+        "F_ART6_TEXT": "--",
+        "F_ART7_TEXT": "Widerstand zu gross",
+        "F_ART8_TEXT": "Fehler ist sporadisch"
+      },
+      {
+        "F_HFK": "2",
+        "F_ORT_NR": "26",
+        "F_UW1_NR": "1",
+        "F_UW2_NR": "2",
+        "F_UW_ANZ": "2",
+        "F_ART1_NR": "255",
+        "F_ART2_NR": "2",
+        "F_ART3_NR": "255",
+        "F_ART4_NR": "255",
+        "F_ART5_NR": "255",
+        "F_ART6_NR": "16",
+        "F_ART7_NR": "255",
+        "F_ART8_NR": "9",
+        "F_ART_ANZ": "8",
+        "F_UW_SATZ": "1",
+        "F_HEX_CODE": "1aa201eef0acffffff",
+        "F_ORT_TEXT": "Sitzbelegungserkennung 1 (SBE1)",
+        "F_UW1_EINH": "Sek.",
+        "F_UW1_TEXT": "Beginnfehleruhr",
+        "F_UW1_WERT": "15659180",
+        "F_UW2_EINH": "Sek.",
+        "F_UW2_TEXT": "Endefehleruhr",
+        "F_UW2_WERT": "16777215",
+        "F_ART1_TEXT": "--",
+        "F_ART2_TEXT": "Fehler zur Zeit aktiv",
+        "F_ART3_TEXT": "--",
+        "F_ART4_TEXT": "--",
+        "F_ART5_TEXT": "--",
+        "F_ART6_TEXT": "Unterbrechung Sitzmatte",
+        "F_ART7_TEXT": "--",
+        "F_ART8_TEXT": "Fehler ist sporadisch"
+      }
+    ]
+  },
+  {
+    "ecu": "IHKA46",
+    "source": "live/161624_670104_IHKA46_FS_LESEN.json",
+    "time": "2026-11-17T16:16:24.670104",
+    "faults": []
+  },
+  {
+    "ecu": "ASCMK20",
+    "source": "live/161625_428279_ASCMK20_FS_LESEN.json",
+    "time": "2026-11-17T16:16:25.428279",
+    "faults": []
+  },
+  {
+    "ecu": "SHD46",
+    "source": "live/161626_303538_SHD46_FS_LESEN.json",
+    "time": "2026-11-17T16:16:26.303538",
+    "faults": []
+  },
+  {
+    "ecu": "SZM46",
+    "source": "live/161626_683108_SZM46_FS_LESEN.json",
+    "time": "2026-11-17T16:16:26.683108",
+    "faults": []
+  }
+]

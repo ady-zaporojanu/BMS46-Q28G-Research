@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": {
+    "integral_and_retained_offset": 1792,
+    "reference_term_stock_equal_clamps": 128,
+    "signed_word_sum_wrap_clamp_and_duty": 1296
+  },
+  "total": 3216,
+  "limits": [
+    "Selected boundary states, not exhaustive RAM states.",
+    "Proportional nonlinear lookup and controller mode selection are outside this test.",
+    "No physical thermal response or ECU communication modeled."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "status": "STOPPED_BEFORE_ERASE_OR_PROGRAM",
+  "observed_ui": "Preparing ECU... E1 Error preparing ECU; Time 00:00; controls enabled",
+  "fast_write": false,
+  "patch_ews": false,
+  "transport": "Original QuickFlash + Windows FTD2XX.DLL; separate USBPcap recorder",
+  "pcap_sha256": "1e1d40812cd303c2869635d9876a1ae2dc262e2290e759ccf76b4560b4d1ce4d",
+  "usb_errors": 0,
+  "identification_commands": 3,
+  "preparation_commands": 3,
+  "positive_responses": 6,
+  "responses_identical_before_and_during_attempt": true,
+  "erase_or_program_commands_observed": false,
+  "preparation_requests": [
+    "12 04 00 16",
+    "12 04 0D 1B",
+    "12 09 06 00 03 FD 60 0D 8E"
+  ],
+  "input_sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "exception_observed_in_this_run": false,
+  "interpretation": "Same preparation boundary as earlier E1 traces. Earlier offline observer found a Substring length exception; USB capture cannot itself prove the managed exception in this run. No successful write protocol captured."
+}

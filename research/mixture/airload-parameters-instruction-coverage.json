@@ -1,0 +1,57 @@
+{
+  "native_result": "native-airload-parameters.json",
+  "native_result_sha256": "00190ae4f4f2ecf99c03af2cc2de046ef7ddcf0ce2ed0cd548cc767956cf9372",
+  "estimate_result_sha256": "801aa694a27d8833d9e603515fc51ff40e7c6515bcbb2c198f908eecd5847a42",
+  "coverage": [
+    {
+      "function": "0001D388",
+      "instructions": 21,
+      "executed": 21,
+      "missing": []
+    },
+    {
+      "function": "0001D3E8",
+      "instructions": 34,
+      "executed": 34,
+      "missing": []
+    },
+    {
+      "function": "0001CF5C",
+      "instructions": 38,
+      "executed": 38,
+      "missing": []
+    },
+    {
+      "function": "00017E66",
+      "instructions": 36,
+      "executed": 36,
+      "missing": []
+    },
+    {
+      "function": "00015A42",
+      "instructions": 45,
+      "executed": 44,
+      "missing": [
+        "00015a86"
+      ]
+    },
+    {
+      "function": "00015ABC",
+      "instructions": 45,
+      "executed": 44,
+      "missing": [
+        "00015b06"
+      ]
+    },
+    {
+      "function": "0001557E",
+      "instructions": 150,
+      "executed": 148,
+      "missing": [
+        "0001567a",
+        "000156c4"
+      ]
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

@@ -1,0 +1,35 @@
+Ultima continuare Ghidra - 19.11.2026 - temperatura de control si unitati sarcina/debit
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_coolant_signals_20261119\project\Q28G_Coolant_Signals.gpr
+Program: Q28G_rpm_signals_annotated (nume mostenit; include noua analiza).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_coolant_signals_annotated.gzf
+SHA256: 2f6a99210c87d595aac7907769b65baad777f8851ef032b41f25bf6826728849
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\coolant-load-scaling.md
+Dovezi in research/mixture:
+coolant-load-evidence.json
+native-coolant-signals.json
+project-coolant-signals-verification.json
+coolant-signals-instruction-coverage.json
+
+FF8314: temperatura nefiltrata de diagnoza, factor literal0.0029297 si offset-48.
+FF8316: temperatura de control filtrata/substituita; axa nominala0.75*x-48 C.
+A420/A444: axe de temperatura identificate. Inlocuire207 => nominal107.25 C.
+FF837C: sarcina raportata3 mg/AS/Zylinder per unitate bruta.
+FF8372: debit raportat0.2 kg/h per unitate word.
+FF8374: legatura statica cu debitul, pas nominal3.2 kg/h pe calea obisnuita; producatorul complet ramane de verificat.
+221344 cazuri PASS; rutine principale123/123 si54/54 instructiuni.
+Filtru33/35 si interpolare44/45; trei excluderi dovedite prin tipuri/constante, documentate.
+758 functii,45168 instructiuni si4655 comentarii anterioare pastrate.
+18 note noi,2 redenumiri cu aliasuri pastrate.
+Arhiva verificata prin reimport; ROM neschimbat; fara acces ECU.
+
+Limite:254CE diagnostic substituit; senzorFFF3CC furnizat ca RAM, fara hardware analogic.
+Lookup15ABC si filtru17F0E executate real. BEST/2 inspectat, nu rulat intr-o VM.
+Builder analog executat cu interogare1E8F6 nelegata de aceste canale substituita.
+Urmeaza: producatorul complet1CFE8, acumularea debitului, limitele si calea alternativa; consumatorii starii termice si timpul real dintre esantioane.

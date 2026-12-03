@@ -1,0 +1,187 @@
+{
+  "window_cases": [
+    {
+      "unchanged_calls_between_edges": 0,
+      "state_hex": "01000001"
+    },
+    {
+      "unchanged_calls_between_edges": 1,
+      "state_hex": "01000001"
+    },
+    {
+      "unchanged_calls_between_edges": 59,
+      "state_hex": "01000001"
+    },
+    {
+      "unchanged_calls_between_edges": 60,
+      "state_hex": "00003c01"
+    },
+    {
+      "unchanged_calls_between_edges": 61,
+      "state_hex": "00003c01"
+    },
+    {
+      "unchanged_calls_between_edges": 120,
+      "state_hex": "00003c01"
+    }
+  ],
+  "off_case": {
+    "active_after": 0,
+    "fuel_factor_after": 4,
+    "interpretation": "Local wrapper has no immediate restore. Time until stock DFCO task rewrites E8 is not measured."
+  },
+  "output_sequences": [
+    {
+      "input_84A2": 0,
+      "input_base_advance": 30,
+      "after_stock_output": {
+        "common_8418": 30,
+        "cylinder_and_diagnostic_8472_8476": "1e1e1e1e1e",
+        "tpu_parameter_20_5f": "00000000500000000000781a0000000000000000320000000000781a00000000000000006e0000000000781a0000000000000000140000000000781a00000000"
+      },
+      "after_patch_and_real_2034E": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "1e1e1e1e1e",
+        "tpu_parameter_20_5f": "00000000500000000000781a0000000000000000320000000000781a00000000000000006e0000000000781a0000000000000000140000000000781a00000000"
+      },
+      "after_next_stock_output": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "0707070707",
+        "tpu_parameter_20_5f": "0000000052e000000000781a000000000000000034e000000000781a000000000000000070e000000000781a000000000000000016e000000000781a00000000"
+      }
+    },
+    {
+      "input_84A2": 0,
+      "input_base_advance": 60,
+      "after_stock_output": {
+        "common_8418": 60,
+        "cylinder_and_diagnostic_8472_8476": "3c3c3c3c3c",
+        "tpu_parameter_20_5f": "000000004c4000000000781a00000000000000002e4000000000781a00000000000000006a4000000000781a0000000000000000104000000000781a00000000"
+      },
+      "after_patch_and_real_2034E": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "3c3c3c3c3c",
+        "tpu_parameter_20_5f": "000000004c4000000000781a00000000000000002e4000000000781a00000000000000006a4000000000781a0000000000000000104000000000781a00000000"
+      },
+      "after_next_stock_output": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "0707070707",
+        "tpu_parameter_20_5f": "0000000052e000000000781a000000000000000034e000000000781a000000000000000070e000000000781a000000000000000016e000000000781a00000000"
+      }
+    },
+    {
+      "input_84A2": 0,
+      "input_base_advance": 80,
+      "after_stock_output": {
+        "common_8418": 80,
+        "cylinder_and_diagnostic_8472_8476": "5050505050",
+        "tpu_parameter_20_5f": "0000000049c000000000781a00000000000000002bc000000000781a000000000000000067c000000000781a00000000000000000dc000000000781a00000000"
+      },
+      "after_patch_and_real_2034E": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "5050505050",
+        "tpu_parameter_20_5f": "0000000049c000000000781a00000000000000002bc000000000781a000000000000000067c000000000781a00000000000000000dc000000000781a00000000"
+      },
+      "after_next_stock_output": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "0707070707",
+        "tpu_parameter_20_5f": "0000000052e000000000781a000000000000000034e000000000781a000000000000000070e000000000781a000000000000000016e000000000781a00000000"
+      }
+    },
+    {
+      "input_84A2": 0,
+      "input_base_advance": 120,
+      "after_stock_output": {
+        "common_8418": 120,
+        "cylinder_and_diagnostic_8472_8476": "5656565656",
+        "tpu_parameter_20_5f": "00000000490000000000781a00000000000000002b0000000000781a0000000000000000670000000000781a00000000000000000d0000000000781a00000000"
+      },
+      "after_patch_and_real_2034E": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "5656565656",
+        "tpu_parameter_20_5f": "00000000490000000000781a00000000000000002b0000000000781a0000000000000000670000000000781a00000000000000000d0000000000781a00000000"
+      },
+      "after_next_stock_output": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "0707070707",
+        "tpu_parameter_20_5f": "0000000052e000000000781a000000000000000034e000000000781a000000000000000070e000000000781a000000000000000016e000000000781a00000000"
+      }
+    },
+    {
+      "input_84A2": 1,
+      "input_base_advance": 30,
+      "after_stock_output": {
+        "common_8418": 30,
+        "cylinder_and_diagnostic_8472_8476": "1e1e1e1e1e",
+        "tpu_parameter_20_5f": "00000000500000000000781a0000000000000000320000000000781a00000000000000006e0000000000781a0000000000000000140000000000781a00000000"
+      },
+      "after_patch_and_real_2034E": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "1e1e1e1e1e",
+        "tpu_parameter_20_5f": "00000000500000000000781a0000000000000000320000000000781a00000000000000006e0000000000781a0000000000000000140000000000781a00000000"
+      },
+      "after_next_stock_output": {
+        "common_8418": 30,
+        "cylinder_and_diagnostic_8472_8476": "1e1e1e1e1e",
+        "tpu_parameter_20_5f": "00000000500000000000781a0000000000000000320000000000781a00000000000000006e0000000000781a0000000000000000140000000000781a00000000"
+      }
+    },
+    {
+      "input_84A2": 1,
+      "input_base_advance": 60,
+      "after_stock_output": {
+        "common_8418": 60,
+        "cylinder_and_diagnostic_8472_8476": "3c3c3c3c3c",
+        "tpu_parameter_20_5f": "000000004c4000000000781a00000000000000002e4000000000781a00000000000000006a4000000000781a0000000000000000104000000000781a00000000"
+      },
+      "after_patch_and_real_2034E": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "3c3c3c3c3c",
+        "tpu_parameter_20_5f": "000000004c4000000000781a00000000000000002e4000000000781a00000000000000006a4000000000781a0000000000000000104000000000781a00000000"
+      },
+      "after_next_stock_output": {
+        "common_8418": 60,
+        "cylinder_and_diagnostic_8472_8476": "3c3c3c3c3c",
+        "tpu_parameter_20_5f": "000000004c4000000000781a00000000000000002e4000000000781a00000000000000006a4000000000781a0000000000000000104000000000781a00000000"
+      }
+    },
+    {
+      "input_84A2": 1,
+      "input_base_advance": 80,
+      "after_stock_output": {
+        "common_8418": 80,
+        "cylinder_and_diagnostic_8472_8476": "5050505050",
+        "tpu_parameter_20_5f": "0000000049c000000000781a00000000000000002bc000000000781a000000000000000067c000000000781a00000000000000000dc000000000781a00000000"
+      },
+      "after_patch_and_real_2034E": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "5050505050",
+        "tpu_parameter_20_5f": "0000000049c000000000781a00000000000000002bc000000000781a000000000000000067c000000000781a00000000000000000dc000000000781a00000000"
+      },
+      "after_next_stock_output": {
+        "common_8418": 80,
+        "cylinder_and_diagnostic_8472_8476": "5050505050",
+        "tpu_parameter_20_5f": "0000000049c000000000781a00000000000000002bc000000000781a000000000000000067c000000000781a00000000000000000dc000000000781a00000000"
+      }
+    },
+    {
+      "input_84A2": 1,
+      "input_base_advance": 120,
+      "after_stock_output": {
+        "common_8418": 120,
+        "cylinder_and_diagnostic_8472_8476": "5656565656",
+        "tpu_parameter_20_5f": "00000000490000000000781a00000000000000002b0000000000781a0000000000000000670000000000781a00000000000000000d0000000000781a00000000"
+      },
+      "after_patch_and_real_2034E": {
+        "common_8418": 6,
+        "cylinder_and_diagnostic_8472_8476": "5656565656",
+        "tpu_parameter_20_5f": "00000000490000000000781a00000000000000002b0000000000781a0000000000000000670000000000781a00000000000000000d0000000000781a00000000"
+      },
+      "after_next_stock_output": {
+        "common_8418": 120,
+        "cylinder_and_diagnostic_8472_8476": "5656565656",
+        "tpu_parameter_20_5f": "00000000490000000000781a00000000000000002b0000000000781a0000000000000000670000000000781a00000000000000000d0000000000781a00000000"
+      }
+    }
+  ]
+}

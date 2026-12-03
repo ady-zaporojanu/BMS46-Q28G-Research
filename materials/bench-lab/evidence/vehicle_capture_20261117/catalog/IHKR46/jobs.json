@@ -1,0 +1,225 @@
+{
+  "time": "2026-11-17T16:14:11.598474",
+  "ecu": "IHKR46",
+  "job": "_JOBS",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.094,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ihkr46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "28"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_JOBS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "IHKR46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INFO"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INITIALISIERUNG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "IDENT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LOESCHEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PRUEFSTEMPEL_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PRUEFSTEMPEL_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "SLEEP_MODE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DIAGNOSE_AUFRECHT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DIAGNOSE_ENDE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ENERGIESPARMODE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "CODIERUNG_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "CODIERUNG_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "SPEICHER_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_ANALOGEINGAENGE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_REGLERGROESSEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_BEDIENTEIL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_IO"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_MOTOR_KLAPPENPOSITION"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DIAGNOSE_TESTBIT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_EICHLAUF"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_RELAIS_HECKSCHEIBE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_ZUSATZWASSERPUMPE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_MOTOR_KLAPPENPOSITION"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_WASSERVENTIL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_GEBLAESE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "KOMPRESSOR_SPERRE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_GESCHWINDIGKEIT"
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "time": "2026-11-17T16:14:12.413662",
+  "ecu": "IHKR46",
+  "job": "_RESULTS",
+  "arguments": "STATUS_MOTOR_KLAPPENPOSITION",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.11,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ihkr46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "9"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "IHKR46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MOTOR_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "%"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FRISCHLUFT_LI_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Frischluft- / Umluftmotor links"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FRISCHLUFT_RE_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Frischluft- / Umluftmotor rechts"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LUFTVERTEILUNG_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Luftverteilungsmotor"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FRISCHLUFT_LI_SOLL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Frischluft- / Umluftmotor links Sollwert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FRISCHLUFT_RE_SOLL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Frischluft- / Umluftmotor rechts Sollwert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LUFTVERTEILUNG_SOLL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Luftverteilungsmotor Sollwert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "TELEGRAMM"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "time": "2026-11-17T16:14:13.702473",
+  "ecu": "ASC5",
+  "job": "_JOBS",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.094,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "asc5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "37"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_JOBS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ASC5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INFO"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INITIALISIERUNG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "IDENT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LOESCHEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_IO_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "COD_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "COD_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DOWNLOAD_STELLGLIED"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DOWNLOAD_D4_STELLGLIED"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DOWNLOAD_I_O_DIAGNOSE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DOWNLOAD_FUEHLER_EINZELN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DOWNLOAD_DREHZHAL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DOWNLOAD_STATISCH"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DOWNLOAD_FUEHLER_ALLE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DOWNLOAD_VAKUUM_LINIE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DOWNLOAD_VAKUUM_REPAIR"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DOWNLOAD_FS_RESET"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_D_STELLGLIED"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_D4_STELLGLIED"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_ZUENDWINKEL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_PUMPENLEISTUNG_VORNE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_PUMPENLEISTUNG_HINTEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_A_STELLGLIED"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_DROSSELKLAPPE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_I_O_DIAGNOSE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_FUEHLER_EINZELN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_FUEHLER_IMPULS"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_DREHZAHL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_STATISCH"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_FUEHLER_ALLE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_VAKUUM_LINIE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_VAKUUM_REPAIR"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TEST_FS_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ABS_SIMULATION_4_KANAL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DIAGNOSE_WEITER"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DIAGNOSE_ENDE"
+      }
+    }
+  ]
+}

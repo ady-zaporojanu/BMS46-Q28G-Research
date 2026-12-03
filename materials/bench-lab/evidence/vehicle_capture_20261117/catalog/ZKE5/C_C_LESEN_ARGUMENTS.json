@@ -1,0 +1,71 @@
+{
+  "time": "2026-11-17T16:13:55.626285",
+  "ecu": "ZKE5",
+  "job": "_ARGUMENTS",
+  "arguments": "C_C_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.156,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "zke5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_ARGUMENTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ZKE5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "ARG": {
+        "type": 6,
+        "value": "BINAER_BUFFER"
+      },
+      "ARGTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "ARGCOMMENT0": {
+        "type": 6,
+        "value": "Codierdaten"
+      }
+    }
+  ]
+}

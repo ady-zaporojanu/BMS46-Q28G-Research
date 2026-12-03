@@ -1,0 +1,32 @@
+Ultima continuare Ghidra - 19.11.2026 - factor de pornire si contor de evenimente
+
+Proiect cumulativ:
+D:/BMW Lab/evidence/ghidra_start_factor_counter_20261119/project/Q28G_Start_Factor_Counter.gpr
+Program: Q28G_start_state_annotated (nume mostenit).
+Limbaj:68000:BE:32:CPU32_STATUS_V2
+
+Arhiva:
+D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_start_factor_counter_annotated.gzf
+SHA256: c768da25723f51857df29c7855e8389c5e4220c3fd56b4af365fe7a8395b9cac
+
+Raport:
+D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/start-factor-event-counter.md
+
+Dovezi in research/mixture:
+start-factor-counter-evidence.json
+native-start-factor-counter.json
+project-start-factor-counter-verification.json
+start-factor-counter-instruction-coverage.json
+
+FF84A4: multiplicator unsigned cu denominator256;256=unitate. Consumatorprefix1C346..1C38E.
+FF8270: contor32bit de evenimente selectateCH1, increment115A2, reset1149C; fara scara secunde stabilita.
+115A2:4 sloturi, decrement, expirare, coada si reincarcare. Callback11300 substituit explicit.
+10DBC: mod0 actualizare faza/captura si tick pe index impar; alte callbackuri substituite.
+70042 cazuri PASS;103 instructiuni selectate atinse, nu intreaga functie1C346.
+758 functii,45168 instructiuni,4690 comentarii precedente pastrate.
+12 note noi,2 redenumiri cu aliasuri; reimport verificat; ROM neschimbat.
+Validare344 fisiere sursa si368 materiale PASS; git diff --check PASS.
+
+Limite: fara TPUhardware sau conversie evenimente->secunde. Traiectoriile sunt sintetice.
+Urmeaza: restul consumatorului dupa1C390, conversia spre iesire si unitatile fizice.
+Nu s-a accesat ECU si nu s-a generat firmware modificat. Toate checkpointurile anterioare sunt pastrate.

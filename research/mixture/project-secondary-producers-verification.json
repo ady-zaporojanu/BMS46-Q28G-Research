@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4640,
+  "new_notes": 14,
+  "renamed_functions": [
+    {
+      "address": "0002ad0a",
+      "old": "handler_Lambda2",
+      "new": "Lambda_UpdateSecondaryReadinessAndDiagnostics",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0002ace4",
+      "old": "init_Lambda2",
+      "new": "Lambda_InitializeSecondaryState",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "0942102f50e09a60729cc72d01fc72e2a62eee39a76164323cf377e2d09d2756",
+  "fresh_import_verified": true,
+  "native_cases": 209262,
+  "firmware_modified": false,
+  "ecu_access": false
+}

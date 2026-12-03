@@ -1,0 +1,15 @@
+{
+  "status": "READ_RECONSTRUCTED_WITH_E1_AND_RETRY_DELAY",
+  "observed_ui_elapsed": "02:08",
+  "tx_commands": 601,
+  "poll_07_0f_count": 256,
+  "reply_counts": {
+    "A0": 345,
+    "A2": 256
+  },
+  "partial_bytes": 32768,
+  "partial_sha256": "cf291dd1b497fdc55fbe165327680d34d75debf86134242e7d98b354c504885f",
+  "matches_post_standard_flash_readback": true,
+  "capture_sha256": "c972a74eb83bc2407a0db89d1612ec80f10afd8769814d169d5a11d745fdbb09",
+  "scope": "No Flash Tune executed. Do not treat command 07/0F polling with A2 replies as a successful write sequence. Removing the .NET observer alone did not remove E1."
+}

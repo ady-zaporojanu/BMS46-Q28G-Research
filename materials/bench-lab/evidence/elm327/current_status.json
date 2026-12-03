@@ -1,0 +1,169 @@
+{
+  "bluetooth_spp_verified": true,
+  "port": "COM7",
+  "adapter_reported_version": "ELM327 v1.5",
+  "generic_obd_verified": true,
+  "ecu_address": "12",
+  "frames": [
+    {
+      "request": "0100",
+      "frame": "48 6B 12 41 00 BE 1F F8 10 EB",
+      "checksum_valid": true
+    },
+    {
+      "request": "0105",
+      "frame": "48 6B 12 41 05 00 0B",
+      "checksum_valid": true
+    },
+    {
+      "request": "010C",
+      "frame": "48 6B 12 41 0C 00 00 12",
+      "checksum_valid": true
+    }
+  ],
+  "adapter_voltage_reported": 12.7,
+  "voltage_independently_verified": false,
+  "iso_9600_confirmed": false,
+  "ds2_verified": false,
+  "elm_firmware_dump_obtained": false,
+  "mcu_identified": false,
+  "programming_interface_identified": false,
+  "bluetooth_chip_identified": false,
+  "kline_transceiver_identified": false,
+  "flash_ram_capacity_known": false,
+  "rail_voltages_measured": false,
+  "next_required_input": "Exact JL model mapping and lower main PCB face if accessible without desoldering; physical timing requires instrument",
+  "port_closed": true,
+  "bmw_lab_exe_sha256": "5b9ea8f990462b12f3c3c3d1c9936c654341fe92121beab3ae8209445769a786",
+  "photos_received": 4,
+  "mcu_marking_observed": "JL AC23BP...505-69A2; middle characters ambiguous",
+  "mcu_exact_model_identified": false,
+  "comparator_marking": "LM393",
+  "crystal_marking_MHz": 24,
+  "baud_comparison_requested": [
+    10400,
+    9600,
+    10400
+  ],
+  "baud_comparison_reported": [
+    10400,
+    10400,
+    10400
+  ],
+  "baud_comparison_valid_obd_frames": 3,
+  "physical_baud_measured": false,
+  "adapter_reset_verified": true,
+  "obd_tested_after_reset": true,
+  "voltage_readings_this_stage": [
+    12.8,
+    12.7
+  ],
+  "measurement_instrument_available": false,
+  "latest_report": "FF_BEHAVIOR_RESULT.md",
+  "latest_utility": "investigate.py",
+  "offline_test_cases_passed": 28,
+  "latest_diagnostic_utility": "read_diagnostics.py",
+  "diagnostics_valid_non_support_pid_count": 15,
+  "diagnostics_rejected_pids": [
+    "11",
+    "15"
+  ],
+  "dtc_stored_slots": [
+    "P0170",
+    "P0170",
+    "P0130"
+  ],
+  "dtc_pending": [
+    "P0135",
+    "P0120",
+    "P0111"
+  ],
+  "dtc_clear_performed": false,
+  "mode09_support_result": "NO DATA",
+  "latest_extended_utility": "read_extended.py",
+  "freeze_frame_00_verified": true,
+  "freeze_frame_00": {
+    "trigger_dtc": [
+      "P0170"
+    ],
+    "stored_frame_indicated": true,
+    "supported_pids": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "0C",
+      "0D"
+    ],
+    "03": {
+      "fuel_system_1": "closed loop",
+      "fuel_system_2": "not reported"
+    },
+    "04": {
+      "name": "calculated_engine_load",
+      "value": 35.68627450980392,
+      "unit": "%"
+    },
+    "05": {
+      "name": "coolant_temperature",
+      "value": 78,
+      "unit": "C"
+    },
+    "06": {
+      "name": "short_term_fuel_trim_bank1",
+      "value": 20.3125,
+      "unit": "%"
+    },
+    "07": {
+      "name": "long_term_fuel_trim_bank1",
+      "value": 20.3125,
+      "unit": "%"
+    },
+    "0C": {
+      "name": "rpm",
+      "value": 1850.75,
+      "unit": "rpm"
+    },
+    "0D": {
+      "name": "vehicle_speed",
+      "value": 52,
+      "unit": "km/h"
+    }
+  },
+  "mode05_probes_result": "NO DATA",
+  "mode06_result": "ELM omits FF in compared captures; K+DCAN full 11-byte TID00 response valid. Parser corrected for non-CAN FF marker.",
+  "permanent_dtc_result": "NO DATA",
+  "direct_vin_result": "NO DATA",
+  "direct_calibration_id_result": "NO DATA",
+  "direct_cvn_result": "NO DATA",
+  "direct_iso_cable": "DEMO0001",
+  "direct_iso_port": "COM1",
+  "direct_iso_verified": true,
+  "direct_comparison_missing_elm_ff": [
+    "0111",
+    "0115",
+    "0600"
+  ],
+  "direct_mode06_supported_tids": [
+    "01",
+    "02",
+    "03",
+    "06"
+  ],
+  "direct_mode06_test_values_read": false,
+  "latest_ff_utility": "check_ff_behavior.py",
+  "ff_repeatability": {
+    "target_h1_samples": 12,
+    "ff_missing_samples": 12,
+    "valid_h1_baselines": 4,
+    "h0_all_zero_samples": 8,
+    "defects_persist_after_adapter_reset": true,
+    "immediate_post_reset_init_failed": true,
+    "post_reset_6s_idle_init_succeeded": true,
+    "pps_ascii_ff_received": true
+  },
+  "last_physical_adapter_confirmed": "ELM Bluetooth",
+  "last_requested_headers": false
+}

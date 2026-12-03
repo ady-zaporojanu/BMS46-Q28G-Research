@@ -1,0 +1,22 @@
+Ultima continuare Ghidra - 19.11.2026 - surse parametri lambda
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_lambda_parameters_20261119\project\Q28G_Lambda_Parameters.gpr
+
+Program in proiect: Q28G_lambda_permission_annotated (nume mostenit; include noile tabele).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva Ghidra pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_lambda_parameters_annotated.gzf
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\lambda-parameter-sources.md
+Catalog:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\lambda-parameter-catalog.json
+
+Verificari: project-parameters-verification.json, native-lambda-parameters.json, parameters-instruction-coverage.json in research/mixture.
+758 functii, 45168 instructiuni si 4639 comentarii anterioare pastrate; 15 note noi, 3 functii redenumite cu aliasurile vechi pastrate.
+141612 cazuri native, fara helperi substituiti. Front1D50A17/17; secundar2B21242/42; helper2AC5C26/26 instructiuni atinse.
+Catalog9 tabele verificate nativ plus9882 static. Axele raman in unitati brute; nu este XDF gata de scris.
+Tabel9828 complet zero =>2B212 scrieFF8612=0; alta cale9882/FF8615/FF8619 necesita urmarire separata.
+GZF reimportat si verificat; firmware neschimbat; fara acces ECU.

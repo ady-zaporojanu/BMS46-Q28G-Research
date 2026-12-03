@@ -1,0 +1,39 @@
+{
+  "outcome": "REJECTED",
+  "source": "LIVE ECU QuickFlash capture",
+  "log": "evidence\\full_read\\quickflash106_live\\proxy.log",
+  "bin": "evidence\\full_read\\quickflash106_live\\QuickFlash_full_READ_ERROR_DO_NOT_FLASH.bin",
+  "missing_or_bad_blocks": [
+    {
+      "address": "01EC20",
+      "bytes_requested": 96,
+      "rx_bytes": 0,
+      "raw_rx": "",
+      "saved_repeats_previous_block": true,
+      "saved_all_ff": false
+    }
+  ],
+  "valid_rx_bytes": 211040,
+  "valid_rx_saved_differences": 5,
+  "crcs": [
+    {
+      "region": "boot",
+      "stored": "3B15",
+      "calculated": "3B15",
+      "valid": true
+    },
+    {
+      "region": "program",
+      "stored": "8294",
+      "calculated": "2B28",
+      "valid": false
+    },
+    {
+      "region": "calibration",
+      "stored": "E868",
+      "calculated": "E868",
+      "valid": true
+    }
+  ],
+  "sha256": "1de24515e3cf8dea3dd80696c1fb69924da58e16a0e1e46e29662ac4f3c90b0b"
+}

@@ -1,0 +1,436 @@
+{
+  "status": "PASS",
+  "canonical_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": {
+    "native_lookup_and_filtered_sensor_path": 9216,
+    "engine_fault_substitution": 10,
+    "intake_fault_substitution": 2,
+    "outlet_dtc_return_does_not_replace_filtered_input": 2,
+    "coupled_thermal_and_fan_task_steps": 4480,
+    "diagnostic_raw_words_distinct_from_controller_bytes": 256
+  },
+  "total": 13966,
+  "temperature_producers": [
+    {
+      "sensor": "engine",
+      "descriptor": "000150F2",
+      "adc_register": "00FFF3CC",
+      "diagnostic_word": "00FF8314",
+      "filtered_word": "00FF830A",
+      "controller_byte": "00FF8316",
+      "axis": [
+        2624,
+        3264,
+        4160,
+        5312,
+        8704,
+        14464,
+        23552,
+        48320,
+        57664,
+        60608,
+        62656,
+        63936,
+        64704
+      ],
+      "values": [
+        65535,
+        64584,
+        60757,
+        57344,
+        50517,
+        43691,
+        36864,
+        23211,
+        16384,
+        12971,
+        9558,
+        6144,
+        2731
+      ],
+      "filter_gain": 5
+    },
+    {
+      "sensor": "intake",
+      "descriptor": "00015166",
+      "adc_register": "00FFF3CE",
+      "diagnostic_word": "00FF8320",
+      "filtered_word": "00FF830C",
+      "controller_byte": "00FF8322",
+      "axis": [
+        3648,
+        8960,
+        12800,
+        18304,
+        28544,
+        41024,
+        52416,
+        56704,
+        59840,
+        62080
+      ],
+      "values": [
+        57344,
+        43691,
+        38571,
+        33451,
+        26624,
+        19797,
+        12971,
+        9558,
+        6144,
+        2731
+      ],
+      "filter_gain": 48
+    },
+    {
+      "sensor": "outlet",
+      "descriptor": "00015130",
+      "adc_register": "00FFF3D0",
+      "diagnostic_word": "00FF8326",
+      "filtered_word": "00FF830E",
+      "controller_byte": "00FF8328",
+      "axis": [
+        4160,
+        5312,
+        8704,
+        14464,
+        23552,
+        48320,
+        57664,
+        60608,
+        62656,
+        63936,
+        64704
+      ],
+      "values": [
+        60757,
+        57344,
+        50517,
+        43691,
+        36864,
+        23211,
+        16384,
+        12971,
+        9558,
+        6144,
+        2731
+      ],
+      "filter_gain": 3
+    }
+  ],
+  "fault_cases": [
+    {
+      "sensor": "engine",
+      "adc": 0,
+      "estimated_raw": 0,
+      "controller_raw": 0,
+      "dtc_calls": [
+        [
+          22,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "engine",
+      "adc": 65535,
+      "estimated_raw": 0,
+      "controller_raw": 0,
+      "dtc_calls": [
+        [
+          22,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "engine",
+      "adc": 0,
+      "estimated_raw": 100,
+      "controller_raw": 100,
+      "dtc_calls": [
+        [
+          22,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "engine",
+      "adc": 65535,
+      "estimated_raw": 100,
+      "controller_raw": 100,
+      "dtc_calls": [
+        [
+          22,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "engine",
+      "adc": 0,
+      "estimated_raw": 138,
+      "controller_raw": 138,
+      "dtc_calls": [
+        [
+          22,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "engine",
+      "adc": 65535,
+      "estimated_raw": 138,
+      "controller_raw": 138,
+      "dtc_calls": [
+        [
+          22,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "engine",
+      "adc": 0,
+      "estimated_raw": 139,
+      "controller_raw": 207,
+      "dtc_calls": [
+        [
+          22,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "engine",
+      "adc": 65535,
+      "estimated_raw": 139,
+      "controller_raw": 207,
+      "dtc_calls": [
+        [
+          22,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "engine",
+      "adc": 0,
+      "estimated_raw": 200,
+      "controller_raw": 207,
+      "dtc_calls": [
+        [
+          22,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "engine",
+      "adc": 65535,
+      "estimated_raw": 200,
+      "controller_raw": 207,
+      "dtc_calls": [
+        [
+          22,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "intake",
+      "adc": 0,
+      "controller_raw": 132,
+      "dtc_calls": [
+        [
+          21,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "outlet",
+      "adc": 0,
+      "controller_raw": 129,
+      "dtc_calls": [
+        [
+          23,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "intake",
+      "adc": 65535,
+      "controller_raw": 132,
+      "dtc_calls": [
+        [
+          21,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "sensor": "outlet",
+      "adc": 65535,
+      "controller_raw": 126,
+      "dtc_calls": [
+        [
+          23,
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "coupled_scenarios": [
+    {
+      "speed": 0,
+      "extra_fault_request": false,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 205,
+      "fan_command_raw": 167,
+      "tpu_parameter": 390
+    },
+    {
+      "speed": 0,
+      "extra_fault_request": true,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 205,
+      "fan_command_raw": 167,
+      "tpu_parameter": 390
+    },
+    {
+      "speed": 70,
+      "extra_fault_request": false,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 255,
+      "fan_command_raw": 227,
+      "tpu_parameter": 124
+    },
+    {
+      "speed": 70,
+      "extra_fault_request": true,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 255,
+      "fan_command_raw": 227,
+      "tpu_parameter": 124
+    },
+    {
+      "speed": 160,
+      "extra_fault_request": false,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 255,
+      "fan_command_raw": 227,
+      "tpu_parameter": 124
+    },
+    {
+      "speed": 160,
+      "extra_fault_request": true,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 255,
+      "fan_command_raw": 227,
+      "tpu_parameter": 124
+    },
+    {
+      "speed": 165,
+      "extra_fault_request": false,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 127,
+      "fan_command_raw": 74,
+      "tpu_parameter": 803
+    },
+    {
+      "speed": 165,
+      "extra_fault_request": true,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 127,
+      "fan_command_raw": 74,
+      "tpu_parameter": 803
+    },
+    {
+      "speed": 169,
+      "extra_fault_request": false,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 25,
+      "fan_command_raw": 0,
+      "tpu_parameter": 1136
+    },
+    {
+      "speed": 169,
+      "extra_fault_request": true,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 25,
+      "fan_command_raw": 0,
+      "tpu_parameter": 1136
+    },
+    {
+      "speed": 170,
+      "extra_fault_request": false,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 0,
+      "fan_command_raw": 0,
+      "tpu_parameter": 1136
+    },
+    {
+      "speed": 170,
+      "extra_fault_request": true,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 0,
+      "fan_command_raw": 0,
+      "tpu_parameter": 1136
+    },
+    {
+      "speed": 186,
+      "extra_fault_request": false,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 0,
+      "fan_command_raw": 0,
+      "tpu_parameter": 1136
+    },
+    {
+      "speed": 186,
+      "extra_fault_request": true,
+      "target_raw": 177,
+      "heater_demand_percent": 100,
+      "fan_speed_factor": 0,
+      "fan_command_raw": 0,
+      "tpu_parameter": 1136
+    }
+  ],
+  "limits": [
+    "Native temperature lookup/filter routines execute; DTC storage is substituted with explicit return values and does not create real fault-state bits.",
+    "ADC register contents are injected, not voltages or sensor wiring; table output is not a measured physical sensor response.",
+    "Coupled calls use explicit sequential ordering and synthetic constant inputs, not the complete IRQ scheduler or physical cooling system.",
+    "Fan command and TPU parameter are not measured fan RPM. No firmware modification or ECU communication."
+  ]
+}

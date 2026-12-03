@@ -1,0 +1,115 @@
+{
+  "time": "2026-11-17T16:14:49.093148",
+  "ecu": "ASCMK20",
+  "job": "IDENT",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.125,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ascmk20"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "IDENT"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ASCMK20"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "ID_HW_NR": {
+        "type": 2,
+        "value": "6"
+      },
+      "ID_SW_NR": {
+        "type": 2,
+        "value": "51"
+      },
+      "_ANTWORT1": {
+        "type": 7,
+        "value": "5610a0067517670604696006b9043366"
+      },
+      "_AUFTRAG1": {
+        "type": 7,
+        "value": "560400"
+      },
+      "ID_BMW_NR": {
+        "type": 6,
+        "value": "6751767"
+      },
+      "ID_LIEF_NR": {
+        "type": 2,
+        "value": "4"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "ID_BUS_INDEX": {
+        "type": 2,
+        "value": "60"
+      },
+      "ID_COD_INDEX": {
+        "type": 2,
+        "value": "4"
+      },
+      "ID_DATUM_TAG": {
+        "type": 6,
+        "value": "06"
+      },
+      "ID_LIEF_TEXT": {
+        "type": 6,
+        "value": "Siemens"
+      },
+      "ID_DATUM_JAHR": {
+        "type": 2,
+        "value": "99"
+      },
+      "ID_DIAG_INDEX": {
+        "type": 2,
+        "value": "69"
+      },
+      "ID_DATUM_MONAT": {
+        "type": 2,
+        "value": "11"
+      }
+    }
+  ]
+}

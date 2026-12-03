@@ -1,0 +1,169 @@
+{
+  "time": "2026-11-17T16:15:31.213747",
+  "ecu": "MRS3",
+  "job": "_RESULTS",
+  "arguments": "HERSTELLERDATEN_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.079,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "mrs3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "8"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "MRS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, FEHLER"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "TYP"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Baureihe z.B: E31 / 03h , E34 / 01h ..."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "CODIERDATUM"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "z.B: 21.4.93 ..."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "WERKSKENNUNG"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "4-stellige Dezimalzahl als String"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "HAENDLERKENNUNG"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "5-stellige Dezimalzahl als String"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "FGNUMMER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Kurze Fahrgestellnummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "DATEN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "DATEN1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    }
+  ]
+}

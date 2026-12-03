@@ -1,0 +1,366 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XDFFORMAT version="1.80">
+  <XDFHEADER>
+    <flags>0x1</flags>
+    <fileversion>Q28G-QUICKFLASH_PARTIAL32-THERMOSTAT-VMAX-1.1</fileversion>
+    <deftitle>BMS46 Q28G ONLY - QUICKFLASH_PARTIAL32 - Thermostat and VMAX</deftitle>
+    <description>Q28G 01119700F000Q28G ONLY; 32768 bytes; full-image base 0x8000. File offset = full address minus base. Use matching layout; see README and check_thermal_bin.py. No checksum correction; not a flash approval. Revision 7510883 unverified. TunerPro does not enforce BIN identity. RAW throttle is not degrees; durations are task calls.</description>
+    <author>BMS46 Q28G reproducible reverse-engineering project</author>
+    <BASEOFFSET offset="0" subtract="0" />
+    <DEFAULTS datasizeinbits="8" sigdigits="4" outputtype="1" signed="0" lsbfirst="0" float="0" />
+    <REGION type="0xFFFFFFFF" startaddress="0x0" size="0x8000" regioncolor="0x0" regionflags="0x0" name="QUICKFLASH_PARTIAL32" desc="Full address minus 0x8000. No header or byte swapping." />
+    <CATEGORY index="0x0" name="Thermostat requests" />
+    <CATEGORY index="0x1" name="Thermostat targets" />
+    <CATEGORY index="0x2" name="Advanced thermostat state" />
+    <CATEGORY index="0x3" name="VMAX" />
+  </XDFHEADER>
+  <XDFCONSTANT uniqueid="0x7000" vislevel="1" flags="0xC">
+    <title>Thermostat - vehicle speed request threshold</title>
+    <description>Request sets at speed &gt;= threshold. This is a request, not unconditional heater duty.
+Q28G full address 0x81F2; QUICKFLASH_PARTIAL32 file offset 0x1F2; stock raw 186. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1f2" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>km/h</units>
+    <decimalpl>0</decimalpl>
+    <rangehigh>255</rangehigh>
+    <rangelow>0</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x7001" vislevel="1" flags="0xC">
+    <title>Thermostat - vehicle speed request hysteresis</title>
+    <description>Speed request clears below threshold minus this margin: below 183 km/h stock.
+Q28G full address 0x81F3; QUICKFLASH_PARTIAL32 file offset 0x1F3; stock raw 3. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1f3" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>km/h</units>
+    <decimalpl>0</decimalpl>
+    <rangehigh>255</rangehigh>
+    <rangelow>0</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x7002" vislevel="1" flags="0xC">
+    <title>Thermostat - high intake air temperature request</title>
+    <description>Request sets when filtered/substituted IAT &gt;= threshold; stock 60 C.
+Q28G full address 0x81F4; QUICKFLASH_PARTIAL32 file offset 0x1F4; stock raw 144. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1f4" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>deg C</units>
+    <decimalpl>2</decimalpl>
+    <rangehigh>143.25</rangehigh>
+    <rangelow>-48</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X * 0.75 - 48">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x7003" vislevel="1" flags="0xC">
+    <title>Thermostat - intake air request hysteresis</title>
+    <description>Clears below threshold minus margin. Temperature DIFFERENCE, no -48 offset.
+Q28G full address 0x81F5; QUICKFLASH_PARTIAL32 file offset 0x1F5; stock raw 7. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1f5" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>deg C difference</units>
+    <decimalpl>2</decimalpl>
+    <rangehigh>191.25</rangehigh>
+    <rangelow>0</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X * 0.75">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x7004" vislevel="1" flags="0xC">
+    <title>Thermostat - high radiator outlet temperature request</title>
+    <description>Request sets when filtered outlet temperature &gt;= threshold; stock 142.5 C. Not a normal operating-temperature recommendation.
+Q28G full address 0x81F6; QUICKFLASH_PARTIAL32 file offset 0x1F6; stock raw 254. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1f6" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>deg C</units>
+    <decimalpl>2</decimalpl>
+    <rangehigh>143.25</rangehigh>
+    <rangelow>-48</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X * 0.75 - 48">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x7005" vislevel="1" flags="0xC">
+    <title>Thermostat - outlet temperature request hysteresis</title>
+    <description>Clears below threshold minus margin. Temperature DIFFERENCE, no -48 offset.
+Q28G full address 0x81F7; QUICKFLASH_PARTIAL32 file offset 0x1F7; stock raw 1. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1f7" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>deg C difference</units>
+    <decimalpl>2</decimalpl>
+    <rangehigh>191.25</rangehigh>
+    <rangelow>0</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X * 0.75">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x7006" vislevel="1" flags="0xC">
+    <title>Thermostat - high coolant threshold and target</title>
+    <description>Shared calibration: high-coolant state entry threshold AND target selected by that state. Stock 114 C. This does not mean heater OFF.
+Q28G full address 0x8225; QUICKFLASH_PARTIAL32 file offset 0x225; stock raw 216. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="2" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x225" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>deg C</units>
+    <decimalpl>2</decimalpl>
+    <rangehigh>143.25</rangehigh>
+    <rangelow>-48</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X * 0.75 - 48">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x7007" vislevel="1" flags="0xC">
+    <title>Thermostat - requested target WITH detected A/C equipment</title>
+    <description>Selected when retained equipment flag FF9805.bit0 is SET. Stock 84.75 C. Equipment detection, not instantaneous A/C button state. Corrects reversed historical XDF caption.
+Q28G full address 0x8226; QUICKFLASH_PARTIAL32 file offset 0x226; stock raw 177. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="2" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x226" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>deg C</units>
+    <decimalpl>2</decimalpl>
+    <rangehigh>143.25</rangehigh>
+    <rangelow>-48</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X * 0.75 - 48">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x7008" vislevel="1" flags="0xC">
+    <title>Thermostat - requested target WITHOUT detected A/C equipment</title>
+    <description>Selected when FF9805.bit0 is CLEAR. Stock 99.75 C. Target not guaranteed actual measured coolant temperature. Corrects reversed historical XDF caption.
+Q28G full address 0x8227; QUICKFLASH_PARTIAL32 file offset 0x227; stock raw 197. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="2" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x227" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>deg C</units>
+    <decimalpl>2</decimalpl>
+    <rangehigh>143.25</rangehigh>
+    <rangelow>-48</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X * 0.75 - 48">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x7009" vislevel="1" flags="0xC">
+    <title>Thermostat - initial hot controller phase threshold</title>
+    <description>When no controller phase is selected: coolant &gt;= this threshold selects hot response/adaptation phase, below selects PI mode. Not an additional activation request.
+Q28G full address 0x8257; QUICKFLASH_PARTIAL32 file offset 0x257; stock raw 204. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x257" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>deg C</units>
+    <decimalpl>2</decimalpl>
+    <rangehigh>143.25</rangehigh>
+    <rangelow>-48</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X * 0.75 - 48">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x700a" vislevel="1" flags="0xC">
+    <title>Thermostat - external request release delay</title>
+    <description>Delay after external request clears; unit is controller task calls, not confirmed seconds.
+Q28G full address 0x8258; QUICKFLASH_PARTIAL32 file offset 0x258; stock raw 60. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x258" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>task calls</units>
+    <decimalpl>0</decimalpl>
+    <rangehigh>255</rangehigh>
+    <rangelow>0</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x700b" vislevel="1" flags="0xC">
+    <title>Thermostat - speed request release delay</title>
+    <description>16-bit BIG-ENDIAN duration. Speed-request release can override the external delay; first release call decrements already. Not seconds.
+Q28G full address 0x825A; QUICKFLASH_PARTIAL32 file offset 0x25A; stock raw 300. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <EMBEDDEDDATA mmedtypeflags="0x00" mmedaddress="0x25a" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>task calls</units>
+    <decimalpl>0</decimalpl>
+    <rangehigh>65535</rangehigh>
+    <rangelow>0</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x700c" vislevel="1" flags="0xC">
+    <title>Thermostat - throttle request qualification count</title>
+    <description>Qualification count from zero; pending state can persist inside hysteresis band, so not necessarily consecutive above-threshold samples.
+Q28G full address 0x825C; QUICKFLASH_PARTIAL32 file offset 0x25C; stock raw 12. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x25c" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>task calls</units>
+    <decimalpl>0</decimalpl>
+    <rangehigh>255</rangehigh>
+    <rangelow>0</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x700d" vislevel="1" flags="0xC">
+    <title>Thermostat - cold intake air inhibition threshold</title>
+    <description>Cold inhibit sets at IAT &lt;= this value. Inhibition affects request evaluation; high-coolant handling has separate precedence.
+Q28G full address 0x825D; QUICKFLASH_PARTIAL32 file offset 0x25D; stock raw 71. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x25d" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>deg C</units>
+    <decimalpl>2</decimalpl>
+    <rangehigh>143.25</rangehigh>
+    <rangelow>-48</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X * 0.75 - 48">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x700e" vislevel="1" flags="0xC">
+    <title>Thermostat - cold intake air release margin</title>
+    <description>Cold inhibit clears only ABOVE threshold plus margin. Stock raw &gt;91. Temperature DIFFERENCE, no -48 offset.
+Q28G full address 0x825E; QUICKFLASH_PARTIAL32 file offset 0x25E; stock raw 20. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x25e" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>deg C difference</units>
+    <decimalpl>2</decimalpl>
+    <rangehigh>191.25</rangehigh>
+    <rangelow>0</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X * 0.75">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x700f" vislevel="1" flags="0xC">
+    <title>VMAX - main vehicle speed threshold</title>
+    <description>Main threshold, not a direct hard cut at equality. Stock hard branch &gt;208 km/h; full clear &lt;202. Soft intervention also depends on load and prior state.
+Q28G full address 0xA3B7; QUICKFLASH_PARTIAL32 file offset 0x23B7; stock raw 205. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="4" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x23b7" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>km/h</units>
+    <decimalpl>0</decimalpl>
+    <rangehigh>255</rangehigh>
+    <rangelow>0</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x7010" vislevel="1" flags="0xC">
+    <title>VMAX - upper hysteresis margin</title>
+    <description>Hard intervention sets strictly ABOVE main threshold plus this margin. Stock &gt;208 km/h.
+Q28G full address 0xA3B8; QUICKFLASH_PARTIAL32 file offset 0x23B8; stock raw 3. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="4" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x23b8" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>km/h</units>
+    <decimalpl>0</decimalpl>
+    <rangehigh>255</rangehigh>
+    <rangelow>0</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x7011" vislevel="1" flags="0xC">
+    <title>VMAX - lower hysteresis margin</title>
+    <description>Full clearing strictly BELOW main threshold minus margin. Stock &lt;202 km/h.
+Q28G full address 0xA3B9; QUICKFLASH_PARTIAL32 file offset 0x23B9; stock raw 3. Other firmware unverified.</description>
+    <CATEGORYMEM index="0" category="4" />
+    <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x23b9" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <units>km/h</units>
+    <decimalpl>0</decimalpl>
+    <rangehigh>255</rangehigh>
+    <rangelow>0</rangelow>
+    <datatype>0</datatype>
+    <unittype>0</unittype>
+    <DALINK index="0" />
+    <MATH equation="X">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFTABLE uniqueid="0x7100" flags="0x0">
+    <title>Thermostat - throttle request threshold vs RPM (RAW throttle)</title>
+    <description>Descriptor full 0x8260. RPM axis full 0x826A / file 0x26A; values full 0x8270 / file 0x270; qualification full 0x825C / file 0x25C. RPM = raw * 40; output RAW throttle, not degrees. Compared to FF848E. Release below floor(threshold*115/128). This is not requested throttle angle. Stock RPM 720,2000,3600,4680,4880,5120; raw values75,103,109,118,51,39.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedcolcount="6" mmedmajorstridebits="0" mmedminorstridebits="0" mmedaddress="0x26a" />
+      <units>RPM</units>
+      <indexcount>6</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <datatype>0</datatype>
+      <unittype>0</unittype>
+      <DALINK index="0" />
+      <MATH equation="X * 40">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <units>raw</units>
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <outputtype>4</outputtype>
+      <datatype>0</datatype>
+      <unittype>0</unittype>
+      <DALINK index="0" />
+      <LABEL index="0" value="" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedaddress="0x270" mmedelementsizebits="8" mmedrowcount="1" mmedcolcount="6" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <units>raw throttle</units>
+      <decimalpl>0</decimalpl>
+      <min>0</min>
+      <max>255</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+</XDFFORMAT>

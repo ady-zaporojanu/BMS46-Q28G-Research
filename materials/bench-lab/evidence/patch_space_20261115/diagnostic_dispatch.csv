@@ -1,0 +1,28 @@
+entry,original_command,capture_command,handler,reachable_via_this_entry,note
+01520E,00,00,01276C,True,Entry unchanged; this does not prove handler semantics unchanged.
+015214,53,53,0128F0,True,Entry unchanged; this does not prove handler semantics unchanged.
+01521A,9E,9E,012B36,True,Entry unchanged; this does not prove handler semantics unchanged.
+015220,9F,9F,012B4A,True,Entry unchanged; this does not prove handler semantics unchanged.
+015226,0B,0B,024830,True,Entry unchanged; this does not prove handler semantics unchanged.
+01522C,0C,0C,025106,True,Entry unchanged; this does not prove handler semantics unchanged.
+015232,04,04,027324,True,Entry unchanged; this does not prove handler semantics unchanged.
+015238,05,05,012A4A,True,Entry unchanged; this does not prove handler semantics unchanged.
+01523E,14,14,027510,True,Entry unchanged; this does not prove handler semantics unchanged.
+015244,1B,1B,0313D8,True,Entry unchanged; this does not prove handler semantics unchanged.
+01524A,1C,1C,030F7A,True,Entry unchanged; this does not prove handler semantics unchanged.
+015250,90,90,0128AE,True,Entry unchanged; this does not prove handler semantics unchanged.
+015256,06,06,031C7E,True,Entry unchanged; this does not prove handler semantics unchanged.
+01525C,07,07,031E0E,True,Entry unchanged; this does not prove handler semantics unchanged.
+015262,0A,0A,0128BC,True,Entry unchanged; this does not prove handler semantics unchanged.
+015268,43,43,012A66,True,Entry unchanged; this does not prove handler semantics unchanged.
+01526E,0D,0D,012B6E,True,Entry unchanged; this does not prove handler semantics unchanged.
+015274,6C,6C,012A9C,True,Entry unchanged; this does not prove handler semantics unchanged.
+01527A,6D,6D,012AF0,True,Entry unchanged; this does not prove handler semantics unchanged.
+015280,40,00,02DF0A,False,Command replaced by 00; shadowed by first identification entry. Original command has no matching table entry.
+015286,41,41,02DF60,True,Entry unchanged; this does not prove handler semantics unchanged.
+01528C,42,42,02DFFA,True,"Entry retained, handler prefix replaced with immediate B0 rejection path and zero payload length."
+015292,0E,00,02E09A,False,Command replaced by 00; shadowed by first identification entry. Original command has no matching table entry.
+015298,0F,0F,02E0D6,True,Entry unchanged; this does not prove handler semantics unchanged.
+01529E,22,22,0252DA,True,Entry unchanged; this does not prove handler semantics unchanged.
+0152A4,23,23,02537C,True,Entry unchanged; this does not prove handler semantics unchanged.
+0152AA,2B,2B,02541E,True,Entry unchanged; this does not prove handler semantics unchanged.

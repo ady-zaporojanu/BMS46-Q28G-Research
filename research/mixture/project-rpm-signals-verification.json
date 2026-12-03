@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4652,
+  "new_notes": 16,
+  "renamed_functions": [
+    {
+      "address": "0001a44a",
+      "old": "handle_Engine_RPM",
+      "new": "EngineSpeed_UpdateFilteredAndDelta",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001a5fe",
+      "old": "calculate_Engine_RPM",
+      "new": "EngineSpeed_UpdateFromFallbackCapture",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "c66fed881de89b64465c89ef5620a5ead15d89a73a540cf63b7b1a194e290032",
+  "fresh_import_verified": true,
+  "native_cases": 204776,
+  "firmware_modified": false,
+  "ecu_access": false
+}

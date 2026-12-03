@@ -1,0 +1,71 @@
+{
+  "time": "2026-11-17T16:16:26.792640",
+  "ecu": "SZM46",
+  "job": "CODIERUNG_LESEN",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.11,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "szm46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "CODIERUNG_LESEN"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "SZM46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "CODE": {
+        "type": 6,
+        "value": "C0 25 28 2C 25 28 2C 14 0A 01 FF 20 66 6D FA 3F 19"
+      },
+      "TELEGRAMM": {
+        "type": 7,
+        "value": "f515a0c025282c25282c140a01ff20666dfa3f1997"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      }
+    }
+  ]
+}

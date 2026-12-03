@@ -1,0 +1,693 @@
+{
+  "time": "2026-11-17T16:13:59.574198",
+  "ecu": "BMS46DS1",
+  "job": "_JOBS",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.234,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "bms46ds1"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "106"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_JOBS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "BMS46DS1"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "RAM_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ROM_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ECU_CONFIG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PRUEFCODE_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "IDENT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "AIF_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "IDENT_AIF"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_DIGITAL_OBDII"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INITIALISIERUNG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INFO"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "SEED_KEY"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_CODIER_CHECKSUMME"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_MOTORDREHZAHL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_MOTORTEMPERATUR"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_KUEHLW_AUSL_TEMPERATUR"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_AN_LUFTTEMPERATUR"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LAST"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_UBATT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_VERSORGUNG_DKP"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_VERSORGUNG_HFM_TAN_TMO_TKA"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_GESCHWINDIGKEIT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_DKP_SPANNUNG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_DKP_WINKEL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LMM_SPANNUNG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_KL15_SPANNUNG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_ZUENDWINKEL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LS_VKAT_SIGNAL_1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LS_NKAT_SIGNAL_1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LAMBDA_INTEGRATOR_1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LAMBDA_MUL_1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LAMBDA_ADD_1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_TE_TASTVERHAELTNIS"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_EINSPRITZZEIT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LMM_MASSE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LL_INTEGRATOR"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LL_SOLL_LUFTMASSE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LL_ADAPTION"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LL_SOLLDREHZAHL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_DK_ADAPTION"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_TE_ADAPTION"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_BSZ"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_E_LUEFTER_TV"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_KFK_TV"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LS_VKAT_HEIZUNG_TV_1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LS_NKAT_HEIZUNG_TV_1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LL_STELLER_TV"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_SYSTEMCHECK_LAUFUNRUHE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_DIGITAL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_UEBERDREH"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_EV_1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_EV_2"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_EV_3"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_EV_4"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_EV_1_AUS"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_EV_2_AUS"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_EV_3_AUS"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_EV_4_AUS"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_DISA"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_SSP"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_E_LUEFTER"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_LS_HEIZUNG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_LS_HEIZUNG_HK"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_TEV"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_KO"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_EKP"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_LL_STELLER"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_KF_THERMOSTAT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_SLP"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "START_SEK_LUFT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STOP_SEK_LUFT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_SLV"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "START_SLV"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STOP_SLV"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_QUICK_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_SHADOW_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LOESCHEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DIAGNOSE_ERHALTEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DIAGNOSE_ENDE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "SYSTEM_ADRESSEN_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "UPROG_EIN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "UPROG_AUS"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "CO_ABGLEICH_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "CO_ABGLEICH_VERSTELLEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "CO_ABGLEICH_PROGRAMMIEREN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "LL_ABGLEICH_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "LL_ABGLEICH_VERSTELLEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "LL_ABGLEICH_PROGRAMMIEREN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ADAPT_SELEKTIV_LOESCHEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ADAPT_LOESCHEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_SYNC_MODE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_SYNC_MODE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_L_SONDE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_INT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_MUL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_ADD"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LMM"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LL_LUFTBEDARF"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_DKP"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ABGAS_VARIANTE_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "LESEN_SYSTEMCHECK_LAUFUNRUHE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "START_SYSTEMCHECK_SEK_LUFT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STOP_SYSTEMCHECK_SEK_LUFT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "LESEN_SYSTEMCHECK_SEK_LUFT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PRUEFSTEMPEL_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PRUEFSTEMPEL_SCHREIBEN"
+      }
+    }
+  ]
+}

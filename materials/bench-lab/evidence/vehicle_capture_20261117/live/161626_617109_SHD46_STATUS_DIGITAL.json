@@ -1,0 +1,191 @@
+{
+  "time": "2026-11-17T16:16:26.617109",
+  "ecu": "SHD46",
+  "job": "STATUS_DIGITAL",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.125,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "shd46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_DIGITAL"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "SHD46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "_TEL_ANTWORT": {
+        "type": 7,
+        "value": "080ba0c0028200a100f6b4"
+      },
+      "STAT_EKS_AKTIV": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_HAND_TIPP": {
+        "type": 2,
+        "value": "8"
+      },
+      "STAT_DIAG_AKTIV": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_NORM_AKTIV": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_RSHDA_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_RSHDZ_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SSHDA_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SSHDH_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SSHDZ_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_U_LOW_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_HAND_A_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_HAND_H_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_HAND_S_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_HAND_Z_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_INKR_M_AKTIV": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_INKR_S_AKTIV": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_REV_ZU_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SICHER_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_THERMO_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TIPP_A_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TIPP_H_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TIPP_Z_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_U_HIGH_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_V_INKR_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_W_TRIG_AKTIV": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_DISABLE_AKTIV": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KOMFORT_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DIAG_RMA_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DIAG_RMZ_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_HAND_TIPP_TEXT": {
+        "type": 6,
+        "value": "nicht aktiv"
+      },
+      "STAT_POWER_ON_AKTIV": {
+        "type": 2,
+        "value": "0"
+      }
+    }
+  ]
+}

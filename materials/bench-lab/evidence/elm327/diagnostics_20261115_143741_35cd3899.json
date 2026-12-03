@@ -1,0 +1,57 @@
+{
+  "success": true,
+  "read_only": true,
+  "section": "codes",
+  "port": "COM7",
+  "pids": {
+    "1C": {
+      "raw_hex": "06",
+      "decoded": {
+        "raw_hex": "06",
+        "interpretation": "raw enumeration/bitmask retained"
+      }
+    }
+  },
+  "dtc": {
+    "stored": {
+      "status": "valid",
+      "codes": [
+        "P0170",
+        "P0130"
+      ]
+    },
+    "pending": {
+      "status": "valid",
+      "codes": [
+        "P0135",
+        "P0120",
+        "P0111"
+      ]
+    }
+  },
+  "vehicle_info": {
+    "support_status": "NO DATA",
+    "supported_pids": []
+  },
+  "adapter_voltage": "12.7V",
+  "supported_pids": [
+    "01",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "0C",
+    "0D",
+    "0E",
+    "0F",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "1C"
+  ],
+  "port_closed": true
+}

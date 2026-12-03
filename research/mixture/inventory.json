@@ -1,0 +1,353 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "scope": "Keyword/category selected inventory, not all fuel-related code.",
+  "functions": 57,
+  "levels": {
+    "TRANSFER_AND_STATIC_REVIEW": 11,
+    "PRIOR_EXECUTION_RECORDED_NOT_RERUN": 14,
+    "CATALOG_OR_STATIC_ONLY": 31,
+    "NATIVE_EXECUTION_THIS_STEP": 1
+  },
+  "new_native_cases": 8982,
+  "routine_instruction_coverage": "100/100",
+  "callers": [
+    {
+      "caller": "0001096e",
+      "site": "00010a8e",
+      "callee": "0001e05a",
+      "type": "UNCONDITIONAL_CALL",
+      "resolved_function": true
+    }
+  ],
+  "direct_references": [
+    {
+      "from": "0001d4fe",
+      "to": "00ff984b",
+      "type": "READ_WRITE",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001d502",
+      "to": "00ff984b",
+      "type": "READ_WRITE",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e0a6",
+      "to": "00ff984b",
+      "type": "READ_WRITE",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e0ac",
+      "to": "00ff984b",
+      "type": "READ_WRITE",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e0b8",
+      "to": "00ff984b",
+      "type": "READ_WRITE",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e0bc",
+      "to": "00ff984b",
+      "type": "READ",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e0c2",
+      "to": "00ff984b",
+      "type": "WRITE",
+      "source": "ANALYSIS",
+      "operand": 0
+    },
+    {
+      "from": "0001e0c4",
+      "to": "00ff9849",
+      "type": "WRITE",
+      "source": "ANALYSIS",
+      "operand": 0
+    },
+    {
+      "from": "0001e0c6",
+      "to": "00ff984a",
+      "type": "WRITE",
+      "source": "ANALYSIS",
+      "operand": 0
+    },
+    {
+      "from": "0001e0e2",
+      "to": "00ff984b",
+      "type": "READ_WRITE",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e0e6",
+      "to": "00ff984b",
+      "type": "READ",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e0f8",
+      "to": "00ff984b",
+      "type": "READ",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e100",
+      "to": "00ff875a",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "0001e106",
+      "to": "00ff9849",
+      "type": "READ",
+      "source": "ANALYSIS",
+      "operand": 0
+    },
+    {
+      "from": "0001e10c",
+      "to": "00ff875c",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "0001e112",
+      "to": "00ff984a",
+      "type": "READ",
+      "source": "ANALYSIS",
+      "operand": 0
+    },
+    {
+      "from": "0001e118",
+      "to": "00ff984b",
+      "type": "READ",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e11e",
+      "to": "000085e2",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "0001e126",
+      "to": "00ff984b",
+      "type": "READ",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e12e",
+      "to": "000085e2",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "0001e180",
+      "to": "00ff9849",
+      "type": "WRITE",
+      "source": "ANALYSIS",
+      "operand": 0
+    },
+    {
+      "from": "0001e18a",
+      "to": "00ff9849",
+      "type": "WRITE",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e190",
+      "to": "00ff984a",
+      "type": "WRITE",
+      "source": "ANALYSIS",
+      "operand": 0
+    },
+    {
+      "from": "0001e198",
+      "to": "00ff984a",
+      "type": "WRITE",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e1a0",
+      "to": "000085e2",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "0001e1a8",
+      "to": "00ff984b",
+      "type": "READ_WRITE",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e1ae",
+      "to": "00ff984b",
+      "type": "READ_WRITE",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "0001e1b2",
+      "to": "00ff984b",
+      "type": "READ_WRITE",
+      "source": "ANALYSIS",
+      "operand": 1
+    },
+    {
+      "from": "00021fc4",
+      "to": "00ff875a",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "00021fcc",
+      "to": "00ff875a",
+      "type": "WRITE",
+      "source": "DEFAULT",
+      "operand": 1
+    },
+    {
+      "from": "00021fd2",
+      "to": "00ff875c",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "00021fda",
+      "to": "00ff875c",
+      "type": "WRITE",
+      "source": "DEFAULT",
+      "operand": 1
+    },
+    {
+      "from": "000220da",
+      "to": "000085e2",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "0002217a",
+      "to": "00ff875a",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "00022188",
+      "to": "00ff875c",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "000221a0",
+      "to": "000085e2",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "000221b8",
+      "to": "000085e2",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "000222b6",
+      "to": "000085e2",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "00022362",
+      "to": "00ff875a",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "00022370",
+      "to": "00ff875c",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "00022388",
+      "to": "000085e2",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "000223a0",
+      "to": "000085e2",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "0002ac4a",
+      "to": "000085e2",
+      "type": "READ",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "0002de46",
+      "to": "00ff984b",
+      "type": "WRITE",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "0002de4c",
+      "to": "00ff9849",
+      "type": "WRITE",
+      "source": "DEFAULT",
+      "operand": 0
+    },
+    {
+      "from": "0002de52",
+      "to": "00ff984a",
+      "type": "WRITE",
+      "source": "DEFAULT",
+      "operand": 0
+    }
+  ],
+  "gaps": [
+    "Actual lambda correction chain and front/rear interaction need consolidated validation.",
+    "All adaptation group/reset semantics are not established.",
+    "Mapping diagnostic trims to every RAM producer requires a separate cross-check.",
+    "01E05A list ordering upstream and DTC helper storage/debounce not executed in this step."
+  ]
+}

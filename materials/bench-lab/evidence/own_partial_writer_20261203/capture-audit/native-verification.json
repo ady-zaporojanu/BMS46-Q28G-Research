@@ -1,0 +1,14 @@
+{
+  "NativeSequenceCompleted": true,
+  "IndependentUsbCaptureMatched": true,
+  "SingleCalibrationErase": true,
+  "Standard9600Mode": true,
+  "SourceSha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "BeforeSha256": "cf291dd1b497fdc55fbe165327680d34d75debf86134242e7d98b354c504885f",
+  "UnchangedCalibration": true,
+  "ProgrammingRequests": 159,
+  "TransferBlocks": 134,
+  "CalibrationBytes": 32752,
+  "PostResetReadbackVerified": false,
+  "Limitation": "Transfer/ACK verification only. Requires separate power-cycle and fresh readback evidence."
+}

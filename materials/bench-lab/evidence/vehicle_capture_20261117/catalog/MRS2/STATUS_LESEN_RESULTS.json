@@ -1,0 +1,1219 @@
+{
+  "time": "2026-11-17T16:14:09.384960",
+  "ecu": "MRS2",
+  "job": "_RESULTS",
+  "arguments": "STATUS_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.468,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "mrs2"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "83"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "MRS2"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "normalerweise OKAY"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GURT_F_ANGESCHNALLT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1 -> angeschnallt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GURT_BF_ANGESCHNALLT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1 -> angeschnallt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SITZ_BF_BELEGT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1 -> Beifahrersitz belegt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KINDERSITZ_BELEGT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1 -> Beifahrersitz belegt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK0_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK0 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK0_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK0 Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK0_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK0 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK0_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK0 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK1_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK1 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK1_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK1 Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK1_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK1 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK1_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK1 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK2_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK2 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK2_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK2 Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK2_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK2 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK2_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK2 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK3_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK3 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK3_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK3 Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK3_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK3 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK3_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK3 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK4_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK4 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK4_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK4 Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK4_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK4 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK4_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK4 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK5_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK5 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK5_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK5 Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK5_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK5 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK5_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK5 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK6_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK6 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK6_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK6Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK6_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK6 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK6_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK6 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK7_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK7 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK7_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK7 Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK7_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK7 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK7_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK7 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK8_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK8 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK8_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK8 Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK8_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK8 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK8_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK8 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK9_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK9 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK9_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK9 Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK9_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK9 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK9_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK9 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK10_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK10 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK10_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK10 Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK10_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK10 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK10_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK10 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK11_LECK_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK11 Leckwiderstand gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK11_LECK_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK11 Leckwiderstand gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK11_WID_SMALL_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK11 Widerstand zu klein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK11_WID_BIG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> ZK11 Widerstand zu gross"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GURTSCHL_BF_PLAUSI_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Plausibilitaet BF NIO"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KAS_BF_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Kabelanliegeschluss Gurtschloss Beifahrer gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KAS_BF_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Kabelanliegeschluss Gurtschloss Beifahrer gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NA_BF_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Nicht auswertbarer Fehler, Gurtschloss Beifahrer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GURTSCHL_F_PLAUSI_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Plausibilitaet F NIO"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KAS_F_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Kabelanliegeschluss Gurtschloss Fahrer gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KAS_F_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Kabelanliegeschluss Gurtschloss Fahrer gegen UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NA_F_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Nicht auswertbarer Fehler, Gurtschloss Fahrer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SBE_PLAUSI"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> SBE Plausibilitaet"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SBE_PLUS_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> SBE / KSE Leitung gegen Plus"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SBE_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> SBE / KSE Leitung gegen Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SBE_KOMM_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> SBE defekt  Kommunikationsstoerung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SBE_SCHLUSS_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> SBE defekt: Kurzschluss"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SBE_UNTERBRECHUNG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> SBE defekt: Unterbrechung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LAMPE_SCHLUSS_UBATT_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Fehlerlampe Schluss UBATT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LAMPE_SCHLUSS_MASSE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Fehlerlampe Schluss/ Unterbr. Masse"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_UNTERSPANNUNG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Unterspannungsfehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KSE_PLAUSI_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> KSE Plausibilitaet Analog + Digital NIO"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KSE_HARDWARE_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> KSE Hardware defekt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KSE_RESONATOR_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> KSE Resonator defekt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KSE_POSITION_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> Kindersitz falsch positioniert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KSE_ABSCHIRMUNG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> KSE Abschirmung / externe Stoerung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MRSA_R_FEHLER_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> MRSA_R sendet Fehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MRSA_L_FEHLER_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> MRSA_L sendet Fehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MRSA_R_KOMM_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> MRSA_R Kommunikationsfehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MRSA_L_KOMM_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> MRSA_L Kommunikationsfehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MRSA_L_LEITUNG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> MRSA_L Leitungsfehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MRSA_R_LEITUNG_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> MRSA_R Leitungsfehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MRSA_R_ALGO_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> MRSA_R falsche ALGO-Parameter"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MRSA_L_ALGO_IO"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 -> MRSA_L falsche ALGO-Parameter"
+      }
+    }
+  ]
+}

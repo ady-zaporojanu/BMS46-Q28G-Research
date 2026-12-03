@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "serial": "DEMO0002",
+  "application_sha256": "4bb2c047329e261920014386c41cca42af1ebf97f60a5997e163eea4f3cf0bac",
+  "application_path": "D:\\BMW Lab\\BMW Lab Identifier.exe",
+  "same_process": true,
+  "inter_read_delay_seconds": 1,
+  "runs": [
+    {
+      "run": 1,
+      "total_seconds": 61.8647518,
+      "transfer_seconds": 60.674114,
+      "retries": 0,
+      "partial_native_segments": 0,
+      "bytes": 32768,
+      "crc": "E868",
+      "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+      "diagnostic_samples": 1040,
+      "diagnostic_api_errors": 0,
+      "uart_error_samples": 0,
+      "max_diagnostic_call_ms": 0,
+      "port_close_api_verified": true,
+      "log": "D:\\BMW Lab\\logs\\identify_20261115_124827_612_d813a0.log",
+      "binary": "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261115_124929_482_629d9c1c_partial.bin"
+    }
+  ],
+  "mean_total_seconds": 61.8647518,
+  "mean_transfer_seconds": 60.674114,
+  "quickflash_historical_transfer_seconds": 60.316,
+  "quickflash_62_seconds_source": "User-reported UI time, not independently measured in this series",
+  "limits": "Successful reads do not establish the cause of earlier failures or guarantee future reliability. Power state was not independently measured."
+}

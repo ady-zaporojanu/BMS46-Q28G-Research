@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4718,
+  "new_notes": 10,
+  "renamed_functions": [
+    {
+      "address": "00019992",
+      "old": "UNKNOWN_FUN_019992",
+      "new": "Output_SetMaskAllFourChannels",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "00019a1c",
+      "old": "UNKNOWN_FUN_019A1C",
+      "new": "Output_ClearMaskAllFourChannels",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "000199b0",
+      "old": "UNKNOWN_FUN_0199B0",
+      "new": "Output_SetMaskMappedChannel",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "379e60a0c71014ba9f37eb10852a0c969d3575b072ac29f8dccd94319f8b8181",
+  "fresh_import_verified": true,
+  "native_cases": 265256,
+  "firmware_modified": false,
+  "ecu_access": false
+}

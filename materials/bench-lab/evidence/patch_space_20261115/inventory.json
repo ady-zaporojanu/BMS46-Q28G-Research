@@ -1,0 +1,492 @@
+{
+  "scope": "Offline analysis of saved capture only; no serial access or firmware mutation.",
+  "capture": "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261115_134500_342_951d1518_full_logical.bin",
+  "sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5",
+  "capture_timestamp_as_stored": "2026-11-15T13:45:00.3482975Z",
+  "address_convention": "Full-image offsets; end exclusive. Not partial-file offsets.",
+  "read_bytes": 211136,
+  "excluded_synthetic_bytes": 51008,
+  "excluded_synthetic_ranges": [
+    {
+      "start": "004000",
+      "end_exclusive": "008000",
+      "bytes": 16384
+    },
+    {
+      "start": "01335E",
+      "end_exclusive": "014000",
+      "bytes": 3234
+    },
+    {
+      "start": "037562",
+      "end_exclusive": "03F000",
+      "bytes": 31390
+    }
+  ],
+  "minimum_ff_run": 128,
+  "candidates": [
+    {
+      "start": "00375A",
+      "end_exclusive": "003D00",
+      "bytes": 1446,
+      "pattern": "FF",
+      "region": "boot",
+      "stock_identical": true,
+      "ghidra_reference_annotations_into_range": [
+        "; XREF OUT: DATA to 00ffff0a | DATA to 00003c18",
+        "; XREF OUT: DATA to 00ffff0a | DATA to 00003c18",
+        "; XREF OUT: WRITE to 00ffff3a | DATA to 00003c18",
+        "; XREF OUT: DATA to 00ffff0a | DATA to 00003c18"
+      ],
+      "status": "CANDIDATE_ONLY_NOT_APPROVED",
+      "limits": "Ghidra annotations may include scalar constants mistaken for pointers. Absence is not proof of no references. Indirect/table accesses, erase sectors, writer behavior and runtime reachability not resolved."
+    },
+    {
+      "start": "00B840",
+      "end_exclusive": "00FFF6",
+      "bytes": 18358,
+      "pattern": "FF",
+      "region": "calibration",
+      "stock_identical": true,
+      "ghidra_reference_annotations_into_range": [
+        "; XREF OUT: DATA to 0000c0c1",
+        "; XREF OUT: DATA to 0000c0c1",
+        "; XREF OUT: DATA to 0000ff00 | DATA to Stack[-0x34]",
+        "; XREF OUT: WRITE to 00ff845a | DATA to 0000dd00",
+        "; XREF OUT: WRITE to 00ff97fa | DATA to 0000dd00",
+        "; XREF OUT: WRITE to 00ff97f8 | DATA to 0000dd00",
+        "; XREF OUT: DATA to 0000cf00",
+        "; XREF OUT: WRITE to 00ff830a | DATA to 0000cf00",
+        "; XREF OUT: WRITE to 00ff8496 | DATA to 0000ff00",
+        "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xe]",
+        "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xc]",
+        "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xa]",
+        "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xe]",
+        "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xc]",
+        "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xa]",
+        "; XREF OUT: READ to 00003f64 | DATA to 0000d7a8",
+        "; XREF OUT: READ to 00003f66 | DATA to 0000c7b4",
+        "; XREF OUT: READ to 00003f68 | DATA to 0000ffbc",
+        "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xa]",
+        "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0x8]",
+        "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0x6]",
+        "; XREF OUT: READ to 00003f64 | DATA to 0000d7a8",
+        "; XREF OUT: READ to 00003f66 | DATA to 0000c7b4",
+        "; XREF OUT: READ to 00003f68 | DATA to 0000ffbc",
+        "; XREF OUT: DATA to 0000daa3",
+        "; XREF OUT: DATA to 0000daa3",
+        "; XREF OUT: DATA to 0000daa3",
+        "; XREF OUT: READ to 00003f64 | DATA to 0000d7a8",
+        "; XREF OUT: READ to 00003f66 | DATA to 0000c7b4",
+        "; XREF OUT: READ to 00003f68 | DATA to 0000ffbc",
+        "; XREF OUT: DATA to 0000daa3",
+        "; XREF OUT: DATA to 0000daa3",
+        "; XREF OUT: DATA to 0000daa3",
+        "; XREF OUT: WRITE to 00ff982e | DATA to 0000f9d0 | WRITE to 00ff9830",
+        "; XREF OUT: DATA to 0000fefe | DATA to Stack[-0x14]",
+        "; XREF OUT: WRITE to 00ff983e | DATA to 0000f800",
+        "; XREF OUT: WRITE to 00ff891c | DATA to 0000ff00",
+        "; XREF OUT: WRITE to 00ff95fc | DATA to 0000daa3",
+        "; XREF OUT: WRITE to 00ff9600 | DATA to 0000daa3",
+        "; XREF OUT: WRITE to 00ff9604 | DATA to 0000daa3",
+        "; XREF OUT: DATA to 0000d7a8 | WRITE to Stack[-0x10]",
+        "; XREF OUT: DATA to 0000c7b4 | WRITE to Stack[-0xc]",
+        "; XREF OUT: DATA to 0000ffbc | WRITE to Stack[-0x8]",
+        "; XREF OUT: DATA to 0000daa3",
+        "; XREF OUT: DATA to 0000daa3",
+        "; XREF OUT: DATA to 0000daa3",
+        "; XREF OUT: DATA to 0000daa3 | READ to Stack[-0x10]",
+        "; XREF OUT: DATA to 0000daa3 | READ to Stack[-0x10]",
+        "; XREF OUT: DATA to 0000daa3 | READ to Stack[-0xc]"
+      ],
+      "status": "CANDIDATE_ONLY_NOT_APPROVED",
+      "limits": "Ghidra annotations may include scalar constants mistaken for pointers. Absence is not proof of no references. Indirect/table accesses, erase sectors, writer behavior and runtime reachability not resolved."
+    },
+    {
+      "start": "014160",
+      "end_exclusive": "014200",
+      "bytes": 160,
+      "pattern": "FF",
+      "region": "application",
+      "stock_identical": true,
+      "ghidra_reference_annotations_into_range": [],
+      "status": "CANDIDATE_ONLY_NOT_APPROVED",
+      "limits": "Ghidra annotations may include scalar constants mistaken for pointers. Absence is not proof of no references. Indirect/table accesses, erase sectors, writer behavior and runtime reachability not resolved."
+    },
+    {
+      "start": "03F000",
+      "end_exclusive": "03FCB0",
+      "bytes": 3248,
+      "pattern": "FF",
+      "region": "upper_flash_unclassified",
+      "stock_identical": true,
+      "ghidra_reference_annotations_into_range": [],
+      "status": "CANDIDATE_ONLY_NOT_APPROVED",
+      "limits": "Ghidra annotations may include scalar constants mistaken for pointers. Absence is not proof of no references. Indirect/table accesses, erase sectors, writer behavior and runtime reachability not resolved."
+    },
+    {
+      "start": "03FD8E",
+      "end_exclusive": "03FFFC",
+      "bytes": 622,
+      "pattern": "FF",
+      "region": "upper_flash_unclassified",
+      "stock_identical": true,
+      "ghidra_reference_annotations_into_range": [],
+      "status": "CANDIDATE_ONLY_NOT_APPROVED",
+      "limits": "Ghidra annotations may include scalar constants mistaken for pointers. Absence is not proof of no references. Indirect/table accesses, erase sectors, writer behavior and runtime reachability not resolved."
+    }
+  ],
+  "existing_patch_signatures": [
+    {
+      "start": "010BA2",
+      "end_exclusive": "010BA8",
+      "bytes": 6,
+      "purpose": "fuel hook",
+      "v134f_match": true
+    },
+    {
+      "start": "010BF2",
+      "end_exclusive": "010BF8",
+      "bytes": 6,
+      "purpose": "timing hook",
+      "v134f_match": true
+    },
+    {
+      "start": "02DF0A",
+      "end_exclusive": "02DF3C",
+      "bytes": 50,
+      "purpose": "fuel wrapper",
+      "v134f_match": true
+    },
+    {
+      "start": "02E010",
+      "end_exclusive": "02E020",
+      "bytes": 16,
+      "purpose": "modified diagnostic callback",
+      "v134f_match": true
+    },
+    {
+      "start": "02E020",
+      "end_exclusive": "02E084",
+      "bytes": 100,
+      "purpose": "double press state code",
+      "v134f_match": true
+    },
+    {
+      "start": "02E09A",
+      "end_exclusive": "02E0C4",
+      "bytes": 42,
+      "purpose": "timing code",
+      "v134f_match": true
+    },
+    {
+      "start": "015280",
+      "end_exclusive": "015281",
+      "bytes": 1,
+      "purpose": "disabled diagnostic entry",
+      "v134f_match": true
+    },
+    {
+      "start": "015292",
+      "end_exclusive": "015293",
+      "bytes": 1,
+      "purpose": "disabled diagnostic entry",
+      "v134f_match": true
+    }
+  ],
+  "comparisons": [
+    {
+      "reference": "canonical",
+      "different_read_bytes": 276,
+      "runs": [
+        {
+          "start": "003F64",
+          "end_exclusive": "003F70",
+          "bytes": 12
+        },
+        {
+          "start": "008000",
+          "end_exclusive": "008004",
+          "bytes": 4
+        },
+        {
+          "start": "010BA6",
+          "end_exclusive": "010BA8",
+          "bytes": 2
+        },
+        {
+          "start": "010BF6",
+          "end_exclusive": "010BF8",
+          "bytes": 2
+        },
+        {
+          "start": "0144B0",
+          "end_exclusive": "0144CA",
+          "bytes": 26
+        },
+        {
+          "start": "015280",
+          "end_exclusive": "015281",
+          "bytes": 1
+        },
+        {
+          "start": "015292",
+          "end_exclusive": "015293",
+          "bytes": 1
+        },
+        {
+          "start": "028E27",
+          "end_exclusive": "028E28",
+          "bytes": 1
+        },
+        {
+          "start": "02905B",
+          "end_exclusive": "02905C",
+          "bytes": 1
+        },
+        {
+          "start": "02965E",
+          "end_exclusive": "02965F",
+          "bytes": 1
+        },
+        {
+          "start": "02968A",
+          "end_exclusive": "02968C",
+          "bytes": 2
+        },
+        {
+          "start": "02DF0A",
+          "end_exclusive": "02DF1A",
+          "bytes": 16
+        },
+        {
+          "start": "02DF1B",
+          "end_exclusive": "02DF38",
+          "bytes": 29
+        },
+        {
+          "start": "02DF3A",
+          "end_exclusive": "02DF3C",
+          "bytes": 2
+        },
+        {
+          "start": "02E010",
+          "end_exclusive": "02E024",
+          "bytes": 20
+        },
+        {
+          "start": "02E025",
+          "end_exclusive": "02E028",
+          "bytes": 3
+        },
+        {
+          "start": "02E029",
+          "end_exclusive": "02E036",
+          "bytes": 13
+        },
+        {
+          "start": "02E037",
+          "end_exclusive": "02E053",
+          "bytes": 28
+        },
+        {
+          "start": "02E054",
+          "end_exclusive": "02E06E",
+          "bytes": 26
+        },
+        {
+          "start": "02E06F",
+          "end_exclusive": "02E072",
+          "bytes": 3
+        },
+        {
+          "start": "02E073",
+          "end_exclusive": "02E082",
+          "bytes": 15
+        },
+        {
+          "start": "02E083",
+          "end_exclusive": "02E084",
+          "bytes": 1
+        },
+        {
+          "start": "02E09A",
+          "end_exclusive": "02E0A4",
+          "bytes": 10
+        },
+        {
+          "start": "02E0A5",
+          "end_exclusive": "02E0AC",
+          "bytes": 7
+        },
+        {
+          "start": "02E0AD",
+          "end_exclusive": "02E0C0",
+          "bytes": 19
+        },
+        {
+          "start": "02E0C1",
+          "end_exclusive": "02E0C4",
+          "bytes": 3
+        },
+        {
+          "start": "037560",
+          "end_exclusive": "037562",
+          "bytes": 2
+        },
+        {
+          "start": "03FD20",
+          "end_exclusive": "03FD24",
+          "bytes": 4
+        },
+        {
+          "start": "03FD25",
+          "end_exclusive": "03FD27",
+          "bytes": 2
+        },
+        {
+          "start": "03FD48",
+          "end_exclusive": "03FD4B",
+          "bytes": 3
+        },
+        {
+          "start": "03FD4D",
+          "end_exclusive": "03FD4E",
+          "bytes": 1
+        },
+        {
+          "start": "03FD63",
+          "end_exclusive": "03FD64",
+          "bytes": 1
+        },
+        {
+          "start": "03FD66",
+          "end_exclusive": "03FD67",
+          "bytes": 1
+        },
+        {
+          "start": "03FD68",
+          "end_exclusive": "03FD6D",
+          "bytes": 5
+        },
+        {
+          "start": "03FD6E",
+          "end_exclusive": "03FD70",
+          "bytes": 2
+        },
+        {
+          "start": "03FD7F",
+          "end_exclusive": "03FD84",
+          "bytes": 5
+        },
+        {
+          "start": "03FD85",
+          "end_exclusive": "03FD87",
+          "bytes": 2
+        }
+      ]
+    },
+    {
+      "reference": "archived_v134f",
+      "different_read_bytes": 75,
+      "runs": [
+        {
+          "start": "003F64",
+          "end_exclusive": "003F70",
+          "bytes": 12
+        },
+        {
+          "start": "008000",
+          "end_exclusive": "008004",
+          "bytes": 4
+        },
+        {
+          "start": "0144B0",
+          "end_exclusive": "0144CA",
+          "bytes": 26
+        },
+        {
+          "start": "028E27",
+          "end_exclusive": "028E28",
+          "bytes": 1
+        },
+        {
+          "start": "02905B",
+          "end_exclusive": "02905C",
+          "bytes": 1
+        },
+        {
+          "start": "02965E",
+          "end_exclusive": "02965F",
+          "bytes": 1
+        },
+        {
+          "start": "02968A",
+          "end_exclusive": "02968C",
+          "bytes": 2
+        },
+        {
+          "start": "037560",
+          "end_exclusive": "037562",
+          "bytes": 2
+        },
+        {
+          "start": "03FD20",
+          "end_exclusive": "03FD24",
+          "bytes": 4
+        },
+        {
+          "start": "03FD25",
+          "end_exclusive": "03FD27",
+          "bytes": 2
+        },
+        {
+          "start": "03FD48",
+          "end_exclusive": "03FD4B",
+          "bytes": 3
+        },
+        {
+          "start": "03FD4D",
+          "end_exclusive": "03FD4E",
+          "bytes": 1
+        },
+        {
+          "start": "03FD63",
+          "end_exclusive": "03FD64",
+          "bytes": 1
+        },
+        {
+          "start": "03FD66",
+          "end_exclusive": "03FD67",
+          "bytes": 1
+        },
+        {
+          "start": "03FD68",
+          "end_exclusive": "03FD6D",
+          "bytes": 5
+        },
+        {
+          "start": "03FD6E",
+          "end_exclusive": "03FD70",
+          "bytes": 2
+        },
+        {
+          "start": "03FD7F",
+          "end_exclusive": "03FD84",
+          "bytes": 5
+        },
+        {
+          "start": "03FD85",
+          "end_exclusive": "03FD87",
+          "bytes": 2
+        }
+      ]
+    }
+  ],
+  "ram": {
+    "FF83D8-FF83DB": "Reserved by existing archived/matched patch; do not allocate again.",
+    "FF84FC-FF84FF": "Excluded: historical collision and stock-code writers; not free.",
+    "other": "No new RAM region certified. Requires indirect accesses, stack and peripheral mapping."
+  },
+  "conclusion": "No region approved for new writes. Saved capture matches selected v1.34F patch regions, not entire reference image; current vehicle image not freshly verified."
+}

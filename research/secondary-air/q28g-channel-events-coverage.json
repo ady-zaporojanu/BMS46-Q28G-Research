@@ -1,0 +1,105 @@
+{
+  "native_result": "q28g-channel-events-native.json",
+  "native_result_sha256": "2d1dd5fd198d70c18e491eb2fcd925f1b0346df2ab48d5d2f05e2acdcf4f9e72",
+  "coverage": [
+    {
+      "function": "0001b9c8",
+      "instructions": 163,
+      "executed": 163,
+      "missing": []
+    },
+    {
+      "function": "0001964e",
+      "instructions": 58,
+      "executed": 58,
+      "missing": []
+    },
+    {
+      "function": "00010dbc",
+      "instructions": 42,
+      "executed": 12,
+      "missing": [
+        "00010dd0",
+        "00010dd2",
+        "00010dd6",
+        "00010dd8",
+        "00010ddc",
+        "00010de0",
+        "00010de2",
+        "00010de6",
+        "00010dee",
+        "00010df0",
+        "00010df6",
+        "00010df8",
+        "00010dfa",
+        "00010dfe",
+        "00010e00",
+        "00010e04",
+        "00010e06",
+        "00010e08",
+        "00010e0c",
+        "00010e0e",
+        "00010e10",
+        "00010e16",
+        "00010e1e",
+        "00010e22",
+        "00010e24",
+        "00010e2a",
+        "00010e2e",
+        "00010e36",
+        "00010e3c",
+        "00010e40"
+      ]
+    },
+    {
+      "function": "00018792",
+      "instructions": 11,
+      "executed": 11,
+      "missing": []
+    },
+    {
+      "function": "00018766",
+      "instructions": 8,
+      "executed": 8,
+      "missing": []
+    },
+    {
+      "function": "000187ae",
+      "instructions": 46,
+      "executed": 46,
+      "missing": []
+    },
+    {
+      "function": "0001884c",
+      "instructions": 47,
+      "executed": 47,
+      "missing": []
+    },
+    {
+      "function": "00011842",
+      "instructions": 2,
+      "executed": 2,
+      "missing": []
+    },
+    {
+      "function": "0001bc48",
+      "instructions": 60,
+      "executed": 54,
+      "missing": [
+        "0001bc96",
+        "0001bc9a",
+        "0001bc9e",
+        "0001bca0",
+        "0001bca6",
+        "0001bca8"
+      ]
+    },
+    {
+      "function": "0001b8d4",
+      "instructions": 55,
+      "executed": 55,
+      "missing": []
+    }
+  ],
+  "scope": "Full channel-event callers1B9C8 and1964E linked to recovery/SAP with real callees. Modeled TPU completion and one explicit pending-IRQ arrival experiment; normal scheduler, full IRQ progression and physical timing remain open."
+}

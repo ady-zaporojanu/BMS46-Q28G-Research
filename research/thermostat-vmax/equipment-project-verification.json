@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "method": "Import saved packed follow-up into a fresh project and verify without mutation",
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "function_count": 757,
+  "renamed_function_comments_checked": 6,
+  "callback_boundaries_verified": true,
+  "packed_program": "Q28G_thermostat_equipment_annotated.gzf",
+  "packed_sha256": "17f073d8f19595f6ad9fbb02863a96b439ac684d7b3e16c823e96ef73e1352b8",
+  "equipment_comments_verified": 14,
+  "prior_instructions_types_memory_references_symbols_unchanged": true,
+  "prior_function_structures_and_names_preserved": 757,
+  "new_evidence_instructions": 594,
+  "prior_comments_preserved_or_appended": 4525
+}

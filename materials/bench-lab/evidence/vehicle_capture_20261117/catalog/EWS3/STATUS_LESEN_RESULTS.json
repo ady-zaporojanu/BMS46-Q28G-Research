@@ -1,0 +1,519 @@
+{
+  "time": "2026-11-17T16:14:07.391517",
+  "ecu": "EWS3",
+  "job": "_RESULTS",
+  "arguments": "STATUS_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.203,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ews3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "33"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "EWS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, ERROR_.."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ANLASSER_FREIGESCHALTET"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ANLASSER_AUS_DREHZAHL"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ANLASSER_AUS_P_N"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ANLASSER_AUS_ZV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ANLASSER_AUS_BC"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WEITERE_SELBSTINIT_KEYS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1, noch nicht alle zur Selbstinitialisierung freigeschalteten Schluessel initialisiert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DME_LEITUNG_FREI"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EWS_JUNGFRAEULICH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_P_N_EINGANG"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KL_R_EINGANG"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KL_R_EINGANG_KBUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZV_GESICHERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BC_CODE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KBUS_FREI_OHNE_KEY"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1, Freischaltung ueber KBUS ohne Schluessel moeglich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FREI_KBUS_UND_KEY"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1, Freischaltung nur mit Schluessel und KBUS-Telegramm"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MOTORDREHZAHL_KBUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "(5 bis 254)/0.3 1/s"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AKTUELLE_SCHLUESSELNUMMER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 bis 9"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHLUESSEL_SENDET"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, Datenformat stimmt, Schluessel wird identifiziert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHLUESSEL_GESPERRT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHLUESSEL_NIO_ID"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHLUESSEL_NIO_PW"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHLUESSEL_NIO_WC"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KBUS_NOTWENDIG"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1, zusaetzliche K-Bus-Freischaltung fuer diesen Schluessel notwendig"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AKTUELLE_SCHLUESSEL_ID"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "10 Bytes vom Block 3 im Schluessel"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AKTUELLE_SCHLUESSEL_ID_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "8 Byte"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AKTUELLER_WC"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "12 Byte"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AKTUELLER_WC_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "12 Byte"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VORGABE_DME"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VORGABE_ANLASSERRELAIS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VORGABE_DME_AUSFUEHREN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VORGABE_ANLASSERRELAIS_AUSFUEHREN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0, wenn FALSE / 1, wenn TRUE"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    }
+  ]
+}

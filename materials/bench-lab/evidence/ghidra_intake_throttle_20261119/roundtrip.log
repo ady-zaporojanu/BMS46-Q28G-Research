@@ -1,0 +1,58 @@
+[0.032s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "ghidra.GhidraClassLoader"). To use archived non-system classes, this property must not be set
+INFO  Using log config file: jar:file:/D:/BMS46/ghidra_12.1.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\REDACTED\AppData\Roaming\ghidra\ghidra_12.1.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\REDACTED\AppData\Roaming\ghidra\ghidra_12.1.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1990 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4773 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/D:/BMS46/ghidra_12.1.2_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating temporary project: D:\BMW Lab\evidence\ghidra_intake_throttle_20261119\roundtrip\Q28G_Intake_Throttle_Verify (HeadlessAnalyzer)  
+INFO  Creating project: D:\BMW Lab\evidence\ghidra_intake_throttle_20261119\roundtrip\Q28G_Intake_Throttle_Verify (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: D:\BMW Lab\evidence\ghidra_intake_throttle_20261119\roundtrip\Q28G_Intake_Throttle_Verify (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_intake_throttle_annotated.gzf (HeadlessAnalyzer)  
+INFO  Using Loader: GZF Input Format (ProgramLoader)  
+INFO  Using Language/Compiler: null (ProgramLoader)  
+INFO  Using Library Search Path: [., C:\Windows\SysWOW64, C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin, C:\Windows\Sun\Java\bin, C:\Windows\system32, C:\Windows, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\powershell, C:\Users\REDACTED\.codex\tmp\arg0-windows\codex-arg0nCAxbQ, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\libheif\libheif\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\jxrlib\jxrlib\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\poppler\Library\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\tectonic, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\bin\override, C:\Program Files (x86)\Common Files\Oracle\Java\java8path, C:\Program Files (x86)\Common Files\Oracle\Java\javapath, C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin, C:\Program Files\PlasticSCM5\server, C:\Program Files\PlasticSCM5\client, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\ProgramData\chocolatey\bin, C:\Program Files\CMake\bin, C:\Program Files\dotnet\, C:\Program Files\Docker\Docker\resources\bin, C:\Program Files\Git\cmd, C:\ProgramData\nvm, C:\nvm4w\nodejs, C:\Program Files\Microsoft VS Code\bin, C:\Program Files (x86)\Yarn\bin\, C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR, C:\Program Files\nodejs\, C:\tools\php84, C:\ProgramData\ComposerSetup\bin, C:\ediabas\bin, C:\Users\REDACTED\AppData\Local\Programs\Python\Python310\, C:\Program Files\Microsoft VS Code\bin\copilot-shim, C:\Program Files\PowerShell\7\, C:\Users\REDACTED\.cargo\bin, C:\Users\REDACTED\AppData\Local\Programs\Python\Python310\Scripts\, C:\Users\REDACTED\AppData\Local\Microsoft\WindowsApps, C:\Program Files\Oracle\VirtualBox, C:\Users\REDACTED\.pyenv\pyenv-win\bin, C:\Users\REDACTED\.pyenv\pyenv-win\shims, C:\Users\REDACTED\AppData\Local\Yarn\bin, C:\Users\REDACTED\AppData\Local\Microsoft\WinGet\Packages\pnpm.pnpm_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\REDACTED\AppData\Local\Microsoft\WinGet\Packages\SQLite.SQLite_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\REDACTED\AppData\Roaming\npm, C:\Users\REDACTED\AppData\Roaming\Composer\vendor\bin, C:\Users\REDACTED\.lmstudio\bin, C:\Users\REDACTED\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.1.2-full_build\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\bin\fallback, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\node\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\git\cmd, C:\Program Files\WindowsApps\OpenAI.Codex_26.1111.2228.0_x64__2p2nqsd0c76g0\app\resources] (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ApplyIntakeThrottleFindings.java 'verify'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts\ApplyIntakeThrottleFindings.java (HeadlessAnalyzer)  
+INFO  ApplyIntakeThrottleFindings.java> BMS46_INTAKE_THROTTLE_VERIFIED notes=17 ROM_UNCHANGED=d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d (GhidraScript)  
+INFO  REPORT: Execute script: ExportPrivateEvidence.java 'D:\BMW Lab\evidence\ghidra_intake_throttle_20261119\roundtrip-raw'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts\ExportPrivateEvidence.java (HeadlessAnalyzer)  
+INFO  ExportPrivateEvidence.java> BMS46_READ_ONLY_SNAPSHOT_COMPLETE D:\BMW Lab\evidence\ghidra_intake_throttle_20261119\roundtrip-raw\_Untitled (GhidraScript)  
+INFO  REPORT: Discarded file import due to readOnly option: /Q28G_intake_throttle_annotated (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

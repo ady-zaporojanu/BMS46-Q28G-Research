@@ -1,0 +1,781 @@
+[
+  {
+    "site": 149604,
+    "ram": 16745272,
+    "offsets": [
+      3,
+      4
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149626,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_MOTORDREHZAHL",
+        "result_name": "STATUS_MOTORDREHZAHL_WERT",
+        "forward_formula": "X * (0.15625) + (0)",
+        "unit": "1/min",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0xED50"
+      },
+      {
+        "job_name": "STATUS_MOTORDREHZAHL",
+        "result_name": "STAT_MOTORDREHZAHL_WERT",
+        "forward_formula": "X * (0.15625) + (0)",
+        "unit": "1/min",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0xED26"
+      }
+    ],
+    "machine_code": "3d7900ff8338fffe2053115400032053116d00010004",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149626,
+    "ram": 16745236,
+    "offsets": [
+      5,
+      6
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149648,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_MOTORTEMPERATUR",
+        "result_name": "STATUS_MOTORTEMPERATUR_WERT",
+        "forward_formula": "X * (0.0029297) + (-48)",
+        "unit": "Grad C",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0xF186"
+      },
+      {
+        "job_name": "STATUS_MOTORTEMPERATUR",
+        "result_name": "STAT_MOTORTEMPERATUR_WERT",
+        "forward_formula": "X * (0.0029297) + (-48)",
+        "unit": "Grad C",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0xF15A"
+      }
+    ],
+    "machine_code": "3d7900ff8314fffe2053115400052053116d00010006",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149648,
+    "ram": 16745248,
+    "offsets": [
+      7,
+      8
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149670,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_AN_LUFTTEMPERATUR",
+        "result_name": "STATUS_AN_LUFTTEMPERATUR_WERT",
+        "forward_formula": "X * (0.0029297) + (-48)",
+        "unit": "Grad C",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0xF9DE"
+      },
+      {
+        "job_name": "STATUS_AN_LUFTTEMPERATUR",
+        "result_name": "STAT_AN_LUFTTEMPERATUR_WERT",
+        "forward_formula": "X * (0.0029297) + (-48)",
+        "unit": "Grad C",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0xF9B0"
+      }
+    ],
+    "machine_code": "3d7900ff8320fffe2053115400072053116d00010008",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149672,
+    "ram": 16745340,
+    "offsets": [
+      9
+    ],
+    "storage": "u8",
+    "transport": "byte",
+    "evidence_end": 149680,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_LAST",
+        "result_name": "STAT_LAST_WERT",
+        "forward_formula": "X * (3.0) + (0)",
+        "unit": "mg/AS/Zylinder",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0xFD91"
+      }
+    ],
+    "machine_code": "117900ff837c0009",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149682,
+    "ram": 16745258,
+    "offsets": [
+      10
+    ],
+    "storage": "u8",
+    "transport": "byte",
+    "evidence_end": 149690,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_UBATT",
+        "result_name": "STATUS_UBATT_WERT",
+        "forward_formula": "X * (0.0948) + (0)",
+        "unit": "V",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x10158"
+      },
+      {
+        "job_name": "STATUS_UBATT",
+        "result_name": "STAT_UBATT_WERT",
+        "forward_formula": "X * (0.0948) + (0)",
+        "unit": "V",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x10136"
+      }
+    ],
+    "machine_code": "117900ff832a000a",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149692,
+    "ram": 16745261,
+    "offsets": [
+      11
+    ],
+    "storage": "u8",
+    "transport": "byte",
+    "evidence_end": 149700,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_GESCHWINDIGKEIT",
+        "result_name": "STAT_GESCHWINDIGKEIT_WERT",
+        "forward_formula": "X * (1) + (0)",
+        "unit": "km/h",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x10D0A"
+      }
+    ],
+    "machine_code": "117900ff832d000b",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149700,
+    "ram": 16745618,
+    "offsets": [
+      12,
+      13
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149722,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_DKP",
+        "result_name": "STATUS_DKP_WERT",
+        "forward_formula": "X * (0.000076369) + (0)",
+        "unit": "V",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x3788A"
+      },
+      {
+        "job_name": "STATUS_DKP_SPANNUNG",
+        "result_name": "STAT_DKP_SPANNUNG_WERT",
+        "forward_formula": "X * (0.000076369) + (0)",
+        "unit": "V",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x11115"
+      }
+    ],
+    "machine_code": "3d7900ff8492fffe20531154000c2053116d0001000d",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149722,
+    "ram": 16745326,
+    "offsets": [
+      14,
+      15
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149744,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_LMM_SPANNUNG",
+        "result_name": "STAT_LMM_SPANNUNG_WERT",
+        "forward_formula": "X * (0.000076295) + (0)",
+        "unit": "V",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x11BA7"
+      }
+    ],
+    "machine_code": "3d7900ff836efffe20531154000e2053116d0001000f",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149746,
+    "ram": 16745590,
+    "offsets": [
+      16
+    ],
+    "storage": "u8",
+    "transport": "byte",
+    "evidence_end": 149754,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_ZUENDWINKEL",
+        "result_name": "STAT_ZUENDWINKEL_WERT",
+        "forward_formula": "X * (0.75) + (-22.5)",
+        "unit": "Grad KW",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x1234D"
+      }
+    ],
+    "machine_code": "117900ff84760010",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149756,
+    "ram": 16745730,
+    "offsets": [
+      17
+    ],
+    "storage": "u8",
+    "transport": "byte",
+    "evidence_end": 149764,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_INT",
+        "result_name": "STATUS_INT_WERT",
+        "forward_formula": "X * (0.0078152) + (0)",
+        "unit": "[1]",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x364CF"
+      },
+      {
+        "job_name": "STATUS_LAMBDA_INTEGRATOR_1",
+        "result_name": "STAT_LAMBDA_INTEGRATOR_1_WERT",
+        "forward_formula": "X * (0.0078152) + (0)",
+        "unit": "[1]",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x12F0D"
+      }
+    ],
+    "machine_code": "117900ff85020011",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149776,
+    "ram": 16745134,
+    "offsets": [
+      19,
+      20
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149798,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_EINSPRITZZEIT",
+        "result_name": "STAT_EINSPRITZZEIT_WERT",
+        "forward_formula": "X * (0.004) + (0)",
+        "unit": "ms",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x13ECA"
+      }
+    ],
+    "machine_code": "3d7900ff82aefffe2053115400132053116d00010014",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149798,
+    "ram": 16745330,
+    "offsets": [
+      21,
+      22
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149820,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_LL_LUFTBEDARF",
+        "result_name": "STATUS_LL_LUFTBEDARF_WERT",
+        "forward_formula": "X * (0.2) + (0)",
+        "unit": "kg/h",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x3747F"
+      },
+      {
+        "job_name": "STATUS_LMM",
+        "result_name": "STATUS_LMM_WERT",
+        "forward_formula": "X * (0.2) + (0)",
+        "unit": "kg/h",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x37098"
+      },
+      {
+        "job_name": "STATUS_LMM_MASSE",
+        "result_name": "STAT_LMM_MASSE_WERT",
+        "forward_formula": "X * (0.2) + (0)",
+        "unit": "kg/h",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x142BF"
+      }
+    ],
+    "machine_code": "3d7900ff8372fffe2053115400152053116d00010016",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149820,
+    "ram": 16745562,
+    "offsets": [
+      23,
+      24
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149842,
+    "existing_prg_results": [],
+    "machine_code": "3d7900ff845afffe2053115400172053116d00010018",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149842,
+    "ram": 16745520,
+    "offsets": [
+      25,
+      26
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149864,
+    "existing_prg_results": [],
+    "machine_code": "3d7900ff8430fffe2053115400192053116d0001001a",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149892,
+    "ram": 16750576,
+    "offsets": [
+      29,
+      30
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149914,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_LAMBDA_MUL_1",
+        "result_name": "STAT_LAMBDA_MUL_1_WERT",
+        "forward_formula": "X * (0.00003052) + (0)",
+        "unit": "[1]",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x1331D"
+      },
+      {
+        "job_name": "STATUS_MUL",
+        "result_name": "STATUS_MUL_WERT",
+        "forward_formula": "X * (0.00003052) + (0)",
+        "unit": "[1]",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x368C3"
+      }
+    ],
+    "machine_code": "3d7900ff97f0fffe20531154001d2053116d0001001e",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149914,
+    "ram": 16745748,
+    "offsets": [
+      31,
+      32
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149936,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_ADD",
+        "result_name": "STATUS_ADD_WERT",
+        "forward_formula": "X * (0.012755) + (0)",
+        "unit": "mgASZylinder",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x36CA9"
+      },
+      {
+        "job_name": "STATUS_LAMBDA_ADD_1",
+        "result_name": "STAT_LAMBDA_ADD_1_WERT",
+        "forward_formula": "X * (0.012755) + (0)",
+        "unit": "mgASZylinder",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x13711"
+      }
+    ],
+    "machine_code": "3d7900ff8514fffe20531154001f2053116d00010020",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149936,
+    "ram": 16745526,
+    "offsets": [
+      33,
+      34
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149958,
+    "existing_prg_results": [],
+    "machine_code": "3d7900ff8436fffe2053115400212053116d00010022",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149972,
+    "ram": 16750672,
+    "offsets": [
+      36,
+      37
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 149994,
+    "existing_prg_results": [],
+    "machine_code": "3d7900ff9850fffe2053115400242053116d00010025",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 149994,
+    "ram": 16745758,
+    "offsets": [
+      38,
+      39
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150016,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_LS_VKAT_SIGNAL_1",
+        "result_name": "STAT_LS_VKAT_SIGNAL_1_WERT",
+        "forward_formula": "X * (0.0000191) + (0)",
+        "unit": "V",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x1274F"
+      },
+      {
+        "job_name": "STATUS_L_SONDE",
+        "result_name": "STATUS_L_SONDE_WERT",
+        "forward_formula": "X * (0.0000191) + (0)",
+        "unit": "V",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x36127"
+      }
+    ],
+    "machine_code": "3d7900ff851efffe2053115400262053116d00010027",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150016,
+    "ram": 16745620,
+    "offsets": [
+      40,
+      41
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150038,
+    "existing_prg_results": [],
+    "machine_code": "3d7900ff8494fffe2053115400282053116d00010029",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150038,
+    "ram": 16774088,
+    "offsets": [
+      42,
+      43
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150060,
+    "existing_prg_results": [],
+    "machine_code": "3d7900fff3c8fffe20531154002a2053116d0001002b",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150060,
+    "ram": 16745254,
+    "offsets": [
+      44,
+      45
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150082,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_KUEHLW_AUSL_TEMPERATUR",
+        "result_name": "STAT_KUEHLW_AUSL_TEMPERATUR_WERT",
+        "forward_formula": "X * (0.0029297) + (-48)",
+        "unit": "Grad C",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0xF595"
+      }
+    ],
+    "machine_code": "3d7900ff8326fffe20531154002c2053116d0001002d",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150084,
+    "ram": 16746520,
+    "offsets": [
+      46
+    ],
+    "storage": "u8",
+    "transport": "byte",
+    "evidence_end": 150092,
+    "existing_prg_results": [],
+    "machine_code": "117900ff8818002e",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED",
+    "recovered_prg_result": {
+      "job": "STATUS_E_LUEFTER_TV",
+      "result": "STAT_E_LUEFTER_TV_WERT",
+      "formula": "unsigned(response[46]) * 0.39062",
+      "unit": "[%]",
+      "confidence": "STATIC_BYTECODE_DATAFLOW_VERIFIED",
+      "live_fan_test": false
+    }
+  },
+  {
+    "site": 150094,
+    "ram": 16745844,
+    "offsets": [
+      47
+    ],
+    "storage": "u8",
+    "transport": "byte",
+    "evidence_end": 150102,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_KFK_TV",
+        "result_name": "STAT_KFK_TV_WERT",
+        "forward_formula": "X * (1) + (0)",
+        "unit": "[%]",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x16581"
+      }
+    ],
+    "machine_code": "117900ff8574002f",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150104,
+    "ram": 16745615,
+    "offsets": [
+      48
+    ],
+    "storage": "u8",
+    "transport": "byte",
+    "evidence_end": 150112,
+    "existing_prg_results": [],
+    "machine_code": "117900ff848f0030",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150136,
+    "ram": 16745790,
+    "offsets": [
+      53,
+      54
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150158,
+    "existing_prg_results": [],
+    "machine_code": "3d7900ff853efffe2053115400352053116d00010036",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150158,
+    "ram": 16774188,
+    "offsets": [
+      55,
+      56
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150180,
+    "existing_prg_results": [],
+    "machine_code": "3d7900fff42cfffe2053115400372053116d00010038",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150180,
+    "ram": 16774172,
+    "offsets": [
+      57,
+      58
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150202,
+    "existing_prg_results": [],
+    "machine_code": "3d7900fff41cfffe2053115400392053116d0001003a",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150202,
+    "ram": 16745259,
+    "offsets": [
+      59,
+      60
+    ],
+    "storage": "u8",
+    "transport": "zero-extended big-endian word",
+    "evidence_end": 150228,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_KL15_SPANNUNG",
+        "result_name": "STAT_KL15_SPANNUNG_WERT",
+        "forward_formula": "X * (0.0948) + (0)",
+        "unit": "V",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x11F9F"
+      }
+    ],
+    "machine_code": "7000103900ff832b3d40fffe20531154003b2053116d0001003c",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150228,
+    "ram": 16746282,
+    "offsets": [
+      61,
+      62
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150250,
+    "existing_prg_results": [],
+    "machine_code": "3d7900ff872afffe20531154003d2053116d0001003e",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150250,
+    "ram": 16746284,
+    "offsets": [
+      63,
+      64
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150272,
+    "existing_prg_results": [],
+    "machine_code": "3d7900ff872cfffe20531154003f2053116d00010040",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150272,
+    "ram": 16746286,
+    "offsets": [
+      65,
+      66
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150294,
+    "existing_prg_results": [],
+    "machine_code": "3d7900ff872efffe2053115400412053116d00010042",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150294,
+    "ram": 16746288,
+    "offsets": [
+      67,
+      68
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150316,
+    "existing_prg_results": [],
+    "machine_code": "3d7900ff8730fffe2053115400432053116d00010044",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150316,
+    "ram": 16774196,
+    "offsets": [
+      69,
+      70
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150338,
+    "existing_prg_results": [],
+    "machine_code": "3d7900fff434fffe2053115400452053116d00010046",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  },
+  {
+    "site": 150338,
+    "ram": 16745992,
+    "offsets": [
+      71,
+      72
+    ],
+    "storage": "u16",
+    "transport": "big-endian word",
+    "evidence_end": 150360,
+    "existing_prg_results": [
+      {
+        "job_name": "STATUS_LS_NKAT_SIGNAL_1",
+        "result_name": "STAT_LS_NKAT_SIGNAL_1_WERT",
+        "forward_formula": "X * (0.00007637) + (0)",
+        "unit": "V",
+        "formula_status": "FORMULA_CONFIRMED",
+        "signedness": "bytecode-dependent; not assumed",
+        "result_write_offsets": "0x12B57"
+      }
+    ],
+    "machine_code": "3d7900ff8608fffe2053115400472053116d00010048",
+    "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+  }
+]

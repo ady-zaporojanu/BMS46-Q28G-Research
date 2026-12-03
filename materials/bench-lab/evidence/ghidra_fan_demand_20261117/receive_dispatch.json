@@ -1,0 +1,9 @@
+{
+  "index": 7,
+  "record": "0x351cc",
+  "record_hex": "061500033cfa30140a00",
+  "descriptor_id": "0x615",
+  "handler": "0x33CFA",
+  "context_hex": "0708000351cc00ff89ce",
+  "scope": "Native dispatcher reaches handler; not a live CAN/controller test. Descriptor ID encoding is used at32D4E..32D66."
+}

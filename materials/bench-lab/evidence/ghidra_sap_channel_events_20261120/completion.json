@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "project": "D:\\BMW Lab\\evidence\\ghidra_sap_channel_events_20261120\\project\\Q28G_SAP_Channel_Events.gpr",
+  "program": "Q28G_SAP_fault_recovery_annotated",
+  "native_cases": 3826,
+  "native_calls": 3834,
+  "source_files": 505,
+  "material_files": 385,
+  "preservation": {
+    "status": "PASS",
+    "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+    "functions_preserved": 758,
+    "instructions_preserved": 45168,
+    "previous_comments_preserved": 4762,
+    "new_notes": 7,
+    "renamed_functions": [],
+    "gzf_sha256": "4c75af1b66ccae68309ef278ea2cf956478c1e79a054a873fff40f0788ea73e5",
+    "fresh_import_verified": true,
+    "native_calls": 3834,
+    "native_cases": 3826,
+    "firmware_modified": false,
+    "ecu_access": false
+  },
+  "raw": "D:\\BMW Lab\\evidence\\ghidra_sap_channel_events_20261120\\raw\\_Q28G_SAP_fault_recovery_annotated",
+  "roundtrip": "D:\\BMW Lab\\evidence\\ghidra_sap_channel_events_20261120\\roundtrip_raw\\_Untitled",
+  "pointer_updated": true,
+  "git_diff_check": "PASS",
+  "published": false,
+  "ecu_access": false,
+  "next_work": [
+    "Normal/status1 branches of10DBC",
+    "Complete10C26/10D8A callback progression",
+    "Physical IRQ/TPU timing and SAP behavior"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "audit": "PASS",
+  "operation_result": "STOPPED_INCOMPLETE",
+  "identification_requests": 4,
+  "memory_requests": 164,
+  "validated_bytes": 15360,
+  "validated_blocks": 160,
+  "validated_prefix_matches_quickflash": true,
+  "voltage_requests": 0,
+  "voltage_csv_created": false,
+  "read_retries": 3,
+  "failures": [
+    {
+      "address": "0x008DE0",
+      "received_bytes": 109,
+      "echo_present": true
+    },
+    {
+      "address": "0x00BC00",
+      "received_bytes": 11,
+      "echo_present": true
+    },
+    {
+      "address": "0x00BC00",
+      "received_bytes": 0,
+      "echo_present": false
+    },
+    {
+      "address": "0x00BC00",
+      "received_bytes": 0,
+      "echo_present": false
+    }
+  ],
+  "final_bin_saved": false,
+  "user_confirmed_bench_unchanged": true,
+  "communication_cause": "UNRESOLVED",
+  "application_sha256": "7ac3ce3f757465fa3165e42c9d10a4acc9451f181096d8d663362c3ccd470d66",
+  "log": "D:\\BMW Lab\\logs\\identify_20261114_235012_730_14592e.log"
+}

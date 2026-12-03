@@ -1,0 +1,563 @@
+{
+  "time": "2026-11-17T16:15:35.166681",
+  "ecu": "SHD46",
+  "job": "_RESULTS",
+  "arguments": "STATUS_DIGITAL",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.25,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "shd46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "33"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "SHD46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "table JobResult STATUS_TEXT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SSHDH_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Schiebehebedach Heben"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SSHDZ_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Schiebehebedach Zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DIAG_RMZ_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Diagnose Relais Motor Zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SSHDA_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schalter Schiebehebedach Auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DIAG_RMA_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Diagnose Relais Motor auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_INKR_M_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Inkrementgeber Master"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_INKR_S_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Inkrementgeber Slave"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_W_TRIG_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Watchdog-Triggersignal"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_V_INKR_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Versorgungsspannung Inkrementgeber"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_RSHDZ_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Relais-Ansteuerung Zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_RSHDA_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Relais-Ansteuerung Auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_THERMO_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Elektronischer Thermoschutz"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_REV_ZU_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Reversieren aus Richtung Schieben Zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_POWER_ON_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "lokaler SHD Power-On"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NORM_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schiebehebedach normiert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_HAND_H_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "manuell Heben"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TIPP_H_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Tipp Heben"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_HAND_Z_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "manuell Schieben Zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TIPP_Z_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Tipp Schieben Zu"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_HAND_A_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "manuell Schieben Auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TIPP_A_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Tipp Schieben Auf"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_HAND_S_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "manuell Senken"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KOMFORT_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Komfort-Funktion"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DIAG_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Diagnosemode"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_U_LOW_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Unterspannungserkennung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_U_HIGH_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ueberspannungserkennung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DISABLE_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schiebehebedach disabled"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SICHER_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schiebehebedach im Sicherheitsbereich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EKS_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einklemmschutz enablen"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_HAND_TIPP"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Funktion manuell bzw. Tippbetrieb:"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Werte:  0 = manuell Heben        ,  1 = Tipp Heben"
+      },
+      "RESULTCOMMENT2": {
+        "type": 6,
+        "value": "moegliche Werte:  2 = manuell Schieben Zu  ,  3 = Tipp Schieben Zu"
+      },
+      "RESULTCOMMENT3": {
+        "type": 6,
+        "value": "moegliche Werte:  4 = manuell Schieben Auf ,  5 = Tipp Schieben Auf"
+      },
+      "RESULTCOMMENT4": {
+        "type": 6,
+        "value": "moegliche Werte:  6 = manuell Senken       ,  7 = Komfort-Funktion"
+      },
+      "RESULTCOMMENT5": {
+        "type": 6,
+        "value": "moegliche Werte:  8 = nicht aktiv          , -1 = undefiniert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_HAND_TIPP_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Funktion manuell bzw. Tippbetrieb:"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "moegliche Texte: manuell Heben        , Tipp Heben"
+      },
+      "RESULTCOMMENT2": {
+        "type": 6,
+        "value": "moegliche Werte: manuell Schieben Zu  , Tipp Schieben Zu"
+      },
+      "RESULTCOMMENT3": {
+        "type": 6,
+        "value": "moegliche Werte: manuell Schieben Auf , Tipp Schieben Auf"
+      },
+      "RESULTCOMMENT4": {
+        "type": 6,
+        "value": "moegliche Werte: manuell Senken       , Komfort-Funktion"
+      },
+      "RESULTCOMMENT5": {
+        "type": 6,
+        "value": "moegliche Werte: nicht aktiv          , undefiniert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hex-Antwort von SG"
+      }
+    }
+  ]
+}

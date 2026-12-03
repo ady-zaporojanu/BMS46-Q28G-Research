@@ -1,0 +1,45 @@
+Ultima continuare Ghidra - 19.11.2026 - parametri sarcina si estimare din tabel
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_airload_parameters_20261119\project\Q28G_Airload_Parameters.gpr
+Program: Q28G_airload_annotated (nume mostenit; include analiza noua).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_airload_parameters_annotated.gzf
+SHA256: 158bb1b79099bf149708ad210ff15c65c670f293ebf1cd542d44b134fb5e57d4
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\airload-parameter-sources.md
+Dovezi in research/mixture:
+airload-parameters-evidence.json
+native-airload-parameters.json
+native-load-estimate.json
+project-airload-parameters-verification.json
+airload-parameters-instruction-coverage.json
+
+1D388 AirLoad_RefreshCalibrationParameters:8 surse pentru castiguri, filtre, inlocuire si limita.
+1D3E8 Airflow_CheckStoppedSensorPlausibility: control senzor brut cand8338=0.
+1CF5C AirLoad_UpdateMappedEstimate: fosta handle_Lambda2; estimare de sarcina, nu integrator lambda.
+Numele vechi raman ca aliasuri.
+8336: pas nominal10 rpm pentru curbele de filtrare8F94/8F62.
+8396: limita255 constanta dupa actualizare => plafon word4080.
+8391: castig128 constant => unitate in calculul estimarii din tabel.
+8FCE: castig din8322 si8378 (debit anterior filtrat/reconstruit).
+9036: inlocuire sarcina dupa temperatura de control8316.
+912C si8FF0: intrari8334 si848E; unitatea848E ramane neconfirmata.
+
+335233 cazuri PASS (204088 +131145).
+Rutine principale21/21,34/34,38/38; filtru byte36/36.
+Lookup-uri44/45,44/45,148/150; patru excluderi pentru segmente de latime zero,
+imposibile cu axele canonice strict crescatoare.
+758 functii,45168 instructiuni si4664 comentarii anterioare pastrate.
+16 note noi,3 redenumiri cu aliasuri pastrate.
+Arhiva verificata prin reimport; ROM neschimbat; fara acces ECU.
+Validare repository:294 fisiere sursa si363 materiale PASS.
+
+Limite:254CE substituit pentru testul de plauzibilitate si consumatorul cuplat;
+lookup-uri si filtre executate real. Testul estimarii1CF5C nu substituie apeluri.
+Fara senzori/periferice CPU32, intreruperi asincrone sau timp real validat.
+Urmeaza: producatorul complet182C8 al848E, sursa/scara8322, sursele modurilor,
+consumatorii estimarii8385/8386 si timpul de actualizare.

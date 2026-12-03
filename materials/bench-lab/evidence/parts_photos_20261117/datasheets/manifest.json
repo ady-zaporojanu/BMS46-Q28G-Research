@@ -1,0 +1,79 @@
+[
+  {
+    "name": "MC68336_376_manual",
+    "source": "https://www.nxp.com/docs/en/user-guide/MC68336376UM.pdf",
+    "scope": "Manual Motorola/NXP; familie candidata, nu echivalenta confirmata a codului ZC.",
+    "pages": 434,
+    "bytes": 7780321,
+    "sha256": "a837e2ded9418ca783aa8629ba18a43b9de4b3a8e4a6075e235106cc7c0462a4",
+    "status": "verified_pdf"
+  },
+  {
+    "name": "AM29F200B",
+    "source": "https://www.mouser.com/datasheet/2/196/spansion_inc_am29f200b_eol_21526d7-3004260.pdf",
+    "scope": "Document AMD/Spansion gazduit de Mouser; verificati varianta bottom boot BB.",
+    "status": "verified_pdf",
+    "acquisition": "user_download_import",
+    "original_local_path": "C:\\Users\\REDACTED\\Downloads\\spansion_inc_am29f200b_eol_21526d7-3004260.pdf",
+    "previous_download_attempt": {
+      "status": "failed",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    "pages": 42,
+    "bytes": 570203,
+    "sha256": "4646f13d3788363d7889c5c259beeb20113d9c1e5068bddf3b2ba37d56a319ca"
+  },
+  {
+    "name": "TLE4267",
+    "source": "https://www.infineon.com/assets/row/public/documents/10/49/infineon-tle4267-datasheet-en.pdf",
+    "scope": "Infineon; comparati varianta G si capsula cu placa veche.",
+    "status": "verified_pdf",
+    "acquisition": "user_download_import",
+    "original_local_path": "C:\\Users\\REDACTED\\Downloads\\infineon-tle4267-datasheet-en.pdf",
+    "previous_download_attempt": {
+      "status": "failed",
+      "error": "Response is not PDF"
+    },
+    "pages": 20,
+    "bytes": 693517,
+    "sha256": "69fb82bcc576ce0cc7fa50cb4ea23c53c56ed4aa0d041c5be38e641608e3182a"
+  },
+  {
+    "name": "VND05BSP",
+    "source": "https://media.digikey.com/pdf/Data%20Sheets/ST%20Microelectronics%20PDFS/VND05BSP.pdf",
+    "scope": "Document ST gazduit de DigiKey.",
+    "pages": 9,
+    "bytes": 232350,
+    "sha256": "a5d85e0724197e5fdf545cd01c71d9caba6990048c0969664559f2d794c11adc",
+    "status": "verified_pdf"
+  },
+  {
+    "name": "LM293_family",
+    "source": "https://www.ti.com/lit/ds/symlink/lm293.pdf",
+    "scope": "TI; folositi sectiunile LM293, nu specificatiile variantelor B moderne.",
+    "pages": 56,
+    "bytes": 3290405,
+    "sha256": "a1f63934820e27c1f345a4d2c01c46fa2d58591df0f406a1bfca0fe97d8731bb",
+    "status": "verified_pdf"
+  },
+  {
+    "name": "BMW_Z3_2000_ETM_BMS46",
+    "source": "https://porterbility.co.uk/Files/PDF/e36z3_00_AG.pdf",
+    "scope": "Manual BMW AG, oglinda publica; Z3 RHD 2000, NU schema confirmata E46 1999. Sectiunea BMS46 este pentru comparatie.",
+    "pages": 413,
+    "bytes": 6008801,
+    "sha256": "2b544e45675dc962c4eb421b24ba3dbca3cb62bdac6050b3ef4a6d84c1a744c8",
+    "status": "verified_pdf",
+    "bms46_pdf_pages": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      99,
+      105,
+      109,
+      111
+    ]
+  }
+]

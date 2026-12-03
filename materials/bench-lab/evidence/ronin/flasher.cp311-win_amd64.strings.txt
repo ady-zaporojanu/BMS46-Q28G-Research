@@ -1,0 +1,2966 @@
+!This program cannot be run in DOS mode.
+<-htD
+hRichvD
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+l$ VATAUAVAWH
+)|$pM
+H9\$0
+H9\$0H
+z'u%I
+(|$pH
+L$hH3
+A_A^A]A\^
+@SVWH
+H9\$hu
+@USVWATAVAWH
+A_A^A\_^[]
+@USVWAVAWH
+A_A^_^[]
+@SUVWH
+L$PH3
+h_^][
+@SAWH
+t$@E3
+@SVWH
+t$ WH
+|$8D+
+@SVWH
+H9\$Xu
+@SUVWH
+t$ WATAUAVAWH
+d$HD+
+A_A^A]A\_
+@SVWH
+ATAWH
+hA_A\
+t$ WH
+@USVWATAVAWH
+A_A^A\_^[]
+SUATAUAVH
+0A^A]A\][
+H9O ~
+0A^A]A\][
+SUWAUAWH
+@A_A]_][
+I9N ~
+@A_A]_][
+UVWATAUAVAWH
+t5H;5
+}(fff
+D$`E3
+d$XE3
+L$`E3
+|$0E3
+L$@E3
+L$8E3
+t.H;5
+A_A^A]A\_^]
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+UAUAVH
+D9qxt
+@A^A]]
+@A^A]]
+D$hL9p`
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+UATAUAVAWH
+d$XE3
+L$PE3
+\$hE3
+l$xL9l$`u
+D$`L+
+L$`E3
+L9l$`u
+L9l$hu
+D$hL+
+L$hE3
+D$PH9D$`u
+d$XE3
+L9t$`u
+\$hE3
+l$xL9l$Pu
+L$PE3
+D$hH9D$`u
+d$XE3
+d$XE3
+d$XE3
+L$`u/
+d$XE3
+L$PE3
+L$hE3
+d$XE3
+L$xE3
+l$xL9l$`u
+\$`E3
+\$PE3
+L$xE3
+\$xE3
+L$PE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+L$Pu*
+L$PE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+l$hE3
+d$XE3
+d$@E3
+d$XE3
+d$XE3
+d$ E3
+d$XE3
+d$XE3
+d$XE3
+d$@E3
+d$8E3
+d$XE3
+t$xL9t$`u
+d$XE3
+d$XE3
+d$XE3
+t$xL9t$hu
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+D$8E3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+\$PH9\$`u
+d$XE3
+D$`H;
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+D$hE3
+H9\$`u
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+L$`E3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+|$pH9|$Pu
+d$XE3
+D$PL+
+|$hH9|$`u
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+|$8E3
+d$0E3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+u1L;5
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+L$PE3
+d$XE3
+D$hH;
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+H9\$pu
+D$pL+
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$8E3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+\$hH9\$`u
+d$XE3
+D$`H;
+d$XE3
+d$XE3
+d$8E3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+\$PL9l$`u
+d$XE3
+D$`H;
+d$XE3
+d$XE3
+d$XE3
+L$pE3
+t$pL9l$`u
+D$`H;
+d$XE3
+d$XE3
+d$XE3
+l$PL9l$`u
+d$XE3
+D$`H;
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+l$pE3
+L9l$hu
+D$pH9D$`u
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$XE3
+d$8E3
+d$XE3
+d$XE3
+d$ E3
+d$XE3
+d$XE3
+L$hE3
+d$XE3
+d$8E3
+d$XE3
+H9\$`u
+d$XE3
+t$8E3
+d$0E3
+D$hH;
+L$`E3
+|$hH9|$`u
+|$PL9|$`
+L$PE3
+A_A^A]A\]
+t$ WH
+SUATAUAVH
+0A^A]A\][
+H9N ~
+uHM;w
+0A^A]A\][
+|$ UATAUAVAWH
+|$(E3
+A_A^A]A\]
+T$8E3
+@SVWH
+@USVWAVH
+A^_^[]
+UVWATAUAVAWH
+|$XL;
+t<H;5Q
+t$8L;5
+t$PL+
+9\$HD
+x.uFH
+x.uPH
+A_A^A]A\_^]
+@SUVWH
+t$ WAVAWH
+ A_A^_
+AUAWH
+D9yxt
+hA_A]
+t8M;f
+L9x`t<
+hA_A]
+|$ UATAUAVAWH
+A_A^A]A\]
+\$@L;}
+L;-*<
+t5H)0u
+t:~1H
+t.L;5
+@SUVWH
+VWAVH
+x+uRH
+0A^_^
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+UVWATAUAVAWH
+l$8E3
+u#H;5g
+u L;=
+u&H;5
+u&H;5
+u#H;5
+T$XE3
+t$8E3
+u)L;=L
+u&H;5
+L$hE3
+t$8E3
+u#H;5
+\$xH;
+t$8E3
+u#H;5
+\$0E3
+u#L;5
+A_A^A]A\_^]
+@SUVWH
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+UAUAVH
+D9qxt
+@A^A]]
+@A^A]]
+D$hL9p`
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+@VATAUAWH
+D9yxt
+(A_A]A\^
+(A_A]A\^
+M9|$`
+t$ WAVAWH
+ A_A^_
+@VATAUAWH
+D9yxt
+(A_A]A\^
+(A_A]A\^
+M9|$`
+H;5sz
+H;5_w
+H;5sv
+d$8E3
+|$8E3
+u&L;5wd
+l$8E3
+H;5jR
+H;5SO
+H;5gN
+H;56Q
+H;5"N
+H;56M
+l$8E3
+l$0E3
+u-H;5v?
+@USVWAVAWH
+A_A^_^[]
+UVWATAUAVAWH
+D9d$X
+D9d$XurH
+d$PH9B
+D9d$X
+t5H;=
+D9d$X
+d$PH9C
+D9d$X
+A_A^A]A\_^]
+@SUVWH
+L$pE3
+T$@E3
+@SUVWH
+D$(E3
+tK~.H
+t$PE3
+T$(E3
+L$(E3
+|$ E3
+t$0E3
+@SUVWH
+UVWATAUAVAWH
+t5L)0u
+T$HL)2u
+t7~"H
+tBL;-
+\$@E3
+\$PE3
+D$xE3
+D$xE3
+D$8E3
+D$PE3
+D$PE3
+D$PE3
+|$PE3
+|$PE3
+D$PE3
+D$PE3
+L$HE3
+D$PE3
+D$PE3
+D$PE3
+A_A^A]A\_^]
+@SUVWH
+UVWATAUAVAWH
+L9p`t
+A_A^A]A\_^]
+@SUVWH
+UVWATAUAVAWH
+t<H)0u
+tK~.H
+|$pE3
+A_A^A]A\_^]
+T$0E3
+@SUVWH
+@WATAUAVAWH
+A_A^A]A\_
+@USVWAVH
+A^_^[]
+UVWATAUAVAWH
+D$@L9G
+H90tVH
+t.L;5
+A_A^A]A\_^]
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+UVWATAUAVAWH
+D$`E3
+t$hE3
+l$hE3
+A_A^A]A\_^]
+t$ WH
+|$ UATAUAVAWH
+t.H;5 
+A_A^A]A\]
+@SUVWH
+E fff
+|$`I9F
+@USVWAVAWH
+A_A^_^[]
+UVWATAUAVAWH
+L$hE3
+L$XE3
+} I9@
+A_A^A]A\_^]
+t1L;5|
+@USVWAVH
+A^_^[]
+UVWATAUAVAWH
+ A_A^A]A\_^]
+D$hH9h`
+UVWATAUAVAWH
+ A_A^A]A\_^]
+D$hH9h`
+UVWATAUAVAWH
+t$8E3
+t$8E3
+D$(E3
+T$xE3
+t$(E3
+l$(u$H
+t$HE3
+A_A^A]A\_^]
+SUVWH
+\$XH9\$Pu
+\$XH9\$Pu
+\$XH9\$Pu
+l$XL9l$Pu
+t$xL9l$Pu
+t$8E3
+\$XH9\$Pu
+L$PE3
+\$xH9\$Pu
+\$pH9\$Pu
+t$xH9t$Pu
+t$PE3
+t$xH9t$Pu
+L$PE3
+\$XH9\$Pu
+\$hH9\$Pu
+L$`E3
+T$PE3
+L$`E3
+D$XE3
+|$PE3
+L$hE3
+L$pE3
+D$hE3
+L$pE3
+L$pE3
+|$hL9l$Pu
+|$pL9|$Pu
+|$hL9|$Pu
+L$PE3
+|$8E3
+L$hE3
+T$hE3
+\$`E3
+|$hL9|$Pu
+L$PE3
+T$XE3
+L$`E3
+L$`E3
+@USVWAVAWH
+A_A^_^[]
+UVWATAUAVAWH
+D$p9u
+D$XE3
+D$XE3
+T$XE3
+I)<$u
+M),$u
+u L;-
+L$xE3
+\$PH;
+A_A^A]A\_^]
+UVWATAUAVAWH
+t_L;=
+L$XH3
+`A_A^A]A\_^]
+@SUVWH
+t$ WAVAWH
+ A_A^_
+@UATAUH
+T$(D9axt
+tvL;w
+L$PH3
+pA]A\]
+D$(L9``
+t$ WAVAWH
+ A_A^_
+@UATAUH
+T$(D9axt
+tvL;w
+L$PH3
+pA]A\]
+D$(L9``
+SUVWH
+UVWATAUAVAWH
+\$pH9\$hu
+\$pH9\$hu
+\$pH9\$hu
+|$pH9|$hu
+\$XH9\$h
+\$XE3
+\$XH9\$ht!H
+L$hE3
+t$`E3
+\$`E3
+\$xH9\$hu
+\$XH9\$hu
+\$PH9\$hu
+D$PE3
+L$PE3
+L$hE3
+L$hE3
+L$`E3
+D$8E3
+L$XE3
+T$XE3
+\$XE3
+D$`E3
+L$PE3
+L$pE3
+A_A^A]A\_^]
+t$ WH
+t$ WAVAWH
+ A_A^_
+t$ WATAUAVAWH
+I9m`t
+0A_A^A]A\_
+t$XI9G
+t5L;%
+@USVWAVAWH
+A_A^_^[]
+@UVWATAUAVAWH
+\$8E3
+L$hE3
+D9l$x
+D$8E3
+A_A^A]A\_^]
+|$PE3
+|$PE3
+\$pu.H
+\$8E3
+|$8E3
+|$8E3
+L$@E3
+L$8E3
+L$@E3
+L$@E3
+L$@E3
+L$@E3
+L$@E3
+L$@E3
+L$@E3
+l$8E3
+|$8E3
+|$8E3
+|$8E3
+|$8E3
+|$8E3
+@SAVAWH
+T$(E3
+tpH;53
+L$@H3
+PA_A^[
+@SAVAWH
+T$(E3
+tpH;5
+L$@H3
+PA_A^[
+@USVWAUAVAWH
+A_A^A]_^[]
+@USVWATAVAWH
+A_A^A\_^[]
+\$ UVWATAUAVAWH
+d$0uaH
+A_A^A]A\_^]
+L$hL+
+|$hL9|$Pu
+L$PE3
+|$PL9|$hu
+|$`L9|$hu
+L$hE3
+|$PI9A
+T$XH)9u
+|$hH)9u
+|$PH)9u
+|$XL9|$`u
+L$XH)9u
+L$PH)9u
+L$`H)9u
+|$`H)9u
+L$XH)9u
+L$`H)9u
+|$`E3
+|$PL9|$`u
+|$`E3
+|$PL9|$`u
+L$`E3
+L$XI)9u
+L$hH)9u
+|$PH)9u
+|$XL9|$`u
+D$`I)8u
+L$`H)9u
+|$`H)9u
+T$PH)9u
+|$`H)9u
+|$PL9|$Xu
+|$`H)9u
+|$hL9|$Pu
+L$XH)9u
+|$XH)9u
+|$PH)9u
+L$hH)9u
+|$hH)9u
+|$XH)9u
+|$`L9|$hu
+L$PH)9u
+|$PH)9u
+L$`H)9u
+|$`H)9u
+|$PH)9u
+|$XL9|$`u
+|$PL9|$`u
+D$PE3
+D$`E3
+|$hL9|$Pu
+|$XL9|$hu
+t$hE3
+D$XE3
+D$hE3
+|$`L9|$hu
+|$PL9|$`u
+|$pL9|$Pu
+|$XL9|$Pu
+D$PE3
+|$XL9|$Pu
+L$PE3
+T$pE3
+|$XL9|$Pu
+T$XE3
+|$Pt.I
+|$XL9|$Pu
+L$PE3
+|$pL9|$Pt(L
+L9|$Pu
+UWAVH
+H;=b2
+H;=m.
+H;=A/
+`A^_]
+@USVWAVH
+A^_^[]
+@USWATAUAVAWH
+A_A^A]A\_[]
+@SUVWH
+UVWATAUAVAWH
+t8L)8u
+t=~'H
+l$(uWI
+gfffffffI
+gfffffffI
+D$xu-H
+A_A^A]A\_^]
+@SUVWH
+UVWATAUAVAWH
+L$(E3
+A_A^A]A\_^]
+@SUVWH
+UVWATAUAVAWH
+t<H;5
+L$`E3
+L$`E3
+L$`E3
+A_A^A]A\_^]
+@SUVWH
+D$0E3
+t5L)8u
+tC~*H
+L$xE3
+t$hE3
+L$@E3
+T$pE3
+D$HE3
+T$pE3
+T$pE3
+9t$ht
+L$@E3
+T$xE3
+T$xE3
+T$xE3
+D$0E3
+L$@E3
+T$pE3
+d$`E3
+9|$ht
+9t$ht
+\$0E3
+t$ WH
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+UATAWI
+t$pI9F
+tDL;-
+\$PI9G
+A_A\]
+t5H;50/
+\$8E3
+t$ WH
+@SWATH
+0A\_[
+SUATAUAVH
+0A^A]A\][
+H9O ~
+0A^A]A\][
+@SWATH
+0A\_[
+SUATAUAVH
+0A^A]A\][
+H9O ~
+0A^A]A\][
+t$ WAVAWH
+ A_A^_
+t$ WATAUAVAWH
+)t$ L
+I9l$`
+(t$ H
+0A_A^A]A\_
+t$ WAVAWH
+ A_A^_
+SUWAUAWH
+@A_A]_][
+I9N ~
+@A_A]_][
+|$ UATAUAVAWH
+H9D$8u
+L$HE3
+L$HE3
+D$HE3
+e`L;%
+H9D$8u
+L9L$8u?
+H9\$@
+L9L$8u
+L$0H9\$@u
+L$8H9\$Hu
+L$0H9\$Hu
+L$8L9L$Hu
+H9\$Hu
+L$0H9\$Hu
+A_A^A]A\]
+t$ WH
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUWAUAWH
+@A_A]_][
+I9N ~
+@A_A]_][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$ WAVAWH
+ A_A^_
+SUWAUAWH
+@A_A]_][
+I9N ~
+@A_A]_][
+t$ WAVAWH
+ A_A^_
+t$ WATAUAVAWH
+)t$ L
+I9l$`
+(t$ H
+0A_A^A]A\_
+|$ UATAUAVAWH
+D$hE3
+L$hE3
+L$PE3
+D$hE3
+L$PE3
+D$XE3
+L$PE3
+D$XE3
+t$XE3
+|$XE3
+t$ E3
+t$ E3
+t$ E3
+H9|$Xu
+D$XL+
+D$hH;
+D$8E3
+D$hH;
+t$8E3
+D$0E3
+t$8E3
+D$0E3
+L$hE3
+t$xE3
+t$xE3
+t$xE3
+t$xE3
+|$xE3
+|$xE3
+|$xE3
+t$xE3
+t$xE3
+D$xE3
+|$xE3
+L$PE3
+A_A^A]A\]
+t$ WH
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+t$0H;
+\$@E3
+SUVWH
+UVWATAUAVAWH
+d$PD+
+A_A^A]A\_^]
+@USVWATAVAWH
+A_A^A\_^[]
+UVWATAUAVAWH
+d$@ts
+tC~*H
+d$0I9E
+L9d$0u
+L9d$0u
+\$pE3
+L9d$0u
+L$0E3
+A_A^A]A\_^]
+@USVWAVAWH
+A_A^_^[]
+UVWATAUAVAWH
+\$XH9C
+T$xD+
+A_A^A]A\_^]
+t$ WH
+|$ UATAUAVAWH
+@xfff
+t2H;5
+A_A^A]A\]
+t$ WH
+T$XE3
+t5H;5
+L$PE3
+L$PE3
+D$hE3
+T$@E3
+t2H;=%[
+t$@E3
+t$@E3
+t$@E3
+T$@E3
+T$@E3
+T$@E3
+T$@E3
+T$@E3
+T$@E3
+T$@E3
+T$@E3
+T$@E3
+T$@E3
+D$@E3
+D$@E3
+D$@E3
+t$@E3
+t$@E3
+t$@E3
+t$@E3
+t$@E3
+t$@E3
+t$@E3
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+t$ UATAUAVAWH
+L$`E3
+Exfff
+L$HH9L$@t&L
+L$@H9L$Pt(L
+L$PH;
+t$@L9d$Pu
+L9d$Pu
+L$@E3
+t$@L9d$Pu
+L$@E3
+A_A^A]A\]
+UATAUAVAWH
+A_A^A]A\]
+UVWATAUAVAWH
+)D$@f
+)D$`f
+)L$0f
+)L$Pf
+)L$pf
+MPUWf
+Z\_bf
+cdglf
+A_A^A]A\_^]
+D$0c0
+D$0c0
+D$0B0
+D$0B0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0A0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0b0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0 0
+D$0B0
+D$0c0
+D$0c0
+D$0!0
+D$0!0
+D$0!2
+D$0B0
+D$0!0
+D$0e1
+D$0c1
+D$0B1
+D$0A0
+D$0b0
+D$0$1
+D$0a0
+D$0d3
+D$0!0
+D$0!0
+D$0c3
+D$0c0
+D$0"2
+D$0"1
+D$0!1
+D$0!2
+|$ E3
+@tZH;
+H99tjH
+|$ AVH
+@tbH;
+|$ ATAVAWH
+ A_A^A\
+t$ ATAVAWH
+D$0E3
+T$8E3
+D$0H9
+A_A^A\
+L$ UVWATAUAVAWH
+L$pff
+tTH98tLH
+0A_A^A]A\_^]
+@UAVH
+I94$tNL
+\$ UVWATAWH
+ A_A\_^]
+ A_A\_^]
+SVWAUAVH
+`A^A]_^[
+`A^A]_^[
+`A^A]_^[
+\$ VH
+t$ WH
+|$ AVH
+UVWATAUAVAWH
+@A_A^A]A\_^]
+UVWAVAWH
+ A_A^_^]H
+@t1M;
+ A_A^_^]
+\$ WH
+H9Q ~
+t$ WATAVH
+ A^A\_
+D$ 0L
+D$5L+
+L$8H3
+|$ UAVAWH
+@A_A^]
+)t$0H
+(t$03
+(t$0H
+(t$03
+(t$0H
+(t$0H
+(t$0H
+(t$0H
+)t$0H
+(t$0H
+VWATAVAWH
+0A_A^A\_^
+@SUWH
+t$ WAVAWH
+'9\$pt
+?9|$xt2I
+ A_A^_
+l$ AVH
+@SUVWAVH
+L$HH3
+PA^_^][
+L9Y A
+L$PH3
+D$  I
+L$PH3
+D$P^=
+)t$0H
+(t$0H
+|$ AVH
+(t$03
+(t$0H
+(t$0H
+(t$0H
+t$ AWH
+uWH9G
+VWAUAVAWH
+ A_A^A]_^
+H;=Yj
+H;=/k
+\$8E3
+\$0E3
+L$ E3
+T$(E3
+D$>E3
+D$ 0H;
+L$@H3
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+\$8E3
+UVWAVAWH
+)|$`H
+)t$pH
+H9t$ 
+H9|$ 
+H9|$ H
+z&u$I
+(t$pH
+L$XH3
+(|$`H
+A_A^_^]
+)t$ uMH
+(t$ H
+(t$ H
+(t$ H
+)t$ u[H
+\$0E3
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+SVATAUAVH
+|$xE3
+D$@H;
+L$hH3
+A^A]A\^[
+VATAUAWH
+HA_A]A\^
+l$@L#
+t$xfff
+HA_A]A\^
+\$ UVWATAUAVAWH
+0A_A^A]A\_^]
+|$ AVH
+@SUVWAVAWH
+L$@H3
+XA_A^_^][
+L$@H3
+WATAUAVAWH
+}%9t/
+0A_A^A]A\_
+@VWAWH
+ A__^
+ A__^
+ A__^
+tyH;5
+T$ E3
+|$@E3
+tqH;-3'
+T$ E3
+\$PH9B
+\$ VH
+@UWATAWH
+D$0E3
+L$`H3
+A_A\_]
+Fp9Cxu
+SUVWAUAVAWH
+A_A^A]_^][
+AVAWH
+l$Ht1H
+(A_A^
+(A_A^
+|$8H;
+|$ AVH
+VWAVH
+@A^_^
+@SVWH
+t$ WH
+C:\Users\REDACTED\ronin-suite\flasher.c
+flasher.py
+__init__
+flasher._DualPatchEwsDescriptor.__init__
+__get__
+flasher._DualPatchEwsDescriptor.__get__
+_static_call
+flasher._DualPatchEwsDescriptor.__get__._static_call
+_instance_call
+flasher._DualPatchEwsDescriptor.__get__._instance_call
+instance
+flasher.BMS46Flasher.__init__
+lambda
+flasher.BMS46Flasher.__init__.lambda
+lambda1
+flasher.BMS46Flasher.__init__.lambda1
+flasher.BMS46Flasher.log
+progress
+flasher.BMS46Flasher.progress
+abort
+flasher.BMS46Flasher.abort
+set_optimized_read
+flasher.BMS46Flasher.set_optimized_read
+reset_session
+flasher.BMS46Flasher.reset_session
+_is_me92
+flasher.BMS46Flasher._is_me92
+_try_kwp_identify
+flasher.BMS46Flasher._try_kwp_identify
+_probe_step
+timeout_ms
+flasher.BMS46Flasher._try_kwp_identify._probe_step
+label
+req_bytes
+flasher.BMS46Flasher._try_kwp_identify._probe_step.genexpr
+'NoneType' is not iterable
+genexpr
+transcode_to_kwp_stern
+bytes
+KwpFrameParser
+flasher.BMS46Flasher._try_kwp_identify.genexpr
+'NoneType' object is not subscriptable
+identify
+flasher.BMS46Flasher.identify
+flasher.BMS46Flasher.identify.genexpr
+set_profile
+flasher.BMS46Flasher.set_profile
+get_profile
+flasher.BMS46Flasher.get_profile
+assert_capability_authorized
+flasher.BMS46Flasher.assert_capability_authorized
+capability_name
+operation_label
+ecu_family
+assert_write_authorized
+flasher.BMS46Flasher.assert_write_authorized
+flasher.BMS46Flasher.assert_write_authorized.genexpr
+read_vin
+flasher.BMS46Flasher.read_vin
+_is_valid_ascii_vin
+flasher.BMS46Flasher.read_vin._is_valid_ascii_vin
+flasher.BMS46Flasher.read_vin.genexpr
+read_software_id
+flasher.BMS46Flasher.read_software_id
+flasher.BMS46Flasher.read_software_id.genexpr
+candidate
+argument of type 'NoneType' is not iterable
+authenticate
+flasher.BMS46Flasher.authenticate
+_calculate_key
+flasher.BMS46Flasher._calculate_key
+calc_crc16_modbus
+flasher.BMS46Flasher.calc_crc16_modbus
+read_calibration
+flasher.BMS46Flasher.read_calibration
+read_full_rom
+flasher.BMS46Flasher.read_full_rom
+_scoped_read_transport
+flasher.BMS46Flasher._scoped_read_transport
+can't send non-None value to a just-started generator
+_active_read_tuning
+flasher.BMS46Flasher._active_read_tuning
+ecu_id
+_begin_read_stats
+flasher.BMS46Flasher._begin_read_stats
+_log_read_stats
+flasher.BMS46Flasher._log_read_stats
+_read_chunk
+chunk_len
+flasher.BMS46Flasher._read_chunk
+_read_memory_range
+start_addr
+length
+progress_offset
+progress_total
+flasher.BMS46Flasher._read_memory_range
+can't extend bytearray with NoneType
+switch_fast_write_baud
+flasher.BMS46Flasher.switch_fast_write_baud
+erase_sector
+sector_address
+flasher.BMS46Flasher.erase_sector
+program_block
+address
+max_retries
+flasher.BMS46Flasher.program_block
+_log_flash_timing_summary
+flasher.BMS46Flasher._log_flash_timing_summary
+timing
+flasher.BMS46Flasher._log_flash_timing_summary.genexpr
+flash_calibration
+flasher.BMS46Flasher.flash_calibration
+patch_ews
+flasher.BMS46Flasher.patch_ews
+tuple
+'NoneType' object is not iterable
+patch_multimap
+launch_rpm
+flasher.BMS46Flasher.patch_multimap
+rom_bytes
+_inspect_bms46_rom_ews_state
+flasher.BMS46Flasher._inspect_bms46_rom_ews_state
+flasher.BMS46Flasher._inspect_bms46_rom_ews_state.genexpr
+flash_full_rom
+flasher.BMS46Flasher.flash_full_rom
+_unlock_me9k_ng4_seed_key
+flasher.BMS46Flasher._unlock_me9k_ng4_seed_key
+flasher.BMS46Flasher._unlock_me9k_ng4_seed_key.genexpr
+raw_s20
+read_me92_memory_kwp
+kwp_addr
+chunk_size
+flasher.BMS46Flasher.read_me92_memory_kwp
+read_me92_calibration_kwp
+flasher.BMS46Flasher.read_me92_calibration_kwp
+read_me92_full_rom_kwp
+flasher.BMS46Flasher.read_me92_full_rom_kwp
+flasher.__defaults__
+flash_me92_calibration_kwp
+target_kwp_addr
+flasher.BMS46Flasher.flash_me92_calibration_kwp
+cal_data
+_kwp_exchange
+flasher.BMS46Flasher.flash_me92_calibration_kwp._kwp_exchange
+payload
+parser
+_flash_me92_calibration
+flasher.BMS46Flasher._flash_me92_calibration
+_flash_me92_full_rom
+flasher.BMS46Flasher._flash_me92_full_rom
+rom_data
+read_dtc
+flasher.BMS46Flasher.read_dtc
+clear_dtc
+flasher.BMS46Flasher.clear_dtc
+read_battery_voltage
+flasher.BMS46Flasher.read_battery_voltage
+read_live_telemetry
+flasher.BMS46Flasher.read_live_telemetry
+safe_probe
+flasher.BMS46Flasher.safe_probe
+flasher.BMS46Flasher.safe_probe.genexpr
+probe_ms43_diagnostics
+flasher.BMS46Flasher.probe_ms43_diagnostics
+flasher.BMS46Flasher.probe_ms43_diagnostics.genexpr
+probe_me92_diagnostics
+flasher.BMS46Flasher.probe_me92_diagnostics
+flasher.BMS46Flasher.probe_me92_diagnostics.genexpr
+detect_software_family
+flasher.BMS46Flasher.detect_software_family
+flasher.BMS46Flasher.detect_software_family.genexpr
+validate_partial_compatibility
+flasher.BMS46Flasher.validate_partial_compatibility
+ecu_sw_id
+reset_adaptations
+flasher.BMS46Flasher.reset_adaptations
+actuate_component
+index
+setpoint
+flasher.BMS46Flasher.actuate_component
+release_all_actuators
+flasher.BMS46Flasher.release_all_actuators
+ews_sync
+flasher.BMS46Flasher.ews_sync
+flasher.__pyx_defaults
+flasher.__pyx_scope_struct____get__
+flasher.__pyx_scope_struct_1__try_kwp_identify
+flasher.__pyx_scope_struct_2_genexpr
+flasher.__pyx_scope_struct_3_genexpr
+flasher.__pyx_scope_struct_4_genexpr
+flasher.__pyx_scope_struct_5_genexpr
+flasher.__pyx_scope_struct_6_genexpr
+flasher.__pyx_scope_struct_7_genexpr
+flasher.__pyx_scope_struct_8_genexpr
+flasher.__pyx_scope_struct_9_genexpr
+flasher.__pyx_scope_struct_10_genexpr
+flasher.__pyx_scope_struct_11_genexpr
+flasher.__pyx_scope_struct_12_genexpr
+flasher.__pyx_scope_struct_13_assert_write_authorized
+flasher.__pyx_scope_struct_14_genexpr
+flasher.__pyx_scope_struct_15_genexpr
+flasher.__pyx_scope_struct_16_genexpr
+flasher.__pyx_scope_struct_17_genexpr
+flasher.__pyx_scope_struct_18_genexpr
+flasher.__pyx_scope_struct_19_genexpr
+flasher.__pyx_scope_struct_20_genexpr
+flasher.__pyx_scope_struct_21_genexpr
+flasher.__pyx_scope_struct_22_genexpr
+flasher.__pyx_scope_struct_23_genexpr
+flasher.__pyx_scope_struct_24_read_software_id
+flasher.__pyx_scope_struct_25_genexpr
+flasher.__pyx_scope_struct_26_genexpr
+flasher.__pyx_scope_struct_27_genexpr
+flasher.__pyx_scope_struct_28_genexpr
+flasher.__pyx_scope_struct_29_genexpr
+flasher.__pyx_scope_struct_30_genexpr
+flasher.__pyx_scope_struct_31_genexpr
+flasher.__pyx_scope_struct_32_genexpr
+flasher.__pyx_scope_struct_33__scoped_read_transport
+flasher.__pyx_scope_struct_34_genexpr
+flasher.__pyx_scope_struct_35_genexpr
+flasher.__pyx_scope_struct_36__inspect_bms46_rom_ews_state
+flasher.__pyx_scope_struct_37_genexpr
+flasher.__pyx_scope_struct_38_genexpr
+flasher.__pyx_scope_struct_39__unlock_me9k_ng4_seed_key
+flasher.__pyx_scope_struct_40_genexpr
+flasher.__pyx_scope_struct_41_flash_me92_calibration_kwp
+flasher.__pyx_scope_struct_42_genexpr
+flasher.__pyx_scope_struct_43_genexpr
+flasher.__pyx_scope_struct_44_genexpr
+flasher.__pyx_scope_struct_45_genexpr
+flasher.__pyx_scope_struct_46_genexpr
+flasher.__pyx_scope_struct_47_genexpr
+flasher.__pyx_scope_struct_48_genexpr
+flasher.__pyx_scope_struct_49_genexpr
+flasher.__pyx_scope_struct_50_genexpr
+flasher.__pyx_scope_struct_51_genexpr
+flasher.__pyx_scope_struct_52_genexpr
+flasher.__pyx_scope_struct_53_genexpr
+flasher
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+__loader__
+loader
+__file__
+origin
+__package__
+parent
+__path__
+submodule_search_locations
+Module 'flasher' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+__orig_bases__
+init flasher
+name '%U' is not defined
+ while calling a Python object
+NULL result without error in PyObject_Call
+CythonUnboundCMethod
+%s() got multiple values for keyword argument '%U'
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+free variable '%s' referenced before assignment in enclosing scope
+keywords must be strings
+_cython_3_3_0
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+__module__
+_cython_3_3_0._common_types_metatype
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+__defaults__ must be set to a tuple object
+changes to cyfunction.__defaults__ will not currently affect the values used in function calls
+__kwdefaults__ must be set to a dict object
+changes to cyfunction.__kwdefaults__ will not currently affect the values used in function calls
+__annotations__ must be set to a dict object
+ cyfunction __annotations__.__get__
+__annotate__ must return a dict
+cython __annotate__ called without 'self' argument
+ in cyfunction annotate
+__annotate__ cannot be deleted
+__annotate__ must be callable or None
+%.200s() %s (%zd given)
+%.200s() %s
+func_doc
+__doc__
+func_name
+__name__
+__qualname__
+func_dict
+__dict__
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__annotate__
+__dictoffset__
+__vectorcalloffset__
+__weaklistoffset__
+__annotate_cython__
+Placeholder __annotate__ function to allow 'functools.wraps' to work on Cython functions.
+__reduce__
+Bad call flags for CyFunction
+<cyfunction %U at %p>
+takes no arguments
+takes exactly one argument
+takes no keyword arguments
+unbound method %.200S() needs an argument
+needs an argument
+_cython_3_3_0.cython_function_or_method
+join() result is too long for a Python string
+raise: arg 3 must be a traceback or None
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+exception causes must derive from BaseException
+Argument '%.200s' has incorrect type (expected %.5s, got %.200s)
+Expected %.5s, got %.200s
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)%s%U
+local variable '%s' referenced before assignment
+generator raised StopIteration
+Expected %.42s, got %.200s
+unsupported operand type(s) for %.3s: '%.200s' and '%.200s'
+hasattr(): attribute name must be string
+cannot import name %S
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+'%.200s' object is unsliceable
+cannot fit '%.200s' into an index-sized integer
+'%.200s' object is not subscriptable
+strings are too large to concat
+'%.200s' object does not support slice assignment
+'%.200s' object does not support slice deletion
+float
+cannot create %.200s instances
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+__mro_entries__ must return a tuple
+metaclass conflict: the metaclass of a derived class must be a (non-strict) subclass of the metaclasses of all its bases
+generator already executing
+generator ignored GeneratorExit
+throw takes between 1 and 3 positional arguments
+cannot pickle '%.200s' object
+send(arg) -> send 'arg' into generator,
+return next yielded value or raise StopIteration.
+throw
+throw(typ[,val[,tb]]) -> raise exception in generator,
+return next yielded value or raise StopIteration.
+close
+close() -> raise GeneratorExit inside generator.
+__reduce_ex__
+gi_yieldfrom
+object being iterated by 'yield from', or None
+gi_code
+name of the generator
+qualified name of the generator
+gi_frame
+Frame of the generator
+gi_running
+_cython_3_3_0.generator
+does not match
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+LZSS string data decompression failed
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__int__ returned non-int (type %.200s)
+an integer is required
+        Query current battery voltage over K-Line using verified DS2 status queries.
+        - BMS46: PID 0x0B [0x03] -> d[7] * 0.0948 V (or fallback PID 0x0B [0x01])
+        - MS42:  PID 0x0B [0x03] -> d[20] * 0.10196 V
+        - MS43:  PID 0x0B [0x04] -> d[2] * 0.1 V (or PID 0x0B [0x01])
+        Returns voltage rounded to 1 decimal place (e.g. 12.6), or None if offline/unsupported.
+        
+        Negotiate high-speed baud rate switch for write transactions (125,000 bps).
+        Enforces centralized write authorization and ECU-specific fast_write capability before dispatching packets.
+        BMS46 MC68336 bootloader routine at 0x001E62 checks 1 <= payload[3] <= 0x19 (prescaler divisor).
+        Payload [0x01, 0xE8, 0x48, 0x03] selects 125,000 baud with verified divisor 0x03.
+        
+Ronin Flasher: BMS46 Engine and Flash Protocol Manager
+Implements full DS2 calibration read, full ROM read, seed-key security access,
+sector erase, and block programming for BMW Siemens BMS46.
+        Execute full dynamic Seed-Key authentication state machine.
+        Reverse-engineered from BMS46 ROM subroutines at 0x002D04 / 0x002EF8.
+        If for_write is True, requires centralized BMS46 write authorization.
+        
+        Execute physical flash sector erase.
+        Enforces centralized write authorization and hardware flash address boundaries before dispatching packets.
+        
+        Read comprehensive real-time engine telemetry and tuning parameters.
+        Separates request generation and response decoding by ECU family.
+        - BMS46: Verified PID 0x0B [0x03] stream (EDIABAS bms46ds1.prg).
+        - MS42: Verified PID 0x0B [0x03] stream (EDIABAS ms420ds0.prg).
+        - MS43: Explicitly disabled pending hardware validation of continuous telemetry frame layout.
+        
+ROM-verified key derivation algorithm.
+        Execute 1MB ME9.2 full ROM flash write transaction (DEV ONLY).
+        
+        Mandatory centralized safety gate for destructive operations:
+        - Calibration flashing
+        - Full-ROM flashing
+        - Sector erasure
+        - Block programming
+        - Fast baud-rate switching for write operations
+        - EWS immobilizer patching
+        - Security access authorization for writes
+        Fails closed unless:
+        1. Active ECU profile exists.
+        2. Profile is exactly the canonical BMS46 profile from registry.
+        3. ECU identification succeeded on current connection.
+        4. Connection has not been disconnected, reset, or replaced since identification.
+        5. Active profile has not been modified after identification.
+        6. Operational licensing requirements are verified.
+        
+        Read the full logical ROM address space for the target ECU.
+        Iterates through profile.full_rom_regions, reading live regions via DS2 Service 0x06
+        and transparently filling unmapped gaps with specified fill bytes (e.g. 0xFF).
+        Refuses execution if no profile is established or if read_full_rom is unsupported.
+        
+        Read the verified calibration sector for the target ECU.
+        Dispatches to profile.cal_start and profile.cal_size.
+        Refuses execution if no profile is established or if read_calibration is unsupported.
+        
+        Execute full 256KB ROM flash transaction:
+        1. Validate write authorization, boundaries, Calibration CRC @ 0xFFFA, and Program CRC @ 0x037560
+        2. Authenticate (Seed-Key via PID 0x90). If fast_write: switch to 125,000 baud
+        3. Supervisory diagnostic session (PID 0x43 08)
+        4. BAP session registration (PID 0x07 0E "BAP\0")
+        5. Program Sectors Multi-Erase (PID 0x07 06 @ 0x010000 -> erases sectors 4, 5, 6 & params)
+        6. Calibration Sector Erase (PID 0x07 06 @ 0x008010 -> erases sector 3)
+        7. Block programming across 0x008010..0x03FFFF (7,168 blocks of 32 bytes)
+        8. Integrity verification marker (PID 0x07 0F Len=0 @ 0x008010)
+        9. Exit supervisory session (PID 0x43 FF FF)
+        
+        Validates whether a 32KB calibration file is compatible with the connected ECU.
+        Returns {'compatible': bool, 'file_family': str, 'ecu_family': str, 'warning': str}
+        
+        Apply read tuning to the K-Line for the duration of a read, then restore the
+        previous transport parameters. Erase/program/auth paths never run inside this
+        scope, so their timing is unaffected by any read tuning.
+        
+Invalidate established ECU session, identity, and write authorizations.
+        Execute full 32KB flash write transaction:
+        1. Validate write authorization and file boundaries
+        2. Authenticate (Seed-Key via PID 0x90 in Main Application)
+        3. Supervisory diagnostic session (PID 0x43 08)
+        4. BAP session registration (PID 0x07 0E)
+        5. Physical sector erase (PID 0x07 06) -> transitions BMS46 to Sector 0 Bootloader
+        6. Fast Write baud switch (PID 0x91 -> 125,000 baud in Bootloader)
+        7. Block programming (32-byte chunks across 0x008010..0x00FFFF) with 0ms pacing in fast-write
+        8. Integrity verification marker (0x5AA5 at 0x3FFE)
+        9. Exit supervisory session
+        
+        Execute authentic ME9.2 calibration flash write transaction using KWP2000 state machine (DEV ONLY).
+        1. Pre-flight checksum validation.
+        2. Session transition ($10 0x85).
+        3. Security access ($27 0x01 / 0x02).
+        4. Sector erasure ($31 0x8200).
+        5. Download request ($34).
+        6. Block transfer ($36).
+        7. Transfer exit ($37).
+        8. Post-write verification ($23).
+        9. ECU reset ($11 0x01).
+        
+Compute CRC-16/MODBUS (Polynomial 0xA001, initial 0x0000). Bit-for-bit matches BMS46 ROM routine 0x3254.
+        Inspect a 256KB BMS46 Full ROM and return 'STOCK' if all 4 EWS-3.3 sites are stock,
+        'PATCHED' if all 4 sites have EWS Delete applied, or 'UNKNOWN' otherwise.
+        
+Explicitly set active memory profile for read operations.
+Read 1MB ME9.2 external NOR flash at KWP 0x100000.
+        Execute safe flash reconnaissance probe without touching Flash ROM.
+        1. Identifies ECU version (PID 0x00).
+        2. Unlocks dynamic Seed-Key authentication (PID 0x90).
+        3. Verifies post-auth read channel (reads 16 bytes of SW ID at 0x008010).
+        4. Verifies RAM read bus (reads 1 byte of scratch RAM at 0x00FF8900).
+        5. Cleanly restores ECU to normal operation in finally block.
+        
+0123456789abcdef0123456789ABCDEF
+        Apply the 2-Way Dual-Map (A/C Switch) engine patch to a 256KB BMS46 Full ROM image.
+        Delegates to bms46_multimap.apply_bms46_2way_dualmap_patch.
+        
+00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
+        Execute safe, 100% read-only diagnostic reconnaissance on Bosch ME9.2 / EK924.
+        Interrogates:
+        1. ECU Basic Identification ($1A 0x80)
+        2. Extended Identification & VIN ($1A 0x90)
+        3. Bosch Hardware Number ($1A 0x91)
+        4. Bosch Software Part Number ($1A 0x99)
+        5. Assembly Part Number / ZB-Nummer ($22 0x2502)
+        6. Program ZIF Number ($22 0x2503)
+        7. Calibration Reference ($22 0x2504)
+        8. Diagnostic Block Maximum Buffer Size ($22 0x2506)
+        9. Diagnostic Session Negotiation ($10 0x81)
+        10. Calibration Sector Header / Magic Check ($23 0x1C0000 32B)
+        11. Checksum Table Sector Header ($23 0x1E0000 32B)
+        12. UIF Programming History Header ($23 0x16E000 32B)
+        13. EWS Interface Line Communication Status ($21 0x06)
+        14. Diagnostic Trouble Code (DTC) Query ($18 0x02 0xFF 0xFF)
+        Zero risk: Completely read-only. Flash memory and ECU calibration are untouched.
+        Records raw hex bytes, response codes, and round-trip latencies.
+        Validates Bosch calibration magic signature (5A 5A 5A 5A CC CC CC CC).
+        Auto-saves full report to flash_logs/me92_diagnostic_recon_<timestamp>.log.
+        Returns dict containing success status, log path, text, query records, and decoded IDs.
+        
+        Read arbitrary ME9.2 memory range via KWP2000 / KWP2000* SID $23 (ReadMemoryByAddress).
+        Verified against 0087160H600B MPC555 ROM @ 0x00F016DC -> 0x00F015A4:
+          - External 1MB NOR Flash is mapped in 0xF015A4 at MPC555 CPU bus address 0x00F00000..0x00FFFF7F
+            (Calibration 128KB at 0x00FC0000..0x00FDFFFF, corresponding to KWP 0x1C0000..0x1DFFFF).
+          - Internal 448KB MPC555 CMF Flash is mapped at 0x00000000..0x0006FFEF.
+          - Supports 4-byte payload [addr_h, addr_m, addr_l, size] (up to 254 bytes per request)
+            with automatic KWP <-> MPC555 CPU bus address translation (0x100000..0x1FFFFF <-> 0xF00000..0xFFFFFF),
+            SecurityAccess ($27) unlock on NRC 0x33, and 0xFFFF7F ceiling handling for full 1MB NOR reads.
+        
+        Clear all stored fault codes using DS2 Service 0x05 (FS_LOESCHEN).
+        Verified against BMS46 ROM @0x012A4A -> 0x010AD4 -> 0x026D3E and EDIABAS FS_LOESCHEN:
+        - PID 0x05 sets $FF891A |= 0x80, triggering background routine 0x026D3E to wipe $FF96BF
+          and all 10 fault code, status, frequency, and freeze-frame slots.
+        - Followed by DIAGNOSE_ENDE (PID 0x9F) without touching learned adaptations (PID 0x43).
+        
+        Execute BMW DS2 Actuator Diagnostic Command (Service 0x0C / STEUERN).
+        Verified against BMS46 ROM @0x025106 and bms46ds1.prg:
+        The DME sets DS2 status = 0xA0 and returns [index_echo, sb] in data[0..1],
+        where sb == 0x00 indicates success, sb == 0x01 indicates unknown index / out-of-range,
+        sb == 0x02 indicates invalid argument, and sb == 0x04 indicates precondition not met.
+        
+Read 128KB ME9.2 calibration sector at KWP 0x1C0000.
+        Detect software family and revision from 32KB partial or 256KB full binary.
+        Family 1 (F000 Standard): Q28G, Q23I, Q22I, Q20I, O2AG, P2AG, etc.
+        Family 2 (EF00 Variant): Q20G (18-byte earlier map shift).
+        Family 3 (F000 Early): P24I, X28G (16-byte earlier map shift).
+        
+     * 
+Inter-Bl
+ock Paci
+ng / Wai
+ical Wir
+e Transm
+ission
+SCII Dum
+Assembly
+ (ZB)
+d Switch
+ Negotia
+rogra
+H_ardwar
+librK
+Data 
+Length
+rror Not
+Flash 
+!grit
+y Verif
+Latency
+RX St
+RawO Hex-
+AuthentV
+quest>
+!PID 05
+t Mod
+ Compute
+(FRAME 
+ACK) (In
+ME9.2 w
+e is ava
+ilable o
+@in Dev?eloper
+015A4 bo
+FFFF7
+F); padd
+!/  A
+#. Ple
+turn ign}i
+"OFF f
+10 secon
+ds to re
+set D
+efault 9
+600 baud
+ ( ECU a
+uccessfu
+lly c
+re[d.
+ NOR 
+efused: 
+aoriy
+e vehip
+acould n
+ot be es
+`frGom 
+Capabil
+Destru
+ictly
+MS46 (ca
+_PR?OFILE)
+"eded o
+A curre
+profile
+face2
+ sin'
+K-Line 
+is di
+%object
+unknown
+' SW:
+ TIMING 
+SUMMARY 
+=== [ af
+ter  at
+attemp
+b?lk/s) 
+s @  
+131,072 
+or 262,1
+across
+ 0x00801
+ed and
+a KWP200
+iagnosti
+C, go
+receiv(
+lete! do
+uired
+thoriz
+ endpoin{ts
+ledge
+respon
+MS43.
+idle=
+outside
+* ( ms 
+tes; 
+all 4).
+ querie
+(sb=0xo retF
+?urned 
+t linear
+ es,  otime
+  | TX
+: [% (%)
+%, %Y%m%
+d_%H%M%S
+%Y-%m-%d
+ %H:%M:%
+ ID: K
+ense. ')
+Dto a
+ailed cl
+osed.')
+UNKNOWN
+.', S
+terrog
+ated)(No
+ne)))
+?on ) p
+  Bet
+-Only
+...), bu
+ack safe
+. ). 
+Bootload
+ommun
+RTAIN (
+SCBR m
+ay have 
+125,0.
+nsure
+RPM = 0)
+is 7in H
+g-16 
+0x)...,,
+, wSet
+=, checkosum 
+32KB par
+tial wil
+l caus
+kups (18
+p modei
+dump.. A
+is . E~
+16-bit
+er enfor
+VER silean
+image
+befor
+ing.. 
+`the T}u
+Works
+nary 
+ tool
+.0f.1
+f.2f.3f.
+log/0000
+8700871s60
+19702X
+02d04X05
+X06X0839
+00FF86
+#C0-2
+ (STA
+TUS_OKAY/)11)
+wait 15
+(Main-Re
+lay Nach
+lauf @0x
+02EEE8
+$AA5555
+AA).1037
+\d{6}
+(Fast 
+N (Po
+s II,
+F), e
+ 'EWS Sy
+nc' (o
+ROOM).
+68248y4
+): : E
+RROR (: 
+addre
+o MPC
+@ CPU bu
+IBRATION
+ FLASH C
+OMPLETED
+ & VERIF
+GNMENT
+STOR4
+= INITI
+ANSAC
+BOSCH 
+SAFE DI
+AGNOSTIC
+@CONNAIS
+SANCE PR
+OBE f
+CODE 
+(EK92
+@SHED
+Zero r
+dREQU#IR
+to powe
+r down.A
+($23 
+ 07 40)
+ fr}a
+.Actu
+?on of 
+or tea
+: malfo
+se p?acket.4
+Administ
+ve Safe
+ty Gate:? Autom
+? delet
+58l/ignm
+es.Analo
+0x91 
+(VANOS)
+2 (Kn
+nsors
+(Lambda 
+Probe
+(Throttl
+e & ICVS
+5 (Airf
+& Loadu
+ (Cylin
+Roughnes
+emper
+aturw
+(Input
+ Numbe%
+on byp
+ out (B
+uncerta
+in (e.g.
+ mus~
+a non-
+buffer
+range 
+ITICAL: 
+5V. Do N
+OT cy
+lcula
+(0x44
+mory.
+,o 8E1
+-FAST /
+(DME=
+0x12, 
+r=0xF1G
+oncep}t
+yConn
+tinuous
+eam Quer|\
+parse
+DETAIL
+ED ENDPO
+INT TELE
+METRY
+twert ni
+/ Uebert
+ragungsf
+ehler
+es: (1) 
+If you j
+?Parame
+F9D0)
+; (2) E
+OBD pins
+ 7+8 / u
+at 20
+4-tick 
+window.
+(0x6C
+AgCK 
+SYNC_
+lausi
+sammen).
+ The fix?ed ISN
+3F64})
+this 
+virgi
+:0x67
+ pulse..
+ prior
+d2); is
+ akzep
+tiert).
+"TC F
+ Summa
+($22 _2504)
+Maximum
+ Size
+ (DTC)
+ 8N1.
+Basic
+ty Tel
+?a nega
+nflict: 
+END OF
+EPORT - }S
+THIS 
+ TO THE 
+DEVELOPE
+-macuh
+in?valid 
+like 
+STOCK
+multi-
+s _1 & 2
+7FFF) whGere
+3 immo
+Ozer 
+7 WE_CHSEL
+10 0x85
+s (~4
+ A 90)E
+ supe?rvisor
+post-
+ed by
+ENTIFIC
+Inhib
+ (Seed-
+/chal
+TWER_
+me9k_ng4
+d$27)
+SUCCE_SSFUL
+D7S2.
+nnaiss
+auto-;sa
+NTED.
+s? bench
+hannel 
+/ PEND
+Negoti
+ Cyth
+thanq
+built
+ypes.
+typing' 
+to FaD
+unaff
+Non-d
+routinEe
+o2 (B
+)OptimizSed
+y 'o$
+al[Dict[
+str, Any
+str?]POST-
+ten h
+d data!PP
+modif
+ight h
+ across
+g any
+)?Prepar
+NIN SUIT7E: 
+SIEMEN
+HARDW
+ease All
+rides...>
+ Down
+Trans
+ExCit
+norma9l
+oked)
+on: DebuX
+hook 
+licen
+subsyst#em
+Ronin 
+ranted!
+amily Mi{sm
+ 1 {OK
+Dynamic 
+#4: R>+
+skipp
+high-
+to 5-
+?TIMEOU
+?Target
+/ MEV
+ - N4
+2/N46 Pl
+imestamp
+rd 1 
+Unknow:
+ut-of-
+setpoint
+VALID (5sA 
+CWonf
+Warnin
+%: [[A
+-HJ-NPR-
+Z0-9]{17
+Z]{2}[
+]] ] (
+-> RX
+_note
+.pygcis
+dms brea
+k_echo=
+ (s tot
+.tuple[~
+, EcuC
+, dic
+utf-8
+>AnyB
+04E71
+FF867mE
+_PROGRAM
+MINGB
+SIcZE
+.<loc
+als>.
+begSin
+e_key
+me92_
+pect_bms
+chunk
+Kscop
+y_kwp_
+onent
+ssert_c
+rc16_mod
+_ascii_
+_ally_
+Mset_
+?_fast_
+artwial
+_DTC_M
+Error
+ncertain
+CALIB
+_KWP_A
+IDDS2
+S_PATCH_F
+_EARLY
+FULL_R
+WRITEu
+_8N1K
+rserL
+ALFORMED
+ME9ME92
+CKMS4MS4
+NONENOR_
+aBASE
+BEDPLA
+REGIS
+TRYPRE
+_ALLOW
+ECU_RESE
+MORY_BY
+T_DOWNLO
+TRANS
+IC_SEU
+ROUTINE
+SIMSTAND
+TUALWBAW
+BSWBYXX2
+GXXXX_
+_Dual
+sDescripwtor
+extRef__>
+e____
+_mainU
+entries{
+ine_r
+_simW
+cis_[co
+`polUl
+gabspath
+_levela
+ck_count>
+base_
+low_kg
+rdsallo
+ay_dualm
+ gbel
+candb'in_
+limi1t
+nowledge1d
+sboolbos
+ch_hw
+from_80
+rx_hex
+buffer
+frame
+ytesc
+magic_
+offse
+_for<
+ kchk
+un{k_
+in_tr
+gure_
+idconte_xtlib
+@ant_te?mpcorr
+rccrc_
+iddd2
+d3?d5d80d
+packe
+cdet_
+udetail
+ed_sw
+_armeddm
+dt_ms
+siwtes
+ngend
+enviro
+execut
+xist_okeyx
+!fam_
+feedfi
+_info
+hexfro
+_m+sh
+msidqx
+ainj_#
+intin
+mpisz
+fixWed_
+ternisd
+inkeykey
+label
+_sblau
+nch_rpm
+pltft
+lvlmm17mG7m_
+@dirs
+_'idx
+hiftopen
+opt_r
+estedori
+osowne
+rppacepacci
+pctper
+e?dprint
+entquiet
+rawrsaw
+reason
+derreq?req_80
+WkeyO
+esolve
+round
+rpmrx
+mplessb
+searchh
+elfsen.
+dsigsig_
+rsims
+sleeps
+pshot
+method
+stftstk
+!tosre
+struct
+thrott
+cpu_bus
+typ?inguif
+esses
+peruse_
+_07vva?l1val2
+?or_bin
+value
+sv?ariant
+prefix
+short
+svpvs_wwait
+reqwarnwv
+zb_nr
+        Execute verified me9k_ng4.prg (0x19880..0x1A550) and 22EK92.prg SecurityAccess ($27) unlock
+        for protected KWP2000* / KWP2000 memory reads ($23):
+          1. Pre-select BMW seed table index 5: 27 02 42 4D 57 05
+          2. Request Seed: 27 01 -> receives 67 01 <seed...>
+             - If S20[6] == 0 and S20[7] == 0, ECU is already unlocked.
+             - If full me9k_ng4 seed block is returned (len(raw) >= 0x30):
+                 k[i] = (raw[0x15 + i] + raw[5 + i] + raw[0x2C + i]) & 0xFF
+               Send 27 04 <k0> <k1> <k2> <k3>.
+        
+Format and output concise, transparent diagnostic timing metrics.
+        Attempts to release volatile diagnostic overrides back to DME internal governor.
+        Verified against BMS46 ROM @0x012B4A -> 0x02525C: PID 0x9F (DIAGNOSE_ENDE) clears
+        active actuator override registers ($FF8858 / $FF885A) without wiping learned adaptations.
+        
+Return active verified profile if set, or None if unidentified.
+Query ECU identification (SW ID, VIN, HW number).
+        Centralized capability enforcement gate for all ECU-specific operations.
+        Validates:
+        1. K-Line interface is connected.
+        2. Target ECU profile is established and canonical.
+        3. If both an active profile and an explicit ecu_family/profile argument are present, they must match.
+        4. The requested capability is explicitly registered and authorized in capabilities_for(prof, dev_mode).
+        Fails closed before any protocol packets are transmitted.
+        
+        Attempt KWP2000* (me9k_ng4.prg Concept 0x0D) and KWP2000 (22EK92.prg Concept 0x0F/0x0C)
+        identification probe on the active interface.
+        Queries:
+          - Stage 0 (Physical KWP2000* 9600 8E1, 0xB8 header, XOR checksum, no break pulse)
+          - Stage 1 & 2 (ISO 14230-2 / BMW-FAST 9600 8N1, SUM checksum, 25ms break pulse)
+          - Stage 2b (ISO 14230-2 10400 8N1, SUM checksum, 25ms break pulse)
+          - Stage 3 (Metadata & Profile Resolution: $1A 80, $1A 90, $22 2504, AIF_LESEN, $1A 91)
+        Returns info dict if valid ME9.2 ECU responds, or None.
+        Enforces strict fail-closed validation: never falls back to a profile without evidence.
+        
+        Execute safe, 100% read-only diagnostic reconnaissance on Siemens MS43.
+        Interrogates:
+        1. Basic Identification (PID 0x00)
+        2. Programming history & VIN (PID 0x1A: 0x00, 0x01, 0x02, 0x80, 0x90)
+        3. Stored DTC Fault Codes & Freeze Frames (PID 0x07: 0x01, 0x03)
+        4. Operating Status Telegrams (PID 0x0B: 0x01, 0x02, 0x03, 0x04, 0x05)
+        5. Specialized Analog Sensor Blocks (PID 0x0B: 0x91..0x98)
+        Zero risk: Completely read-only. Flash memory and ECU calibration are untouched.
+        Records raw hex bytes, response codes, and round-trip latencies.
+        Auto-saves full report to flash_logs/ms43_diagnostic_probe_<timestamp>.log.
+        Returns dict containing success status, log path, text, and query records.
+        
+Resolve and validate the read tuning for this ECU (known-good unless ECU-specific optimized profile is enabled).
+        Read stored fault codes using BMW DS2 Service 0x04 (FS_LESEN),
+        verified against BMS46 ROM @0x027324 and EDIABAS bms46ds1.prg / ms420ds0.prg / ms430ds0.prg:
+        1. Query PID 0x04 [0x00] (FS_QUICK_LESEN header: [F_ANZ_NR, F_BSZ_ALT(2B), F_BSZ_AKT(2B)]).
+        2. If F_ANZ_NR == 0: return [] immediately (0 faults stored).
+        3. If 1 <= F_ANZ_NR <= 10 (5-byte header): query PID 0x04 [start_idx] (start_idx = 1..F_ANZ_NR)
+           to fetch the 20-byte fault detail records (up to 4 records per DS2 packet) and decode
+           F_ORT_NR (code), F_ART_ANZ (status byte), and F_HFK (frequency counter).
+        
+        Execute EWS-DME Rolling Code Synchronization (Startwertabgleich).
+        Verified against BMS46 ROM @0x012A9C -> 0x0296B2 (PID 0x6C STEUERN_SYNC_MODE),
+        0x012AF0 -> 0x029802 (PID 0x6D STATUS_SYNC_MODE), periodic timeout @0x029C6A ($FF86AF < 4),
+        flash writer @0x02F9D0 -> 0x02E8C0 (requires formatted $AA5555AA header in 0x004000/0x006000),
+        and EDIABAS ews3.prg @0x0075A1 (PID 0x67 WECHSELCODE_SYNC_DME).
+        Completely non-destructive diagnostic routine (NEVER erases flash ROM).
+        
+        Enable or disable ECU-specific optimized read profile for the currently identified ECU.
+        Fails closed if no ECU is identified or if the active ECU does not support optimized_read_profile.
+        
+        Reset learned adaptations using BMW DS2 Service 0x43 (ADAPT_LOESCHEN / ADAPT_SELEKTIV_LOESCHEN),
+        verified across bms46ds1.prg (0x34CAD), ms420ds0.prg (0xAFC8), and ms430ds0.prg (0x67553).
+        mask:
+          0xFFFF: Master wipe (ADAPT_LOESCHEN: all learned fuel, knock, idle, throttle adaptations)
+          Selective masks (ADAPT_SELEKTIV_LOESCHEN / MS43 selective jobs):
+            BMS46/MS42: 0x0001..0xFFFF
+            MS43: 0xFFFF (all), 0x8000 (Laufunruhe), 0x4000 (Schliesszeit), 0x1000 (LM Sensor),
+                  0x0800 (Drosselklappe), 0x0400 (Lambda), 0x0200 (Leerlauf), 0x0100 (Klopfregelung),
+                  0x0001 (Varianten)
+        Validates ECU support, response packet structure, and DS2 Status 0xA0 (STATUS_OKAY).
+        
+        Execute 128KB/256KB ME9.2 calibration flash write transaction (DEV ONLY).
+        Dispatches to authentic KWP2000 state machine when supported.
+        
+        Read BMW software variant identifier via standard DS2 Identification Query (PID 0x1A, Subcode 0x90).
+        For verified Siemens MS43 / MS42 / Bosch BMS46 profiles, reads the firmware version at calibration header (PID 0x06).
+        
+00010203040506071011121314151617202122232425262730313233343536374041424344454647505152535455565760616263646566677071727374757677
+        Execute physical flash block programming.
+        Enforces centralized write authorization and hardware flash address boundaries before dispatching packets.
+        BMS46: PID 0x07 Subcode 0x0F
+        ME9.2 (DEV): PID 0x3D WriteMemoryByAddress
+        Includes bounded retries for transient communication/parity errors.
+        
+        One PID 0x06 request with bounded retries. Only transport faults (timeout,
+        DS2 checksum failure) are retried; an ECU rejection or a wrong-length payload
+        is deterministic and fails immediately. Before every retry the line is drained
+        until quiet so a late response to the failed request can never be mistaken for
+        the answer to the retried address (DS2 read responses do not echo the address).
+        
+        Apply the hardware-verified 4-site (5-byte) EWS-3.3 state-machine bypass patch
+        in Program Sector 5 (0x028A00..0x029700) on a 256KB BMS46 Full ROM image,
+        and recalculate and verify both the Program Sector chained CRC-16/MODBUS
+        (at *0x01422C, typically 0x037560 or 0x037006) and Calibration Sector CRC-16/MODBUS (at 0x00FFFA).
+        Preserves the original input buffer and fails closed on invalid CRCs, partial matches, or non-BMS46 profiles.
+        Returns (patched_bytes, patch_count).
+        
+        Read 17-character VIN directly from DME.
+        1. Queries standard BMW DS2 Identification Query (PID 0x1A, Subcode 0x80).
+        2. Queries AIF Block (PID 0x07 [0x27, 0x00, 0x00, 0x00, 0x00]) for MS43/MS42.
+        3. If standard query is unsupported or returns a masked placeholder, and a verified
+           profile is established, reads from profile.cal_start + 0x78 and verified UIF/AIF
+           6-bit packed VIN slots (profile.uif_vin_addresses).
+        Does NOT probe arbitrary addresses without a verified profile.
+        
+ !"#%
+?333333
+?333333
+Y@&'(,137<=@ABCDHK{
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.pdata
+.rsrc$01
+.rsrc$02
+flasher.cp311-win_amd64.pyd
+PyInit_flasher
+Py_GenericAlias
+PyFrozenSet_Type
+PySequence_List
+PyByteArray_Resize
+PyNumber_InPlaceOr
+PyBaseObject_Type
+_PyDict_NewPresized
+PyGC_Enable
+PyObject_SetAttr
+PyUnicode_InternFromString
+PyCFunction_Type
+PyOS_snprintf
+PyThreadState_Get
+PyExc_Exception
+PyException_GetTraceback
+PyErr_SetObject
+PyDict_SetDefault
+PyCode_NewEmpty
+PyErr_GivenExceptionMatches
+_PyObject_CallFunction_SizeT
+PyUnicode_Resize
+PyErr_WarnEx
+PyExc_RuntimeWarning
+PyThreadState_GetFrame
+PyFrame_New
+_Py_ascii_whitespace
+PyLong_AsSsize_t
+PyExc_DeprecationWarning
+_PyDict_SetItem_KnownHash
+PyExc_KeyError
+Py_LeaveRecursiveCall
+PyBytes_AsString
+PyImport_ImportModuleLevelObject
+PyErr_NormalizeException
+PyObject_SelfIter
+PyErr_Occurred
+PyArg_ValidateKeywordArguments
+PyLong_FromSsize_t
+PyUnicode_DecodeUTF8
+PyNumber_Remainder
+PyList_Sort
+PyObject_GenericGetAttr
+PyUnicode_AsUTF8AndSize
+PyTraceBack_Here
+PyList_SetSlice
+_PyThreadState_UncheckedGet
+PyExc_RuntimeError
+PyMethod_New
+PyObject_SetAttrString
+PyNumber_FloorDivide
+PyLong_FromLong
+PyObject_GC_UnTrack
+PyObject_Hash
+PyUnicode_Concat
+PyNumber_Xor
+PyExc_UnboundLocalError
+PyErr_SetNone
+PyDict_GetItemWithError
+PyInterpreterState_GetID
+PySet_Contains
+PyObject_GetAttr
+PyModule_GetName
+PyDict_Contains
+PyUnicode_FromOrdinal
+PyFloat_AsDouble
+PyExc_PermissionError
+PyObject_HasAttr
+PyBytes_AsStringAndSize
+_Py_NoneStruct
+PyTuple_New
+PySequence_Contains
+PyObject_GenericSetDict
+PyDict_SetItemString
+PyDict_Size
+PyLong_FromLongLong
+PyExc_TimeoutError
+PyFloat_FromDouble
+PyGC_Disable
+PySet_Add
+PyExc_AttributeError
+PyTuple_GetSlice
+PyUnicode_New
+PyNumber_Multiply
+PyErr_SetString
+PyErr_WriteUnraisable
+PyObject_GetIter
+PyNumber_Add
+PyErr_WarnFormat
+PyExc_ValueError
+PyUnicode_InternInPlace
+PyDict_Next
+PyErr_Format
+PyDict_Type
+PyObject_RichCompare
+PyBool_Type
+PyTuple_Type
+_Py_FalseStruct
+PyImport_GetModule
+PyNumber_InPlaceAdd
+PyFloat_Type
+PyOS_string_to_double
+PyModule_NewObject
+PyMethod_Type
+PyLong_Type
+PyType_IsSubtype
+PyNumber_Subtract
+PyUnicode_Join
+PyExc_OverflowError
+PyCode_NewWithPosOnlyArgs
+_Py_Dealloc
+PyTuple_GetItem
+PyImport_GetModuleDict
+PyModule_GetDict
+PyObject_Format
+PySequence_GetSlice
+PyErr_ExceptionMatches
+PyUnicode_FindChar
+PyNumber_And
+PyObject_GC_Del
+PyLong_AsLong
+PyObject_GenericGetDict
+PyObject_ClearWeakRefs
+PyObject_Init
+PyObject_Vectorcall
+PyUnicode_FromFormat
+Py_Version
+PySet_New
+PyList_New
+PyNumber_Rshift
+PyMemoryView_Type
+PySlice_New
+PyObject_GC_IsFinalized
+PyImport_AddModule
+PyType_Ready
+PyUnicode_Contains
+PyObject_GetAttrString
+PyErr_Clear
+PyList_Append
+PyBytes_Type
+PyObject_RichCompareBool
+PyLong_AsDouble
+PyException_SetTraceback
+_PyObject_GenericGetAttrWithDict
+PySet_Type
+PyObject_VectorcallDict
+PyDict_SetItem
+PyDict_New
+PyUnicode_Type
+PyNumber_ToBase
+_PyUnicode_IsWhitespace
+PyObject_CallFinalizerFromDealloc
+_PyDict_GetItem_KnownHash
+PyObject_VectorcallMethod
+PyObject_IsInstance
+PyNumber_Index
+PyMem_Free
+PyExc_StopIteration
+PyFrozenSet_New
+PyCMethod_New
+PyList_Type
+PyErr_NoMemory
+PyDict_GetItemString
+PyObject_GetItem
+PyObject_CallObject
+PyUnicode_FromKindAndData
+PyModuleDef_Init
+PyObject_GC_Track
+PyBytes_FromStringAndSize
+_Py_NotImplementedStruct
+PyExc_NotImplementedError
+PyNumber_InPlaceXor
+PyNumber_Check
+PyDict_DelItem
+PyNumber_Long
+PyUnicode_Compare
+PyObject_IsSubclass
+PyExc_TypeError
+PyUnicode_Tailmatch
+PyType_FromModuleAndSpec
+PyNumber_Lshift
+PyMem_Realloc
+PyObject_IsTrue
+PyObject_Str
+PyExc_NameError
+PyTuple_Pack
+_PyByteArray_empty_string
+_PyUnicode_Ready
+PyCallable_Check
+PyMem_Malloc
+PyList_AsTuple
+PyExc_IndexError
+Py_EnterRecursiveCall
+PyExc_ImportError
+_Py_TrueStruct
+PyExc_SystemError
+_PyUnicode_FastCopyCharacters
+PyObject_SetItem
+PyExc_ConnectionError
+_PyObject_GC_New
+PyException_SetCause
+PyType_Modified
+PyNumber_TrueDivide
+PyTraceBack_Type
+PyMethodDescr_Type
+PyExc_GeneratorExit
+PyNumber_Or
+_PyList_Extend
+PyRange_Type
+PyUnicode_FromString
+_PyType_Lookup
+PyObject_Size
+PyObject_Call
+PyOS_double_to_string
+PyObject_Repr
+PyByteArray_Type
+PyNumber_Float
+PyType_Type
+PyUnicode_Substring
+PyUnicode_FromStringAndSize
+PyFloat_FromString
+PyIter_Check
+python311.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+IsProcessorFeaturePresent
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+DisableThreadLibraryCalls
+InitializeSListHead
+IsDebuggerPresent
+KERNEL32.dll
+strrchr
+__C_specific_handler
+__std_type_info_destroy_list
+memset
+VCRUNTIME140.dll
+_initterm
+_initterm_e
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_execute_onexit_table
+_cexit
+api-ms-win-crt-runtime-l1-1-0.dll
+memcmp
+memcpy
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+</assembly>

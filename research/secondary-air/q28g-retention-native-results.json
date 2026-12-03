@@ -1,0 +1,473 @@
+{
+  "canonical_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "canonical_restore": {
+    "sap": [
+      0,
+      105,
+      0
+    ],
+    "primary": "00004D5C",
+    "secondary": "00004AB0"
+  },
+  "successive_cycles": [
+    {
+      "input": [
+        123,
+        97,
+        2
+      ],
+      "program_calls": [
+        {
+          "destination": "00004000",
+          "length": 24
+        },
+        {
+          "destination": "00004018",
+          "length": 8
+        },
+        {
+          "destination": "00004020",
+          "length": 26
+        },
+        {
+          "destination": "00004018",
+          "length": 2
+        },
+        {
+          "destination": "000041D8",
+          "length": 8
+        },
+        {
+          "destination": "000041E0",
+          "length": 168
+        },
+        {
+          "destination": "000041D8",
+          "length": 2
+        },
+        {
+          "destination": "00004288",
+          "length": 8
+        },
+        {
+          "destination": "00004290",
+          "length": 24
+        },
+        {
+          "destination": "00004288",
+          "length": 2
+        },
+        {
+          "destination": "0000403A",
+          "length": 8
+        },
+        {
+          "destination": "00004042",
+          "length": 406
+        },
+        {
+          "destination": "0000403A",
+          "length": 2
+        },
+        {
+          "destination": "000042A8",
+          "length": 2
+        },
+        {
+          "destination": "000042AA",
+          "length": 2
+        },
+        {
+          "destination": "00004004",
+          "length": 4
+        }
+      ],
+      "restore": {
+        "sap": [
+          123,
+          97,
+          2
+        ],
+        "primary": "00004000",
+        "secondary": "FFFFFFFF"
+      }
+    },
+    {
+      "input": [
+        34,
+        105,
+        1
+      ],
+      "program_calls": [
+        {
+          "destination": "000042AC",
+          "length": 24
+        },
+        {
+          "destination": "000042C4",
+          "length": 8
+        },
+        {
+          "destination": "000042CC",
+          "length": 26
+        },
+        {
+          "destination": "000042C4",
+          "length": 2
+        },
+        {
+          "destination": "00004484",
+          "length": 8
+        },
+        {
+          "destination": "0000448C",
+          "length": 168
+        },
+        {
+          "destination": "00004484",
+          "length": 2
+        },
+        {
+          "destination": "00004534",
+          "length": 8
+        },
+        {
+          "destination": "0000453C",
+          "length": 24
+        },
+        {
+          "destination": "00004534",
+          "length": 2
+        },
+        {
+          "destination": "000042E6",
+          "length": 8
+        },
+        {
+          "destination": "000042EE",
+          "length": 406
+        },
+        {
+          "destination": "000042E6",
+          "length": 2
+        },
+        {
+          "destination": "00004554",
+          "length": 2
+        },
+        {
+          "destination": "00004556",
+          "length": 2
+        },
+        {
+          "destination": "00004004",
+          "length": 4
+        },
+        {
+          "destination": "000042B0",
+          "length": 4
+        }
+      ],
+      "restore": {
+        "sap": [
+          34,
+          105,
+          1
+        ],
+        "primary": "000042AC",
+        "secondary": "00004000"
+      }
+    },
+    {
+      "input": [
+        222,
+        97,
+        0
+      ],
+      "program_calls": [
+        {
+          "destination": "00004558",
+          "length": 24
+        },
+        {
+          "destination": "00004570",
+          "length": 8
+        },
+        {
+          "destination": "00004578",
+          "length": 26
+        },
+        {
+          "destination": "00004570",
+          "length": 2
+        },
+        {
+          "destination": "00004730",
+          "length": 8
+        },
+        {
+          "destination": "00004738",
+          "length": 168
+        },
+        {
+          "destination": "00004730",
+          "length": 2
+        },
+        {
+          "destination": "000047E0",
+          "length": 8
+        },
+        {
+          "destination": "000047E8",
+          "length": 24
+        },
+        {
+          "destination": "000047E0",
+          "length": 2
+        },
+        {
+          "destination": "00004592",
+          "length": 8
+        },
+        {
+          "destination": "0000459A",
+          "length": 406
+        },
+        {
+          "destination": "00004592",
+          "length": 2
+        },
+        {
+          "destination": "00004800",
+          "length": 2
+        },
+        {
+          "destination": "00004802",
+          "length": 2
+        },
+        {
+          "destination": "00004004",
+          "length": 4
+        },
+        {
+          "destination": "000042B0",
+          "length": 4
+        },
+        {
+          "destination": "0000455C",
+          "length": 4
+        }
+      ],
+      "restore": {
+        "sap": [
+          222,
+          97,
+          0
+        ],
+        "primary": "00004558",
+        "secondary": "000042AC"
+      }
+    }
+  ],
+  "interrupted_program_boundaries": [
+    {
+      "after_program_call": 1,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 2,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 3,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 4,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 5,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 6,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 7,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 8,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 9,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 10,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 11,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 12,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 13,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 14,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 15,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "00004000",
+      "secondary": "FFFFFFFF"
+    },
+    {
+      "after_program_call": 16,
+      "sap": [
+        123,
+        97,
+        2
+      ],
+      "primary": "FFFFFFFF",
+      "secondary": "00004000"
+    },
+    {
+      "after_program_call": 17,
+      "sap": [
+        34,
+        105,
+        1
+      ],
+      "primary": "000042AC",
+      "secondary": "00004000"
+    }
+  ],
+  "corruption_probes": [
+    {
+      "corrupt_address": "000042EE",
+      "sap": [
+        123,
+        105,
+        1
+      ],
+      "primary": "000042AC",
+      "secondary": "00004000"
+    },
+    {
+      "corrupt_address": "0000448C",
+      "sap": [
+        34,
+        97,
+        2
+      ],
+      "primary": "000042AC",
+      "secondary": "00004000"
+    }
+  ],
+  "limits": [
+    "Only relocated flash entry FF8000 is substituted; discovery, headers, CRC, relocation and copy routines execute original instructions.",
+    "Only in-memory NVM 4000..7FFF changes. Code/calibration and input file unchanged.",
+    "Flash model supports program operation 2 using bitwise AND, status=success; no erase, electrical timing or partially programmed words.",
+    "Interruptions occur between complete program calls, not at arbitrary instructions or individual flash bits."
+  ],
+  "firmware_file_unchanged": true
+}

@@ -1,0 +1,20 @@
+{
+  "time": "2026-11-17T18:53:23.322197",
+  "ecu": "KOMBI46",
+  "job": "IDENT",
+  "arguments": "",
+  "state": 3,
+  "error": "28: IFH-0018: INITIALIZATION ERROR",
+  "duration_s": 0.016,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\cluster_retry_1853\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {}
+  ]
+}

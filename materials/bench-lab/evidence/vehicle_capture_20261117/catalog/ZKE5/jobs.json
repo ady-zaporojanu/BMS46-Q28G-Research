@@ -1,0 +1,237 @@
+{
+  "time": "2026-11-17T16:13:51.772425",
+  "ecu": "ZKE5",
+  "job": "_JOBS",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.078,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "zke5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "30"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_JOBS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ZKE5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INFO"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ENERGIESPARMODE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "SLEEP_MODE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_CI_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_FG_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_FG_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_FG_AUFTRAG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INITIALISIERUNG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "IDENT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LOESCHEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DIAGNOSE_ENDE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PRUEFSTEMPEL_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PRUEFSTEMPEL_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "HERSTELLDATEN_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_DIGITAL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_EKS"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_ANALOG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_DIGITAL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "COD_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "IS_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "IS_LESEN_ZV"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "SPEICHER_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "SPEICHER_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_KEY_MEMORY"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_FUNKSCHLUESSEL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_IB_AUS"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LESEN_DWA"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_C_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_C_AUFTRAG"
+      }
+    }
+  ]
+}

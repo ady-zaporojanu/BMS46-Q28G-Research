@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4721,
+  "new_notes": 10,
+  "renamed_functions": [
+    {
+      "address": "00018b4e",
+      "old": "UNKNOWN_FUN_018B4E",
+      "new": "Output_HoldChannelAndSetInhibit",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "00018bf0",
+      "old": "UNKNOWN_FUN_018BF0",
+      "new": "Output_RestorePriorityAndClearInhibit",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "00019bc0",
+      "old": "UNKNOWN_FUN_019BC0",
+      "new": "Output_TransitionMappedPendingChannel",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "98ec6c6d5aca4fbeadd2116bb588c7a9ea1f18a68c82898eaaedf205c131e66c",
+  "fresh_import_verified": true,
+  "native_cases": 79680,
+  "firmware_modified": false,
+  "ecu_access": false
+}

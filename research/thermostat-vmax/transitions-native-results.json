@@ -1,0 +1,1108 @@
+{
+  "status": "PASS",
+  "canonical_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": {
+    "complete_task_initial_states": 1024,
+    "low_iat_latch_and_hot_override": 24,
+    "full_task_to_100_phase_output": 6,
+    "complete_task_trajectory_steps": 1320,
+    "release_delay_task_steps": 660,
+    "cold_entry_from_active_zero_timer": 65536,
+    "icl615_first_byte_decode": 256,
+    "icl615_timeout_conditional_fallback": 32
+  },
+  "total": 68858,
+  "calibrations": {
+    "8257": 204,
+    "8256": 10,
+    "8276": 6,
+    "825D": 71,
+    "825E": 20
+  },
+  "cold_inhibit": [
+    {
+      "prior_inhibit": false,
+      "iat_raw": 70,
+      "coolant_raw": 204,
+      "requests": 0,
+      "modes": 128,
+      "target": 0,
+      "demand_percent": 0,
+      "reference": 204,
+      "elapsed": 0,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": false,
+      "iat_raw": 70,
+      "coolant_raw": 216,
+      "requests": 1,
+      "modes": 231,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": false,
+      "iat_raw": 71,
+      "coolant_raw": 204,
+      "requests": 0,
+      "modes": 128,
+      "target": 0,
+      "demand_percent": 0,
+      "reference": 204,
+      "elapsed": 0,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": false,
+      "iat_raw": 71,
+      "coolant_raw": 216,
+      "requests": 1,
+      "modes": 231,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": false,
+      "iat_raw": 72,
+      "coolant_raw": 204,
+      "requests": 3,
+      "modes": 39,
+      "target": 177,
+      "demand_percent": 100,
+      "reference": 204,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": false,
+      "iat_raw": 72,
+      "coolant_raw": 216,
+      "requests": 3,
+      "modes": 103,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": false,
+      "iat_raw": 90,
+      "coolant_raw": 204,
+      "requests": 3,
+      "modes": 39,
+      "target": 177,
+      "demand_percent": 100,
+      "reference": 204,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": false,
+      "iat_raw": 90,
+      "coolant_raw": 216,
+      "requests": 3,
+      "modes": 103,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": false,
+      "iat_raw": 91,
+      "coolant_raw": 204,
+      "requests": 3,
+      "modes": 39,
+      "target": 177,
+      "demand_percent": 100,
+      "reference": 204,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": false,
+      "iat_raw": 91,
+      "coolant_raw": 216,
+      "requests": 3,
+      "modes": 103,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": false,
+      "iat_raw": 92,
+      "coolant_raw": 204,
+      "requests": 3,
+      "modes": 39,
+      "target": 177,
+      "demand_percent": 100,
+      "reference": 204,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": false,
+      "iat_raw": 92,
+      "coolant_raw": 216,
+      "requests": 3,
+      "modes": 103,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 70,
+      "coolant_raw": 204,
+      "requests": 0,
+      "modes": 128,
+      "target": 0,
+      "demand_percent": 0,
+      "reference": 204,
+      "elapsed": 0,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 70,
+      "coolant_raw": 216,
+      "requests": 1,
+      "modes": 231,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 71,
+      "coolant_raw": 204,
+      "requests": 0,
+      "modes": 128,
+      "target": 0,
+      "demand_percent": 0,
+      "reference": 204,
+      "elapsed": 0,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 71,
+      "coolant_raw": 216,
+      "requests": 1,
+      "modes": 231,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 72,
+      "coolant_raw": 204,
+      "requests": 0,
+      "modes": 128,
+      "target": 0,
+      "demand_percent": 0,
+      "reference": 204,
+      "elapsed": 0,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 72,
+      "coolant_raw": 216,
+      "requests": 1,
+      "modes": 231,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 90,
+      "coolant_raw": 204,
+      "requests": 0,
+      "modes": 128,
+      "target": 0,
+      "demand_percent": 0,
+      "reference": 204,
+      "elapsed": 0,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 90,
+      "coolant_raw": 216,
+      "requests": 1,
+      "modes": 231,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 91,
+      "coolant_raw": 204,
+      "requests": 0,
+      "modes": 128,
+      "target": 0,
+      "demand_percent": 0,
+      "reference": 204,
+      "elapsed": 0,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 91,
+      "coolant_raw": 216,
+      "requests": 1,
+      "modes": 231,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 92,
+      "coolant_raw": 204,
+      "requests": 3,
+      "modes": 39,
+      "target": 177,
+      "demand_percent": 100,
+      "reference": 204,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    },
+    {
+      "prior_inhibit": true,
+      "iat_raw": 92,
+      "coolant_raw": 216,
+      "requests": 3,
+      "modes": 103,
+      "target": 216,
+      "demand_percent": 100,
+      "reference": 216,
+      "elapsed": 1,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    }
+  ],
+  "trajectories": [
+    {
+      "equipment": 0,
+      "input_profile": "constant_105C",
+      "events": [
+        {
+          "call": 1,
+          "coolant_raw": 204,
+          "requests": 3,
+          "modes": 39,
+          "target": 197,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 1,
+          "measurement": 0,
+          "duration": 0,
+          "release_counter": 0
+        },
+        {
+          "call": 62,
+          "coolant_raw": 204,
+          "requests": 3,
+          "modes": 35,
+          "target": 197,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 62,
+          "measurement": 0,
+          "duration": 0,
+          "release_counter": 0
+        },
+        {
+          "call": 317,
+          "coolant_raw": 204,
+          "requests": 3,
+          "modes": 32,
+          "target": 197,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 255,
+          "measurement": 255,
+          "duration": 255,
+          "release_counter": 0
+        },
+        {
+          "call": 318,
+          "coolant_raw": 204,
+          "requests": 3,
+          "modes": 24,
+          "target": 197,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 255,
+          "measurement": 255,
+          "duration": 255,
+          "release_counter": 0
+        }
+      ]
+    },
+    {
+      "equipment": 0,
+      "input_profile": "injected_decreasing_temperature",
+      "events": [
+        {
+          "call": 1,
+          "coolant_raw": 204,
+          "requests": 3,
+          "modes": 39,
+          "target": 197,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 1,
+          "measurement": 0,
+          "duration": 0,
+          "release_counter": 0
+        },
+        {
+          "call": 7,
+          "coolant_raw": 202,
+          "requests": 3,
+          "modes": 35,
+          "target": 197,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 7,
+          "measurement": 0,
+          "duration": 0,
+          "release_counter": 0
+        },
+        {
+          "call": 10,
+          "coolant_raw": 201,
+          "requests": 3,
+          "modes": 32,
+          "target": 197,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 10,
+          "measurement": 3,
+          "duration": 4,
+          "release_counter": 0
+        },
+        {
+          "call": 11,
+          "coolant_raw": 201,
+          "requests": 3,
+          "modes": 24,
+          "target": 197,
+          "demand_percent": 50,
+          "reference": 204,
+          "elapsed": 10,
+          "measurement": 3,
+          "duration": 4,
+          "release_counter": 0
+        },
+        {
+          "call": 13,
+          "coolant_raw": 200,
+          "requests": 3,
+          "modes": 24,
+          "target": 197,
+          "demand_percent": 45,
+          "reference": 204,
+          "elapsed": 10,
+          "measurement": 3,
+          "duration": 4,
+          "release_counter": 0
+        },
+        {
+          "call": 16,
+          "coolant_raw": 199,
+          "requests": 3,
+          "modes": 24,
+          "target": 197,
+          "demand_percent": 42,
+          "reference": 204,
+          "elapsed": 10,
+          "measurement": 3,
+          "duration": 4,
+          "release_counter": 0
+        },
+        {
+          "call": 19,
+          "coolant_raw": 198,
+          "requests": 3,
+          "modes": 24,
+          "target": 197,
+          "demand_percent": 40,
+          "reference": 204,
+          "elapsed": 10,
+          "measurement": 3,
+          "duration": 4,
+          "release_counter": 0
+        },
+        {
+          "call": 28,
+          "coolant_raw": 195,
+          "requests": 3,
+          "modes": 24,
+          "target": 197,
+          "demand_percent": 38,
+          "reference": 204,
+          "elapsed": 10,
+          "measurement": 3,
+          "duration": 4,
+          "release_counter": 0
+        },
+        {
+          "call": 31,
+          "coolant_raw": 194,
+          "requests": 3,
+          "modes": 24,
+          "target": 197,
+          "demand_percent": 0,
+          "reference": 204,
+          "elapsed": 10,
+          "measurement": 3,
+          "duration": 4,
+          "release_counter": 0
+        }
+      ]
+    },
+    {
+      "equipment": 1,
+      "input_profile": "constant_105C",
+      "events": [
+        {
+          "call": 1,
+          "coolant_raw": 204,
+          "requests": 3,
+          "modes": 39,
+          "target": 177,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 1,
+          "measurement": 0,
+          "duration": 0,
+          "release_counter": 0
+        },
+        {
+          "call": 62,
+          "coolant_raw": 204,
+          "requests": 3,
+          "modes": 35,
+          "target": 177,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 62,
+          "measurement": 0,
+          "duration": 0,
+          "release_counter": 0
+        },
+        {
+          "call": 317,
+          "coolant_raw": 204,
+          "requests": 3,
+          "modes": 32,
+          "target": 177,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 255,
+          "measurement": 255,
+          "duration": 255,
+          "release_counter": 0
+        },
+        {
+          "call": 318,
+          "coolant_raw": 204,
+          "requests": 3,
+          "modes": 24,
+          "target": 177,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 255,
+          "measurement": 255,
+          "duration": 255,
+          "release_counter": 0
+        }
+      ]
+    },
+    {
+      "equipment": 1,
+      "input_profile": "injected_decreasing_temperature",
+      "events": [
+        {
+          "call": 1,
+          "coolant_raw": 204,
+          "requests": 3,
+          "modes": 39,
+          "target": 177,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 1,
+          "measurement": 0,
+          "duration": 0,
+          "release_counter": 0
+        },
+        {
+          "call": 7,
+          "coolant_raw": 202,
+          "requests": 3,
+          "modes": 35,
+          "target": 177,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 7,
+          "measurement": 0,
+          "duration": 0,
+          "release_counter": 0
+        },
+        {
+          "call": 40,
+          "coolant_raw": 191,
+          "requests": 3,
+          "modes": 34,
+          "target": 177,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 40,
+          "measurement": 33,
+          "duration": 82,
+          "release_counter": 0
+        },
+        {
+          "call": 82,
+          "coolant_raw": 177,
+          "requests": 3,
+          "modes": 32,
+          "target": 177,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 82,
+          "measurement": 33,
+          "duration": 82,
+          "release_counter": 0
+        },
+        {
+          "call": 83,
+          "coolant_raw": 177,
+          "requests": 3,
+          "modes": 24,
+          "target": 177,
+          "demand_percent": 100,
+          "reference": 204,
+          "elapsed": 82,
+          "measurement": 33,
+          "duration": 82,
+          "release_counter": 0
+        }
+      ]
+    }
+  ],
+  "release_delays": [
+    {
+      "request": "speed",
+      "calls_until_inactive": 300,
+      "final": {
+        "requests": 0,
+        "modes": 0,
+        "target": 177,
+        "demand_percent": 0,
+        "reference": 204,
+        "elapsed": 0,
+        "measurement": 0,
+        "duration": 0,
+        "release_counter": 0
+      }
+    },
+    {
+      "request": "external",
+      "calls_until_inactive": 60,
+      "final": {
+        "requests": 0,
+        "modes": 0,
+        "target": 177,
+        "demand_percent": 0,
+        "reference": 204,
+        "elapsed": 0,
+        "measurement": 0,
+        "duration": 0,
+        "release_counter": 0
+      }
+    },
+    {
+      "request": "both",
+      "calls_until_inactive": 300,
+      "final": {
+        "requests": 0,
+        "modes": 0,
+        "target": 177,
+        "demand_percent": 0,
+        "reference": 204,
+        "elapsed": 0,
+        "measurement": 0,
+        "duration": 0,
+        "release_counter": 0
+      }
+    }
+  ],
+  "receive_fallbacks": [
+    {
+      "equipment": 0,
+      "prior_request": 0,
+      "dtc_bypass": 0,
+      "dtc_return": 0,
+      "fault_kind_flag": 0,
+      "fallback_applied": false,
+      "request_after": 0
+    },
+    {
+      "equipment": 0,
+      "prior_request": 0,
+      "dtc_bypass": 0,
+      "dtc_return": 0,
+      "fault_kind_flag": 128,
+      "fallback_applied": false,
+      "request_after": 0
+    },
+    {
+      "equipment": 0,
+      "prior_request": 0,
+      "dtc_bypass": 0,
+      "dtc_return": 1,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 0
+    },
+    {
+      "equipment": 0,
+      "prior_request": 0,
+      "dtc_bypass": 0,
+      "dtc_return": 1,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 0
+    },
+    {
+      "equipment": 0,
+      "prior_request": 0,
+      "dtc_bypass": 1,
+      "dtc_return": 0,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 0
+    },
+    {
+      "equipment": 0,
+      "prior_request": 0,
+      "dtc_bypass": 1,
+      "dtc_return": 0,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 0
+    },
+    {
+      "equipment": 0,
+      "prior_request": 0,
+      "dtc_bypass": 1,
+      "dtc_return": 1,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 0
+    },
+    {
+      "equipment": 0,
+      "prior_request": 0,
+      "dtc_bypass": 1,
+      "dtc_return": 1,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 0
+    },
+    {
+      "equipment": 0,
+      "prior_request": 16,
+      "dtc_bypass": 0,
+      "dtc_return": 0,
+      "fault_kind_flag": 0,
+      "fallback_applied": false,
+      "request_after": 16
+    },
+    {
+      "equipment": 0,
+      "prior_request": 16,
+      "dtc_bypass": 0,
+      "dtc_return": 0,
+      "fault_kind_flag": 128,
+      "fallback_applied": false,
+      "request_after": 16
+    },
+    {
+      "equipment": 0,
+      "prior_request": 16,
+      "dtc_bypass": 0,
+      "dtc_return": 1,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 0,
+      "prior_request": 16,
+      "dtc_bypass": 0,
+      "dtc_return": 1,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 0,
+      "prior_request": 16,
+      "dtc_bypass": 1,
+      "dtc_return": 0,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 0,
+      "prior_request": 16,
+      "dtc_bypass": 1,
+      "dtc_return": 0,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 0,
+      "prior_request": 16,
+      "dtc_bypass": 1,
+      "dtc_return": 1,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 0,
+      "prior_request": 16,
+      "dtc_bypass": 1,
+      "dtc_return": 1,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 0,
+      "dtc_bypass": 0,
+      "dtc_return": 0,
+      "fault_kind_flag": 0,
+      "fallback_applied": false,
+      "request_after": 0
+    },
+    {
+      "equipment": 1,
+      "prior_request": 0,
+      "dtc_bypass": 0,
+      "dtc_return": 0,
+      "fault_kind_flag": 128,
+      "fallback_applied": false,
+      "request_after": 0
+    },
+    {
+      "equipment": 1,
+      "prior_request": 0,
+      "dtc_bypass": 0,
+      "dtc_return": 1,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 0,
+      "dtc_bypass": 0,
+      "dtc_return": 1,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 0,
+      "dtc_bypass": 1,
+      "dtc_return": 0,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 0,
+      "dtc_bypass": 1,
+      "dtc_return": 0,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 0,
+      "dtc_bypass": 1,
+      "dtc_return": 1,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 0,
+      "dtc_bypass": 1,
+      "dtc_return": 1,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 16,
+      "dtc_bypass": 0,
+      "dtc_return": 0,
+      "fault_kind_flag": 0,
+      "fallback_applied": false,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 16,
+      "dtc_bypass": 0,
+      "dtc_return": 0,
+      "fault_kind_flag": 128,
+      "fallback_applied": false,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 16,
+      "dtc_bypass": 0,
+      "dtc_return": 1,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 16,
+      "dtc_bypass": 0,
+      "dtc_return": 1,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 16,
+      "dtc_bypass": 1,
+      "dtc_return": 0,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 16,
+      "dtc_bypass": 1,
+      "dtc_return": 0,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 16,
+      "dtc_bypass": 1,
+      "dtc_return": 1,
+      "fault_kind_flag": 0,
+      "fallback_applied": true,
+      "request_after": 16
+    },
+    {
+      "equipment": 1,
+      "prior_request": 16,
+      "dtc_bypass": 1,
+      "dtc_return": 1,
+      "fault_kind_flag": 128,
+      "fallback_applied": true,
+      "request_after": 16
+    }
+  ],
+  "output_cycles": [
+    {
+      "equipment": 0,
+      "coolant_raw": 203,
+      "target": 197,
+      "demand_percent": 15,
+      "asserted_output_phases_of_100": 15
+    },
+    {
+      "equipment": 0,
+      "coolant_raw": 204,
+      "target": 197,
+      "demand_percent": 100,
+      "asserted_output_phases_of_100": 100
+    },
+    {
+      "equipment": 0,
+      "coolant_raw": 216,
+      "target": 216,
+      "demand_percent": 100,
+      "asserted_output_phases_of_100": 100
+    },
+    {
+      "equipment": 1,
+      "coolant_raw": 203,
+      "target": 177,
+      "demand_percent": 16,
+      "asserted_output_phases_of_100": 16
+    },
+    {
+      "equipment": 1,
+      "coolant_raw": 204,
+      "target": 177,
+      "demand_percent": 100,
+      "asserted_output_phases_of_100": 100
+    },
+    {
+      "equipment": 1,
+      "coolant_raw": 216,
+      "target": 216,
+      "demand_percent": 100,
+      "asserted_output_phases_of_100": 100
+    }
+  ],
+  "cold_inhibit_zero_timer_wrap": [
+    {
+      "call_after_cold_entry": 1,
+      "requests": 129,
+      "modes": 167,
+      "target": 177,
+      "demand_percent": 100,
+      "reference": 204,
+      "elapsed": 30,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 65535
+    },
+    {
+      "call_after_cold_entry": 2,
+      "requests": 129,
+      "modes": 167,
+      "target": 177,
+      "demand_percent": 100,
+      "reference": 204,
+      "elapsed": 31,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 65534
+    },
+    {
+      "call_after_cold_entry": 65535,
+      "requests": 129,
+      "modes": 152,
+      "target": 177,
+      "demand_percent": 100,
+      "reference": 204,
+      "elapsed": 255,
+      "measurement": 255,
+      "duration": 255,
+      "release_counter": 1
+    },
+    {
+      "call_after_cold_entry": 65536,
+      "requests": 0,
+      "modes": 128,
+      "target": 177,
+      "demand_percent": 0,
+      "reference": 204,
+      "elapsed": 0,
+      "measurement": 0,
+      "duration": 0,
+      "release_counter": 0
+    }
+  ],
+  "limits": [
+    "Full thermostat task runs unchanged without hooks; coolant/vehicle inputs are synthetic, not a physical plant model.",
+    "ICL615 receive tests substitute transport-copy, DTC storage/query and unrelated final handler; failure-return gates are explicitly tested.",
+    "Calls are not seconds. No changed calibration, ECU communication or proof for firmware7510883."
+  ]
+}

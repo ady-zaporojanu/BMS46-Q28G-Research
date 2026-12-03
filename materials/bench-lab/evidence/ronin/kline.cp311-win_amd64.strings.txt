@@ -1,0 +1,1226 @@
+!This program cannot be run in DOS mode.
+`Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+l$ VATAUAVAWH
+)|$pM
+H9\$0
+H9\$0H
+z'u%I
+(|$pH
+L$hH3
+A_A^A]A\^
+@SVWH
+\$ UVAWH
+H;50_
+L;57_
+L;5[^
+0A_^]
+@SVWH
+ATAVH
+|$0uaH
+HA^A\
+@SVWH
+SUVATAVH
+@A^A\^][
+t$ WH
+SUVATAUH
+0A]A\^][
+I9N ~
+0A]A\^][
+t$ WAVAWH
+ A_A^_
+t$ WATAUAVAWH
+ A_A^A]A\_
+t$ WAVAWH
+ A_A^_
+t$ WATAUAVAWH
+ A_A^A]A\_
+t$ WAVAWH
+ A_A^_
+t$ WATAUAVAWH
+L$HH3
+A_A^A]A\_
+L$8E3
+T$XE3
+T$pE3
+|$hI9E
+t$`E3
+L$HE3
+|$`E3
+@SUVWH
+SUVWATAVH
+hA^A\_^][
+|$0D+
+I9M ~
+hA^A\_^][
+UATAWH
+\$HL)+u
+\$PL)+u
+A_A\]
+ulH9C
+L$@E3
+@USVWAVH
+A^_^[]
+@SUVWAVH
+A^_^][
+USVATAUAVAWH
+`A_A^A]A\^[]
+UWAVH
+ A^_]
+@SVWH
+UVWAVAWH
+PA_A^_^]
+@USVWAVH
+A^_^[]
+USVWATAUAVH
+`A^A]A\_^[]
+USVWAVAWH
+A_A^_^[]
+UVWATAUAVAWH
+t-L;5
+u0E9e
+D9`8H
+L9``t
+A_A^A]A\_^]
+l$XuaL
+@SUVWH
+@USWATAUAVAWH
+D$XE3
+D$`E3
+\$xE3
+T$8E3
+L$PE3
+D$PE3
+A_A^A]A\_[]
+@SAVAWH
+PA_A^[
+@SVWH
+@SVAVH
+@A^^[
+@SUVWH
+AUAWH
+hA_A]
+@SUVWAVH
+A^_^][
+UVWATAUAVAWH
+H;=*x
+H;=bu
+I)<$u
+L$HL)!u
+t$HH9C
+L$HE3
+L$(E3
+L$HE3
+A_A^A]A\_^]
+@USVWAVH
+A^_^[]
+UVWATAUAVAWH
+A_A^A]A\_^]
+AUAWH
+xA_A]
+@SUVWAVH
+A^_^][
+UVWATAUAVAWH
+A_A^A]A\_^]
+@USVWAVH
+A^_^[]
+@USVATAUAVAWH
+L$(E3
+|$09t$@
+A_A^A]A\^[]
+@USVWAVH
+A^_^[]
+T$ E3
+l$8L+
+VWAVH
+0A^_^
+UVWATAUAVAWH
+H9\$Xu
+E(L;5
+D$Xu)H
+L$PH)1u
+t$xE3
+H9\$Xu
+L$XH)1u
+\$XH)3u
+L$XH)1u
+d$XL;
+d$XH)7u
+D$XE3
+L$XH9A
+L$XH9A
+t<L;%
+H9\$Xu
+H9\$Xu
+I)4$u
+L$`E3
+D$`H)
+L$`H)1u
+D$`H9D$Xu
+T$`E3
+L$XH)1u
+t$(E3
+t$(E3
+L$`L)1u
+L$XL)1u
+t$XH9C
+M)4$u
+L$`L)1u
+D$XE3
+|$XH9|$`u
+L$`E3
+T$0E3
+t$@E3
+t$0H;5O
+H9t$`u
+s0H;52
+D$0E3
+\$pE3
+D$pH9D$Xu
+L$XH;
+u6H;5
+\$pE3
+l$HE3
+L$`E3
+D$pH9D$`u
+H9D$Xu
+L$XE3
+u3H;5]
+H9\$`u
+D$`H;
+\$PE3
+H9D$`u
+L$`E3
+H9t$`u
+d$HE3
+u3H;5,
+|$PE3
+l$ E3
+L$XE3
+A_A^A]A\_^]
+@USVWAVAWH
+A_A^_^[]
+L$PE3
+t:L;5)
+T$PE3
+t$XH;
+t$XH9t$Pu
+L$PE3
+L$PE3
+D$`H)
+MpL)1u
+t$XE3
+\$XL)1u
+L$`I9@
+T$`L)1u
+t$XL)1u
+t$`H9t$Pu
+L$PL)1u
+L$`L)1u
+L$PL)1u
+L9l$P
+l$PE3
+H;5}m
+L$XE3
+l$XL9l$Pu
+L9l$Pu
+t$XL9l$Pu
+T$`L)1u
+l$XL)1u
+l$`L9l$Pu
+l$`L)1u
+l$XL9l$Pu
+L$PM)1u
+L$`L)1u
+L$PL)1u
+\$PL)1u
+D$XM)0u
+l$PL)1u
+l$`L9l$Xu
+D$XM)0u
+T$PH9B
+T$PL)1u
+l$`L)1u
+l$PL9l$Xu
+L$`L)1u
+l$`H9C
+l$PM)7u
+L9l$Xu
+L$XE3
+L$XL)1u
+\$XM)7u
+H9\$Pu
+H9\$Pu
+L$`E3
+L$PE3
+L$XE3
+L$PE3
+t$@E3
+H;5OW
+t$pu-H
+d$pE3
+|$pt2H
+|$8E3
+L9t$Xu
+L9t$Xu
+H9t$`u
+t$`L;56M
+L9|$`u
+L$PE3
+\$hE3
+L$`E3
+L$`E3
+D$XL+
+D$hE3
+\$hH9\$Xu
+L9l$Pu
+l$PL9l$Xu
+D$XL+
+u3L;5/?
+D$hE3
+|$hH9|$X
+D$XL;
+L9l$Pu
+l$PL9l$Xu
+D$PE3
+L$`E3
+L$`E3
+L$`E3
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+t$ UATAUAVAWH
+D$ E3
+D$ E3
+D$ E3
+L;l$X|
+A_A^A]A\]
+|$ ATAVAWH
+ A_A^A\
+UVWATAUAVAWH
+)D$@f
+)L$0f
+)D$`f
+)L$Pf
+)L$pf
+A_A^A]A\_^]
+|$ E3
+@tZH;
+H99tjH
+|$ AVH
+@tbH;
+|$ ATAVAWH
+ A_A^A\
+t$ ATAVAWH
+D$0E3
+T$8E3
+D$0H9
+A_A^A\
+L$ UVWATAUAVAWH
+L$pff
+tTH98tLH
+0A_A^A]A\_^]
+@UAVH
+I94$tNL
+L9Y A
+L9Y A
+l$ AVH
+(t$03
+(t$0H
+(t$0H
+(t$0H
+\$8E3
+|$ UAVAWH
+@A_A^]
+(t$03
+(t$0H
+(t$0H
+(t$0H
+(t$0H
+@SUVWAVH
+L$HH3
+PA^_^][
+|$ AVH
+|$ ATAVAWH
+0A_A^A\
+UVWATAUAVAWH
+@A_A^A]A\_^]
+ _^]H
+@t*L;
+\$0E3
+UVWAVAWH
+)|$`H
+)t$pH
+H9t$ 
+H9|$ 
+H9|$ H
+z&u$I
+(t$pH
+L$XH3
+(|$`H
+A_A^_^]
+)t$ uMH
+(t$ H
+(t$ H
+(t$ H
+)t$ u[H
+\$ WH
+)t$0I;
+(t$0H
+)t$0H
+(t$0H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(t$03
+(t$0H
+(t$0H
+(t$0H
+L$ E3
+T$(E3
+)t$0H
+(t$0H
+\$ UVWATAWH
+ A_A\_^]
+ A_A\_^]
+SVWAUAVH
+`A^A]_^[
+`A^A]_^[
+`A^A]_^[
+\$ VH
+t$ WH
+|$ AVH
+t$ WH
+H;=^L
+H;=$M
+H;=MI
+\$0E3
+t$ WATAVH
+ A^A\_
+L$8H3
+L$PH3
+D$  I
+L$PH3
+VWATAVAWH
+0A_A^A\_^
+@SUWH
+SVATAUAVH
+|$xE3
+D$@H;
+L$hH3
+A^A]A\^[
+VATAUAWH
+HA_A]A\^
+l$@L#
+t$xfff
+HA_A]A\^
+\$ UVWATAUAVAWH
+0A_A^A]A\_^]
+@SUVWAVAWH
+L$@H3
+XA_A^_^][
+L$@H3
+WATAUAVAWH
+}%9t/
+0A_A^A]A\_
+@VWAWH
+ A__^
+ A__^
+ A__^
+tyH;5
+T$ E3
+|$@E3
+tqH;-;%
+T$ E3
+\$PH9B
+\$ VH
+@UWATAWH
+D$0E3
+L$`H3
+A_A\_]
+Fp9Cxu
+VWAUAVAWH
+A_A^A]_^
+AVAWH
+l$Ht1H
+(A_A^
+(A_A^
+|$8H;
+|$ AVH
+VWAVH
+@A^_^
+@SVWH
+t$ WH
+C:\Users\REDACTED\ronin-suite\kline.c
+kline.py
+__init__
+kline.TransportStats.__init__
+reset
+kline.TransportStats.reset
+record
+kline.TransportStats.record
+note_error
+kline.TransportStats.note_error
+note_retry
+kline.TransportStats.note_retry
+kline.TransportStats._pct
+summary
+kline.TransportStats.summary
+kline.TransportStats.summary.genexpr
+genexpr
+can't send non-None value to a just-started generator
+format_summary
+kline.TransportStats.format_summary
+kline.TransportStats.format_summary.genexpr
+kline.KLineInterface.__init__
+get_recent_trace
+max_items
+kline.KLineInterface.get_recent_trace
+snapshot_transport
+kline.KLineInterface.snapshot_transport
+restore_transport
+kline.KLineInterface.restore_transport
+configure_transport
+kline.KLineInterface.configure_transport
+scoped_write_transport
+kline.KLineInterface.scoped_write_transport
+list_ports
+kline.KLineInterface.list_ports
+connect
+kline.KLineInterface.connect
+disconnect
+kline.KLineInterface.disconnect
+is_connected
+kline.KLineInterface.is_connected
+set_baudrate
+kline.KLineInterface.set_baudrate
+set_kwp_mode
+kline.KLineInterface.set_kwp_mode
+fast_init
+baudrate
+kline.KLineInterface.fast_init
+drain
+kline.KLineInterface.drain
+calc_checksum
+kline.KLineInterface.calc_checksum
+probe_c167_bsl
+timeout_ms
+kline.KLineInterface.probe_c167_bsl
+send_packet
+kline.KLineInterface.send_packet
+_exchange
+kline.KLineInterface._exchange
+read_buffer
+extend
+'NoneType' object has no attribute '%.30s'
+can't extend bytearray with NoneType
+object of type 'NoneType' has no len()
+marks
+'NoneType' object is not subscriptable
+tx_len
+kline.KLineInterface._exchange.pull
+kline.KLineInterface._exchange.idle
+exchange_kwp_frame
+kline.KLineInterface.exchange_kwp_frame
+tx_bytes
+bytes
+kline.__pyx_scope_struct__summary
+kline.__pyx_scope_struct_1_genexpr
+kline.__pyx_scope_struct_2_genexpr
+kline.__pyx_scope_struct_3_genexpr
+kline.__pyx_scope_struct_4_genexpr
+kline.__pyx_scope_struct_5_format_summary
+kline.__pyx_scope_struct_6_genexpr
+kline.__pyx_scope_struct_7_scoped_write_transport
+kline.__pyx_scope_struct_8__exchange
+kline
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+__loader__
+loader
+__file__
+origin
+__package__
+parent
+__path__
+submodule_search_locations
+Module 'kline' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+__orig_bases__
+init kline
+name '%U' is not defined
+ while calling a Python object
+NULL result without error in PyObject_Call
+CythonUnboundCMethod
+%s() got multiple values for keyword argument '%U'
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+unsupported operand type(s) for %.3s: '%.200s' and '%.200s'
+Argument '%.200s' has incorrect type (expected %.5s, got %.200s)
+Expected %.5s, got %.200s
+cannot fit '%.200s' into an index-sized integer
+'%.200s' object is not subscriptable
+local variable '%s' referenced before assignment
+generator raised StopIteration
+free variable '%s' referenced before assignment in enclosing scope
+need more than %zd value%.1s to unpack
+too many values to unpack (expected %zd)
+'NoneType' object is not iterable
+dictionary changed size during iteration
+join() result is too long for a Python string
+strings are too large to concat
+keywords must be strings
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)%s%U
+hasattr(): attribute name must be string
+Expected %.42s, got %.200s
+raise: arg 3 must be a traceback or None
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+float
+_cython_3_3_0
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+__module__
+_cython_3_3_0._common_types_metatype
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+__defaults__ must be set to a tuple object
+changes to cyfunction.__defaults__ will not currently affect the values used in function calls
+__kwdefaults__ must be set to a dict object
+changes to cyfunction.__kwdefaults__ will not currently affect the values used in function calls
+__annotations__ must be set to a dict object
+ cyfunction __annotations__.__get__
+__annotate__ must return a dict
+cython __annotate__ called without 'self' argument
+ in cyfunction annotate
+__annotate__ cannot be deleted
+__annotate__ must be callable or None
+%.200s() %s (%zd given)
+%.200s() %s
+func_doc
+__doc__
+func_name
+__name__
+__qualname__
+func_dict
+__dict__
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__annotate__
+__dictoffset__
+__vectorcalloffset__
+__weaklistoffset__
+__annotate_cython__
+Placeholder __annotate__ function to allow 'functools.wraps' to work on Cython functions.
+__reduce__
+Bad call flags for CyFunction
+<cyfunction %U at %p>
+takes no arguments
+takes exactly one argument
+takes no keyword arguments
+unbound method %.200S() needs an argument
+needs an argument
+_cython_3_3_0.cython_function_or_method
+'%.200s' object does not support slice deletion
+bytearray index out of range
+string index out of range
+cannot import name %S
+cannot create %.200s instances
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+__mro_entries__ must return a tuple
+metaclass conflict: the metaclass of a derived class must be a (non-strict) subclass of the metaclasses of all its bases
+generator already executing
+generator ignored GeneratorExit
+throw takes between 1 and 3 positional arguments
+cannot pickle '%.200s' object
+send(arg) -> send 'arg' into generator,
+return next yielded value or raise StopIteration.
+throw
+throw(typ[,val[,tb]]) -> raise exception in generator,
+return next yielded value or raise StopIteration.
+close
+close() -> raise GeneratorExit inside generator.
+__reduce_ex__
+gi_yieldfrom
+object being iterated by 'yield from', or None
+gi_code
+name of the generator
+qualified name of the generator
+gi_frame
+Frame of the generator
+gi_running
+_cython_3_3_0.generator
+does not match
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+LZSS string data decompression failed
+Open native serial COM port or virtual simulated interface.
+Close serial port or simulation.
+Return recent wire frames for remote diagnostic error bundles.
+        Scoped transport parameters for flash block programming.
+        When fast_write is True:
+          - pacing_delay defaults to 0.0 (event-driven block transmission on 0xA0 ACK receipt)
+          - poll_interval defaults to 0.001 (1 ms idle sleep instead of 5 ms)
+          - use_flush defaults to False (bypasses Windows pyserial 50ms polling delay in flush())
+        When fast_write is False:
+          - Preserves standard conservative transport parameters (40 ms pacing, 5 ms poll, flush=True)
+        Restores previous parameters on scope exit.
+        
+0123456789abcdef0123456789ABCDEF
+Apply validated transport parameters (read operations or write operations).
+00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
+        Non-destructive probe for Infineon C167CR-LM Bootstrap Loader (BSL) mode.
+        Transmits a single zero byte (0x00) and listens for the 0xC5 hardware identification byte.
+        Thread-safe bus lock protected.
+        
+    Lig
+r-reques
+t timing
+ and err
+or accou
+ physica
+l K-Line
+Phase
+s record
+ success
+ful exch
+ange (s$
+nds):
+e() of i
+flush%
+on Wi
+ndows po
+lls out_
+y 50 ms)^s
+echov
+f-duplex
+eived
+ respo
+nse by
+(ECU pro
+A+ adap
+ter/d-
+latency
+frame 
+ssembl
+pwace
+as/leep
+split
+d, whi
+BMW K+
+DCAN ca
+s do.
+absOorbs
+d8N1 (i?dle= P
+s:  [
+ got 
+`, media}n
+, p95
+retries 
+aside 4.
+)),, ,
+Ad 0x
+hecksum
+timeou
+ts ..0f.
+1f0002X0
+403?COM 
+onnected
+.DS2 C=
+on [ECHO?_ONLY:
+d TX [FA
+ST-INIT 
+INVALID_
+FRAME: N
+on-KWP o
+backet8
+`oma 
+specifi
+neNote 
+that Cy
+delibe
+rately s
+P-484
+@s subc
+tin type
+s. If yo
+u need t
+o pas$
+en set
+@ation
+ing' d
+False.Op
+al[int]
+PARTIAL
+[Rais
+ed wj
+fails 
+f ver
+andle
+D2000
+Trans
+irtual D
+esktop
+ME9.2 EK
+924 Sim
+N42B20 
+Valvetro
+ /Mode
+_s are
+`Produ
+a Edi
+ Please 
+M] BMS46
+ (M43TUB
+  (E^1
+/E90@
+A(M[52Z
+54B30)]]
+ (Timed
+ion, 
+" key
+ II, eng
+ine OFF)
+.] after
+sent 
+ RawS
+r: []: e
+add_note
+ymax_
+break
+_rx=ms h
+pacing_dOelay
+val must
+ be non-
+negative
+ABS_MAX
+_LENAnyB
+AUD_RATE
+BYTESIZE
+DEFAULT
+PACING_
+_IDDS2
+DictEIG
+HTBITSEM
+PTYFTDI
+ISO_1040
+0_8N1
+.<lo?cals>.
+pulll
+onfi?gure_t
+raiyn
+,fast
+,g7et_
+.gis_
+,probe
+_c167_bs
+-resto
+s?coped_
+send_
+msnap
+ParserL
+AT_SAMPL
+ESNONENo
+PARIT}Y
+_EVEN
+PHASESR
+S_BUSY
+REJEC
+TEDSTERN
+E1STOP
+_IDTX
+format
+_summary
+genexp
+__Pyx
+_NextRe
+_getit
+mai=n=
+meta?
+modulS
+prepar
+bus_l
+utine_
+@_wsim
+appendas
+yncio.co
+_oseen
+Cschkch
+racebac
+ortsc
+idcont
+agercurrOent_
+desc_u
+devic/edir
+sdtre
+xtendex
+dfind
+mshwid
+idx{in
+s_ftdiis
+enlength
+anufactu
+rermarks 
+lenme92_
+protocol
+extno
+nowok
+outpp95
+parity]p
+pcperf_
+tal_s
+stwart
+post}_
+accum
+qquiet_
+r{x_+
+?_input
+results
+sel9f
+.tools.
+setde
+sorted
+_values
+@ticmeth
+pbit!
+tt0t1t
+2t3t_beg
+@ndt_
+0t_rx
+ode_to
+yping
+upper
+#v?erbose
+        Assemble DS2 wire packet: [Target, Length, PID, Payload..., Checksum]
+        Transmits over half-duplex K-Line, drains hardware echo, and parses ECU response.
+        Thread-safe serial transmission protected by bus lock.
+        Per-request phase timings and error counts are accumulated in self.stats.
+        
+List all available COM ports with friendly descriptions.
+        Transmit raw KWP2000 / KWP2000* request frame, drain hardware echo, and assemble complete response frame.
+        Supports:
+          - STERN_9600_8E1: BMW KWP2000* (Konzept 0x0D, me9k_ng4.prg -> 9600 8E1, 0xB8 header, XOR checksum)
+          - ISO_9600_8N1:   Standard KWP2000 / BMW-FAST (9600 8N1, short/ext header, SUM checksum)
+          - ISO_10400_8N1:  ISO 14230-2 KWP2000 (Konzept 0x0C, 22EK92.prg -> 10400 8N1, SUM checksum)
+        
+        Configure KWP2000 physical layer framing and parity mode:
+          - 'STERN_9600_8E1': BMW KWP2000* (Konzept 0x0D, me9k_ng4.prg) -> 9600 baud, 8E1, 0xB8 header, XOR CS
+          - 'ISO_9600_8N1':   Standard KWP2000 / BMW-FAST -> 9600 baud, 8N1, short/ext header, SUM CS
+          - 'ISO_10400_8N1':  ISO 14230-2 KWP2000 (Konzept 0x0C, 22EK92.prg) -> 10400 baud, 8N1, SUM CS
+        
+Dynamically switch baud rate on open serial port (e.g. 125,000 baud Fast Write).
+        Execute ISO 14230-2 / BMW-FAST Physical K-Line Fast Initialization.
+        Disassembled from official BMW EDIABAS OBD32.dll (VA 0x10003d9b send_and_receive_bmw_fast):
+          1. Bus idle high (TiniL: line high before break pulse, min 300 ms).
+          2. SetCommBreak: Line LOW for 25 ms (+/- 1 ms).
+          3. ClearCommBreak: Line HIGH for 25 ms (+/- 1 ms).
+          4. Capture break glitch echo and flush UART buffer.
+          5. Ensure 9600 (or 10400) baud 8N1 for KWP2000 communication.
+        
+Ronin Flasher: K-Line / DS2 Protocol Engine
+Hardware layer for BMW Siemens BMS46 over USB-to-OBD (FTDI K+DCAN).
+Protocol: DS2 (BMW proprietary) @ 9600 baud, 8 data bits, Even parity, 2 stop bits (8E2).
+Compute XOR checksum of packet.
+Capture tunable transport parameters so a scoped change can be undone.
+00010203040506071011121314151617202122232425262730313233343536374041424344454647505152535455565760616263646566677071727374757677
+        Discard stray or late bytes until the receive line has been silent for
+        quiet_s seconds (bounded by max_s). Returns the number of bytes discarded.
+        A frame in flight delivers a byte roughly every 1.15 ms at 9600 8E2, so a
+        250 ms silence means no response is still on its way (a late ECU reply
+        arrives well inside that window). This is a heuristic, not a guarantee.
+        
+?333333
+?ffffff
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.pdata
+.rsrc$01
+.rsrc$02
+kline.cp311-win_amd64.pyd
+PyInit_kline
+Py_GenericAlias
+PySequence_List
+PyByteArray_Resize
+PyBaseObject_Type
+_PyDict_NewPresized
+PyGC_Enable
+PyObject_SetAttr
+PyUnicode_InternFromString
+PyCFunction_Type
+PyOS_snprintf
+PyThreadState_Get
+PyExc_Exception
+PyException_GetTraceback
+PyErr_SetObject
+PyDict_SetDefault
+PyCode_NewEmpty
+PyErr_GivenExceptionMatches
+_PyObject_CallFunction_SizeT
+PyUnicode_Resize
+PyErr_WarnEx
+PyExc_RuntimeWarning
+PyThreadState_GetFrame
+PyFrame_New
+_Py_ascii_whitespace
+PyLong_AsSsize_t
+_PyDict_SetItem_KnownHash
+PyExc_KeyError
+Py_LeaveRecursiveCall
+PyBytes_AsString
+PyImport_ImportModuleLevelObject
+PyErr_NormalizeException
+PyObject_SelfIter
+PyErr_Occurred
+PyArg_ValidateKeywordArguments
+PyLong_FromSsize_t
+PyUnicode_DecodeUTF8
+PyList_Sort
+PyObject_GenericGetAttr
+PyUnicode_AsUTF8AndSize
+PyTraceBack_Here
+PyList_SetSlice
+_PyThreadState_UncheckedGet
+PyExc_RuntimeError
+PyMethod_New
+PyExc_IOError
+PyObject_SetAttrString
+PyLong_FromLong
+PyObject_GC_UnTrack
+PyObject_Hash
+PyUnicode_Concat
+PyExc_UnboundLocalError
+PyErr_SetNone
+PyDict_GetItemWithError
+PyInterpreterState_GetID
+PyObject_GetAttr
+PyModule_GetName
+PyDict_Contains
+PyUnicode_FromOrdinal
+PyFloat_AsDouble
+PyObject_HasAttr
+PyBytes_AsStringAndSize
+_Py_NoneStruct
+PyTuple_New
+PySequence_Contains
+PyObject_GenericSetDict
+PyDict_SetItemString
+PyDict_Size
+PyLong_FromLongLong
+PyExc_TimeoutError
+PyFloat_FromDouble
+PyGC_Disable
+PyExc_AttributeError
+PyTuple_GetSlice
+PyUnicode_New
+PyNumber_Multiply
+PyErr_SetString
+PyIter_Next
+PyErr_WriteUnraisable
+PyObject_GetIter
+PyNumber_Add
+PyExc_ValueError
+PyUnicode_InternInPlace
+PyDict_Next
+PyErr_Format
+PyDict_Type
+PyObject_RichCompare
+PyTuple_Type
+_Py_FalseStruct
+PyImport_GetModule
+PyNumber_InPlaceAdd
+PyFloat_Type
+PyOS_string_to_double
+PyModule_NewObject
+PyMethod_Type
+PyLong_Type
+PyType_IsSubtype
+PyNumber_Subtract
+PyUnicode_Join
+PyExc_OverflowError
+PyCode_NewWithPosOnlyArgs
+_Py_Dealloc
+PyTuple_GetItem
+PyImport_GetModuleDict
+PyModule_GetDict
+PyObject_Format
+PySequence_GetSlice
+PyErr_ExceptionMatches
+PyUnicode_FindChar
+PyNumber_And
+PyObject_GC_Del
+PyObject_GenericGetDict
+PyObject_ClearWeakRefs
+PyObject_Init
+PyObject_Vectorcall
+PyUnicode_FromFormat
+Py_Version
+PyList_New
+PySlice_New
+PyObject_GC_IsFinalized
+PyImport_AddModule
+PyType_Ready
+PyObject_GetAttrString
+PyErr_Clear
+PyList_Append
+PyBytes_Type
+PyObject_RichCompareBool
+PyLong_AsDouble
+PyException_SetTraceback
+_PyObject_GenericGetAttrWithDict
+PyObject_VectorcallDict
+PyDict_SetItem
+PyDict_New
+PyUnicode_Type
+_PyUnicode_IsWhitespace
+PyObject_CallFinalizerFromDealloc
+_PyDict_GetItem_KnownHash
+PyObject_VectorcallMethod
+PyObject_IsInstance
+PyNumber_Index
+PyMem_Free
+PyExc_StopIteration
+PyCMethod_New
+PyNumber_Negative
+PyList_Type
+PyErr_NoMemory
+PyDict_GetItemString
+PyObject_GetItem
+PyModuleDef_Init
+PyObject_GC_Track
+PyBytes_FromStringAndSize
+_Py_NotImplementedStruct
+PyNumber_InPlaceXor
+PyNumber_Check
+PyDict_DelItem
+PyNumber_Long
+PyUnicode_Compare
+PyObject_IsSubclass
+PyExc_TypeError
+PyUnicode_Tailmatch
+PyType_FromModuleAndSpec
+PyMem_Realloc
+PyObject_IsTrue
+PyObject_Str
+PyExc_NameError
+PyTuple_Pack
+_PyByteArray_empty_string
+_PyUnicode_Ready
+PyCallable_Check
+PyMem_Malloc
+PyList_AsTuple
+PyExc_IndexError
+Py_EnterRecursiveCall
+PyExc_ImportError
+_Py_TrueStruct
+PyExc_SystemError
+_PyUnicode_FastCopyCharacters
+PyObject_SetItem
+PyExc_ConnectionError
+_PyObject_GC_New
+PyException_SetCause
+PyType_Modified
+PyNumber_TrueDivide
+PyTraceBack_Type
+PyMethodDescr_Type
+PyExc_GeneratorExit
+PyRange_Type
+PyUnicode_FromString
+_PyType_Lookup
+PyObject_Size
+PyObject_Call
+PyByteArray_Type
+PyNumber_Float
+PyType_Type
+PyUnicode_Substring
+PyUnicode_FromStringAndSize
+PyFloat_FromString
+PyIter_Check
+python311.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+IsProcessorFeaturePresent
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+DisableThreadLibraryCalls
+InitializeSListHead
+IsDebuggerPresent
+KERNEL32.dll
+strrchr
+__C_specific_handler
+__std_type_info_destroy_list
+memset
+VCRUNTIME140.dll
+_initterm
+_initterm_e
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_execute_onexit_table
+_cexit
+api-ms-win-crt-runtime-l1-1-0.dll
+memcmp
+memcpy
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+</assembly>

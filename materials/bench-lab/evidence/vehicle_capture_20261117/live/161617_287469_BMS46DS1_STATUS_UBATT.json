@@ -1,0 +1,79 @@
+{
+  "time": "2026-11-17T16:16:17.287469",
+  "ecu": "BMS46DS1",
+  "job": "STATUS_UBATT",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.219,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "bms46ds1"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_UBATT"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "BMS46DS1"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "STAT_UBATT_EINH": {
+        "type": 6,
+        "value": "V"
+      },
+      "STAT_UBATT_WERT": {
+        "type": 8,
+        "value": 14.0304
+      },
+      "\u00122  ,¢•\f\u0010\u0002\u00014Æ\u0010‚I": {
+        "type": 8,
+        "value": 14.0304
+      },
+      "STATUS_UBATT_WERT": {
+        "type": 8,
+        "value": 14.0304
+      }
+    }
+  ]
+}

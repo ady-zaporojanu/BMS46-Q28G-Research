@@ -1,0 +1,514 @@
+[
+  {
+    "index": 0,
+    "cfsr0_after": "dbfb",
+    "hsqr0_after": "2449",
+    "hsrr0_after": "063f",
+    "cpr0_after": "fbba",
+    "cier_after": "2bf9"
+  },
+  {
+    "index": 1,
+    "cfsr0_after": "33cb",
+    "hsqr0_after": "340a",
+    "hsrr0_after": "56eb",
+    "cpr0_after": "4ffd",
+    "cier_after": "276c"
+  },
+  {
+    "index": 2,
+    "cfsr0_after": "583b",
+    "hsqr0_after": "740c",
+    "hsrr0_after": "0e8f",
+    "cpr0_after": "03c4",
+    "cier_after": "e437"
+  },
+  {
+    "index": 3,
+    "cfsr0_after": "becb",
+    "hsqr0_after": "5886",
+    "hsrr0_after": "4a16",
+    "cpr0_after": "4bd2",
+    "cier_after": "6b49"
+  },
+  {
+    "index": 4,
+    "cfsr0_after": "b4eb",
+    "hsqr0_after": "1c4c",
+    "hsrr0_after": "eaf5",
+    "cpr0_after": "8364",
+    "cier_after": "abfd"
+  },
+  {
+    "index": 5,
+    "cfsr0_after": "662b",
+    "hsqr0_after": "7890",
+    "hsrr0_after": "2e26",
+    "cpr0_after": "23e9",
+    "cier_after": "4d3e"
+  },
+  {
+    "index": 6,
+    "cfsr0_after": "a82b",
+    "hsqr0_after": "a818",
+    "hsrr0_after": "8ac1",
+    "cpr0_after": "97fc",
+    "cier_after": "e475"
+  },
+  {
+    "index": 7,
+    "cfsr0_after": "f55b",
+    "hsqr0_after": "f83f",
+    "hsrr0_after": "8abd",
+    "cpr0_after": "eb31",
+    "cier_after": "2284"
+  },
+  {
+    "index": 8,
+    "cfsr0_after": "9c1b",
+    "hsqr0_after": "3c37",
+    "hsrr0_after": "ea06",
+    "cpr0_after": "d77d",
+    "cier_after": "8ed8"
+  },
+  {
+    "index": 9,
+    "cfsr0_after": "2a5b",
+    "hsqr0_after": "9433",
+    "hsrr0_after": "9ef0",
+    "cpr0_after": "b35f",
+    "cier_after": "a3f6"
+  },
+  {
+    "index": 10,
+    "cfsr0_after": "a87b",
+    "hsqr0_after": "30a9",
+    "hsrr0_after": "8ad1",
+    "cpr0_after": "1bd1",
+    "cier_after": "2042"
+  },
+  {
+    "index": 11,
+    "cfsr0_after": "120b",
+    "hsqr0_after": "9c7c",
+    "hsrr0_after": "12c6",
+    "cpr0_after": "1765",
+    "cier_after": "0e52"
+  },
+  {
+    "index": 12,
+    "cfsr0_after": "21fb",
+    "hsqr0_after": "80c8",
+    "hsrr0_after": "2efd",
+    "cpr0_after": "fbe5",
+    "cier_after": "0ed5"
+  },
+  {
+    "index": 13,
+    "cfsr0_after": "ffbb",
+    "hsqr0_after": "9038",
+    "hsrr0_after": "4ab0",
+    "cpr0_after": "b74c",
+    "cier_after": "c2e4"
+  },
+  {
+    "index": 14,
+    "cfsr0_after": "8dab",
+    "hsqr0_after": "b0e7",
+    "hsrr0_after": "2a44",
+    "cpr0_after": "4f7c",
+    "cier_after": "4407"
+  },
+  {
+    "index": 15,
+    "cfsr0_after": "134b",
+    "hsqr0_after": "10a6",
+    "hsrr0_after": "9265",
+    "cpr0_after": "d3ae",
+    "cier_after": "caa5"
+  },
+  {
+    "index": 16,
+    "cfsr0_after": "fc1b",
+    "hsqr0_after": "2888",
+    "hsrr0_after": "5a9c",
+    "cpr0_after": "a345",
+    "cier_after": "489e"
+  },
+  {
+    "index": 17,
+    "cfsr0_after": "244b",
+    "hsqr0_after": "409d",
+    "hsrr0_after": "7e96",
+    "cpr0_after": "6300",
+    "cier_after": "0d17"
+  },
+  {
+    "index": 18,
+    "cfsr0_after": "ba8b",
+    "hsqr0_after": "28b4",
+    "hsrr0_after": "66c3",
+    "cpr0_after": "f749",
+    "cier_after": "89c6"
+  },
+  {
+    "index": 19,
+    "cfsr0_after": "832b",
+    "hsqr0_after": "b06e",
+    "hsrr0_after": "4e6f",
+    "cpr0_after": "7fec",
+    "cier_after": "2475"
+  },
+  {
+    "index": 20,
+    "cfsr0_after": "57ab",
+    "hsqr0_after": "e4ca",
+    "hsrr0_after": "8e25",
+    "cpr0_after": "9313",
+    "cier_after": "e76f"
+  },
+  {
+    "index": 21,
+    "cfsr0_after": "f9ab",
+    "hsqr0_after": "00b8",
+    "hsrr0_after": "d250",
+    "cpr0_after": "634c",
+    "cier_after": "4ebc"
+  },
+  {
+    "index": 22,
+    "cfsr0_after": "302b",
+    "hsqr0_after": "c0cc",
+    "hsrr0_after": "6e8c",
+    "cpr0_after": "5be0",
+    "cier_after": "aaa9"
+  },
+  {
+    "index": 23,
+    "cfsr0_after": "aa8b",
+    "hsqr0_after": "6c77",
+    "hsrr0_after": "7214",
+    "cpr0_after": "bfb7",
+    "cier_after": "00c3"
+  },
+  {
+    "index": 24,
+    "cfsr0_after": "3bfb",
+    "hsqr0_after": "d463",
+    "hsrr0_after": "4a1f",
+    "cpr0_after": "433a",
+    "cier_after": "a3da"
+  },
+  {
+    "index": 25,
+    "cfsr0_after": "cf0b",
+    "hsqr0_after": "2cd3",
+    "hsrr0_after": "9219",
+    "cpr0_after": "db8d",
+    "cier_after": "c898"
+  },
+  {
+    "index": 26,
+    "cfsr0_after": "b0eb",
+    "hsqr0_after": "80fe",
+    "hsrr0_after": "2e00",
+    "cpr0_after": "d336",
+    "cier_after": "85ab"
+  },
+  {
+    "index": 27,
+    "cfsr0_after": "1f0b",
+    "hsqr0_after": "8008",
+    "hsrr0_after": "420f",
+    "cpr0_after": "cbe1",
+    "cier_after": "e3e7"
+  },
+  {
+    "index": 28,
+    "cfsr0_after": "2deb",
+    "hsqr0_after": "4846",
+    "hsrr0_after": "1695",
+    "cpr0_after": "57e4",
+    "cier_after": "c6d4"
+  },
+  {
+    "index": 29,
+    "cfsr0_after": "bf5b",
+    "hsqr0_after": "b868",
+    "hsrr0_after": "0e60",
+    "cpr0_after": "3374",
+    "cier_after": "412b"
+  },
+  {
+    "index": 30,
+    "cfsr0_after": "7d2b",
+    "hsqr0_after": "58ed",
+    "hsrr0_after": "4ad0",
+    "cpr0_after": "f3f1",
+    "cier_after": "8375"
+  },
+  {
+    "index": 31,
+    "cfsr0_after": "0c6b",
+    "hsqr0_after": "dcfe",
+    "hsrr0_after": "6a74",
+    "cpr0_after": "5fe3",
+    "cier_after": "e4ea"
+  },
+  {
+    "index": 32,
+    "cfsr0_after": "295b",
+    "hsqr0_after": "e8d2",
+    "hsrr0_after": "b289",
+    "cpr0_after": "9fd6",
+    "cier_after": "ed55"
+  },
+  {
+    "index": 33,
+    "cfsr0_after": "373b",
+    "hsqr0_after": "7cb9",
+    "hsrr0_after": "dafe",
+    "cpr0_after": "cf51",
+    "cier_after": "cee4"
+  },
+  {
+    "index": 34,
+    "cfsr0_after": "9a0b",
+    "hsqr0_after": "fc59",
+    "hsrr0_after": "fab5",
+    "cpr0_after": "7fe6",
+    "cier_after": "0633"
+  },
+  {
+    "index": 35,
+    "cfsr0_after": "785b",
+    "hsqr0_after": "8cd9",
+    "hsrr0_after": "3294",
+    "cpr0_after": "27ca",
+    "cier_after": "cce7"
+  },
+  {
+    "index": 36,
+    "cfsr0_after": "3b9b",
+    "hsqr0_after": "d874",
+    "hsrr0_after": "1258",
+    "cpr0_after": "a33b",
+    "cier_after": "696b"
+  },
+  {
+    "index": 37,
+    "cfsr0_after": "52eb",
+    "hsqr0_after": "d8ad",
+    "hsrr0_after": "726d",
+    "cpr0_after": "73be",
+    "cier_after": "62e8"
+  },
+  {
+    "index": 38,
+    "cfsr0_after": "8acb",
+    "hsqr0_after": "4448",
+    "hsrr0_after": "da46",
+    "cpr0_after": "bf98",
+    "cier_after": "080f"
+  },
+  {
+    "index": 39,
+    "cfsr0_after": "3c6b",
+    "hsqr0_after": "507c",
+    "hsrr0_after": "d661",
+    "cpr0_after": "6754",
+    "cier_after": "a2f7"
+  },
+  {
+    "index": 40,
+    "cfsr0_after": "aa5b",
+    "hsqr0_after": "f4e1",
+    "hsrr0_after": "aa81",
+    "cpr0_after": "d767",
+    "cier_after": "22c4"
+  },
+  {
+    "index": 41,
+    "cfsr0_after": "f85b",
+    "hsqr0_after": "d4ec",
+    "hsrr0_after": "bab0",
+    "cpr0_after": "1fa7",
+    "cier_after": "242b"
+  },
+  {
+    "index": 42,
+    "cfsr0_after": "02bb",
+    "hsqr0_after": "044b",
+    "hsrr0_after": "ce18",
+    "cpr0_after": "27eb",
+    "cier_after": "4f94"
+  },
+  {
+    "index": 43,
+    "cfsr0_after": "da5b",
+    "hsqr0_after": "ec66",
+    "hsrr0_after": "e6d3",
+    "cpr0_after": "cf4e",
+    "cier_after": "669a"
+  },
+  {
+    "index": 44,
+    "cfsr0_after": "d3cb",
+    "hsqr0_after": "541b",
+    "hsrr0_after": "da10",
+    "cpr0_after": "dbc1",
+    "cier_after": "c848"
+  },
+  {
+    "index": 45,
+    "cfsr0_after": "057b",
+    "hsqr0_after": "68b9",
+    "hsrr0_after": "62ee",
+    "cpr0_after": "3fdf",
+    "cier_after": "a190"
+  },
+  {
+    "index": 46,
+    "cfsr0_after": "de7b",
+    "hsqr0_after": "685d",
+    "hsrr0_after": "6271",
+    "cpr0_after": "d703",
+    "cier_after": "ab11"
+  },
+  {
+    "index": 47,
+    "cfsr0_after": "b52b",
+    "hsqr0_after": "70eb",
+    "hsrr0_after": "62b1",
+    "cpr0_after": "9fcd",
+    "cier_after": "6c44"
+  },
+  {
+    "index": 48,
+    "cfsr0_after": "6cbb",
+    "hsqr0_after": "0c31",
+    "hsrr0_after": "da12",
+    "cpr0_after": "af0c",
+    "cier_after": "c29f"
+  },
+  {
+    "index": 49,
+    "cfsr0_after": "32cb",
+    "hsqr0_after": "a03d",
+    "hsrr0_after": "8ec4",
+    "cpr0_after": "8755",
+    "cier_after": "0707"
+  },
+  {
+    "index": 50,
+    "cfsr0_after": "1cbb",
+    "hsqr0_after": "0872",
+    "hsrr0_after": "5200",
+    "cpr0_after": "afb6",
+    "cier_after": "81e5"
+  },
+  {
+    "index": 51,
+    "cfsr0_after": "2eab",
+    "hsqr0_after": "40a3",
+    "hsrr0_after": "2a9a",
+    "cpr0_after": "ab3a",
+    "cier_after": "43d1"
+  },
+  {
+    "index": 52,
+    "cfsr0_after": "925b",
+    "hsqr0_after": "80c3",
+    "hsrr0_after": "365b",
+    "cpr0_after": "57d5",
+    "cier_after": "8a15"
+  },
+  {
+    "index": 53,
+    "cfsr0_after": "07db",
+    "hsqr0_after": "04b6",
+    "hsrr0_after": "42bd",
+    "cpr0_after": "9b8b",
+    "cier_after": "a056"
+  },
+  {
+    "index": 54,
+    "cfsr0_after": "674b",
+    "hsqr0_after": "688c",
+    "hsrr0_after": "1a55",
+    "cpr0_after": "830a",
+    "cier_after": "a132"
+  },
+  {
+    "index": 55,
+    "cfsr0_after": "7e1b",
+    "hsqr0_after": "f827",
+    "hsrr0_after": "166f",
+    "cpr0_after": "97cc",
+    "cier_after": "2af9"
+  },
+  {
+    "index": 56,
+    "cfsr0_after": "e5eb",
+    "hsqr0_after": "7c3e",
+    "hsrr0_after": "4edd",
+    "cpr0_after": "cf6b",
+    "cier_after": "8632"
+  },
+  {
+    "index": 57,
+    "cfsr0_after": "fbeb",
+    "hsqr0_after": "2804",
+    "hsrr0_after": "3242",
+    "cpr0_after": "533d",
+    "cier_after": "4182"
+  },
+  {
+    "index": 58,
+    "cfsr0_after": "f99b",
+    "hsqr0_after": "0c91",
+    "hsrr0_after": "9ec7",
+    "cpr0_after": "eb5d",
+    "cier_after": "e5c5"
+  },
+  {
+    "index": 59,
+    "cfsr0_after": "5d2b",
+    "hsqr0_after": "f48c",
+    "hsrr0_after": "1e68",
+    "cpr0_after": "f7f2",
+    "cier_after": "2d4b"
+  },
+  {
+    "index": 60,
+    "cfsr0_after": "e67b",
+    "hsqr0_after": "4026",
+    "hsrr0_after": "ce8e",
+    "cpr0_after": "c742",
+    "cier_after": "480f"
+  },
+  {
+    "index": 61,
+    "cfsr0_after": "451b",
+    "hsqr0_after": "84c6",
+    "hsrr0_after": "521e",
+    "cpr0_after": "372c",
+    "cier_after": "ae7c"
+  },
+  {
+    "index": 62,
+    "cfsr0_after": "ca7b",
+    "hsqr0_after": "806f",
+    "hsrr0_after": "92c9",
+    "cpr0_after": "936d",
+    "cier_after": "83ec"
+  },
+  {
+    "index": 63,
+    "cfsr0_after": "e38b",
+    "hsqr0_after": "348a",
+    "hsrr0_after": "164d",
+    "cpr0_after": "1f18",
+    "cier_after": "849d"
+  }
+]

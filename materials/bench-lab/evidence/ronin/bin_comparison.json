@@ -1,0 +1,9 @@
+{
+  "identical": true,
+  "bytes": 32768,
+  "different_bytes": 0,
+  "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "crc_calculated": "E868",
+  "crc_stored": "E868",
+  "user_confirmed_ronin_read_same_bench_and_cable": true
+}

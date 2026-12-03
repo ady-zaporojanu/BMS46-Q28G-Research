@@ -1,0 +1,18 @@
+{
+  "observed_utc": "2026-11-15T11:56:21.2562239Z",
+  "serial": "DEMO0002",
+  "description": "EOBD2",
+  "usb_vid": "0403",
+  "usb_pid": "6001",
+  "d2xx_type": 5,
+  "d2xx_flags": 0,
+  "pnp_port": "COM4",
+  "pnp_status": "OK",
+  "driver_provider": "FTDI",
+  "driver_version": "2.12.36.20",
+  "driver_signed": true,
+  "performed": "Windows PnP/driver inspection and D2XX enumeration only",
+  "port_opened": false,
+  "ecu_requests_sent": 0,
+  "conclusion": "Matches current application USB device filter. Electrical/K-line and ECU communication not tested."
+}

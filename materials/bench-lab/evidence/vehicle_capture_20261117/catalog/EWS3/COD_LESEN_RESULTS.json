@@ -1,0 +1,197 @@
+{
+  "time": "2026-11-17T16:15:30.414560",
+  "ecu": "EWS3",
+  "job": "_RESULTS",
+  "arguments": "COD_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.078,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ews3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "10"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "EWS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, ERROR_.."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_DATEN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "5 Codierbytes"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_GETRIEBE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schaltgetriebe oder Automatik"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_DME_SS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "2 oder 3"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_START_K_BUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Freischaltung ueber K-BUS ohne Schluesselabfrage nicht moeglich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_ABSCHALTDREHZAHL"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "(5 bis 254)/0.3 1/s"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_ABSCHALTZEIT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "(1 bis 255)*2 s"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_ZEIT_WS_SCHAERFEN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 bis 255 s"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_WEITERSCHALTSCHWELLE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 bis 255 (Dummyergebnis bei DME-Schnittstelle 2)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    }
+  ]
+}

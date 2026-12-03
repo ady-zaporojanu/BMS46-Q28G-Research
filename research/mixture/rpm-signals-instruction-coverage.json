@@ -1,0 +1,19 @@
+{
+  "native_result": "native-rpm-signals.json",
+  "native_result_sha256": "66b29721d721abf8c1de4f35aa880aa06c96cbe17531979b64d24754c5205526",
+  "coverage": [
+    {
+      "function": "0001A44A",
+      "instructions": 131,
+      "executed": 131,
+      "missing": []
+    },
+    {
+      "function": "0001A5FE",
+      "instructions": 56,
+      "executed": 56,
+      "missing": []
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

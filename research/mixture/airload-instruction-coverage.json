@@ -1,0 +1,31 @@
+{
+  "native_result": "native-airload.json",
+  "native_result_sha256": "e221aa36f454e1095dbadfdf1442faaab9b9ffa60be3e50420781274c4b589c5",
+  "coverage": [
+    {
+      "function": "0001CECC",
+      "instructions": 40,
+      "executed": 40,
+      "missing": []
+    },
+    {
+      "function": "0001CFE8",
+      "instructions": 260,
+      "executed": 258,
+      "missing": [
+        "0001d348",
+        "0001d350"
+      ]
+    },
+    {
+      "function": "00017FB2",
+      "instructions": 36,
+      "executed": 34,
+      "missing": [
+        "00017ff8",
+        "00017ffa"
+      ]
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

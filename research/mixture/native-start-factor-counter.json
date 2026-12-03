@@ -1,0 +1,1116 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "evidence_sha256": "66337dd58ce13979b4b38dc4147f637a1ffd16230515e8cf94308a4ad1fbd24b",
+  "start_evidence_sha256": "7d91935fa9bc5e18af33590bfa861c2e4c7a0b749a66998069b6731f6119ba71",
+  "counts": {
+    "all_start_factor_words": 65536,
+    "normal_vs_start_selection": 150,
+    "random_prefix_arithmetic": 2000,
+    "scheduler_initializer": 4,
+    "channel_modes_and_phases": 2048,
+    "four_slots_expiry_and_reload": 48,
+    "sequential_channel_counter": 128,
+    "sequential_startup_consumer": 128
+  },
+  "total_cases": 70042,
+  "executed_addresses": [
+    "00010DBC",
+    "00010DC0",
+    "00010DC6",
+    "00010DC8",
+    "00010DCA",
+    "00010DCC",
+    "00010DCE",
+    "00010DD0",
+    "00010DD2",
+    "00010DD6",
+    "00010DD8",
+    "00010DDC",
+    "00010DE0",
+    "00010DE2",
+    "00010DE6",
+    "00010DEE",
+    "00010DF0",
+    "00010DF6",
+    "00010DF8",
+    "00010DFA",
+    "00010DFE",
+    "00010E00",
+    "00010E04",
+    "00010E06",
+    "00010E08",
+    "00010E0C",
+    "00010E0E",
+    "00010E10",
+    "00010E16",
+    "00010E1E",
+    "00010E22",
+    "00010E24",
+    "00010E2A",
+    "00010E2E",
+    "00010E30",
+    "00010E34",
+    "00010E36",
+    "00010E3C",
+    "00010E40",
+    "00010E42",
+    "00010E48",
+    "00010E4C",
+    "0001149C",
+    "000114A2",
+    "000114A8",
+    "000114AA",
+    "000114AC",
+    "000114B0",
+    "000114B2",
+    "000114B4",
+    "000114B6",
+    "000114B8",
+    "000115A2",
+    "000115A6",
+    "000115AA",
+    "000115AE",
+    "000115B4",
+    "000115BA",
+    "000115BC",
+    "000115C0",
+    "000115C2",
+    "000115C6",
+    "000115C8",
+    "000115CA",
+    "000115CE",
+    "000115D4",
+    "000115D6",
+    "000115D8",
+    "000115DE",
+    "000115E0",
+    "000115E2",
+    "000115E8",
+    "000115EA",
+    "000115EC",
+    "000115EE",
+    "000115F0",
+    "000115F4",
+    "000115F6",
+    "000115FC",
+    "000115FE",
+    "00011602",
+    "00011608",
+    "0001BE92",
+    "0001BE96",
+    "0001BE9C",
+    "0001BEA2",
+    "0001BEA8",
+    "0001BEAE",
+    "0001BEB0",
+    "0001BEB2",
+    "0001BEB8",
+    "0001BEBE",
+    "0001BECE",
+    "0001BED4",
+    "0001BED6",
+    "0001BED8",
+    "0001BEDE",
+    "0001BEE6",
+    "0001BEE8",
+    "0001BEEC",
+    "0001BEEE",
+    "0001BEF4",
+    "0001BEF6",
+    "0001BEF8",
+    "0001BEFA",
+    "0001BF0E",
+    "0001BF10",
+    "0001BF16",
+    "0001BF18",
+    "0001BF1C",
+    "0001BF1E",
+    "0001BF22",
+    "0001BF26",
+    "0001BF2A",
+    "0001BF30",
+    "0001BF36",
+    "0001BF38",
+    "0001BF3A",
+    "0001BF40",
+    "0001BF44",
+    "0001BF46",
+    "0001BF4A",
+    "0001BF70",
+    "0001BF74",
+    "0001BF76",
+    "0001BF7A",
+    "0001BF8E",
+    "0001BF92",
+    "0001BF94",
+    "0001BF98",
+    "0001BF9A",
+    "0001BF9E",
+    "0001BFA4",
+    "0001BFA6",
+    "0001BFAC",
+    "0001BFB0",
+    "0001BFB2",
+    "0001BFB8",
+    "0001BFBA",
+    "0001BFBC",
+    "0001BFC2",
+    "0001BFC6",
+    "0001BFC8",
+    "0001BFCA",
+    "0001BFCC",
+    "0001BFCE",
+    "0001BFD2",
+    "0001BFD4",
+    "0001BFD6",
+    "0001BFD8",
+    "0001BFDA",
+    "0001BFDC",
+    "0001BFE2",
+    "0001BFE8",
+    "0001BFEA",
+    "0001BFEC",
+    "0001BFEE",
+    "0001C048",
+    "0001C04A",
+    "0001C04C",
+    "0001C050",
+    "0001C346",
+    "0001C34A",
+    "0001C34C",
+    "0001C352",
+    "0001C358",
+    "0001C35A",
+    "0001C35C",
+    "0001C362",
+    "0001C366",
+    "0001C368",
+    "0001C36A",
+    "0001C370",
+    "0001C372",
+    "0001C374",
+    "0001C37A",
+    "0001C37E",
+    "0001C380",
+    "0001C382",
+    "0001C384",
+    "0001C38A",
+    "0001C38E"
+  ],
+  "trajectories": [
+    {
+      "initial_phase": 0,
+      "steps": [
+        {
+          "channel_calls": 1,
+          "phase": 15,
+          "counter": 1,
+          "counter_byte": 0,
+          "state": 1
+        },
+        {
+          "channel_calls": 2,
+          "phase": 30,
+          "counter": 2,
+          "counter_byte": 1,
+          "state": 1
+        },
+        {
+          "channel_calls": 3,
+          "phase": 45,
+          "counter": 2,
+          "counter_byte": 1,
+          "state": 1
+        },
+        {
+          "channel_calls": 4,
+          "phase": 60,
+          "counter": 3,
+          "counter_byte": 1,
+          "state": 1
+        },
+        {
+          "channel_calls": 5,
+          "phase": 75,
+          "counter": 3,
+          "counter_byte": 1,
+          "state": 1
+        },
+        {
+          "channel_calls": 6,
+          "phase": 90,
+          "counter": 4,
+          "counter_byte": 2,
+          "state": 1
+        },
+        {
+          "channel_calls": 7,
+          "phase": 105,
+          "counter": 4,
+          "counter_byte": 2,
+          "state": 1
+        },
+        {
+          "channel_calls": 8,
+          "phase": 0,
+          "counter": 5,
+          "counter_byte": 2,
+          "state": 1
+        },
+        {
+          "channel_calls": 9,
+          "phase": 15,
+          "counter": 6,
+          "counter_byte": 3,
+          "state": 1
+        },
+        {
+          "channel_calls": 10,
+          "phase": 30,
+          "counter": 7,
+          "counter_byte": 3,
+          "state": 1
+        },
+        {
+          "channel_calls": 11,
+          "phase": 45,
+          "counter": 7,
+          "counter_byte": 3,
+          "state": 1
+        },
+        {
+          "channel_calls": 12,
+          "phase": 60,
+          "counter": 8,
+          "counter_byte": 4,
+          "state": 1
+        },
+        {
+          "channel_calls": 13,
+          "phase": 75,
+          "counter": 8,
+          "counter_byte": 4,
+          "state": 1
+        },
+        {
+          "channel_calls": 14,
+          "phase": 90,
+          "counter": 9,
+          "counter_byte": 4,
+          "state": 1
+        },
+        {
+          "channel_calls": 15,
+          "phase": 105,
+          "counter": 9,
+          "counter_byte": 4,
+          "state": 1
+        },
+        {
+          "channel_calls": 16,
+          "phase": 0,
+          "counter": 10,
+          "counter_byte": 5,
+          "state": 1
+        },
+        {
+          "channel_calls": 17,
+          "phase": 15,
+          "counter": 11,
+          "counter_byte": 5,
+          "state": 1
+        },
+        {
+          "channel_calls": 18,
+          "phase": 30,
+          "counter": 12,
+          "counter_byte": 6,
+          "state": 1
+        },
+        {
+          "channel_calls": 19,
+          "phase": 45,
+          "counter": 12,
+          "counter_byte": 6,
+          "state": 1
+        },
+        {
+          "channel_calls": 20,
+          "phase": 60,
+          "counter": 13,
+          "counter_byte": 6,
+          "state": 1
+        },
+        {
+          "channel_calls": 21,
+          "phase": 75,
+          "counter": 13,
+          "counter_byte": 6,
+          "state": 1
+        },
+        {
+          "channel_calls": 22,
+          "phase": 90,
+          "counter": 14,
+          "counter_byte": 7,
+          "state": 1
+        },
+        {
+          "channel_calls": 23,
+          "phase": 105,
+          "counter": 14,
+          "counter_byte": 7,
+          "state": 1
+        },
+        {
+          "channel_calls": 24,
+          "phase": 0,
+          "counter": 15,
+          "counter_byte": 7,
+          "state": 1
+        },
+        {
+          "channel_calls": 25,
+          "phase": 15,
+          "counter": 16,
+          "counter_byte": 8,
+          "state": 1
+        },
+        {
+          "channel_calls": 26,
+          "phase": 30,
+          "counter": 17,
+          "counter_byte": 8,
+          "state": 1
+        },
+        {
+          "channel_calls": 27,
+          "phase": 45,
+          "counter": 17,
+          "counter_byte": 8,
+          "state": 1
+        },
+        {
+          "channel_calls": 28,
+          "phase": 60,
+          "counter": 18,
+          "counter_byte": 9,
+          "state": 1
+        },
+        {
+          "channel_calls": 29,
+          "phase": 75,
+          "counter": 18,
+          "counter_byte": 9,
+          "state": 1
+        },
+        {
+          "channel_calls": 30,
+          "phase": 90,
+          "counter": 19,
+          "counter_byte": 9,
+          "state": 1
+        },
+        {
+          "channel_calls": 31,
+          "phase": 105,
+          "counter": 19,
+          "counter_byte": 9,
+          "state": 1
+        },
+        {
+          "channel_calls": 32,
+          "phase": 0,
+          "counter": 20,
+          "counter_byte": 10,
+          "state": 1
+        },
+        {
+          "channel_calls": 33,
+          "phase": 15,
+          "counter": 21,
+          "counter_byte": 10,
+          "state": 1
+        },
+        {
+          "channel_calls": 34,
+          "phase": 30,
+          "counter": 22,
+          "counter_byte": 11,
+          "state": 1
+        },
+        {
+          "channel_calls": 35,
+          "phase": 45,
+          "counter": 22,
+          "counter_byte": 11,
+          "state": 1
+        },
+        {
+          "channel_calls": 36,
+          "phase": 60,
+          "counter": 23,
+          "counter_byte": 11,
+          "state": 1
+        },
+        {
+          "channel_calls": 37,
+          "phase": 75,
+          "counter": 23,
+          "counter_byte": 11,
+          "state": 1
+        },
+        {
+          "channel_calls": 38,
+          "phase": 90,
+          "counter": 24,
+          "counter_byte": 12,
+          "state": 1
+        },
+        {
+          "channel_calls": 39,
+          "phase": 105,
+          "counter": 24,
+          "counter_byte": 12,
+          "state": 1
+        },
+        {
+          "channel_calls": 40,
+          "phase": 0,
+          "counter": 25,
+          "counter_byte": 12,
+          "state": 1
+        },
+        {
+          "channel_calls": 41,
+          "phase": 15,
+          "counter": 26,
+          "counter_byte": 13,
+          "state": 1
+        },
+        {
+          "channel_calls": 42,
+          "phase": 30,
+          "counter": 27,
+          "counter_byte": 13,
+          "state": 1
+        },
+        {
+          "channel_calls": 43,
+          "phase": 45,
+          "counter": 27,
+          "counter_byte": 13,
+          "state": 1
+        },
+        {
+          "channel_calls": 44,
+          "phase": 60,
+          "counter": 28,
+          "counter_byte": 14,
+          "state": 1
+        },
+        {
+          "channel_calls": 45,
+          "phase": 75,
+          "counter": 28,
+          "counter_byte": 14,
+          "state": 1
+        },
+        {
+          "channel_calls": 46,
+          "phase": 90,
+          "counter": 29,
+          "counter_byte": 14,
+          "state": 1
+        },
+        {
+          "channel_calls": 47,
+          "phase": 105,
+          "counter": 29,
+          "counter_byte": 14,
+          "state": 1
+        },
+        {
+          "channel_calls": 48,
+          "phase": 0,
+          "counter": 30,
+          "counter_byte": 15,
+          "state": 10
+        },
+        {
+          "channel_calls": 49,
+          "phase": 15,
+          "counter": 31,
+          "counter_byte": 15,
+          "state": 10
+        },
+        {
+          "channel_calls": 50,
+          "phase": 30,
+          "counter": 32,
+          "counter_byte": 16,
+          "state": 10
+        },
+        {
+          "channel_calls": 51,
+          "phase": 45,
+          "counter": 32,
+          "counter_byte": 16,
+          "state": 10
+        },
+        {
+          "channel_calls": 52,
+          "phase": 60,
+          "counter": 33,
+          "counter_byte": 16,
+          "state": 10
+        },
+        {
+          "channel_calls": 53,
+          "phase": 75,
+          "counter": 33,
+          "counter_byte": 16,
+          "state": 10
+        },
+        {
+          "channel_calls": 54,
+          "phase": 90,
+          "counter": 34,
+          "counter_byte": 17,
+          "state": 10
+        },
+        {
+          "channel_calls": 55,
+          "phase": 105,
+          "counter": 34,
+          "counter_byte": 17,
+          "state": 10
+        },
+        {
+          "channel_calls": 56,
+          "phase": 0,
+          "counter": 35,
+          "counter_byte": 17,
+          "state": 10
+        },
+        {
+          "channel_calls": 57,
+          "phase": 15,
+          "counter": 36,
+          "counter_byte": 18,
+          "state": 10
+        },
+        {
+          "channel_calls": 58,
+          "phase": 30,
+          "counter": 37,
+          "counter_byte": 18,
+          "state": 10
+        },
+        {
+          "channel_calls": 59,
+          "phase": 45,
+          "counter": 37,
+          "counter_byte": 18,
+          "state": 10
+        },
+        {
+          "channel_calls": 60,
+          "phase": 60,
+          "counter": 38,
+          "counter_byte": 19,
+          "state": 10
+        },
+        {
+          "channel_calls": 61,
+          "phase": 75,
+          "counter": 38,
+          "counter_byte": 19,
+          "state": 10
+        },
+        {
+          "channel_calls": 62,
+          "phase": 90,
+          "counter": 39,
+          "counter_byte": 19,
+          "state": 10
+        },
+        {
+          "channel_calls": 63,
+          "phase": 105,
+          "counter": 39,
+          "counter_byte": 19,
+          "state": 10
+        },
+        {
+          "channel_calls": 64,
+          "phase": 0,
+          "counter": 40,
+          "counter_byte": 20,
+          "state": 10
+        }
+      ]
+    },
+    {
+      "initial_phase": 1,
+      "steps": [
+        {
+          "channel_calls": 1,
+          "phase": 16,
+          "counter": 1,
+          "counter_byte": 0,
+          "state": 1
+        },
+        {
+          "channel_calls": 2,
+          "phase": 31,
+          "counter": 1,
+          "counter_byte": 0,
+          "state": 1
+        },
+        {
+          "channel_calls": 3,
+          "phase": 46,
+          "counter": 2,
+          "counter_byte": 1,
+          "state": 1
+        },
+        {
+          "channel_calls": 4,
+          "phase": 61,
+          "counter": 2,
+          "counter_byte": 1,
+          "state": 1
+        },
+        {
+          "channel_calls": 5,
+          "phase": 76,
+          "counter": 3,
+          "counter_byte": 1,
+          "state": 1
+        },
+        {
+          "channel_calls": 6,
+          "phase": 91,
+          "counter": 3,
+          "counter_byte": 1,
+          "state": 1
+        },
+        {
+          "channel_calls": 7,
+          "phase": 106,
+          "counter": 4,
+          "counter_byte": 2,
+          "state": 1
+        },
+        {
+          "channel_calls": 8,
+          "phase": 1,
+          "counter": 4,
+          "counter_byte": 2,
+          "state": 1
+        },
+        {
+          "channel_calls": 9,
+          "phase": 16,
+          "counter": 5,
+          "counter_byte": 2,
+          "state": 1
+        },
+        {
+          "channel_calls": 10,
+          "phase": 31,
+          "counter": 5,
+          "counter_byte": 2,
+          "state": 1
+        },
+        {
+          "channel_calls": 11,
+          "phase": 46,
+          "counter": 6,
+          "counter_byte": 3,
+          "state": 1
+        },
+        {
+          "channel_calls": 12,
+          "phase": 61,
+          "counter": 6,
+          "counter_byte": 3,
+          "state": 1
+        },
+        {
+          "channel_calls": 13,
+          "phase": 76,
+          "counter": 7,
+          "counter_byte": 3,
+          "state": 1
+        },
+        {
+          "channel_calls": 14,
+          "phase": 91,
+          "counter": 7,
+          "counter_byte": 3,
+          "state": 1
+        },
+        {
+          "channel_calls": 15,
+          "phase": 106,
+          "counter": 8,
+          "counter_byte": 4,
+          "state": 1
+        },
+        {
+          "channel_calls": 16,
+          "phase": 1,
+          "counter": 8,
+          "counter_byte": 4,
+          "state": 1
+        },
+        {
+          "channel_calls": 17,
+          "phase": 16,
+          "counter": 9,
+          "counter_byte": 4,
+          "state": 1
+        },
+        {
+          "channel_calls": 18,
+          "phase": 31,
+          "counter": 9,
+          "counter_byte": 4,
+          "state": 1
+        },
+        {
+          "channel_calls": 19,
+          "phase": 46,
+          "counter": 10,
+          "counter_byte": 5,
+          "state": 1
+        },
+        {
+          "channel_calls": 20,
+          "phase": 61,
+          "counter": 10,
+          "counter_byte": 5,
+          "state": 1
+        },
+        {
+          "channel_calls": 21,
+          "phase": 76,
+          "counter": 11,
+          "counter_byte": 5,
+          "state": 1
+        },
+        {
+          "channel_calls": 22,
+          "phase": 91,
+          "counter": 11,
+          "counter_byte": 5,
+          "state": 1
+        },
+        {
+          "channel_calls": 23,
+          "phase": 106,
+          "counter": 12,
+          "counter_byte": 6,
+          "state": 1
+        },
+        {
+          "channel_calls": 24,
+          "phase": 1,
+          "counter": 12,
+          "counter_byte": 6,
+          "state": 1
+        },
+        {
+          "channel_calls": 25,
+          "phase": 16,
+          "counter": 13,
+          "counter_byte": 6,
+          "state": 1
+        },
+        {
+          "channel_calls": 26,
+          "phase": 31,
+          "counter": 13,
+          "counter_byte": 6,
+          "state": 1
+        },
+        {
+          "channel_calls": 27,
+          "phase": 46,
+          "counter": 14,
+          "counter_byte": 7,
+          "state": 1
+        },
+        {
+          "channel_calls": 28,
+          "phase": 61,
+          "counter": 14,
+          "counter_byte": 7,
+          "state": 1
+        },
+        {
+          "channel_calls": 29,
+          "phase": 76,
+          "counter": 15,
+          "counter_byte": 7,
+          "state": 1
+        },
+        {
+          "channel_calls": 30,
+          "phase": 91,
+          "counter": 15,
+          "counter_byte": 7,
+          "state": 1
+        },
+        {
+          "channel_calls": 31,
+          "phase": 106,
+          "counter": 16,
+          "counter_byte": 8,
+          "state": 1
+        },
+        {
+          "channel_calls": 32,
+          "phase": 1,
+          "counter": 16,
+          "counter_byte": 8,
+          "state": 1
+        },
+        {
+          "channel_calls": 33,
+          "phase": 16,
+          "counter": 17,
+          "counter_byte": 8,
+          "state": 1
+        },
+        {
+          "channel_calls": 34,
+          "phase": 31,
+          "counter": 17,
+          "counter_byte": 8,
+          "state": 1
+        },
+        {
+          "channel_calls": 35,
+          "phase": 46,
+          "counter": 18,
+          "counter_byte": 9,
+          "state": 1
+        },
+        {
+          "channel_calls": 36,
+          "phase": 61,
+          "counter": 18,
+          "counter_byte": 9,
+          "state": 1
+        },
+        {
+          "channel_calls": 37,
+          "phase": 76,
+          "counter": 19,
+          "counter_byte": 9,
+          "state": 1
+        },
+        {
+          "channel_calls": 38,
+          "phase": 91,
+          "counter": 19,
+          "counter_byte": 9,
+          "state": 1
+        },
+        {
+          "channel_calls": 39,
+          "phase": 106,
+          "counter": 20,
+          "counter_byte": 10,
+          "state": 1
+        },
+        {
+          "channel_calls": 40,
+          "phase": 1,
+          "counter": 20,
+          "counter_byte": 10,
+          "state": 1
+        },
+        {
+          "channel_calls": 41,
+          "phase": 16,
+          "counter": 21,
+          "counter_byte": 10,
+          "state": 1
+        },
+        {
+          "channel_calls": 42,
+          "phase": 31,
+          "counter": 21,
+          "counter_byte": 10,
+          "state": 1
+        },
+        {
+          "channel_calls": 43,
+          "phase": 46,
+          "counter": 22,
+          "counter_byte": 11,
+          "state": 1
+        },
+        {
+          "channel_calls": 44,
+          "phase": 61,
+          "counter": 22,
+          "counter_byte": 11,
+          "state": 1
+        },
+        {
+          "channel_calls": 45,
+          "phase": 76,
+          "counter": 23,
+          "counter_byte": 11,
+          "state": 1
+        },
+        {
+          "channel_calls": 46,
+          "phase": 91,
+          "counter": 23,
+          "counter_byte": 11,
+          "state": 1
+        },
+        {
+          "channel_calls": 47,
+          "phase": 106,
+          "counter": 24,
+          "counter_byte": 12,
+          "state": 1
+        },
+        {
+          "channel_calls": 48,
+          "phase": 1,
+          "counter": 24,
+          "counter_byte": 12,
+          "state": 1
+        },
+        {
+          "channel_calls": 49,
+          "phase": 16,
+          "counter": 25,
+          "counter_byte": 12,
+          "state": 1
+        },
+        {
+          "channel_calls": 50,
+          "phase": 31,
+          "counter": 25,
+          "counter_byte": 12,
+          "state": 1
+        },
+        {
+          "channel_calls": 51,
+          "phase": 46,
+          "counter": 26,
+          "counter_byte": 13,
+          "state": 1
+        },
+        {
+          "channel_calls": 52,
+          "phase": 61,
+          "counter": 26,
+          "counter_byte": 13,
+          "state": 1
+        },
+        {
+          "channel_calls": 53,
+          "phase": 76,
+          "counter": 27,
+          "counter_byte": 13,
+          "state": 1
+        },
+        {
+          "channel_calls": 54,
+          "phase": 91,
+          "counter": 27,
+          "counter_byte": 13,
+          "state": 1
+        },
+        {
+          "channel_calls": 55,
+          "phase": 106,
+          "counter": 28,
+          "counter_byte": 14,
+          "state": 1
+        },
+        {
+          "channel_calls": 56,
+          "phase": 1,
+          "counter": 28,
+          "counter_byte": 14,
+          "state": 1
+        },
+        {
+          "channel_calls": 57,
+          "phase": 16,
+          "counter": 29,
+          "counter_byte": 14,
+          "state": 1
+        },
+        {
+          "channel_calls": 58,
+          "phase": 31,
+          "counter": 29,
+          "counter_byte": 14,
+          "state": 1
+        },
+        {
+          "channel_calls": 59,
+          "phase": 46,
+          "counter": 30,
+          "counter_byte": 15,
+          "state": 10
+        },
+        {
+          "channel_calls": 60,
+          "phase": 61,
+          "counter": 30,
+          "counter_byte": 15,
+          "state": 10
+        },
+        {
+          "channel_calls": 61,
+          "phase": 76,
+          "counter": 31,
+          "counter_byte": 15,
+          "state": 10
+        },
+        {
+          "channel_calls": 62,
+          "phase": 91,
+          "counter": 31,
+          "counter_byte": 15,
+          "state": 10
+        },
+        {
+          "channel_calls": 63,
+          "phase": 106,
+          "counter": 32,
+          "counter_byte": 16,
+          "state": 10
+        },
+        {
+          "channel_calls": 64,
+          "phase": 1,
+          "counter": 32,
+          "counter_byte": 16,
+          "state": 10
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Consumer executes only1C346..1C38E, stopping before1C390; remaining final-output chain is not native-validated.",
+    "Queue11300 and CH1 mode callbacks1BD1C/1B9C8 are returning stubs. Timer slot bookkeeping and default-mode handler execute original code.",
+    "Memory-supplied CH1 registers; no TPU hardware or event-to-seconds conversion.",
+    "Startup1BE92 and lookup/timer getters execute original instructions in explicit sequential tests.",
+    "No physical ECU access or modified firmware output."
+  ]
+}

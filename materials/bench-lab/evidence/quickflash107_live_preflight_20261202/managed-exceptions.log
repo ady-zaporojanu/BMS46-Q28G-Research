@@ -1,0 +1,11 @@
+2026-12-02T22:19:31.7454270+02:00 OBSERVER_READY
+2026-12-02T22:19:36.4323975+02:00 TID=9 System.Xml.XmlException: Name cannot begin with the '​' character, hexadecimal value 0x200B.
+   at System.Xml.XmlConvert.VerifyNCName(String name, ExceptionType exceptionType)
+---
+2026-12-02T22:19:36.4740462+02:00 TID=9 System.Xml.XmlException: Name cannot begin with the '​' character, hexadecimal value 0x200B.
+   at System.Xml.XmlConvert.VerifyNCName(String name, ExceptionType exceptionType)
+---
+2026-12-02T22:19:51.3983664+02:00 TID=1 System.ArgumentOutOfRangeException: Index and length must refer to a location within the string.
+Parameter name: length
+   at System.String.Substring(Int32 startIndex, Int32 length)
+---

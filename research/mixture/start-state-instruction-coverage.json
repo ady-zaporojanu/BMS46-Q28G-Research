@@ -1,0 +1,45 @@
+{
+  "native_result": "native-start-state.json",
+  "native_result_sha256": "53427acb588466680238090ac99d9a65d8a03797950bc436c9f6c48d2d6b087a",
+  "coverage": [
+    {
+      "function": "0001BE92",
+      "instructions": 125,
+      "executed": 125,
+      "missing": []
+    },
+    {
+      "function": "0001BE88",
+      "instructions": 2,
+      "executed": 2,
+      "missing": []
+    },
+    {
+      "function": "0001C6A8",
+      "instructions": 46,
+      "executed": 46,
+      "missing": []
+    },
+    {
+      "function": "00011602",
+      "instructions": 2,
+      "executed": 2,
+      "missing": []
+    },
+    {
+      "function": "00011842",
+      "instructions": 2,
+      "executed": 2,
+      "missing": []
+    },
+    {
+      "function": "00015A42",
+      "instructions": 45,
+      "executed": 44,
+      "missing": [
+        "00015a86"
+      ]
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

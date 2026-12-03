@@ -1,0 +1,138 @@
+{
+  "scope": "Offline fragment emulation and static analysis, no ECU connection.",
+  "capture_sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5",
+  "stock_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "emulator": "2.1.4",
+  "cpu_model": "M68020 for common M68K subset; NOT complete CPU32/TPU/interrupt emulation",
+  "memory_model": "ROM read/execute only; shared aliases FF0000 and FFFF0000 for 24-bit short absolute addressing; RAM/TPU parameter bytes only.",
+  "counts": {
+    "state_transition_cases": 2048,
+    "cold_zero_initialized_state_cases": 256,
+    "fuel_gate_cases": 4096,
+    "timing_gate_cases": 4096,
+    "service42_rejection_cases": 32,
+    "stock_output_then_patch_sequences": 8,
+    "differential_real_continuation_cases": 128
+  },
+  "branch_targets": [
+    {
+      "source": "02DF16",
+      "target": "02DF36",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02DF1E",
+      "target": "02DF36",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02DF26",
+      "target": "02DF36",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02DF2E",
+      "target": "02DF36",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E024",
+      "target": "02E034",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E032",
+      "target": "02E07E",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E03A",
+      "target": "02E04C",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E042",
+      "target": "02E074",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E04A",
+      "target": "02E05A",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E052",
+      "target": "02E074",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E05E",
+      "target": "02E06C",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E06A",
+      "target": "02E07E",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E072",
+      "target": "02E07E",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E078",
+      "target": "02E07E",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E0A0",
+      "target": "02E0BE",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E0A8",
+      "target": "02E0BE",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E0B0",
+      "target": "02E0BE",
+      "instruction_boundary": true
+    },
+    {
+      "source": "02E0B6",
+      "target": "02E0BE",
+      "instruction_boundary": true
+    }
+  ],
+  "all_assertions_passed": true,
+  "limitations": [
+    "No real sensor inputs, interrupts, scheduler timing, electrical outputs or engine behavior simulated.",
+    "Gate truth tables stop at original continuation entry; original continuations run separately in integration scenarios.",
+    "All finite gate/timer combinations tested are limited to stated input dimensions.",
+    "Read coverage excludes synthetic FF; whole-chip indirect entry absence not proved."
+  ],
+  "sources": [
+    {
+      "path": "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261115_134500_342_951d1518_full_logical.bin",
+      "sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5"
+    },
+    {
+      "path": "D:\\BMS46_LAB\\13_BMS46_Q28G_REVERSE_ENGINEERING_MASTER\\firmware\\01119700F000Q28G_CANONICAL.bin",
+      "sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d"
+    },
+    {
+      "path": "D:\\BMS46_LAB\\13_BMS46_Q28G_REVERSE_ENGINEERING_MASTER\\ghidra_exports\\BMS46_Q28G_CURRENT_ANNOTATED.asm",
+      "sha256": "59e542e2be39306ae8f6c421128f043102720cdb463b0912a5308a16c700da54"
+    },
+    {
+      "path": "D:\\BMW Lab\\evidence\\patch_audit_20261115\\audit_patch.py",
+      "sha256": "9906a7213f3e4ddcfa91017be30460d3eda22b6091b75bda6cadffe4e080fef9"
+    }
+  ],
+  "tool_references": [
+    "https://github.com/unicorn-engine/unicorn",
+    "https://github.com/capstone-engine/capstone"
+  ]
+}

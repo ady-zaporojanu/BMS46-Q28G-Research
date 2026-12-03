@@ -1,0 +1,27 @@
+[
+  {
+    "address": "028E27",
+    "wire": "1E",
+    "disk": "30"
+  },
+  {
+    "address": "02905B",
+    "wire": "EA",
+    "disk": "FC"
+  },
+  {
+    "address": "02965E",
+    "wire": "60",
+    "disk": "67"
+  },
+  {
+    "address": "02968A",
+    "wire": "4E",
+    "disk": "66"
+  },
+  {
+    "address": "02968B",
+    "wire": "71",
+    "disk": "1C"
+  }
+]

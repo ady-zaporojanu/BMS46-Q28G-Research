@@ -1,0 +1,808 @@
+{
+  "pcap_sha256": "3444e91ad6e7d4e362f27b82fde2c992894eac239047b6992e041145f2292638",
+  "selected_bin_sha256": "a8d31985d9cdfb0ad708f1a5f8cca68f5bdf478ce2204f7f20ddd17757f0ca57",
+  "usb_errors": 0,
+  "tx_frames": 1857,
+  "rx_frames_including_echo": 3710,
+  "echo_only_tx_indices": [
+    13,
+    14,
+    942,
+    943
+  ],
+  "fast_normal_data_identical": true,
+  "modes": {
+    "fast": {
+      "first_tx_index": 3,
+      "last_tx_index": 928,
+      "capture_duration_seconds": 101.471173,
+      "ui_duration": "01:39",
+      "data_blocks": 892,
+      "acknowledged_data_blocks": 892,
+      "bin_addressed_bytes": 210322,
+      "omitted_bin_ranges": [
+        {
+          "start": 16384,
+          "end_exclusive": 32784,
+          "range_hex": "0x004000..0x008010 (end exclusive)",
+          "byte_count": 16400,
+          "non_FF_bytes_in_source": 0
+        },
+        {
+          "start": 78686,
+          "end_exclusive": 81920,
+          "range_hex": "0x01335E..0x014000 (end exclusive)",
+          "byte_count": 3234,
+          "non_FF_bytes_in_source": 0
+        },
+        {
+          "start": 83120,
+          "end_exclusive": 83152,
+          "range_hex": "0x0144B0..0x0144D0 (end exclusive)",
+          "byte_count": 32,
+          "non_FF_bytes_in_source": 0
+        },
+        {
+          "start": 226658,
+          "end_exclusive": 258048,
+          "range_hex": "0x037562..0x03F000 (end exclusive)",
+          "byte_count": 31390,
+          "non_FF_bytes_in_source": 0
+        },
+        {
+          "start": 261374,
+          "end_exclusive": 262140,
+          "range_hex": "0x03FCFE..0x03FFFC (end exclusive)",
+          "byte_count": 766,
+          "non_FF_bytes_in_source": 74
+        }
+      ],
+      "payload_size_histogram": {
+        "246": 851,
+        "148": 1,
+        "112": 1,
+        "216": 1,
+        "196": 1,
+        "100": 1,
+        "38": 1,
+        "128": 1,
+        "4": 1,
+        "91": 30,
+        "6": 1,
+        "96": 1,
+        "34": 1
+      },
+      "segments": [
+        {
+          "start": 0,
+          "end_exclusive": 16384,
+          "first_index": 18,
+          "last_index": 84,
+          "block_count": 67,
+          "byte_count": 16384,
+          "sha256": "407c218ff83be4200f2031d221654cdc79d3847f445e206b2660ef90f28c7799",
+          "range_hex": "0x000000..0x004000 (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 65536,
+          "end_exclusive": 78686,
+          "first_index": 85,
+          "last_index": 138,
+          "block_count": 54,
+          "byte_count": 13150,
+          "sha256": "207d1f9c0f02b46f4880e5c3c30134b178a2dbbbbb488c3a3b21de13ba7ec78d",
+          "range_hex": "0x010000..0x01335E (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 81920,
+          "end_exclusive": 83120,
+          "first_index": 139,
+          "last_index": 143,
+          "block_count": 5,
+          "byte_count": 1200,
+          "sha256": "974df755188175f30b166b52c0274dd8b082087542429181d8bca5e8fdbb5abe",
+          "range_hex": "0x014000..0x0144B0 (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 83152,
+          "end_exclusive": 226658,
+          "first_index": 144,
+          "last_index": 728,
+          "block_count": 585,
+          "byte_count": 143506,
+          "sha256": "7dd790e50ecb8fbeac0a07ae3d9590872eb9fc3e7aa2509db560fe4b015b188b",
+          "range_hex": "0x0144D0..0x037562 (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 258048,
+          "end_exclusive": 261374,
+          "first_index": 729,
+          "last_index": 742,
+          "block_count": 14,
+          "byte_count": 3326,
+          "sha256": "3d5650d32065c09475a20c72b8d629f35c1786b3445cc87c6a46585c8da89002",
+          "range_hex": "0x03F000..0x03FCFE (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 262140,
+          "end_exclusive": 262144,
+          "first_index": 743,
+          "last_index": 743,
+          "block_count": 1,
+          "byte_count": 4,
+          "sha256": "2a73afca7c5eab19ecade8e456352cabae3909b6ef8d120004a1bd7bcdc9d406",
+          "range_hex": "0x03FFFC..0x040000 (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 16711680,
+          "end_exclusive": 16714416,
+          "first_index": 744,
+          "last_index": 774,
+          "block_count": 31,
+          "byte_count": 2736,
+          "sha256": "973bf566272a9e130c1e081600768430ae48bd33ac5bf3ccec98bff4eb19ede8",
+          "range_hex": "0xFF0000..0xFF0AB0 (end exclusive)",
+          "classification": "High-address transfer; purpose not yet independently established"
+        },
+        {
+          "start": 32784,
+          "end_exclusive": 32880,
+          "first_index": 783,
+          "last_index": 783,
+          "block_count": 1,
+          "byte_count": 96,
+          "sha256": "ce65609cc564ce3d8cb72d46bc44cd5495afbad7bc61b5edfa0799baa5063191",
+          "range_hex": "0x008010..0x008070 (end exclusive)",
+          "classification": "96-byte FF prefill, overwritten by subsequent calibration blocks"
+        },
+        {
+          "start": 32784,
+          "end_exclusive": 65536,
+          "first_index": 784,
+          "last_index": 917,
+          "block_count": 134,
+          "byte_count": 32752,
+          "sha256": "10e2f4d6f752a9764e943e735bef5d8d7fa7fac634d2d90e01dbbe969b6544b4",
+          "range_hex": "0x008010..0x010000 (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        }
+      ],
+      "non_A0_or_missing_responses": [
+        {
+          "index": 6,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 13,
+          "tx": "12090706000000001a",
+          "response": ""
+        },
+        {
+          "index": 14,
+          "tx": "12049f89",
+          "response": ""
+        },
+        {
+          "index": 780,
+          "tx": "12049f89",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 920,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 921,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 923,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        }
+      ],
+      "non_data_commands": [
+        {
+          "index": 3,
+          "tx": "12040016",
+          "response": "122ea031343330393430363130304137363030373030303031303231333531304630303030303034323137343999"
+        },
+        {
+          "index": 4,
+          "tx": "12040d1b",
+          "response": "124ca001459affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b001459c003fe603fcb003fd6001459d03fd20003f208d"
+        },
+        {
+          "index": 5,
+          "tx": "1209060003fd600d8e",
+          "response": "1211a0202ca0000000000000000000010e"
+        },
+        {
+          "index": 6,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 7,
+          "tx": "120906000020010c30",
+          "response": "1210a05111420038243c00003fe62079"
+        },
+        {
+          "index": 8,
+          "tx": "12040d1b",
+          "response": "124ca001459affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b001459c003fe603fcb003fd6001459d03fd20003f208d"
+        },
+        {
+          "index": 9,
+          "tx": "120890424d570bd9",
+          "response": "122ea031343330393430363130304137363030373030303031303231333531304630303030303034323137343999"
+        },
+        {
+          "index": 10,
+          "tx": "120890929e94aab8",
+          "response": "1205a000b7"
+        },
+        {
+          "index": 11,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 12,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 13,
+          "tx": "12090706000000001a",
+          "response": ""
+        },
+        {
+          "index": 14,
+          "tx": "12049f89",
+          "response": ""
+        },
+        {
+          "index": 15,
+          "tx": "12040016",
+          "response": "120aa0060000000001bf"
+        },
+        {
+          "index": 16,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 17,
+          "tx": "12089101e8480329",
+          "response": "1204a0b6"
+        },
+        {
+          "index": 775,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 776,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 777,
+          "tx": "1209070f0080100083",
+          "response": "120aa00f008010000126"
+        },
+        {
+          "index": 778,
+          "tx": "1209070f0080100083",
+          "response": "120aa00f008010000126"
+        },
+        {
+          "index": 779,
+          "tx": "12090706008010008a",
+          "response": "120aa00600801000012f"
+        },
+        {
+          "index": 780,
+          "tx": "12049f89",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 781,
+          "tx": "12040016",
+          "response": "122ea0313433303934303631ffffffffffff303730303030313032313335313046303030303030343231373439e9"
+        },
+        {
+          "index": 782,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 918,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 919,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 920,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 921,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 922,
+          "tx": "12040a1c",
+          "response": "1205a000b7"
+        },
+        {
+          "index": 923,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 924,
+          "tx": "120906000020010c30",
+          "response": "1210a05111420038243c00003fe62079"
+        },
+        {
+          "index": 925,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 926,
+          "tx": "120890424d5710c2",
+          "response": "1205a000b7"
+        },
+        {
+          "index": 927,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 928,
+          "tx": "1209070f03fd60008d",
+          "response": "120aa00f03fd60000128"
+        }
+      ],
+      "different_bin_payload_bytes": 0
+    },
+    "normal": {
+      "first_tx_index": 932,
+      "last_tx_index": 1856,
+      "capture_duration_seconds": 390.149412,
+      "ui_duration": "06:28",
+      "data_blocks": 892,
+      "acknowledged_data_blocks": 892,
+      "bin_addressed_bytes": 210322,
+      "omitted_bin_ranges": [
+        {
+          "start": 16384,
+          "end_exclusive": 32784,
+          "range_hex": "0x004000..0x008010 (end exclusive)",
+          "byte_count": 16400,
+          "non_FF_bytes_in_source": 0
+        },
+        {
+          "start": 78686,
+          "end_exclusive": 81920,
+          "range_hex": "0x01335E..0x014000 (end exclusive)",
+          "byte_count": 3234,
+          "non_FF_bytes_in_source": 0
+        },
+        {
+          "start": 83120,
+          "end_exclusive": 83152,
+          "range_hex": "0x0144B0..0x0144D0 (end exclusive)",
+          "byte_count": 32,
+          "non_FF_bytes_in_source": 0
+        },
+        {
+          "start": 226658,
+          "end_exclusive": 258048,
+          "range_hex": "0x037562..0x03F000 (end exclusive)",
+          "byte_count": 31390,
+          "non_FF_bytes_in_source": 0
+        },
+        {
+          "start": 261374,
+          "end_exclusive": 262140,
+          "range_hex": "0x03FCFE..0x03FFFC (end exclusive)",
+          "byte_count": 766,
+          "non_FF_bytes_in_source": 74
+        }
+      ],
+      "payload_size_histogram": {
+        "246": 851,
+        "148": 1,
+        "112": 1,
+        "216": 1,
+        "196": 1,
+        "100": 1,
+        "38": 1,
+        "128": 1,
+        "4": 1,
+        "91": 30,
+        "6": 1,
+        "96": 1,
+        "34": 1
+      },
+      "segments": [
+        {
+          "start": 0,
+          "end_exclusive": 16384,
+          "first_index": 946,
+          "last_index": 1012,
+          "block_count": 67,
+          "byte_count": 16384,
+          "sha256": "407c218ff83be4200f2031d221654cdc79d3847f445e206b2660ef90f28c7799",
+          "range_hex": "0x000000..0x004000 (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 65536,
+          "end_exclusive": 78686,
+          "first_index": 1013,
+          "last_index": 1066,
+          "block_count": 54,
+          "byte_count": 13150,
+          "sha256": "207d1f9c0f02b46f4880e5c3c30134b178a2dbbbbb488c3a3b21de13ba7ec78d",
+          "range_hex": "0x010000..0x01335E (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 81920,
+          "end_exclusive": 83120,
+          "first_index": 1067,
+          "last_index": 1071,
+          "block_count": 5,
+          "byte_count": 1200,
+          "sha256": "974df755188175f30b166b52c0274dd8b082087542429181d8bca5e8fdbb5abe",
+          "range_hex": "0x014000..0x0144B0 (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 83152,
+          "end_exclusive": 226658,
+          "first_index": 1072,
+          "last_index": 1656,
+          "block_count": 585,
+          "byte_count": 143506,
+          "sha256": "7dd790e50ecb8fbeac0a07ae3d9590872eb9fc3e7aa2509db560fe4b015b188b",
+          "range_hex": "0x0144D0..0x037562 (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 258048,
+          "end_exclusive": 261374,
+          "first_index": 1657,
+          "last_index": 1670,
+          "block_count": 14,
+          "byte_count": 3326,
+          "sha256": "3d5650d32065c09475a20c72b8d629f35c1786b3445cc87c6a46585c8da89002",
+          "range_hex": "0x03F000..0x03FCFE (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 262140,
+          "end_exclusive": 262144,
+          "first_index": 1671,
+          "last_index": 1671,
+          "block_count": 1,
+          "byte_count": 4,
+          "sha256": "2a73afca7c5eab19ecade8e456352cabae3909b6ef8d120004a1bd7bcdc9d406",
+          "range_hex": "0x03FFFC..0x040000 (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        },
+        {
+          "start": 16711680,
+          "end_exclusive": 16714416,
+          "first_index": 1672,
+          "last_index": 1702,
+          "block_count": 31,
+          "byte_count": 2736,
+          "sha256": "973bf566272a9e130c1e081600768430ae48bd33ac5bf3ccec98bff4eb19ede8",
+          "range_hex": "0xFF0000..0xFF0AB0 (end exclusive)",
+          "classification": "High-address transfer; purpose not yet independently established"
+        },
+        {
+          "start": 32784,
+          "end_exclusive": 32880,
+          "first_index": 1711,
+          "last_index": 1711,
+          "block_count": 1,
+          "byte_count": 96,
+          "sha256": "ce65609cc564ce3d8cb72d46bc44cd5495afbad7bc61b5edfa0799baa5063191",
+          "range_hex": "0x008010..0x008070 (end exclusive)",
+          "classification": "96-byte FF prefill, overwritten by subsequent calibration blocks"
+        },
+        {
+          "start": 32784,
+          "end_exclusive": 65536,
+          "first_index": 1712,
+          "last_index": 1845,
+          "block_count": 134,
+          "byte_count": 32752,
+          "sha256": "10e2f4d6f752a9764e943e735bef5d8d7fa7fac634d2d90e01dbbe969b6544b4",
+          "range_hex": "0x008010..0x010000 (end exclusive)",
+          "classification": "BIN-addressed payload",
+          "different_bytes_from_selected_bin": 0,
+          "different_addresses_hex": []
+        }
+      ],
+      "non_A0_or_missing_responses": [
+        {
+          "index": 935,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 942,
+          "tx": "12090706000000001a",
+          "response": ""
+        },
+        {
+          "index": 943,
+          "tx": "12049f89",
+          "response": ""
+        },
+        {
+          "index": 1708,
+          "tx": "12049f89",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 1848,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 1849,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 1851,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        }
+      ],
+      "non_data_commands": [
+        {
+          "index": 932,
+          "tx": "12040016",
+          "response": "122ea031343330393430363130304137363030373030303031303231333531304630303030303034323137343999"
+        },
+        {
+          "index": 933,
+          "tx": "12040d1b",
+          "response": "124ca001459affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b001459c003fe603fcb003fd6001459d03fd20003f208d"
+        },
+        {
+          "index": 934,
+          "tx": "1209060003fd600d8e",
+          "response": "1211a0202ca0000000000000000000010e"
+        },
+        {
+          "index": 935,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 936,
+          "tx": "120906000020010c30",
+          "response": "1210a05111420038243c00003fe62079"
+        },
+        {
+          "index": 937,
+          "tx": "12040d1b",
+          "response": "124ca001459affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b001459c003fe603fcb003fd6001459d03fd20003f208d"
+        },
+        {
+          "index": 938,
+          "tx": "120890424d5716c4",
+          "response": "122ea031343330393430363130304137363030373030303031303231333531304630303030303034323137343999"
+        },
+        {
+          "index": 939,
+          "tx": "120890919e959989",
+          "response": "1205a000b7"
+        },
+        {
+          "index": 940,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 941,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 942,
+          "tx": "12090706000000001a",
+          "response": ""
+        },
+        {
+          "index": 943,
+          "tx": "12049f89",
+          "response": ""
+        },
+        {
+          "index": 944,
+          "tx": "12040016",
+          "response": "120aa0060000000001bf"
+        },
+        {
+          "index": 945,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 1703,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 1704,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 1705,
+          "tx": "1209070f0080100083",
+          "response": "120aa00f008010000126"
+        },
+        {
+          "index": 1706,
+          "tx": "1209070f0080100083",
+          "response": "120aa00f008010000126"
+        },
+        {
+          "index": 1707,
+          "tx": "12090706008010008a",
+          "response": "120aa00600801000012f"
+        },
+        {
+          "index": 1708,
+          "tx": "12049f89",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 1709,
+          "tx": "12040016",
+          "response": "122ea0313433303934303631ffffffffffff303730303030313032313335313046303030303030343231373439e9"
+        },
+        {
+          "index": 1710,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 1846,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 1847,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 1848,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 1849,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 1850,
+          "tx": "12040a1c",
+          "response": "1205a000b7"
+        },
+        {
+          "index": 1851,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 1852,
+          "tx": "120906000020010c30",
+          "response": "1210a05111420038243c00003fe62079"
+        },
+        {
+          "index": 1853,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 1854,
+          "tx": "120890424d570edc",
+          "response": "1205a000b7"
+        },
+        {
+          "index": 1855,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 1856,
+          "tx": "1209070f03fd60008d",
+          "response": "120aa00f03fd60000128"
+        }
+      ],
+      "different_bin_payload_bytes": 0
+    }
+  },
+  "ftdi_set_baud_controls": [
+    {
+      "time_us": 1796253832991730,
+      "packet": 11507,
+      "setup_hex": "40 03 18 00 00 00 00 00",
+      "value": 24,
+      "index": 0,
+      "preceding_tx_index": 17
+    },
+    {
+      "time_us": 1796253927026258,
+      "packet": 21747,
+      "setup_hex": "40 03 38 41 00 00 00 00",
+      "value": 16696,
+      "index": 0,
+      "preceding_tx_index": 928
+    }
+  ],
+  "independent_post_full_readback": false,
+  "limitations": [
+    "Acknowledged transmission and QuickFlash completion do not substitute for independent readback.",
+    "High-address block purpose and full-flash recovery behavior are not established.",
+    "Non-A0 control responses are preserved, not reclassified as success.",
+    "Power cycling between operations was not independently observed."
+  ]
+}

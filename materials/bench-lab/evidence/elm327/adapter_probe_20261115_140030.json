@@ -1,0 +1,67 @@
+{
+  "purpose": "Local read-only ELM AT queries; no ECU request",
+  "port": {
+    "device": "COM7",
+    "description": "Standard Serial over Bluetooth link (COM7)",
+    "hwid": "BTHENUM\\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\\7&38412E1E&1&1CA135698DC5_C00000000"
+  },
+  "host_port_baud": 38400,
+  "responses": [
+    {
+      "command": "ATI",
+      "response_ascii": "ATI\rELM327 v1.5\r\r>",
+      "response_hex": "4154490d454c4d3332372076312e350d0d3e",
+      "seconds": 0.047,
+      "prompt": true
+    },
+    {
+      "command": "AT@1",
+      "response_ascii": "AT@1\rOBDII to RS232 Interpreter\r\r>",
+      "response_hex": "415440310d4f4244494920746f20525332333220496e7465727072657465720d0d3e",
+      "seconds": 0.031,
+      "prompt": true
+    },
+    {
+      "command": "AT@2",
+      "response_ascii": "AT@2\r?\r\r>",
+      "response_hex": "415440320d3f0d0d3e",
+      "seconds": 0.062,
+      "prompt": true
+    },
+    {
+      "command": "ATDP",
+      "response_ascii": "ATDP\rISO 9141-2\r\r>",
+      "response_hex": "415444500d49534f20393134312d320d0d3e",
+      "seconds": 0.016,
+      "prompt": true
+    },
+    {
+      "command": "ATDPN",
+      "response_ascii": "ATDPN\r3\r\r>",
+      "response_hex": "415444504e0d330d0d3e",
+      "seconds": 0.031,
+      "prompt": true
+    },
+    {
+      "command": "ATRV",
+      "response_ascii": "ATRV\r12.7V\r\r>",
+      "response_hex": "415452560d31322e37560d0d3e",
+      "seconds": 0.015,
+      "prompt": true
+    },
+    {
+      "command": "ATIGN",
+      "response_ascii": "ATIGN\rON\r\r>",
+      "response_hex": "415449474e0d4f4e0d0d3e",
+      "seconds": 0.031,
+      "prompt": true
+    },
+    {
+      "command": "ATPPS",
+      "response_ascii": "ATPPS\r00:FF F  01:FF F  02:FF F  03:32 F\r04:01 F  05:FF F  06:F1 F  07:09 F\r08:FF F  09:00 F  0A:0A F  0B:FF F\r0C:68 F  0D:0D F  0E:FF F  0F:FF F\r10:0D F  11:00 F  12:FF F  13:32 F\r14:FF F  15:FF F  16:FF F  17:92 F\r18:00 F  19:FF F  1A:FF F  1B:FF F\r1C:FF F  1D:FF F  1E:FF F  1F:FF F\r20:FF F  21:FF F  22:FF F  23:FF F\r24:00 F  25:00 F  26:00 F  27:FF F\r28:FF F  29:FF F  2A:FF F  2B:02 F\r2C:E0 F  2D:04 F  2E:80 F  2F:0A F\r\r>",
+      "response_hex": "41545050530d30303a46462046202030313a46462046202030323a46462046202030333a333220460d30343a30312046202030353a46462046202030363a46312046202030373a303920460d30383a46462046202030393a30302046202030413a30412046202030423a464620460d30433a36382046202030443a30442046202030453a46462046202030463a464620460d31303a30442046202031313a30302046202031323a46462046202031333a333220460d31343a46462046202031353a46462046202031363a46462046202031373a393220460d31383a30302046202031393a46462046202031413a46462046202031423a464620460d31433a46462046202031443a46462046202031453a46462046202031463a464620460d32303a46462046202032313a46462046202032323a46462046202032333a464620460d32343a30302046202032353a30302046202032363a30302046202032373a464620460d32383a46462046202032393a46462046202032413a46462046202032423a303220460d32433a45302046202032443a30342046202032453a38302046202032463a304120460d0d3e",
+      "seconds": 0.031,
+      "prompt": true
+    }
+  ]
+}

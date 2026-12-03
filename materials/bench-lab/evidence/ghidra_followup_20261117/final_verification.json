@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "annotations_verified": 72,
+  "old_comments_preserved": 4441,
+  "original_project_files_unchanged": 12,
+  "unchanged_exports": [
+    "rom_readback.bin",
+    "all_instructions.jsonl",
+    "functions.jsonl",
+    "all_references.jsonl",
+    "symbols.jsonl",
+    "memory.jsonl"
+  ],
+  "new_type": "/BMWLab/Diagnostics/Q28G_DS2_0B03_Response",
+  "reference_type_fields": 35,
+  "new_datatypes": [
+    "/BMWLab/Diagnostics/Q28G_DS2_0B03_Response",
+    "/byte[2]"
+  ],
+  "capture_frames_checked": 17,
+  "capture_results_checked": 11,
+  "capture_jobs_checked": 8,
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d"
+}

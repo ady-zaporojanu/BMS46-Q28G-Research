@@ -1,0 +1,1032 @@
+{
+  "scope": "Static analysis only; no ECU connection, reset, or write performed.",
+  "source_prg": "C:\\EDIABAS\\ECU\\BMS46DS1.prg",
+  "source_sha256": "fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990",
+  "parsed_source_sha256": "fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990",
+  "jobs": [
+    {
+      "name": "STATUS_LAMBDA_INTEGRATOR_1",
+      "comment": "Lambdaregelfaktor auslesen",
+      "results": [
+        {
+          "RESULTNAME": "JOB_STATUS",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": null
+        },
+        {
+          "RESULTNAME": "STAT_LAMBDA_INTEGRATOR_1_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Ergebnis Lambdaregelfaktor"
+        },
+        {
+          "RESULTNAME": "STAT_LAMBDA_INTEGRATOR_1_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Einheit Lambdaregelfaktor"
+        }
+      ]
+    },
+    {
+      "name": "STATUS_LAMBDA_MUL_1",
+      "comment": "Adaption Gemisch multiplikativ auslesen",
+      "results": [
+        {
+          "RESULTNAME": "JOB_STATUS",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": null
+        },
+        {
+          "RESULTNAME": "STAT_LAMBDA_MUL_1_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Ergebnis Adaption Gemisch multiplikativ"
+        },
+        {
+          "RESULTNAME": "STAT_LAMBDA_MUL_1_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Einheit Adaption Gemisch multiplikativ"
+        }
+      ]
+    },
+    {
+      "name": "STATUS_LAMBDA_ADD_1",
+      "comment": "Adaption Gemisch additiv auslesen",
+      "results": [
+        {
+          "RESULTNAME": "JOB_STATUS",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": null
+        },
+        {
+          "RESULTNAME": "STAT_LAMBDA_ADD_1_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Ergebnis Adaption Gemisch additiv"
+        },
+        {
+          "RESULTNAME": "STAT_LAMBDA_ADD_1_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Einheit Adaption Gemisch additiv"
+        }
+      ]
+    },
+    {
+      "name": "FS_LESEN",
+      "comment": "Auslesen des Fehlerspeichers",
+      "results": [
+        {
+          "RESULTNAME": "JOB_STATUS",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": null
+        },
+        {
+          "RESULTNAME": "F_ART_ANZ",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Anzahl der Fehlerarten des SG"
+        },
+        {
+          "RESULTNAME": "F_UW_ANZ",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Anzahl der Umweltbedingungen des einzelnen Fehlers"
+        },
+        {
+          "RESULTNAME": "F_ANZ_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Anzahl der gespeicherten Fehler"
+        },
+        {
+          "RESULTNAME": "F_ORT_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlercode des SG als Index"
+        },
+        {
+          "RESULTNAME": "F_ORT_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlercode des SG als Text"
+        },
+        {
+          "RESULTNAME": "F_HFK",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Haeufigkeit des einzelnen Fehlers"
+        },
+        {
+          "RESULTNAME": "F_LZ",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerlogistikzaehler"
+        },
+        {
+          "RESULTNAME": "F_ART1_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 1 Index"
+        },
+        {
+          "RESULTNAME": "F_ART1_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 1 Text"
+        },
+        {
+          "RESULTNAME": "F_ART2_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 2 Index"
+        },
+        {
+          "RESULTNAME": "F_ART2_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 2 Text"
+        },
+        {
+          "RESULTNAME": "F_ART3_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 3 Index"
+        },
+        {
+          "RESULTNAME": "F_ART3_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 3 Text"
+        },
+        {
+          "RESULTNAME": "F_ART4_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 4 Index"
+        },
+        {
+          "RESULTNAME": "F_ART4_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 4 Text"
+        },
+        {
+          "RESULTNAME": "F_ART5_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 5 Index"
+        },
+        {
+          "RESULTNAME": "F_ART5_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 5 Text"
+        },
+        {
+          "RESULTNAME": "F_ART6_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 6 Index"
+        },
+        {
+          "RESULTNAME": "F_ART6_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 6 Text"
+        },
+        {
+          "RESULTNAME": "F_ART7_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 7 Index"
+        },
+        {
+          "RESULTNAME": "F_ART7_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 7 Text"
+        },
+        {
+          "RESULTNAME": "F_ART8_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 8 Index"
+        },
+        {
+          "RESULTNAME": "F_ART8_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 8  Text"
+        },
+        {
+          "RESULTNAME": "F_VORHANDEN",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Statusbit Fehler vorhanden"
+        },
+        {
+          "RESULTNAME": "F_ART_BYTE",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerartbyte als Rohwert ausgeben"
+        },
+        {
+          "RESULTNAME": "F_UW1_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 1 Index"
+        },
+        {
+          "RESULTNAME": "F_UW1_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 1 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW1_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 1 Text"
+        },
+        {
+          "RESULTNAME": "F_UW1_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 1 Wert"
+        },
+        {
+          "RESULTNAME": "F_UW2_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 2 Index"
+        },
+        {
+          "RESULTNAME": "F_UW2_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 2 Text"
+        },
+        {
+          "RESULTNAME": "F_UW2_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 2 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW2_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 2 Wert"
+        },
+        {
+          "RESULTNAME": "F_UW3_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 3 Index"
+        },
+        {
+          "RESULTNAME": "F_UW3_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 3 Text"
+        },
+        {
+          "RESULTNAME": "F_UW3_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 3 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW3_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 3 Wert"
+        },
+        {
+          "RESULTNAME": "F_UW4_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 4 Index"
+        },
+        {
+          "RESULTNAME": "F_UW4_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 4 Text"
+        },
+        {
+          "RESULTNAME": "F_UW4_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 4 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW4_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  1 Umweltbedingung 4  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW5_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 1 Index"
+        },
+        {
+          "RESULTNAME": "F_UW5_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 1 Text"
+        },
+        {
+          "RESULTNAME": "F_UW5_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 1 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW5_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  2 Umweltbedingung 1  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW6_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 2 Index"
+        },
+        {
+          "RESULTNAME": "F_UW6_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 2 Text"
+        },
+        {
+          "RESULTNAME": "F_UW6_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 2 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW6_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  2 Umweltbedingung 2  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW7_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 3 Index"
+        },
+        {
+          "RESULTNAME": "F_UW7_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 3 Text"
+        },
+        {
+          "RESULTNAME": "F_UW7_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 3 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW7_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  2 Umweltbedingung 3  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW8_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 4 Index"
+        },
+        {
+          "RESULTNAME": "F_UW8_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 4 Text"
+        },
+        {
+          "RESULTNAME": "F_UW8_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 4 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW8_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  2 Umweltbedingung 4  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW9_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 1 Index"
+        },
+        {
+          "RESULTNAME": "F_UW9_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 1 Text"
+        },
+        {
+          "RESULTNAME": "F_UW9_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 1 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW9_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 1  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW10_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 2 Index"
+        },
+        {
+          "RESULTNAME": "F_UW10_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 2 Text"
+        },
+        {
+          "RESULTNAME": "F_UW10_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 2 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW10_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  3 Umweltbedingung 2  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW11_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 3 Index"
+        },
+        {
+          "RESULTNAME": "F_UW11_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 3 Text"
+        },
+        {
+          "RESULTNAME": "F_UW11_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 3 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW11_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  3 Umweltbedingung 3  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW12_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 4 Index"
+        },
+        {
+          "RESULTNAME": "F_UW12_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 4 Text"
+        },
+        {
+          "RESULTNAME": "F_UW12_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 4 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW12_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 4  Wert"
+        },
+        {
+          "RESULTNAME": "F_HEX_CODE",
+          "RESULTTYPE": "binary",
+          "RESULTCOMMENT": "Hexdump des Fehlersatzes"
+        },
+        {
+          "RESULTNAME": "F_UW_SATZ",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Anzahl der Umweltsaetze , Steuerung der Anzeige in der Applikation"
+        },
+        {
+          "RESULTNAME": "F_ART_LONG",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "1 Byte: CARB-Fehlerartbyte (Byte 7), 2 Byte: Fehlerart entprellt (Byte 6)"
+        }
+      ]
+    },
+    {
+      "name": "FS_SHADOW_LESEN",
+      "comment": "Auslesen des Fehlerspeichers",
+      "results": [
+        {
+          "RESULTNAME": "JOB_STATUS",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": null
+        },
+        {
+          "RESULTNAME": "F_ART_ANZ",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Anzahl der Fehlerarten des SG"
+        },
+        {
+          "RESULTNAME": "F_UW_ANZ",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Anzahl der Umweltbedingungen des einzelnen Fehlers"
+        },
+        {
+          "RESULTNAME": "F_ANZ_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Anzahl der gespeicherten Fehler"
+        },
+        {
+          "RESULTNAME": "F_ORT_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlercode des SG als Index"
+        },
+        {
+          "RESULTNAME": "F_ORT_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlercode des SG als Text"
+        },
+        {
+          "RESULTNAME": "F_HFK",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Haeufigkeit des einzelnen Fehlers"
+        },
+        {
+          "RESULTNAME": "F_LOGISTIK",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerlogistikzaehler"
+        },
+        {
+          "RESULTNAME": "F_ART1_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 1 Index"
+        },
+        {
+          "RESULTNAME": "F_ART1_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 1 Text"
+        },
+        {
+          "RESULTNAME": "F_ART2_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 2 Index"
+        },
+        {
+          "RESULTNAME": "F_ART2_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 2 Text"
+        },
+        {
+          "RESULTNAME": "F_ART3_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 3 Index"
+        },
+        {
+          "RESULTNAME": "F_ART3_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 3 Text"
+        },
+        {
+          "RESULTNAME": "F_ART4_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 4 Index"
+        },
+        {
+          "RESULTNAME": "F_ART4_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 4 Text"
+        },
+        {
+          "RESULTNAME": "F_ART5_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 5 Index"
+        },
+        {
+          "RESULTNAME": "F_ART5_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 5 Text"
+        },
+        {
+          "RESULTNAME": "F_ART6_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 6 Index"
+        },
+        {
+          "RESULTNAME": "F_ART6_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 6 Text"
+        },
+        {
+          "RESULTNAME": "F_ART7_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 7 Index"
+        },
+        {
+          "RESULTNAME": "F_ART7_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 7 Text"
+        },
+        {
+          "RESULTNAME": "F_ART8_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Fehlerart 8 Index"
+        },
+        {
+          "RESULTNAME": "F_ART8_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerart 8  Text"
+        },
+        {
+          "RESULTNAME": "F_ART",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Fehlerartbyte"
+        },
+        {
+          "RESULTNAME": "F_UW1_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 1 Index"
+        },
+        {
+          "RESULTNAME": "F_UW1_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 1 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW1_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 1 Text"
+        },
+        {
+          "RESULTNAME": "F_UW1_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 1 Wert"
+        },
+        {
+          "RESULTNAME": "F_UW2_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 2 Index"
+        },
+        {
+          "RESULTNAME": "F_UW2_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 2 Text"
+        },
+        {
+          "RESULTNAME": "F_UW2_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 2 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW2_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 2 Wert"
+        },
+        {
+          "RESULTNAME": "F_UW3_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 3 Index"
+        },
+        {
+          "RESULTNAME": "F_UW3_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 3 Text"
+        },
+        {
+          "RESULTNAME": "F_UW3_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 3 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW3_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 3 Wert"
+        },
+        {
+          "RESULTNAME": "F_UW4_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 4 Index"
+        },
+        {
+          "RESULTNAME": "F_UW4_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 4 Text"
+        },
+        {
+          "RESULTNAME": "F_UW4_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 1 Umweltbedingung 4 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW4_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  1 Umweltbedingung 4  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW5_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 1 Index"
+        },
+        {
+          "RESULTNAME": "F_UW5_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 1 Text"
+        },
+        {
+          "RESULTNAME": "F_UW5_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 1 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW5_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  2 Umweltbedingung 1  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW6_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 2 Index"
+        },
+        {
+          "RESULTNAME": "F_UW6_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 2 Text"
+        },
+        {
+          "RESULTNAME": "F_UW6_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 2 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW6_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  2 Umweltbedingung 2  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW7_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 3 Index"
+        },
+        {
+          "RESULTNAME": "F_UW7_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 3 Text"
+        },
+        {
+          "RESULTNAME": "F_UW7_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 3 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW7_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  2 Umweltbedingung 3  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW8_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 4 Index"
+        },
+        {
+          "RESULTNAME": "F_UW8_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 4 Text"
+        },
+        {
+          "RESULTNAME": "F_UW8_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 2 Umweltbedingung 4 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW8_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  2 Umweltbedingung 4  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW9_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 1 Index"
+        },
+        {
+          "RESULTNAME": "F_UW9_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 1 Text"
+        },
+        {
+          "RESULTNAME": "F_UW9_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 1 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW9_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 1  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW10_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 2 Index"
+        },
+        {
+          "RESULTNAME": "F_UW10_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 2 Text"
+        },
+        {
+          "RESULTNAME": "F_UW10_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 2 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW10_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  3 Umweltbedingung 2  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW11_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 3 Index"
+        },
+        {
+          "RESULTNAME": "F_UW11_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 3 Text"
+        },
+        {
+          "RESULTNAME": "F_UW11_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 3 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW11_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz  3 Umweltbedingung 3  Wert"
+        },
+        {
+          "RESULTNAME": "F_UW12_NR",
+          "RESULTTYPE": "int",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 4 Index"
+        },
+        {
+          "RESULTNAME": "F_UW12_TEXT",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 4 Text"
+        },
+        {
+          "RESULTNAME": "F_UW12_EINH",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 4 Einheit"
+        },
+        {
+          "RESULTNAME": "F_UW12_WERT",
+          "RESULTTYPE": "real",
+          "RESULTCOMMENT": "Satz 3 Umweltbedingung 4  Wert"
+        },
+        {
+          "RESULTNAME": "F_HEX_CODE",
+          "RESULTTYPE": "binary",
+          "RESULTCOMMENT": "Hexdump des Fehlersatzes"
+        }
+      ]
+    },
+    {
+      "name": "FS_LOESCHEN",
+      "comment": "Loeschen des Fehlerspeichers",
+      "results": [
+        {
+          "RESULTNAME": "JOB_STATUS",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": null
+        }
+      ]
+    },
+    {
+      "name": "ADAPT_SELEKTIV_LOESCHEN",
+      "comment": "Adaptionen selektiv loeschen ,Uebergabeparameter AUSWAHLBYTE_1=Byte 1 : AUSWAHLBYTE_2=Byte 2",
+      "results": [
+        {
+          "RESULTNAME": "JOB_STATUS",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": null
+        }
+      ]
+    },
+    {
+      "name": "ADAPT_LOESCHEN",
+      "comment": "Adaptionen loeschen",
+      "results": [
+        {
+          "RESULTNAME": "JOB_STATUS",
+          "RESULTTYPE": "string",
+          "RESULTCOMMENT": null
+        }
+      ]
+    }
+  ],
+  "fault_table_matches": [
+    {
+      "table": "BITS",
+      "columns": [
+        "NAME",
+        "BYTE",
+        "MASK",
+        "VALUE"
+      ],
+      "rows": [
+        [
+          "STAT_LAMBDABER",
+          "2",
+          "0x10",
+          "0x10"
+        ]
+      ]
+    },
+    {
+      "table": "FORTTEXTE",
+      "columns": [
+        "ORT",
+        "ORTTEXT",
+        "UW_1",
+        "UW_2",
+        "UW_3"
+      ],
+      "rows": [
+        [
+          "0x76",
+          "Ansteuerung Lambdasondenheizung vor KAT",
+          "0x01",
+          "0x02",
+          "0x05"
+        ],
+        [
+          "0x7D",
+          "Signal Lambdasonde vor KAT",
+          "0x01",
+          "0x02",
+          "0x08"
+        ],
+        [
+          "0x8B",
+          "Signal Lambdasonde nach KAT",
+          "0x01",
+          "0x02",
+          "0x05"
+        ],
+        [
+          "0x8D",
+          "Lambdaregelung Regelanschlag",
+          "0x01",
+          "0x04",
+          "0x05"
+        ],
+        [
+          "0x99",
+          "Ansteuerung Lambdasondenheizung nach KAT",
+          "0x01",
+          "0x02",
+          "0x05"
+        ],
+        [
+          "0xA6",
+          "Periodendauer Lambdasonde vor Kat",
+          "0x01",
+          "0x02",
+          "0x05"
+        ]
+      ]
+    },
+    {
+      "table": "FARTTEXTE",
+      "columns": [
+        "ARTNR",
+        "ARTTEXT"
+      ],
+      "rows": [
+        [
+          "0x01",
+          "Kurzschluss gegen Ubatt oder Gemisch zu fett"
+        ],
+        [
+          "0x02",
+          "Kurzschluss gegen Masse oder Gemisch zu mager"
+        ]
+      ]
+    },
+    {
+      "table": "FUMWELTTEXTE",
+      "columns": [
+        "UWNR",
+        "UWTEXT",
+        "UW_EINH",
+        "UWF_A",
+        "UWF_B",
+        "UWF_C"
+      ],
+      "rows": [
+        [
+          "0x08",
+          "Lambdasondenspannung vor KAT",
+          "V",
+          "1.25",
+          "0",
+          "256"
+        ],
+        [
+          "0x0C",
+          "Lambdasondenspannung nach KAT",
+          "V",
+          "5",
+          "0",
+          "256"
+        ]
+      ]
+    },
+    {
+      "table": "OBD_BITS",
+      "columns": [
+        "NAME",
+        "BYTE",
+        "MASK",
+        "VALUE"
+      ],
+      "rows": [
+        [
+          "S_UB_LAMBDASHZ",
+          "2",
+          "0x40",
+          "0x40"
+        ],
+        [
+          "S_UB_LAMBDAS",
+          "2",
+          "0x20",
+          "0x20"
+        ],
+        [
+          "S_LAMBDASHZ_UB",
+          "3",
+          "0x40",
+          "0x40"
+        ],
+        [
+          "S_LAMBDAS_UB",
+          "3",
+          "0x20",
+          "0x20"
+        ]
+      ]
+    }
+  ],
+  "firmware_crosscheck": {
+    "variant": "Canonical Q28G; equivalence to currently installed vehicle firmware is not established",
+    "command_43_handler": "0x012A66: consumes two selector bytes, calls 0x02DD0C",
+    "reset_function": "0x02DD0C: bit-selected resets of several state groups, default all-selection in EDIABAS ADAPT_LOESCHEN",
+    "selective_group_semantics": "Not fully mapped; no lambda-only selector recommended",
+    "rear_sensor": "Existing static audit identifies rear-sensor adaptation chain; scheduler calls 0x02AD0A, 0x02B212 and 0x02B2AE verified in assembly. Mapping to observed OBD LTFT +20.3125% is not established."
+  }
+}

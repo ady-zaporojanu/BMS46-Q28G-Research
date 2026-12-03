@@ -1,0 +1,26 @@
+{
+  "pcap_sha256": "112851fe9efdf6f2b86b7dbb6d8dd004b55e74f0f7e495b3fe31acd32355ac0f",
+  "programming_requests": 161,
+  "calibration_blocks": 134,
+  "calibration_bytes": 32752,
+  "calibration_sha256": "10e2f4d6f752a9764e943e735bef5d8d7fa7fac634d2d90e01dbbe969b6544b4",
+  "exact_payload_match": true,
+  "programming_seconds": 27.034251,
+  "baud_changes": [
+    {
+      "rate": 125000,
+      "ack_us": 1796251961335090,
+      "host_change_us": 1796251961344592,
+      "setup": "40 03 18 00 00 00 00 00"
+    },
+    {
+      "rate": 9600,
+      "ack_us": 1796251980288993,
+      "host_change_us": 1796251980290501,
+      "setup": "40 03 38 41 00 00 00 00"
+    }
+  ],
+  "all_echoes_and_replies_paired": true,
+  "usb_errors_during_programming": 0,
+  "post_reset_readback_not_proven_by_this_audit": true
+}

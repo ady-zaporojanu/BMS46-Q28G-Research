@@ -1,0 +1,32 @@
+{
+  "native_result": "native-output-recovery.json",
+  "native_result_sha256": "09d9faff9529bdefeb8b0965fb804382c834348bcfa0dae3c659e4c84015010b",
+  "coverage": [
+    {
+      "function": "000187AE",
+      "instructions": 46,
+      "executed": 46,
+      "missing": []
+    },
+    {
+      "function": "0001990C",
+      "instructions": 39,
+      "executed": 39,
+      "missing": []
+    },
+    {
+      "function": "000186FE",
+      "instructions": 22,
+      "executed": 22,
+      "missing": []
+    },
+    {
+      "slice_start": "0001BC7A",
+      "exclusive_end": "0001BCDC",
+      "instructions": 33,
+      "executed": 33,
+      "missing": []
+    }
+  ],
+  "scope": "Complete187AE,1990C,186FE plus central recovery slice1BC7A..1BCDC. Actual dependencies, explicit request completion. Parent1BC48 and physical behavior not fully validated."
+}

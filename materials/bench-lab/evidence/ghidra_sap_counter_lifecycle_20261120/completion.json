@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "source_files": 469,
+  "material_files": 381,
+  "project": "D:/BMW Lab/evidence/ghidra_sap_counter_lifecycle_20261120/project/Q28G_SAP_Counter_Lifecycle.gpr",
+  "verification": {
+    "status": "PASS",
+    "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+    "functions_preserved": 758,
+    "instructions_preserved": 45168,
+    "previous_comments_preserved": 4744,
+    "new_notes": 7,
+    "renamed_functions": [],
+    "gzf_sha256": "fc694ad4b5ea1b75bcc9d14c0e42b09a095f6ec2f1963227c634383bbec8accd",
+    "fresh_import_verified": true,
+    "native_calls": 98674,
+    "native_cases": 4356,
+    "firmware_modified": false,
+    "ecu_access": false
+  },
+  "published": false,
+  "ecu_access": false,
+  "next": "Trace1BC48 reset dispatch and preceding10C26 calls; reconcile voltage producer and scheduling."
+}

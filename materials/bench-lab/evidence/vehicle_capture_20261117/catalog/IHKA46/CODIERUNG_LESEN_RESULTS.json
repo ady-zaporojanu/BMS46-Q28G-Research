@@ -1,0 +1,345 @@
+{
+  "time": "2026-11-17T16:15:32.391032",
+  "ecu": "IHKA46",
+  "job": "_RESULTS",
+  "arguments": "CODIERUNG_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.14,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ihka46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "16"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "IHKA46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "CODE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "4 Codierbytes in Hex"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "LAENDERVARIANTE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'ECE'"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "'US'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "MOTORVARIANTE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'Benzinmotor'"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "'Dieselmotor'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ZYLINDERZAHL"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'4 Zylinder'"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "'6 Zylinder'"
+      },
+      "RESULTCOMMENT2": {
+        "type": 6,
+        "value": "'8 Zylinder'"
+      },
+      "RESULTCOMMENT3": {
+        "type": 6,
+        "value": "'12 Zylinder'"
+      },
+      "RESULTCOMMENT4": {
+        "type": 6,
+        "value": "'unbekannter Code'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "LEERLAUFANHEBUNG_1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'default'"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "'bei elektrischen Verbrauchern'"
+      },
+      "RESULTCOMMENT2": {
+        "type": 6,
+        "value": "'bei Unterspannung'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "LEERLAUFANHEBUNG_2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'bei Unterspannung' ( nicht wenn in .._1 )"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "''"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AUSSTATTUNG_1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'default'"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "'AUC'"
+      },
+      "RESULTCOMMENT2": {
+        "type": 6,
+        "value": "''"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AUSSTATTUNG_2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'Zuheizer'"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "''"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AUSSTATTUNG_3"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'Latentwaermespeicher'"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "''"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AUSSTATTUNG_4"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'Bordmonitor'"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "''"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ALLGEMEIN_1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'default'"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "'Kennfeldkuehlung'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ALLGEMEIN_2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'Kompressortransportsperre'"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "''"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_IHK_AUC"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1 wenn AUC"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_IHK_LWS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1 wenn LWS"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "TELEGRAMM"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    }
+  ]
+}

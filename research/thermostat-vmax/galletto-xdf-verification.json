@@ -1,0 +1,215 @@
+{
+  "status": "PASS",
+  "firmware": "01119700F000Q28G",
+  "partial_sha256": "709a4c3e15ea865d6d597a507e894a8d337c5efa0e47ee065dbaf168dbdfbe4b",
+  "full_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "base_full_offset": "0x8010",
+  "partial_bytes": 32768,
+  "xdf_sha256": "30521f8210d15751477c203e5aed3ae51022d14cc12fe158a29888987151d4fe",
+  "constants": [
+    {
+      "title": "Thermostat - vehicle speed request threshold",
+      "full_offset": "0x81f2",
+      "partial_offset": "0x1e2",
+      "bytes": 1,
+      "stock_raw": 186,
+      "displayed": 186,
+      "units": "km/h",
+      "equation": "X"
+    },
+    {
+      "title": "Thermostat - vehicle speed request hysteresis",
+      "full_offset": "0x81f3",
+      "partial_offset": "0x1e3",
+      "bytes": 1,
+      "stock_raw": 3,
+      "displayed": 3,
+      "units": "km/h",
+      "equation": "X"
+    },
+    {
+      "title": "Thermostat - high intake air temperature request",
+      "full_offset": "0x81f4",
+      "partial_offset": "0x1e4",
+      "bytes": 1,
+      "stock_raw": 144,
+      "displayed": 60.0,
+      "units": "deg C",
+      "equation": "X * 0.75 - 48"
+    },
+    {
+      "title": "Thermostat - intake air request hysteresis",
+      "full_offset": "0x81f5",
+      "partial_offset": "0x1e5",
+      "bytes": 1,
+      "stock_raw": 7,
+      "displayed": 5.25,
+      "units": "deg C difference",
+      "equation": "X * 0.75"
+    },
+    {
+      "title": "Thermostat - high radiator outlet temperature request",
+      "full_offset": "0x81f6",
+      "partial_offset": "0x1e6",
+      "bytes": 1,
+      "stock_raw": 254,
+      "displayed": 142.5,
+      "units": "deg C",
+      "equation": "X * 0.75 - 48"
+    },
+    {
+      "title": "Thermostat - outlet temperature request hysteresis",
+      "full_offset": "0x81f7",
+      "partial_offset": "0x1e7",
+      "bytes": 1,
+      "stock_raw": 1,
+      "displayed": 0.75,
+      "units": "deg C difference",
+      "equation": "X * 0.75"
+    },
+    {
+      "title": "Thermostat - high coolant threshold and target",
+      "full_offset": "0x8225",
+      "partial_offset": "0x215",
+      "bytes": 1,
+      "stock_raw": 216,
+      "displayed": 114.0,
+      "units": "deg C",
+      "equation": "X * 0.75 - 48"
+    },
+    {
+      "title": "Thermostat - requested target WITH detected A/C equipment",
+      "full_offset": "0x8226",
+      "partial_offset": "0x216",
+      "bytes": 1,
+      "stock_raw": 177,
+      "displayed": 84.75,
+      "units": "deg C",
+      "equation": "X * 0.75 - 48"
+    },
+    {
+      "title": "Thermostat - requested target WITHOUT detected A/C equipment",
+      "full_offset": "0x8227",
+      "partial_offset": "0x217",
+      "bytes": 1,
+      "stock_raw": 197,
+      "displayed": 99.75,
+      "units": "deg C",
+      "equation": "X * 0.75 - 48"
+    },
+    {
+      "title": "Thermostat - initial hot controller phase threshold",
+      "full_offset": "0x8257",
+      "partial_offset": "0x247",
+      "bytes": 1,
+      "stock_raw": 204,
+      "displayed": 105.0,
+      "units": "deg C",
+      "equation": "X * 0.75 - 48"
+    },
+    {
+      "title": "Thermostat - external request release delay",
+      "full_offset": "0x8258",
+      "partial_offset": "0x248",
+      "bytes": 1,
+      "stock_raw": 60,
+      "displayed": 60,
+      "units": "task calls",
+      "equation": "X"
+    },
+    {
+      "title": "Thermostat - speed request release delay",
+      "full_offset": "0x825a",
+      "partial_offset": "0x24a",
+      "bytes": 2,
+      "stock_raw": 300,
+      "displayed": 300,
+      "units": "task calls",
+      "equation": "X"
+    },
+    {
+      "title": "Thermostat - throttle request qualification count",
+      "full_offset": "0x825c",
+      "partial_offset": "0x24c",
+      "bytes": 1,
+      "stock_raw": 12,
+      "displayed": 12,
+      "units": "task calls",
+      "equation": "X"
+    },
+    {
+      "title": "Thermostat - cold intake air inhibition threshold",
+      "full_offset": "0x825d",
+      "partial_offset": "0x24d",
+      "bytes": 1,
+      "stock_raw": 71,
+      "displayed": 5.25,
+      "units": "deg C",
+      "equation": "X * 0.75 - 48"
+    },
+    {
+      "title": "Thermostat - cold intake air release margin",
+      "full_offset": "0x825e",
+      "partial_offset": "0x24e",
+      "bytes": 1,
+      "stock_raw": 20,
+      "displayed": 15.0,
+      "units": "deg C difference",
+      "equation": "X * 0.75"
+    },
+    {
+      "title": "VMAX - main vehicle speed threshold",
+      "full_offset": "0xa3b7",
+      "partial_offset": "0x23a7",
+      "bytes": 1,
+      "stock_raw": 205,
+      "displayed": 205,
+      "units": "km/h",
+      "equation": "X"
+    },
+    {
+      "title": "VMAX - upper hysteresis margin",
+      "full_offset": "0xa3b8",
+      "partial_offset": "0x23a8",
+      "bytes": 1,
+      "stock_raw": 3,
+      "displayed": 3,
+      "units": "km/h",
+      "equation": "X"
+    },
+    {
+      "title": "VMAX - lower hysteresis margin",
+      "full_offset": "0xa3b9",
+      "partial_offset": "0x23a9",
+      "bytes": 1,
+      "stock_raw": 3,
+      "displayed": 3,
+      "units": "km/h",
+      "equation": "X"
+    }
+  ],
+  "table": {
+    "axis_partial": "0x25A",
+    "values_partial": "0x260",
+    "rpm": [
+      720,
+      2000,
+      3600,
+      4680,
+      4880,
+      5120
+    ],
+    "threshold_raw": [
+      75,
+      103,
+      109,
+      118,
+      51,
+      39
+    ]
+  },
+  "limits": [
+    "XML/address/stock-byte checks passed. Separate TunerPro UI results are recorded in tunerpro-roundtrip-verification.json; this generator does not run the UI test.",
+    "Not validated against revision7510883. No BIN modification, checksum correction or flashing performed."
+  ]
+}

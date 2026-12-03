@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "original_sha256": "709a4c3e15ea865d6d597a507e894a8d337c5efa0e47ee065dbaf168dbdfbe4b",
+  "edited_sha256": "92f5641c02e153827c111b629ae5ec26c6e2639bd33c725fc9ab844fa7c3420a",
+  "xdf_sha256": "30521f8210d15751477c203e5aed3ae51022d14cc12fe158a29888987151d4fe",
+  "formula_inverse_cases": 70400,
+  "constants_checked": 18,
+  "table_dimensions": "1 row x 6 columns; embedded RPM X axis",
+  "rpm_axis_original": [
+    720,
+    2000,
+    3600,
+    4680,
+    4880,
+    5120
+  ],
+  "rpm_axis_test": [
+    760,
+    2000,
+    3600,
+    4680,
+    4880,
+    5120
+  ],
+  "table_values_original": [
+    75,
+    103,
+    109,
+    118,
+    51,
+    39
+  ],
+  "table_values_test": [
+    76,
+    103,
+    109,
+    118,
+    51,
+    39
+  ],
+  "exact_byte_changes": [
+    {
+      "offset": "01E4",
+      "before": 144,
+      "after": 145
+    },
+    {
+      "offset": "01E7",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "offset": "024A",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "offset": "024B",
+      "before": 44,
+      "after": 1
+    },
+    {
+      "offset": "025A",
+      "before": 18,
+      "after": 19
+    },
+    {
+      "offset": "0260",
+      "before": 75,
+      "after": 76
+    },
+    {
+      "offset": "23A7",
+      "before": 205,
+      "after": 204
+    }
+  ],
+  "original_checksum": {
+    "stored": "E868",
+    "computed": "E868",
+    "valid": true
+  },
+  "edited_checksum": {
+    "stored": "E868",
+    "computed": "C23A",
+    "valid": false
+  },
+  "automatic_checksum_correction_observed": false,
+  "controlled_ui_edits": {
+    "VMAX": "205 -> 204 km/h",
+    "IAT request": "60 -> 60.75 C",
+    "outlet hysteresis": "0.75 -> 1.50 C difference",
+    "16-bit delay": "300 -> 513 calls (012C -> 0201)",
+    "RPM first axis point": "720 -> 760 RPM",
+    "first threshold cell": "75 -> 76 raw"
+  },
+  "limits": [
+    "Six representative edits performed in TunerPro, saved and reloaded; not an exhaustive UI test of all editable values.",
+    "All 18 scalar formulas and both real table axes/value formulas checked statically and numerically.",
+    "Raw throttle to degrees is not established; it intentionally remains raw.",
+    "No actual ECU programming or physical validation. The test BIN is not for flashing."
+  ]
+}

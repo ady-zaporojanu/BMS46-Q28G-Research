@@ -1,0 +1,48 @@
+{
+  "native_result": "native-throttle-adaptation.json",
+  "native_result_sha256": "d7731bff2f08795562ce589c35e67bac6c825411d85d9c5f9b62826bb9653b4f",
+  "coverage": [
+    {
+      "function": "00018172",
+      "instructions": 102,
+      "executed": 97,
+      "missing": [
+        "00018228",
+        "0001822a",
+        "0001822c",
+        "0001822e",
+        "00018230"
+      ]
+    },
+    {
+      "function": "00018156",
+      "instructions": 6,
+      "executed": 6,
+      "missing": []
+    },
+    {
+      "function": "0001813A",
+      "instructions": 5,
+      "executed": 5,
+      "missing": []
+    },
+    {
+      "function": "00018006",
+      "instructions": 37,
+      "executed": 37,
+      "missing": []
+    },
+    {
+      "function": "00015A42",
+      "instructions": 45,
+      "executed": 41,
+      "missing": [
+        "00015a86",
+        "00015aa0",
+        "00015aa2",
+        "00015ab0"
+      ]
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

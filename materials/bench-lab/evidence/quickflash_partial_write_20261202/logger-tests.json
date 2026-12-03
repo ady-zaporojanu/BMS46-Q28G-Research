@@ -1,0 +1,11 @@
+{
+  "concurrent": {
+    "bytes": 32768,
+    "blocks": 342,
+    "concurrent_reads": 77,
+    "sequential_log_lines": 1373
+  },
+  "locked": {
+    "open_failed_closed": true
+  }
+}

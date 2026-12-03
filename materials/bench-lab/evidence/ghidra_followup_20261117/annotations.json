@@ -1,0 +1,1077 @@
+{
+  "schema": "bmwlab-static-diagnostic-evidence-v1",
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "language": "68000:BE:32:CPU32_STATUS_V2",
+  "marker": "[BMWLAB_DIAGNOSTIC_20261117]",
+  "annotations": [
+    {
+      "address": "00024864",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [3, 4] (zero-based, whole packet). Source 0x00FF8338, stored as u16; transport: big-endian word. Machine-code verified at 0x00024864. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_MOTORDREHZAHL_WERT, STAT_MOTORDREHZAHL_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8338",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [3, 4] (zero-based, whole packet). Source 0x00FF8338, stored as u16; transport: big-endian word. Machine-code verified at 0x00024864. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_MOTORDREHZAHL_WERT, STAT_MOTORDREHZAHL_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "0002487a",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [5, 6] (zero-based, whole packet). Source 0x00FF8314, stored as u16; transport: big-endian word. Machine-code verified at 0x0002487A. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_MOTORTEMPERATUR_WERT, STAT_MOTORTEMPERATUR_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8314",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [5, 6] (zero-based, whole packet). Source 0x00FF8314, stored as u16; transport: big-endian word. Machine-code verified at 0x0002487A. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_MOTORTEMPERATUR_WERT, STAT_MOTORTEMPERATUR_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024890",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [7, 8] (zero-based, whole packet). Source 0x00FF8320, stored as u16; transport: big-endian word. Machine-code verified at 0x00024890. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_AN_LUFTTEMPERATUR_WERT, STAT_AN_LUFTTEMPERATUR_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8320",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [7, 8] (zero-based, whole packet). Source 0x00FF8320, stored as u16; transport: big-endian word. Machine-code verified at 0x00024890. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_AN_LUFTTEMPERATUR_WERT, STAT_AN_LUFTTEMPERATUR_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "000248a8",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [9] (zero-based, whole packet). Source 0x00FF837C, stored as u8; transport: byte. Machine-code verified at 0x000248A8. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_LAST_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff837c",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [9] (zero-based, whole packet). Source 0x00FF837C, stored as u8; transport: byte. Machine-code verified at 0x000248A8. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_LAST_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "000248b2",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [10] (zero-based, whole packet). Source 0x00FF832A, stored as u8; transport: byte. Machine-code verified at 0x000248B2. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_UBATT_WERT, STAT_UBATT_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff832a",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [10] (zero-based, whole packet). Source 0x00FF832A, stored as u8; transport: byte. Machine-code verified at 0x000248B2. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_UBATT_WERT, STAT_UBATT_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "000248bc",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [11] (zero-based, whole packet). Source 0x00FF832D, stored as u8; transport: byte. Machine-code verified at 0x000248BC. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_GESCHWINDIGKEIT_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff832d",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [11] (zero-based, whole packet). Source 0x00FF832D, stored as u8; transport: byte. Machine-code verified at 0x000248BC. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_GESCHWINDIGKEIT_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "000248c4",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [12, 13] (zero-based, whole packet). Source 0x00FF8492, stored as u16; transport: big-endian word. Machine-code verified at 0x000248C4. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_DKP_WERT, STAT_DKP_SPANNUNG_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8492",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [12, 13] (zero-based, whole packet). Source 0x00FF8492, stored as u16; transport: big-endian word. Machine-code verified at 0x000248C4. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_DKP_WERT, STAT_DKP_SPANNUNG_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "000248da",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [14, 15] (zero-based, whole packet). Source 0x00FF836E, stored as u16; transport: big-endian word. Machine-code verified at 0x000248DA. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_LMM_SPANNUNG_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff836e",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [14, 15] (zero-based, whole packet). Source 0x00FF836E, stored as u16; transport: big-endian word. Machine-code verified at 0x000248DA. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_LMM_SPANNUNG_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "000248f2",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [16] (zero-based, whole packet). Source 0x00FF8476, stored as u8; transport: byte. Machine-code verified at 0x000248F2. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_ZUENDWINKEL_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8476",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [16] (zero-based, whole packet). Source 0x00FF8476, stored as u8; transport: byte. Machine-code verified at 0x000248F2. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_ZUENDWINKEL_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "000248fc",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [17] (zero-based, whole packet). Source 0x00FF8502, stored as u8; transport: byte. Machine-code verified at 0x000248FC. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_INT_WERT, STAT_LAMBDA_INTEGRATOR_1_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8502",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [17] (zero-based, whole packet). Source 0x00FF8502, stored as u8; transport: byte. Machine-code verified at 0x000248FC. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_INT_WERT, STAT_LAMBDA_INTEGRATOR_1_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024910",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [19, 20] (zero-based, whole packet). Source 0x00FF82AE, stored as u16; transport: big-endian word. Machine-code verified at 0x00024910. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_EINSPRITZZEIT_WERT.\nVariant-specific: BMS46DS1 1.9 catalog/bytecode reports X * 0.004 + 0 ms. Do not import another variant's additive offset into this result. This does not establish actual injector electrical on-time or dead-time.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff82ae",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [19, 20] (zero-based, whole packet). Source 0x00FF82AE, stored as u16; transport: big-endian word. Machine-code verified at 0x00024910. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_EINSPRITZZEIT_WERT.\nVariant-specific: BMS46DS1 1.9 catalog/bytecode reports X * 0.004 + 0 ms. Do not import another variant's additive offset into this result. This does not establish actual injector electrical on-time or dead-time.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024926",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [21, 22] (zero-based, whole packet). Source 0x00FF8372, stored as u16; transport: big-endian word. Machine-code verified at 0x00024926. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_LL_LUFTBEDARF_WERT, STATUS_LMM_WERT, STAT_LMM_MASSE_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8372",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [21, 22] (zero-based, whole packet). Source 0x00FF8372, stored as u16; transport: big-endian word. Machine-code verified at 0x00024926. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_LL_LUFTBEDARF_WERT, STATUS_LMM_WERT, STAT_LMM_MASSE_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "0002493c",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [23, 24] (zero-based, whole packet). Source 0x00FF845A, stored as u16; transport: big-endian word. Machine-code verified at 0x0002493C. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff845a",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [23, 24] (zero-based, whole packet). Source 0x00FF845A, stored as u16; transport: big-endian word. Machine-code verified at 0x0002493C. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024952",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [25, 26] (zero-based, whole packet). Source 0x00FF8430, stored as u16; transport: big-endian word. Machine-code verified at 0x00024952. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8430",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [25, 26] (zero-based, whole packet). Source 0x00FF8430, stored as u16; transport: big-endian word. Machine-code verified at 0x00024952. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024984",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [29, 30] (zero-based, whole packet). Source 0x00FF97F0, stored as u16; transport: big-endian word. Machine-code verified at 0x00024984. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_MUL_WERT, STAT_LAMBDA_MUL_1_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff97f0",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [29, 30] (zero-based, whole packet). Source 0x00FF97F0, stored as u16; transport: big-endian word. Machine-code verified at 0x00024984. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_MUL_WERT, STAT_LAMBDA_MUL_1_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "0002499a",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [31, 32] (zero-based, whole packet). Source 0x00FF8514, stored as u16; transport: big-endian word. Machine-code verified at 0x0002499A. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_ADD_WERT, STAT_LAMBDA_ADD_1_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8514",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [31, 32] (zero-based, whole packet). Source 0x00FF8514, stored as u16; transport: big-endian word. Machine-code verified at 0x0002499A. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_ADD_WERT, STAT_LAMBDA_ADD_1_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "000249b0",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [33, 34] (zero-based, whole packet). Source 0x00FF8436, stored as u16; transport: big-endian word. Machine-code verified at 0x000249B0. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8436",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [33, 34] (zero-based, whole packet). Source 0x00FF8436, stored as u16; transport: big-endian word. Machine-code verified at 0x000249B0. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "000249d4",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [36, 37] (zero-based, whole packet). Source 0x00FF9850, stored as u16; transport: big-endian word. Machine-code verified at 0x000249D4. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff9850",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [36, 37] (zero-based, whole packet). Source 0x00FF9850, stored as u16; transport: big-endian word. Machine-code verified at 0x000249D4. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "000249ea",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [38, 39] (zero-based, whole packet). Source 0x00FF851E, stored as u16; transport: big-endian word. Machine-code verified at 0x000249EA. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_L_SONDE_WERT, STAT_LS_VKAT_SIGNAL_1_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff851e",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [38, 39] (zero-based, whole packet). Source 0x00FF851E, stored as u16; transport: big-endian word. Machine-code verified at 0x000249EA. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STATUS_L_SONDE_WERT, STAT_LS_VKAT_SIGNAL_1_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024a00",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [40, 41] (zero-based, whole packet). Source 0x00FF8494, stored as u16; transport: big-endian word. Machine-code verified at 0x00024A00. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8494",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [40, 41] (zero-based, whole packet). Source 0x00FF8494, stored as u16; transport: big-endian word. Machine-code verified at 0x00024A00. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024a16",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [42, 43] (zero-based, whole packet). Source 0x00FFF3C8, stored as u16; transport: big-endian word. Machine-code verified at 0x00024A16. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00fff3c8",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [42, 43] (zero-based, whole packet). Source 0x00FFF3C8, stored as u16; transport: big-endian word. Machine-code verified at 0x00024A16. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024a2c",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [44, 45] (zero-based, whole packet). Source 0x00FF8326, stored as u16; transport: big-endian word. Machine-code verified at 0x00024A2C. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_KUEHLW_AUSL_TEMPERATUR_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8326",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [44, 45] (zero-based, whole packet). Source 0x00FF8326, stored as u16; transport: big-endian word. Machine-code verified at 0x00024A2C. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_KUEHLW_AUSL_TEMPERATUR_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024a44",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [46] (zero-based, whole packet). Source 0x00FF8818, stored as u8; transport: byte. Machine-code verified at 0x00024A44. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nNew recovery: STATUS_E_LUEFTER_TV -> STAT_E_LUEFTER_TV_WERT = unsigned byte 46 * 0.39062 [%]. Literal uses decimal comma (0,39062). BEST2 0x16166..0x16182 performs conversion/multiply/add; result at 0x161E1. Byte 2 is status, not part of the fan value. FF8818 is a staged command; this is NOT measured fan RPM or proof of physical PWM duty. No live fan measurement.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8818",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [46] (zero-based, whole packet). Source 0x00FF8818, stored as u8; transport: byte. Machine-code verified at 0x00024A44. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nNew recovery: STATUS_E_LUEFTER_TV -> STAT_E_LUEFTER_TV_WERT = unsigned byte 46 * 0.39062 [%]. Literal uses decimal comma (0,39062). BEST2 0x16166..0x16182 performs conversion/multiply/add; result at 0x161E1. Byte 2 is status, not part of the fan value. FF8818 is a staged command; this is NOT measured fan RPM or proof of physical PWM duty. No live fan measurement.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024a4e",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [47] (zero-based, whole packet). Source 0x00FF8574, stored as u8; transport: byte. Machine-code verified at 0x00024A4E. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_KFK_TV_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8574",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [47] (zero-based, whole packet). Source 0x00FF8574, stored as u8; transport: byte. Machine-code verified at 0x00024A4E. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_KFK_TV_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024a58",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [48] (zero-based, whole packet). Source 0x00FF848F, stored as u8; transport: byte. Machine-code verified at 0x00024A58. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff848f",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [48] (zero-based, whole packet). Source 0x00FF848F, stored as u8; transport: byte. Machine-code verified at 0x00024A58. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024a78",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [53, 54] (zero-based, whole packet). Source 0x00FF853E, stored as u16; transport: big-endian word. Machine-code verified at 0x00024A78. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff853e",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [53, 54] (zero-based, whole packet). Source 0x00FF853E, stored as u16; transport: big-endian word. Machine-code verified at 0x00024A78. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024a8e",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [55, 56] (zero-based, whole packet). Source 0x00FFF42C, stored as u16; transport: big-endian word. Machine-code verified at 0x00024A8E. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00fff42c",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [55, 56] (zero-based, whole packet). Source 0x00FFF42C, stored as u16; transport: big-endian word. Machine-code verified at 0x00024A8E. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024aa4",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [57, 58] (zero-based, whole packet). Source 0x00FFF41C, stored as u16; transport: big-endian word. Machine-code verified at 0x00024AA4. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00fff41c",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [57, 58] (zero-based, whole packet). Source 0x00FFF41C, stored as u16; transport: big-endian word. Machine-code verified at 0x00024AA4. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024aba",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [59, 60] (zero-based, whole packet). Source 0x00FF832B, stored as u8; transport: zero-extended big-endian word. Machine-code verified at 0x00024ABA. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_KL15_SPANNUNG_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff832b",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [59, 60] (zero-based, whole packet). Source 0x00FF832B, stored as u8; transport: zero-extended big-endian word. Machine-code verified at 0x00024ABA. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_KL15_SPANNUNG_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024ad4",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [61, 62] (zero-based, whole packet). Source 0x00FF872A, stored as u16; transport: big-endian word. Machine-code verified at 0x00024AD4. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff872a",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [61, 62] (zero-based, whole packet). Source 0x00FF872A, stored as u16; transport: big-endian word. Machine-code verified at 0x00024AD4. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024aea",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [63, 64] (zero-based, whole packet). Source 0x00FF872C, stored as u16; transport: big-endian word. Machine-code verified at 0x00024AEA. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff872c",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [63, 64] (zero-based, whole packet). Source 0x00FF872C, stored as u16; transport: big-endian word. Machine-code verified at 0x00024AEA. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024b00",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [65, 66] (zero-based, whole packet). Source 0x00FF872E, stored as u16; transport: big-endian word. Machine-code verified at 0x00024B00. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff872e",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [65, 66] (zero-based, whole packet). Source 0x00FF872E, stored as u16; transport: big-endian word. Machine-code verified at 0x00024B00. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024b16",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [67, 68] (zero-based, whole packet). Source 0x00FF8730, stored as u16; transport: big-endian word. Machine-code verified at 0x00024B16. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8730",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [67, 68] (zero-based, whole packet). Source 0x00FF8730, stored as u16; transport: big-endian word. Machine-code verified at 0x00024B16. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024b2c",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [69, 70] (zero-based, whole packet). Source 0x00FFF434, stored as u16; transport: big-endian word. Machine-code verified at 0x00024B2C. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00fff434",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [69, 70] (zero-based, whole packet). Source 0x00FFF434, stored as u16; transport: big-endian word. Machine-code verified at 0x00024B2C. These are transported bits; signed physical interpretation must follow the particular PRG job.\nNo exact unique result mapping asserted from the existing formula catalog.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024b42",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [71, 72] (zero-based, whole packet). Source 0x00FF8608, stored as u16; transport: big-endian word. Machine-code verified at 0x00024B42. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_LS_NKAT_SIGNAL_1_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00ff8608",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nQ28G DS2 command 0B/subcommand 03: response byte positions [71, 72] (zero-based, whole packet). Source 0x00FF8608, stored as u16; transport: big-endian word. Machine-code verified at 0x00024B42. These are transported bits; signed physical interpretation must follow the particular PRG job.\nBMS46DS1 1.9 existing result cross-references: STAT_LS_NKAT_SIGNAL_1_WERT.\nEvidence: diagnostic_response_fields.json; canonical ROM SHA256 d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d; PRG SHA256 fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990. Offline static evidence, not a new vehicle measurement."
+    },
+    {
+      "address": "00024830",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nVerified 0B03 response serialization: known direct RAM/register fields documented in /BMWLab/Diagnostics/Q28G_DS2_0B03_Response. Type is a wire-format reference only, not applied over live RAM. Zero-based packet offsets; status byte 2; payload bytes 3..72; total response length 74 in captured IFH frames. Unresolved bytes remain undefined. Existing labels/confidence are retained; these additions assert static transport links only."
+    },
+    {
+      "address": "00023ef2",
+      "text": "[BMWLAB_DIAGNOSTIC_20261117]\nCross-reference update: staged fan command FF8818 is copied by 0x24A44 to DS2 0B03 response[46]. BMS46DS1 STATUS_E_LUEFTER_TV converts it with the decimal-comma literal 0,39062. This presentation scale is distinct from the downstream timer calculation and does not prove physical fan polarity, speed or duty."
+    }
+  ],
+  "fields": [
+    {
+      "site": 149604,
+      "ram": 16745272,
+      "offsets": [
+        3,
+        4
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149626,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_MOTORDREHZAHL",
+          "result_name": "STATUS_MOTORDREHZAHL_WERT",
+          "forward_formula": "X * (0.15625) + (0)",
+          "unit": "1/min",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0xED50"
+        },
+        {
+          "job_name": "STATUS_MOTORDREHZAHL",
+          "result_name": "STAT_MOTORDREHZAHL_WERT",
+          "forward_formula": "X * (0.15625) + (0)",
+          "unit": "1/min",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0xED26"
+        }
+      ],
+      "machine_code": "3d7900ff8338fffe2053115400032053116d00010004",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149626,
+      "ram": 16745236,
+      "offsets": [
+        5,
+        6
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149648,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_MOTORTEMPERATUR",
+          "result_name": "STATUS_MOTORTEMPERATUR_WERT",
+          "forward_formula": "X * (0.0029297) + (-48)",
+          "unit": "Grad C",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0xF186"
+        },
+        {
+          "job_name": "STATUS_MOTORTEMPERATUR",
+          "result_name": "STAT_MOTORTEMPERATUR_WERT",
+          "forward_formula": "X * (0.0029297) + (-48)",
+          "unit": "Grad C",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0xF15A"
+        }
+      ],
+      "machine_code": "3d7900ff8314fffe2053115400052053116d00010006",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149648,
+      "ram": 16745248,
+      "offsets": [
+        7,
+        8
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149670,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_AN_LUFTTEMPERATUR",
+          "result_name": "STATUS_AN_LUFTTEMPERATUR_WERT",
+          "forward_formula": "X * (0.0029297) + (-48)",
+          "unit": "Grad C",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0xF9DE"
+        },
+        {
+          "job_name": "STATUS_AN_LUFTTEMPERATUR",
+          "result_name": "STAT_AN_LUFTTEMPERATUR_WERT",
+          "forward_formula": "X * (0.0029297) + (-48)",
+          "unit": "Grad C",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0xF9B0"
+        }
+      ],
+      "machine_code": "3d7900ff8320fffe2053115400072053116d00010008",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149672,
+      "ram": 16745340,
+      "offsets": [
+        9
+      ],
+      "storage": "u8",
+      "transport": "byte",
+      "evidence_end": 149680,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_LAST",
+          "result_name": "STAT_LAST_WERT",
+          "forward_formula": "X * (3.0) + (0)",
+          "unit": "mg/AS/Zylinder",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0xFD91"
+        }
+      ],
+      "machine_code": "117900ff837c0009",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149682,
+      "ram": 16745258,
+      "offsets": [
+        10
+      ],
+      "storage": "u8",
+      "transport": "byte",
+      "evidence_end": 149690,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_UBATT",
+          "result_name": "STATUS_UBATT_WERT",
+          "forward_formula": "X * (0.0948) + (0)",
+          "unit": "V",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x10158"
+        },
+        {
+          "job_name": "STATUS_UBATT",
+          "result_name": "STAT_UBATT_WERT",
+          "forward_formula": "X * (0.0948) + (0)",
+          "unit": "V",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x10136"
+        }
+      ],
+      "machine_code": "117900ff832a000a",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149692,
+      "ram": 16745261,
+      "offsets": [
+        11
+      ],
+      "storage": "u8",
+      "transport": "byte",
+      "evidence_end": 149700,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_GESCHWINDIGKEIT",
+          "result_name": "STAT_GESCHWINDIGKEIT_WERT",
+          "forward_formula": "X * (1) + (0)",
+          "unit": "km/h",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x10D0A"
+        }
+      ],
+      "machine_code": "117900ff832d000b",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149700,
+      "ram": 16745618,
+      "offsets": [
+        12,
+        13
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149722,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_DKP",
+          "result_name": "STATUS_DKP_WERT",
+          "forward_formula": "X * (0.000076369) + (0)",
+          "unit": "V",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x3788A"
+        },
+        {
+          "job_name": "STATUS_DKP_SPANNUNG",
+          "result_name": "STAT_DKP_SPANNUNG_WERT",
+          "forward_formula": "X * (0.000076369) + (0)",
+          "unit": "V",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x11115"
+        }
+      ],
+      "machine_code": "3d7900ff8492fffe20531154000c2053116d0001000d",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149722,
+      "ram": 16745326,
+      "offsets": [
+        14,
+        15
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149744,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_LMM_SPANNUNG",
+          "result_name": "STAT_LMM_SPANNUNG_WERT",
+          "forward_formula": "X * (0.000076295) + (0)",
+          "unit": "V",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x11BA7"
+        }
+      ],
+      "machine_code": "3d7900ff836efffe20531154000e2053116d0001000f",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149746,
+      "ram": 16745590,
+      "offsets": [
+        16
+      ],
+      "storage": "u8",
+      "transport": "byte",
+      "evidence_end": 149754,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_ZUENDWINKEL",
+          "result_name": "STAT_ZUENDWINKEL_WERT",
+          "forward_formula": "X * (0.75) + (-22.5)",
+          "unit": "Grad KW",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x1234D"
+        }
+      ],
+      "machine_code": "117900ff84760010",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149756,
+      "ram": 16745730,
+      "offsets": [
+        17
+      ],
+      "storage": "u8",
+      "transport": "byte",
+      "evidence_end": 149764,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_INT",
+          "result_name": "STATUS_INT_WERT",
+          "forward_formula": "X * (0.0078152) + (0)",
+          "unit": "[1]",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x364CF"
+        },
+        {
+          "job_name": "STATUS_LAMBDA_INTEGRATOR_1",
+          "result_name": "STAT_LAMBDA_INTEGRATOR_1_WERT",
+          "forward_formula": "X * (0.0078152) + (0)",
+          "unit": "[1]",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x12F0D"
+        }
+      ],
+      "machine_code": "117900ff85020011",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149776,
+      "ram": 16745134,
+      "offsets": [
+        19,
+        20
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149798,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_EINSPRITZZEIT",
+          "result_name": "STAT_EINSPRITZZEIT_WERT",
+          "forward_formula": "X * (0.004) + (0)",
+          "unit": "ms",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x13ECA"
+        }
+      ],
+      "machine_code": "3d7900ff82aefffe2053115400132053116d00010014",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149798,
+      "ram": 16745330,
+      "offsets": [
+        21,
+        22
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149820,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_LL_LUFTBEDARF",
+          "result_name": "STATUS_LL_LUFTBEDARF_WERT",
+          "forward_formula": "X * (0.2) + (0)",
+          "unit": "kg/h",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x3747F"
+        },
+        {
+          "job_name": "STATUS_LMM",
+          "result_name": "STATUS_LMM_WERT",
+          "forward_formula": "X * (0.2) + (0)",
+          "unit": "kg/h",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x37098"
+        },
+        {
+          "job_name": "STATUS_LMM_MASSE",
+          "result_name": "STAT_LMM_MASSE_WERT",
+          "forward_formula": "X * (0.2) + (0)",
+          "unit": "kg/h",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x142BF"
+        }
+      ],
+      "machine_code": "3d7900ff8372fffe2053115400152053116d00010016",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149820,
+      "ram": 16745562,
+      "offsets": [
+        23,
+        24
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149842,
+      "existing_prg_results": [],
+      "machine_code": "3d7900ff845afffe2053115400172053116d00010018",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149842,
+      "ram": 16745520,
+      "offsets": [
+        25,
+        26
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149864,
+      "existing_prg_results": [],
+      "machine_code": "3d7900ff8430fffe2053115400192053116d0001001a",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149892,
+      "ram": 16750576,
+      "offsets": [
+        29,
+        30
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149914,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_LAMBDA_MUL_1",
+          "result_name": "STAT_LAMBDA_MUL_1_WERT",
+          "forward_formula": "X * (0.00003052) + (0)",
+          "unit": "[1]",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x1331D"
+        },
+        {
+          "job_name": "STATUS_MUL",
+          "result_name": "STATUS_MUL_WERT",
+          "forward_formula": "X * (0.00003052) + (0)",
+          "unit": "[1]",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x368C3"
+        }
+      ],
+      "machine_code": "3d7900ff97f0fffe20531154001d2053116d0001001e",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149914,
+      "ram": 16745748,
+      "offsets": [
+        31,
+        32
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149936,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_ADD",
+          "result_name": "STATUS_ADD_WERT",
+          "forward_formula": "X * (0.012755) + (0)",
+          "unit": "mgASZylinder",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x36CA9"
+        },
+        {
+          "job_name": "STATUS_LAMBDA_ADD_1",
+          "result_name": "STAT_LAMBDA_ADD_1_WERT",
+          "forward_formula": "X * (0.012755) + (0)",
+          "unit": "mgASZylinder",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x13711"
+        }
+      ],
+      "machine_code": "3d7900ff8514fffe20531154001f2053116d00010020",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149936,
+      "ram": 16745526,
+      "offsets": [
+        33,
+        34
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149958,
+      "existing_prg_results": [],
+      "machine_code": "3d7900ff8436fffe2053115400212053116d00010022",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149972,
+      "ram": 16750672,
+      "offsets": [
+        36,
+        37
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 149994,
+      "existing_prg_results": [],
+      "machine_code": "3d7900ff9850fffe2053115400242053116d00010025",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 149994,
+      "ram": 16745758,
+      "offsets": [
+        38,
+        39
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150016,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_LS_VKAT_SIGNAL_1",
+          "result_name": "STAT_LS_VKAT_SIGNAL_1_WERT",
+          "forward_formula": "X * (0.0000191) + (0)",
+          "unit": "V",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x1274F"
+        },
+        {
+          "job_name": "STATUS_L_SONDE",
+          "result_name": "STATUS_L_SONDE_WERT",
+          "forward_formula": "X * (0.0000191) + (0)",
+          "unit": "V",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x36127"
+        }
+      ],
+      "machine_code": "3d7900ff851efffe2053115400262053116d00010027",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150016,
+      "ram": 16745620,
+      "offsets": [
+        40,
+        41
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150038,
+      "existing_prg_results": [],
+      "machine_code": "3d7900ff8494fffe2053115400282053116d00010029",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150038,
+      "ram": 16774088,
+      "offsets": [
+        42,
+        43
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150060,
+      "existing_prg_results": [],
+      "machine_code": "3d7900fff3c8fffe20531154002a2053116d0001002b",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150060,
+      "ram": 16745254,
+      "offsets": [
+        44,
+        45
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150082,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_KUEHLW_AUSL_TEMPERATUR",
+          "result_name": "STAT_KUEHLW_AUSL_TEMPERATUR_WERT",
+          "forward_formula": "X * (0.0029297) + (-48)",
+          "unit": "Grad C",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0xF595"
+        }
+      ],
+      "machine_code": "3d7900ff8326fffe20531154002c2053116d0001002d",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150084,
+      "ram": 16746520,
+      "offsets": [
+        46
+      ],
+      "storage": "u8",
+      "transport": "byte",
+      "evidence_end": 150092,
+      "existing_prg_results": [],
+      "machine_code": "117900ff8818002e",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED",
+      "recovered_prg_result": {
+        "job": "STATUS_E_LUEFTER_TV",
+        "result": "STAT_E_LUEFTER_TV_WERT",
+        "formula": "unsigned(response[46]) * 0.39062",
+        "unit": "[%]",
+        "confidence": "STATIC_BYTECODE_DATAFLOW_VERIFIED",
+        "live_fan_test": false
+      }
+    },
+    {
+      "site": 150094,
+      "ram": 16745844,
+      "offsets": [
+        47
+      ],
+      "storage": "u8",
+      "transport": "byte",
+      "evidence_end": 150102,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_KFK_TV",
+          "result_name": "STAT_KFK_TV_WERT",
+          "forward_formula": "X * (1) + (0)",
+          "unit": "[%]",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x16581"
+        }
+      ],
+      "machine_code": "117900ff8574002f",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150104,
+      "ram": 16745615,
+      "offsets": [
+        48
+      ],
+      "storage": "u8",
+      "transport": "byte",
+      "evidence_end": 150112,
+      "existing_prg_results": [],
+      "machine_code": "117900ff848f0030",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150136,
+      "ram": 16745790,
+      "offsets": [
+        53,
+        54
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150158,
+      "existing_prg_results": [],
+      "machine_code": "3d7900ff853efffe2053115400352053116d00010036",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150158,
+      "ram": 16774188,
+      "offsets": [
+        55,
+        56
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150180,
+      "existing_prg_results": [],
+      "machine_code": "3d7900fff42cfffe2053115400372053116d00010038",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150180,
+      "ram": 16774172,
+      "offsets": [
+        57,
+        58
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150202,
+      "existing_prg_results": [],
+      "machine_code": "3d7900fff41cfffe2053115400392053116d0001003a",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150202,
+      "ram": 16745259,
+      "offsets": [
+        59,
+        60
+      ],
+      "storage": "u8",
+      "transport": "zero-extended big-endian word",
+      "evidence_end": 150228,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_KL15_SPANNUNG",
+          "result_name": "STAT_KL15_SPANNUNG_WERT",
+          "forward_formula": "X * (0.0948) + (0)",
+          "unit": "V",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x11F9F"
+        }
+      ],
+      "machine_code": "7000103900ff832b3d40fffe20531154003b2053116d0001003c",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150228,
+      "ram": 16746282,
+      "offsets": [
+        61,
+        62
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150250,
+      "existing_prg_results": [],
+      "machine_code": "3d7900ff872afffe20531154003d2053116d0001003e",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150250,
+      "ram": 16746284,
+      "offsets": [
+        63,
+        64
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150272,
+      "existing_prg_results": [],
+      "machine_code": "3d7900ff872cfffe20531154003f2053116d00010040",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150272,
+      "ram": 16746286,
+      "offsets": [
+        65,
+        66
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150294,
+      "existing_prg_results": [],
+      "machine_code": "3d7900ff872efffe2053115400412053116d00010042",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150294,
+      "ram": 16746288,
+      "offsets": [
+        67,
+        68
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150316,
+      "existing_prg_results": [],
+      "machine_code": "3d7900ff8730fffe2053115400432053116d00010044",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150316,
+      "ram": 16774196,
+      "offsets": [
+        69,
+        70
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150338,
+      "existing_prg_results": [],
+      "machine_code": "3d7900fff434fffe2053115400452053116d00010046",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    },
+    {
+      "site": 150338,
+      "ram": 16745992,
+      "offsets": [
+        71,
+        72
+      ],
+      "storage": "u16",
+      "transport": "big-endian word",
+      "evidence_end": 150360,
+      "existing_prg_results": [
+        {
+          "job_name": "STATUS_LS_NKAT_SIGNAL_1",
+          "result_name": "STAT_LS_NKAT_SIGNAL_1_WERT",
+          "forward_formula": "X * (0.00007637) + (0)",
+          "unit": "V",
+          "formula_status": "FORMULA_CONFIRMED",
+          "signedness": "bytecode-dependent; not assumed",
+          "result_write_offsets": "0x12B57"
+        }
+      ],
+      "machine_code": "3d7900ff8608fffe2053115400472053116d00010048",
+      "confidence": "STATIC_FIRMWARE_TRANSPORT_VERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "initializer": "0x4A05",
+  "stop": 0,
+  "tcr1p": 2,
+  "tcr2p": 1,
+  "emu": 0,
+  "t2cg": 1,
+  "psck": 0,
+  "tcr1_divisor": 128,
+  "scope": "Decoded initializer under MC68336 register layout, not a live register read. Channel function timebase selection, actual oscillator/PLL rate, ROM mask and physical period are not established."
+}

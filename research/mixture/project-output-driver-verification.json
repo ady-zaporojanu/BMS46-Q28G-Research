@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4702,
+  "new_notes": 9,
+  "renamed_functions": [
+    {
+      "address": "0001a250",
+      "old": "PROVISIONAL_CAL_CONSUMER_01A250",
+      "new": "Output_SubmitBoundedChannelValue",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001a05e",
+      "old": "PROVISIONAL_CAL_CONSUMER_01A05E",
+      "new": "Output_SlewSignedTarget",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "7462ee7fb2d8a439ab47202118edcc69ade4673f623e8c3b2eb2e3a254286fc5",
+  "fresh_import_verified": true,
+  "native_cases": 136917,
+  "firmware_modified": false,
+  "ecu_access": false
+}

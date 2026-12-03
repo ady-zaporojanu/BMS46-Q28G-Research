@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "canonical_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": {
+    "feedback_adjacent_sample_pairs": 65536,
+    "feedback_latch_preserves_cleared_bits": 1024,
+    "electrical_decoder_set_clear_history_and_gate": 8192,
+    "equipment_writer_restore_target_chain": 4
+  },
+  "total": 74756,
+  "electrical_gate_word_85D0": "0068",
+  "fault_mapping": {
+    "internal": "0F",
+    "external_bmw": "73",
+    "set_type": 8,
+    "clear_type": 0
+  },
+  "equipment_persistence": [
+    {
+      "equipment_written": 0,
+      "equipment_restored": 0,
+      "target_after_restore": 197
+    },
+    {
+      "equipment_written": 1,
+      "equipment_restored": 1,
+      "target_after_restore": 177
+    },
+    {
+      "equipment_written": 170,
+      "equipment_restored": 170,
+      "target_after_restore": 197
+    },
+    {
+      "equipment_written": 171,
+      "equipment_restored": 171,
+      "target_after_restore": 177
+    }
+  ],
+  "limits": [
+    "Sample accumulation slice uses injected MMIO bytes; no electrical voltage, physical chip or sample timing established.",
+    "Electrical decoder executes original function; DTC calls are captured, with explicit optional acknowledgement side effect for clear-path tests.",
+    "Equipment retention uses original writer/discovery/CRC/load and only substitutes electrical flash programming in memory; not physical persistence validation."
+  ]
+}

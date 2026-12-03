@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": {
+    "pump_callback": 1024,
+    "valve_callback": 1024
+  },
+  "total": 2048,
+  "limits": [
+    "Stock ROM only; calibration gates remain unchanged.",
+    "Pump low-level TPU call190B6 intercepted and recorded, not executed.",
+    "Valve FE60EF write uses passive mapped memory, not hardware.",
+    "No physical pump/valve, diagnostic transport, state machine or permanent-disable validation.",
+    "No vehicle interface was opened."
+  ]
+}

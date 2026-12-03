@@ -1,0 +1,267 @@
+{
+  "time": "2026-11-17T16:14:12.511179",
+  "ecu": "ASCMK20",
+  "job": "_JOBS",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.093,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ascmk20"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "35"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_JOBS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ASCMK20"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INFO"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INITIALISIERUNG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "IDENT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LESEN_KB90"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LOESCHEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_INIT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_IO_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_SPANNUNGSWERTE_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_DME_DDE_1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "TRIG_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_DIGITAL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_ANALOG_ASC_LM"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_ANALOG_MSR"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PUMPENFOERDERLEISTUNG_VO"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DRUCKABBAU_HA"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DRUCKAUFBAU_HA"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PUMPENFOERDERLEISTUNG_HA"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ABS_REGELSIMULATION"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "NA_ENTLUEFTUNG_LI"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "NA_ENTLUEFTUNG_RE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "HERSTELLDATEN_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ABGLEICHWERTE_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PRUEFSTEMPEL_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LESEN_SAR"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ASC_SIM_HA6"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ASC_SIM_HA8"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ASC_SIM_HA9"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ASC_SIM_HA10"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DRUCKABBAU_VL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DRUCKABBAU_VR"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DRUCKAUFBAU_VL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DRUCKHALTEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "COD_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DIAGNOSE_ENDE"
+      }
+    }
+  ]
+}

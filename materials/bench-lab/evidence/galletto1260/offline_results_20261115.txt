@@ -1,0 +1,756 @@
+OFFLINE TESTS: fake transport only. No native driver calls.
+PASS: IDENT XOR
+PASS: IDENT modified byte 0
+PASS: IDENT modified byte 1
+PASS: IDENT modified byte 2
+PASS: IDENT modified byte 3
+PASS: METADATA XOR
+PASS: METADATA modified byte 0
+PASS: METADATA modified byte 1
+PASS: METADATA modified byte 2
+PASS: METADATA modified byte 3
+PASS: VIN XOR
+PASS: VIN modified byte 0
+PASS: VIN modified byte 1
+PASS: VIN modified byte 2
+PASS: VIN modified byte 3
+PASS: VIN modified byte 4
+PASS: VIN modified byte 5
+PASS: VIN modified byte 6
+PASS: VIN modified byte 7
+PASS: VIN modified byte 8
+PASS: FIRMWARE XOR
+PASS: FIRMWARE modified byte 0
+PASS: FIRMWARE modified byte 1
+PASS: FIRMWARE modified byte 2
+PASS: FIRMWARE modified byte 3
+PASS: FIRMWARE modified byte 4
+PASS: FIRMWARE modified byte 5
+PASS: FIRMWARE modified byte 6
+PASS: FIRMWARE modified byte 7
+PASS: FIRMWARE modified byte 8
+PASS: forbidden empty command 1
+PASS: forbidden empty command 2
+PASS: forbidden empty command 3
+PASS: forbidden empty command 4
+PASS: forbidden empty command 5
+PASS: forbidden empty command 6
+PASS: forbidden empty command 7
+PASS: forbidden empty command 8
+PASS: forbidden empty command 9
+PASS: forbidden empty command 10
+PASS: forbidden empty command 11
+PASS: forbidden empty command 12
+PASS: forbidden empty command 14
+PASS: forbidden empty command 15
+PASS: forbidden empty command 16
+PASS: forbidden empty command 17
+PASS: forbidden empty command 18
+PASS: forbidden empty command 19
+PASS: forbidden empty command 20
+PASS: forbidden empty command 21
+PASS: forbidden empty command 22
+PASS: forbidden empty command 23
+PASS: forbidden empty command 24
+PASS: forbidden empty command 25
+PASS: forbidden empty command 26
+PASS: forbidden empty command 27
+PASS: forbidden empty command 28
+PASS: forbidden empty command 29
+PASS: forbidden empty command 30
+PASS: forbidden empty command 31
+PASS: forbidden empty command 32
+PASS: forbidden empty command 33
+PASS: forbidden empty command 34
+PASS: forbidden empty command 35
+PASS: forbidden empty command 36
+PASS: forbidden empty command 37
+PASS: forbidden empty command 38
+PASS: forbidden empty command 39
+PASS: forbidden empty command 40
+PASS: forbidden empty command 41
+PASS: forbidden empty command 42
+PASS: forbidden empty command 43
+PASS: forbidden empty command 44
+PASS: forbidden empty command 45
+PASS: forbidden empty command 46
+PASS: forbidden empty command 47
+PASS: forbidden empty command 48
+PASS: forbidden empty command 49
+PASS: forbidden empty command 50
+PASS: forbidden empty command 51
+PASS: forbidden empty command 52
+PASS: forbidden empty command 53
+PASS: forbidden empty command 54
+PASS: forbidden empty command 55
+PASS: forbidden empty command 56
+PASS: forbidden empty command 57
+PASS: forbidden empty command 58
+PASS: forbidden empty command 59
+PASS: forbidden empty command 60
+PASS: forbidden empty command 61
+PASS: forbidden empty command 62
+PASS: forbidden empty command 63
+PASS: forbidden empty command 64
+PASS: forbidden empty command 65
+PASS: forbidden empty command 66
+PASS: forbidden empty command 67
+PASS: forbidden empty command 68
+PASS: forbidden empty command 69
+PASS: forbidden empty command 70
+PASS: forbidden empty command 71
+PASS: forbidden empty command 72
+PASS: forbidden empty command 73
+PASS: forbidden empty command 74
+PASS: forbidden empty command 75
+PASS: forbidden empty command 76
+PASS: forbidden empty command 77
+PASS: forbidden empty command 78
+PASS: forbidden empty command 79
+PASS: forbidden empty command 80
+PASS: forbidden empty command 81
+PASS: forbidden empty command 82
+PASS: forbidden empty command 83
+PASS: forbidden empty command 84
+PASS: forbidden empty command 85
+PASS: forbidden empty command 86
+PASS: forbidden empty command 87
+PASS: forbidden empty command 88
+PASS: forbidden empty command 89
+PASS: forbidden empty command 90
+PASS: forbidden empty command 91
+PASS: forbidden empty command 92
+PASS: forbidden empty command 93
+PASS: forbidden empty command 94
+PASS: forbidden empty command 95
+PASS: forbidden empty command 96
+PASS: forbidden empty command 97
+PASS: forbidden empty command 98
+PASS: forbidden empty command 99
+PASS: forbidden empty command 100
+PASS: forbidden empty command 101
+PASS: forbidden empty command 102
+PASS: forbidden empty command 103
+PASS: forbidden empty command 104
+PASS: forbidden empty command 105
+PASS: forbidden empty command 106
+PASS: forbidden empty command 107
+PASS: forbidden empty command 108
+PASS: forbidden empty command 109
+PASS: forbidden empty command 110
+PASS: forbidden empty command 111
+PASS: forbidden empty command 112
+PASS: forbidden empty command 113
+PASS: forbidden empty command 114
+PASS: forbidden empty command 115
+PASS: forbidden empty command 116
+PASS: forbidden empty command 117
+PASS: forbidden empty command 118
+PASS: forbidden empty command 119
+PASS: forbidden empty command 120
+PASS: forbidden empty command 121
+PASS: forbidden empty command 122
+PASS: forbidden empty command 123
+PASS: forbidden empty command 124
+PASS: forbidden empty command 125
+PASS: forbidden empty command 126
+PASS: forbidden empty command 127
+PASS: forbidden empty command 128
+PASS: forbidden empty command 129
+PASS: forbidden empty command 130
+PASS: forbidden empty command 131
+PASS: forbidden empty command 132
+PASS: forbidden empty command 133
+PASS: forbidden empty command 134
+PASS: forbidden empty command 135
+PASS: forbidden empty command 136
+PASS: forbidden empty command 137
+PASS: forbidden empty command 138
+PASS: forbidden empty command 139
+PASS: forbidden empty command 140
+PASS: forbidden empty command 141
+PASS: forbidden empty command 142
+PASS: forbidden empty command 143
+PASS: forbidden empty command 144
+PASS: forbidden empty command 145
+PASS: forbidden empty command 146
+PASS: forbidden empty command 147
+PASS: forbidden empty command 148
+PASS: forbidden empty command 149
+PASS: forbidden empty command 150
+PASS: forbidden empty command 151
+PASS: forbidden empty command 152
+PASS: forbidden empty command 153
+PASS: forbidden empty command 154
+PASS: forbidden empty command 155
+PASS: forbidden empty command 156
+PASS: forbidden empty command 157
+PASS: forbidden empty command 158
+PASS: forbidden empty command 159
+PASS: forbidden empty command 160
+PASS: forbidden empty command 161
+PASS: forbidden empty command 162
+PASS: forbidden empty command 163
+PASS: forbidden empty command 164
+PASS: forbidden empty command 165
+PASS: forbidden empty command 166
+PASS: forbidden empty command 167
+PASS: forbidden empty command 168
+PASS: forbidden empty command 169
+PASS: forbidden empty command 170
+PASS: forbidden empty command 171
+PASS: forbidden empty command 172
+PASS: forbidden empty command 173
+PASS: forbidden empty command 174
+PASS: forbidden empty command 175
+PASS: forbidden empty command 176
+PASS: forbidden empty command 177
+PASS: forbidden empty command 178
+PASS: forbidden empty command 179
+PASS: forbidden empty command 180
+PASS: forbidden empty command 181
+PASS: forbidden empty command 182
+PASS: forbidden empty command 183
+PASS: forbidden empty command 184
+PASS: forbidden empty command 185
+PASS: forbidden empty command 186
+PASS: forbidden empty command 187
+PASS: forbidden empty command 188
+PASS: forbidden empty command 189
+PASS: forbidden empty command 190
+PASS: forbidden empty command 191
+PASS: forbidden empty command 192
+PASS: forbidden empty command 193
+PASS: forbidden empty command 194
+PASS: forbidden empty command 195
+PASS: forbidden empty command 196
+PASS: forbidden empty command 197
+PASS: forbidden empty command 198
+PASS: forbidden empty command 199
+PASS: forbidden empty command 200
+PASS: forbidden empty command 201
+PASS: forbidden empty command 202
+PASS: forbidden empty command 203
+PASS: forbidden empty command 204
+PASS: forbidden empty command 205
+PASS: forbidden empty command 206
+PASS: forbidden empty command 207
+PASS: forbidden empty command 208
+PASS: forbidden empty command 209
+PASS: forbidden empty command 210
+PASS: forbidden empty command 211
+PASS: forbidden empty command 212
+PASS: forbidden empty command 213
+PASS: forbidden empty command 214
+PASS: forbidden empty command 215
+PASS: forbidden empty command 216
+PASS: forbidden empty command 217
+PASS: forbidden empty command 218
+PASS: forbidden empty command 219
+PASS: forbidden empty command 220
+PASS: forbidden empty command 221
+PASS: forbidden empty command 222
+PASS: forbidden empty command 223
+PASS: forbidden empty command 224
+PASS: forbidden empty command 225
+PASS: forbidden empty command 226
+PASS: forbidden empty command 227
+PASS: forbidden empty command 228
+PASS: forbidden empty command 229
+PASS: forbidden empty command 230
+PASS: forbidden empty command 231
+PASS: forbidden empty command 232
+PASS: forbidden empty command 233
+PASS: forbidden empty command 234
+PASS: forbidden empty command 235
+PASS: forbidden empty command 236
+PASS: forbidden empty command 237
+PASS: forbidden empty command 238
+PASS: forbidden empty command 239
+PASS: forbidden empty command 240
+PASS: forbidden empty command 241
+PASS: forbidden empty command 242
+PASS: forbidden empty command 243
+PASS: forbidden empty command 244
+PASS: forbidden empty command 245
+PASS: forbidden empty command 246
+PASS: forbidden empty command 247
+PASS: forbidden empty command 248
+PASS: forbidden empty command 249
+PASS: forbidden empty command 250
+PASS: forbidden empty command 251
+PASS: forbidden empty command 252
+PASS: forbidden empty command 253
+PASS: forbidden empty command 254
+PASS: forbidden empty command 255
+PASS: even read-mode 07 probe blocked
+PASS: arbitrary memory read blocked
+PASS: captured VIN decoded, chunk 1, echo True
+PASS: firmware decoded
+PASS: exactly four requests
+PASS: captured VIN decoded, chunk 1, echo False
+PASS: firmware decoded
+PASS: exactly four requests
+PASS: captured VIN decoded, chunk 2, echo True
+PASS: firmware decoded
+PASS: exactly four requests
+PASS: captured VIN decoded, chunk 2, echo False
+PASS: firmware decoded
+PASS: exactly four requests
+PASS: captured VIN decoded, chunk 7, echo True
+PASS: firmware decoded
+PASS: exactly four requests
+PASS: captured VIN decoded, chunk 7, echo False
+PASS: firmware decoded
+PASS: exactly four requests
+PASS: captured VIN decoded, chunk 512, echo True
+PASS: firmware decoded
+PASS: exactly four requests
+PASS: captured VIN decoded, chunk 512, echo False
+PASS: firmware decoded
+PASS: exactly four requests
+PASS: captured IDENT accepted
+PASS: bad XOR
+PASS: wrong response size
+PASS: ECU rejection
+PASS: empty response
+PASS: unknown VIN pointer
+PASS: unprogrammed VIN zeros
+PASS: unprogrammed VIN FF
+PASS: bad IDENT aborts sequence
+PASS: no requests after bad IDENT
+PASS: unknown metadata aborts sequence
+PASS: no memory reads after unknown metadata
+PASS: duplicate echo
+PASS: unsolicited input rejected
+PASS: no TX with stale input
+PASS: extra trailing data rejected
+PASS: timeout without retry
+PASS: cancel before TX
+PASS: BMW number formatted
+PASS: reference fields absent
+PASS: Flash ID and variant distinct
+PASS: legacy references removed and unknown firmware not invented
+PASS: voltage request forbidden
+PASS: late 7+91 byte response is assembled without losing its first fragment
+PASS: native accumulation has a finite three-call budget
+PASS: oversized native result rejected
+PASS: cancel stops native accumulation before another driver call
+PASS: CRC16/ARC standard vector
+PASS: canonical Q28G calibration CRC at base 8000
+PASS: in-range mutation invalidates CRC
+PASS: first bounded 96-byte memory request
+PASS: last bounded memory request
+PASS: exact block coverage 0
+PASS: exact block coverage 1
+PASS: exact block coverage 2
+PASS: exact block coverage 3
+PASS: exact block coverage 4
+PASS: exact block coverage 5
+PASS: exact block coverage 6
+PASS: exact block coverage 7
+PASS: exact block coverage 8
+PASS: exact block coverage 9
+PASS: exact block coverage 10
+PASS: exact block coverage 11
+PASS: exact block coverage 12
+PASS: exact block coverage 13
+PASS: exact block coverage 14
+PASS: exact block coverage 15
+PASS: exact block coverage 16
+PASS: exact block coverage 17
+PASS: exact block coverage 18
+PASS: exact block coverage 19
+PASS: exact block coverage 20
+PASS: exact block coverage 21
+PASS: exact block coverage 22
+PASS: exact block coverage 23
+PASS: exact block coverage 24
+PASS: exact block coverage 25
+PASS: exact block coverage 26
+PASS: exact block coverage 27
+PASS: exact block coverage 28
+PASS: exact block coverage 29
+PASS: exact block coverage 30
+PASS: exact block coverage 31
+PASS: exact block coverage 32
+PASS: exact block coverage 33
+PASS: exact block coverage 34
+PASS: exact block coverage 35
+PASS: exact block coverage 36
+PASS: exact block coverage 37
+PASS: exact block coverage 38
+PASS: exact block coverage 39
+PASS: exact block coverage 40
+PASS: exact block coverage 41
+PASS: exact block coverage 42
+PASS: exact block coverage 43
+PASS: exact block coverage 44
+PASS: exact block coverage 45
+PASS: exact block coverage 46
+PASS: exact block coverage 47
+PASS: exact block coverage 48
+PASS: exact block coverage 49
+PASS: exact block coverage 50
+PASS: exact block coverage 51
+PASS: exact block coverage 52
+PASS: exact block coverage 53
+PASS: exact block coverage 54
+PASS: exact block coverage 55
+PASS: exact block coverage 56
+PASS: exact block coverage 57
+PASS: exact block coverage 58
+PASS: exact block coverage 59
+PASS: exact block coverage 60
+PASS: exact block coverage 61
+PASS: exact block coverage 62
+PASS: exact block coverage 63
+PASS: exact block coverage 64
+PASS: exact block coverage 65
+PASS: exact block coverage 66
+PASS: exact block coverage 67
+PASS: exact block coverage 68
+PASS: exact block coverage 69
+PASS: exact block coverage 70
+PASS: exact block coverage 71
+PASS: exact block coverage 72
+PASS: exact block coverage 73
+PASS: exact block coverage 74
+PASS: exact block coverage 75
+PASS: exact block coverage 76
+PASS: exact block coverage 77
+PASS: exact block coverage 78
+PASS: exact block coverage 79
+PASS: exact block coverage 80
+PASS: exact block coverage 81
+PASS: exact block coverage 82
+PASS: exact block coverage 83
+PASS: exact block coverage 84
+PASS: exact block coverage 85
+PASS: exact block coverage 86
+PASS: exact block coverage 87
+PASS: exact block coverage 88
+PASS: exact block coverage 89
+PASS: exact block coverage 90
+PASS: exact block coverage 91
+PASS: exact block coverage 92
+PASS: exact block coverage 93
+PASS: exact block coverage 94
+PASS: exact block coverage 95
+PASS: exact block coverage 96
+PASS: exact block coverage 97
+PASS: exact block coverage 98
+PASS: exact block coverage 99
+PASS: exact block coverage 100
+PASS: exact block coverage 101
+PASS: exact block coverage 102
+PASS: exact block coverage 103
+PASS: exact block coverage 104
+PASS: exact block coverage 105
+PASS: exact block coverage 106
+PASS: exact block coverage 107
+PASS: exact block coverage 108
+PASS: exact block coverage 109
+PASS: exact block coverage 110
+PASS: exact block coverage 111
+PASS: exact block coverage 112
+PASS: exact block coverage 113
+PASS: exact block coverage 114
+PASS: exact block coverage 115
+PASS: exact block coverage 116
+PASS: exact block coverage 117
+PASS: exact block coverage 118
+PASS: exact block coverage 119
+PASS: exact block coverage 120
+PASS: exact block coverage 121
+PASS: exact block coverage 122
+PASS: exact block coverage 123
+PASS: exact block coverage 124
+PASS: exact block coverage 125
+PASS: exact block coverage 126
+PASS: exact block coverage 127
+PASS: exact block coverage 128
+PASS: exact block coverage 129
+PASS: exact block coverage 130
+PASS: exact block coverage 131
+PASS: exact block coverage 132
+PASS: exact block coverage 133
+PASS: exact block coverage 134
+PASS: exact block coverage 135
+PASS: exact block coverage 136
+PASS: exact block coverage 137
+PASS: exact block coverage 138
+PASS: exact block coverage 139
+PASS: exact block coverage 140
+PASS: exact block coverage 141
+PASS: exact block coverage 142
+PASS: exact block coverage 143
+PASS: exact block coverage 144
+PASS: exact block coverage 145
+PASS: exact block coverage 146
+PASS: exact block coverage 147
+PASS: exact block coverage 148
+PASS: exact block coverage 149
+PASS: exact block coverage 150
+PASS: exact block coverage 151
+PASS: exact block coverage 152
+PASS: exact block coverage 153
+PASS: exact block coverage 154
+PASS: exact block coverage 155
+PASS: exact block coverage 156
+PASS: exact block coverage 157
+PASS: exact block coverage 158
+PASS: exact block coverage 159
+PASS: exact block coverage 160
+PASS: exact block coverage 161
+PASS: exact block coverage 162
+PASS: exact block coverage 163
+PASS: exact block coverage 164
+PASS: exact block coverage 165
+PASS: exact block coverage 166
+PASS: exact block coverage 167
+PASS: exact block coverage 168
+PASS: exact block coverage 169
+PASS: exact block coverage 170
+PASS: exact block coverage 171
+PASS: exact block coverage 172
+PASS: exact block coverage 173
+PASS: exact block coverage 174
+PASS: exact block coverage 175
+PASS: exact block coverage 176
+PASS: exact block coverage 177
+PASS: exact block coverage 178
+PASS: exact block coverage 179
+PASS: exact block coverage 180
+PASS: exact block coverage 181
+PASS: exact block coverage 182
+PASS: exact block coverage 183
+PASS: exact block coverage 184
+PASS: exact block coverage 185
+PASS: exact block coverage 186
+PASS: exact block coverage 187
+PASS: exact block coverage 188
+PASS: exact block coverage 189
+PASS: exact block coverage 190
+PASS: exact block coverage 191
+PASS: exact block coverage 192
+PASS: exact block coverage 193
+PASS: exact block coverage 194
+PASS: exact block coverage 195
+PASS: exact block coverage 196
+PASS: exact block coverage 197
+PASS: exact block coverage 198
+PASS: exact block coverage 199
+PASS: exact block coverage 200
+PASS: exact block coverage 201
+PASS: exact block coverage 202
+PASS: exact block coverage 203
+PASS: exact block coverage 204
+PASS: exact block coverage 205
+PASS: exact block coverage 206
+PASS: exact block coverage 207
+PASS: exact block coverage 208
+PASS: exact block coverage 209
+PASS: exact block coverage 210
+PASS: exact block coverage 211
+PASS: exact block coverage 212
+PASS: exact block coverage 213
+PASS: exact block coverage 214
+PASS: exact block coverage 215
+PASS: exact block coverage 216
+PASS: exact block coverage 217
+PASS: exact block coverage 218
+PASS: exact block coverage 219
+PASS: exact block coverage 220
+PASS: exact block coverage 221
+PASS: exact block coverage 222
+PASS: exact block coverage 223
+PASS: exact block coverage 224
+PASS: exact block coverage 225
+PASS: exact block coverage 226
+PASS: exact block coverage 227
+PASS: exact block coverage 228
+PASS: exact block coverage 229
+PASS: exact block coverage 230
+PASS: exact block coverage 231
+PASS: exact block coverage 232
+PASS: exact block coverage 233
+PASS: exact block coverage 234
+PASS: exact block coverage 235
+PASS: exact block coverage 236
+PASS: exact block coverage 237
+PASS: exact block coverage 238
+PASS: exact block coverage 239
+PASS: exact block coverage 240
+PASS: exact block coverage 241
+PASS: exact block coverage 242
+PASS: exact block coverage 243
+PASS: exact block coverage 244
+PASS: exact block coverage 245
+PASS: exact block coverage 246
+PASS: exact block coverage 247
+PASS: exact block coverage 248
+PASS: exact block coverage 249
+PASS: exact block coverage 250
+PASS: exact block coverage 251
+PASS: exact block coverage 252
+PASS: exact block coverage 253
+PASS: exact block coverage 254
+PASS: exact block coverage 255
+PASS: exact block coverage 256
+PASS: exact block coverage 257
+PASS: exact block coverage 258
+PASS: exact block coverage 259
+PASS: exact block coverage 260
+PASS: exact block coverage 261
+PASS: exact block coverage 262
+PASS: exact block coverage 263
+PASS: exact block coverage 264
+PASS: exact block coverage 265
+PASS: exact block coverage 266
+PASS: exact block coverage 267
+PASS: exact block coverage 268
+PASS: exact block coverage 269
+PASS: exact block coverage 270
+PASS: exact block coverage 271
+PASS: exact block coverage 272
+PASS: exact block coverage 273
+PASS: exact block coverage 274
+PASS: exact block coverage 275
+PASS: exact block coverage 276
+PASS: exact block coverage 277
+PASS: exact block coverage 278
+PASS: exact block coverage 279
+PASS: exact block coverage 280
+PASS: exact block coverage 281
+PASS: exact block coverage 282
+PASS: exact block coverage 283
+PASS: exact block coverage 284
+PASS: exact block coverage 285
+PASS: exact block coverage 286
+PASS: exact block coverage 287
+PASS: exact block coverage 288
+PASS: exact block coverage 289
+PASS: exact block coverage 290
+PASS: exact block coverage 291
+PASS: exact block coverage 292
+PASS: exact block coverage 293
+PASS: exact block coverage 294
+PASS: exact block coverage 295
+PASS: exact block coverage 296
+PASS: exact block coverage 297
+PASS: exact block coverage 298
+PASS: exact block coverage 299
+PASS: exact block coverage 300
+PASS: exact block coverage 301
+PASS: exact block coverage 302
+PASS: exact block coverage 303
+PASS: exact block coverage 304
+PASS: exact block coverage 305
+PASS: exact block coverage 306
+PASS: exact block coverage 307
+PASS: exact block coverage 308
+PASS: exact block coverage 309
+PASS: exact block coverage 310
+PASS: exact block coverage 311
+PASS: exact block coverage 312
+PASS: exact block coverage 313
+PASS: exact block coverage 314
+PASS: exact block coverage 315
+PASS: exact block coverage 316
+PASS: exact block coverage 317
+PASS: exact block coverage 318
+PASS: exact block coverage 319
+PASS: exact block coverage 320
+PASS: exact block coverage 321
+PASS: exact block coverage 322
+PASS: exact block coverage 323
+PASS: exact block coverage 324
+PASS: exact block coverage 325
+PASS: exact block coverage 326
+PASS: exact block coverage 327
+PASS: exact block coverage 328
+PASS: exact block coverage 329
+PASS: exact block coverage 330
+PASS: exact block coverage 331
+PASS: exact block coverage 332
+PASS: exact block coverage 333
+PASS: exact block coverage 334
+PASS: exact block coverage 335
+PASS: exact block coverage 336
+PASS: exact block coverage 337
+PASS: exact block coverage 338
+PASS: exact block coverage 339
+PASS: exact block coverage 340
+PASS: exact block coverage 341
+PASS: full 32768 byte coverage without overlap
+PASS: default single pass returns complete image; fragment 1
+PASS: single-pass progress completes without a second pass
+PASS: default single pass returns complete image; fragment 13
+PASS: single-pass progress completes without a second pass
+PASS: default single pass returns complete image; fragment 512
+PASS: single-pass progress completes without a second pass
+PASS: single read with valid packet XOR but invalid image CRC is rejected
+PASS: CRC failure never causes an automatic second read
+PASS: invalid pass count rejected
+PASS: invalid pass count sends no traffic
+PASS: invalid pass count rejected
+PASS: invalid pass count sends no traffic
+PASS: negative block rejected
+PASS: out-of-range block rejected
+PASS: disallowed memory request 00 00 7F A0 60
+PASS: disallowed memory request 00 01 00 00 60
+PASS: disallowed memory request 00 00 FF E0 60
+PASS: disallowed memory request 00 00 80 01 60
+PASS: disallowed memory request 04 00 80 00 60
+PASS: disallowed memory request 00 00 80 00 61
+PASS: disallowed memory request 00 00 80 00 00
+PASS: two complete reads reproduce image; fragment 1
+PASS: progress finishes after both passes
+PASS: only memory requests throughout both passes
+PASS: two complete reads reproduce image; fragment 13
+PASS: progress finishes after both passes
+PASS: only memory requests throughout both passes
+PASS: two complete reads reproduce image; fragment 512
+PASS: progress finishes after both passes
+PASS: only memory requests throughout both passes
+PASS: native exact-read path completes two passes with fragmented transport
+PASS: native read sizes for 96-byte plan: echo, header, remainder
+PASS: short native read stops with no retry
+PASS: exact-read path rejects corrupt XOR
+PASS: real FTDI transport requires matching cable echo
+PASS: bad partial XOR rejects transaction
+PASS: no retry or later reads after bad partial response
+PASS: truncated-frame failure times out without retry
+PASS: one corrupt memory response repeats same read then verifies both passes
+PASS: recovery retransmits exact same memory request
+PASS: incomplete response never causes a new TX
+PASS: even a quiet native timeout stops without another TX
+PASS: blocking receive used after TX while preflight remains nonblocking
+PASS: late COM frame tail retained beyond initial timeout without another TX
+PASS: incomplete COM frame at final deadline cannot authorize a retry even after silence
+PASS: persistent corruption aborts after three attempts
+PASS: per-request retry limit is enforced
+PASS: session retry budget prevents endless recovery
+PASS: eight session retries maximum
+PASS: unexpected bytes prevent a retry
+PASS: quiet check never discards late bytes and continues
+PASS: cancellation prevents all retries
+PASS: different verification pass rejected
+PASS: mismatch stops at first changed block
+PASS: unsupported profile blocked before partial read
+PASS: no traffic with unsupported firmware
+PASS: cancel after first chunk stops without retry
+PASS: incomplete image rejected
+PASS: partial Flash ID must match ECU
+PASS: unknown CRC pointer rejected
+PASS: saved BIN exact bytes and CRC valid
+PASS: completed file published with report
+PASS: single-pass report never claims double verification
+PASS: optional double-pass report records verification and timing
+PASS: bad CRC reported without correcting bytes
+PASS: unique file names never overwrite previous reads
+PASS: identical reference comparison
+PASS: one-byte reference difference reported
+PASS: cancelled save creates no final BIN
+TOTAL PASSED: 754

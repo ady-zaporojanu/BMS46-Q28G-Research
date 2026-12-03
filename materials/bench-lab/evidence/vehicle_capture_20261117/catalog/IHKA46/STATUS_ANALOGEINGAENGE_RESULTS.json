@@ -1,0 +1,477 @@
+{
+  "time": "2026-11-17T16:15:32.704609",
+  "ecu": "IHKA46",
+  "job": "_RESULTS",
+  "arguments": "STATUS_ANALOGEINGAENGE",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.203,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ihka46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "30"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "IHKA46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUC_VERSORGUNG_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Spannungsversorgung AUC-Sensor"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUC_VERSORGUNG_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME30_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Klemme 30"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME30_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUC_HEIZUNG_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Spannungsversorgung Heizung AUC"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUC_HEIZUNG_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GEBLAESE_PWM_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "PWM-Geblaesesteuerspannung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GEBLAESE_PWM_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TINNEN_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Innentemperaturfuehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TINNEN_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad Celsius"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TVERDAMPFER_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Verdampfertemperaturfuehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TVERDAMPFER_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad Celsius"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUC_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Sensorsignal AUC"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUC_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Waermetauscherfuehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WT_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad Celsius"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME30G_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Klemme 30g"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME30G_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_UMSCHALTVENTIL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Status Umschaltventil"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_UMSCHALTVENTIL_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME15_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Klemme 15"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME15_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ABSPERRVENTIL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Status Absperrventil"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ABSPERRVENTIL_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TINNEN_SPANNUNG_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Innentemperaturfuehler Spannungswert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TINNEN_SPANNUNG_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DRUCKSENSOR_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Drucksensor"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DRUCKSENSOR_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "bar"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "TELEGRAMM"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    }
+  ]
+}

@@ -1,0 +1,771 @@
+!This program cannot be run in DOS mode.
+`Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+l$ VATAUAVAWH
+)|$pM
+H9\$0
+H9\$0H
+z'u%I
+(|$pH
+L$hH3
+A_A^A]A\^
+AVAWH
+D$hE3
+D$8L+
+D$XL+
+L$hH3
+SUVWH
+UVWATAUAVAWH
+A_A^A]A\_^]
+@USVWAVAWH
+A_A^_^[]
+@SUVWH
+VWAVH
+t$ WAVAWH
+ A_A^_
+SUATAUAWH
+@A_A]A\][
+@A_A]A\][
+|$ UATAUAVAWH
+H9\$Hu
+L$HE3
+L$HE3
+L$@E3
+L$PE3
+L$PE3
+u L;5
+D$HE3
+D$HE3
+L$@E3
+L$@E3
+\$@H;=
+L$HE3
+L$PE3
+L$HE3
+L$@H;
+L$@H;
+L$PE3
+t$XH9\$H
+D$HE3
+L$PE3
+H9|$@
+L$@E3
+|$@H;=
+L$PH;
+L$PH;
+H;=Lb
+H;=!`
+H;=y^
+H;=![
+t$hE3
+L$@H;
+L$PE3
+H;=-L
+H;=oI
+H;=dI
+t$pL9t$@
+L$@E3
+A_A^A]A\]
+@USVWAVH
+A^_^[]
+UWATAVAWH
+xSt[H
+x8t@H
+A_A^A\_]
+@USVWATAVAWH
+A_A^A\_^[]
+UVWATAUAVAWH
+D$ E3
+T$xE3
+L$ E3
+D$ E3
+L$ E3
+|$(E3
+ts~.H
+A_A^A]A\_^]
+H9H0u
+H9H0u
+@VWAVH
+u'9=cV
+@UVAUH
+|$ E3
+@tZH;
+|$ AVH
+@tbH;
+|$ ATAVAWH
+ A_A^A\
+t$ ATAVAWH
+D$0E3
+T$8E3
+D$0H9
+A_A^A\
+L$ UVWATAUAVAWH
+L$pff
+tTH98tLH
+0A_A^A]A\_^]
+@UAVH
+I94$tNL
+UVWAVAWH
+)|$`H
+)t$pH
+H9t$ 
+H9|$ 
+H9|$ H
+z&u$I
+(t$pH
+L$XH3
+(|$`H
+A_A^_^]
+|$ UAVAWH
+@A_A^]
+l$ AVH
+(t$0H
+(t$0H
+(t$0H
+(t$0H
+)t$0H
+(t$03
+(t$0H
+(t$0H
+ _^]H
+@t*L;
+\$ UVWATAWH
+ A_A\_^]
+ A_A\_^]
+SVWAUAVH
+`A^A]_^[
+`A^A]_^[
+`A^A]_^[
+\$ VH
+t$ WH
+|$ AVH
+H;=k\
+H;=)]
+L9Y A
+\$8E3
+UVWATAUAVAWH
+@A_A^A]A\_^]
+H;=QV
+\$0E3
+)t$0uxH
+(t$0H
+(t$03
+(t$0H
+(t$0H
+(t$0H
+(t$0H
+(t$03
+(t$0H
+(t$0H
+(t$0H
+(t$03
+(t$0H
+(t$0H
+(t$0H
+(t$0H
+SVATAUAVH
+|$xE3
+D$@H;
+L$hH3
+A^A]A\^[
+VATAUAWH
+HA_A]A\^
+l$@L#
+t$xfff
+HA_A]A\^
+VWATAVAWH
+0A_A^A\_^
+@SUWH
+WATAUAVAWH
+}%9t/
+0A_A^A]A\_
+@VWAWH
+ A__^
+ A__^
+ A__^
+tyH;5
+T$ E3
+|$@E3
+tqH;-c0
+T$ E3
+\$PH9B
+@SWAVH
+ A^_[
+H90t9H
+H;5@1
+ A^_[
+@UWATAWH
+D$0E3
+L$`H3
+A_A\_]
+Fp9Cxu
+VWAUAVAWH
+A_A^A]_^
+AVAWH
+l$Ht1H
+(A_A^
+(A_A^
+|$8H;
+|$ AVH
+VWAVH
+@A^_^
+@SVWH
+t$ WH
+C:\Users\REDACTED\ronin-suite\xdf_parser.c
+xdf_parser.py
+clean_math_equation
+xdf_parser.clean_math_equation
+eq_str
+evaluate_xdf_math
+xdf_parser.evaluate_xdf_math
+equation
+parse_int_val
+default
+xdf_parser.parse_int_val
+parse_xdf_file
+xdf_parser.parse_xdf_file
+filepath
+_apply_header_base_offset
+raw_addr
+xdf_parser.parse_xdf_file._apply_header_base_offset
+base_offset
+base_subtract
+xdf_parser.parse_xdf_file.genexpr
+genexpr
+_resolve_single_xdf_address
+bin_len
+xdf_parser._resolve_single_xdf_address
+platform
+normalize_table_for_binary
+xdf_parser.normalize_table_for_binary
+table
+xdf_parser.__pyx_scope_struct__parse_xdf_file
+xdf_parser.__pyx_scope_struct_1_genexpr
+xdf_parser
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+__loader__
+loader
+__file__
+origin
+__package__
+parent
+__path__
+submodule_search_locations
+Module 'xdf_parser' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+init xdf_parser
+name '%U' is not defined
+ while calling a Python object
+NULL result without error in PyObject_Call
+CythonUnboundCMethod
+%s() got multiple values for keyword argument '%U'
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)%s%U
+Expected %.42s, got %.200s
+Argument '%.200s' has incorrect type (expected %.5s, got %.200s)
+Expected %.5s, got %.200s
+float
+free variable '%s' referenced before assignment in enclosing scope
+unsupported operand type(s) for %.3s: '%.200s' and '%.200s'
+local variable '%s' referenced before assignment
+generator raised StopIteration
+raise: arg 3 must be a traceback or None
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+_cython_3_3_0
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+__module__
+_cython_3_3_0._common_types_metatype
+keywords must be strings
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+__defaults__ must be set to a tuple object
+changes to cyfunction.__defaults__ will not currently affect the values used in function calls
+__kwdefaults__ must be set to a dict object
+changes to cyfunction.__kwdefaults__ will not currently affect the values used in function calls
+__annotations__ must be set to a dict object
+ cyfunction __annotations__.__get__
+__annotate__ must return a dict
+cython __annotate__ called without 'self' argument
+ in cyfunction annotate
+__annotate__ cannot be deleted
+__annotate__ must be callable or None
+%.200s() %s (%zd given)
+%.200s() %s
+func_doc
+__doc__
+func_name
+__name__
+__qualname__
+func_dict
+__dict__
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__annotate__
+__dictoffset__
+__vectorcalloffset__
+__weaklistoffset__
+__annotate_cython__
+Placeholder __annotate__ function to allow 'functools.wraps' to work on Cython functions.
+__reduce__
+Bad call flags for CyFunction
+<cyfunction %U at %p>
+takes no arguments
+takes exactly one argument
+takes no keyword arguments
+unbound method %.200S() needs an argument
+needs an argument
+_cython_3_3_0.cython_function_or_method
+join() result is too long for a Python string
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+cannot create %.200s instances
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+cannot import name %S
+generator already executing
+generator ignored GeneratorExit
+throw takes between 1 and 3 positional arguments
+cannot pickle '%.200s' object
+send(arg) -> send 'arg' into generator,
+return next yielded value or raise StopIteration.
+throw
+throw(typ[,val[,tb]]) -> raise exception in generator,
+return next yielded value or raise StopIteration.
+close
+close() -> raise GeneratorExit inside generator.
+__reduce_ex__
+gi_yieldfrom
+object being iterated by 'yield from', or None
+gi_code
+name of the generator
+qualified name of the generator
+gi_frame
+Frame of the generator
+gi_running
+_cython_3_3_0.generator
+does not match
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+LZSS string data decompression failed
+Safely parse integer from string, supporting hex (0x...) or decimal.
+    Adjust custom XDF table addresses to match the working binary memory space.
+    Strictly idempotent: always normalizes from the immutable 'raw_xdf_addrs' snapshot
+    so offsets are never applied more than once.
+    Fails closed ('address_resolved': False) on ambiguous, negative, or out-of-bounds addresses.
+Normalize TunerPro equation string into valid Python expression.
+    Resolve a single XDF address into the target binary's buffer offset.
+    Returns (resolved_offset, error_reason). If resolution is ambiguous or invalid,
+    resolved_offset is None and error_reason explains why.
+    Parse a TunerPro XDF XML file into structured tables, constants, and categories.
+    Returns dictionary with:
+      - 'title': XDF definition title
+      - 'categories': List of category name strings
+      - 'tables': List of table dictionaries compatible with Calibration Table Editor
+      - 'constants': List of parsed XDFCONSTANT scalar dictionaries
+    If include_constants=True, 'tables' will also contain all parsed constants as 1x1 scalar tables.
+Universal TunerPro XDF XML Parser for Ronin Suite
+Zero external dependencies: uses Python standard library xml.etree.ElementTree.
+Parses TunerPro XDF files across BMW platforms (MS43, MS42, BMS46, MS45, MSD80).
+Extracts tables, breakpoints, categories, addresses, conversion equations, and dimensions.
+Evaluate TunerPro math expression with variable X.
+  bits);
+ only 8-
+ and 16
+re supp
+orted. b
+ytes for
+ BMS46 X
+DF layou)t
+address 
+normaliz_ationp
+. exceed
+s 256KB
+ROM boun
+(0x0400
+ry size 
+e the 
+window (
+expec
+ r;el
+..0x7FFF} 
+ full-z
+P3 83F
+Dwith
+`plicit
+ ECU p
+gram 
+`quir
+ROM).' X
+`exte
+i(' Y
+misswing
+lid dime
+nsions (
+).,-.
+XDFAXIS[
+@id='x']
+z']00
+.71506X0
+X0x0x014
+08?All C
+ategorie
+sAmbiguo
+ct[str, 
+Any]I
+at Cy
+delib;erh
+er than 
+PEP-484
+rejects 
+subclass
+es of bu
+iltin ty
+pes. If 
+'annKot
+rective:
+False.Op
+lars & L
+imitersT
+able 'Un
+resolv
+: [^a-zA
+-Z0-9]+
+_]+\bx\b
+g/htuple}[
+int],
+]xdf_p
+EOFFSET
+CATEGORY
+MEMCons
+tant_
+#Tree
+`lLis
+tMATH
+UnknownX
+TANTXDFH
+EADERXDF
+TABLE___
+xtRef__
+fu{nc
+odul!
+apply
+_header_
+base_off
+set_is_c
+oroutine
+j_xadj_y
+zall_
+syncio.W
+sattrib
+subtract
+o_elembo
+olc_idx
+2c_valca
+indexM
+memclean
+ebackclo
+secolsc
+_dictc
+customd
+title
+scde3sc
+d_xed_y
+existsz
+@floatge
+nexprge
+troothas%_
+nclude9_
+itemslOower
+Bzmaxmi
+nmmed
+count
+%isze
+flagsmx
+locals>.
+?popraw
+vaEl$
+return
+xryssa
+sends
+slugs
+plitexts{tr
+tbl_cocpy
+total
+ique_
+_reaso
+nupperu
+rvalu
+x_cntx_
+_prese
+lsb_fi
+igned
+xmlU.
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.pdata
+.rsrc$01
+.rsrc$02
+xdf_parser.cp311-win_amd64.pyd
+PyInit_xdf_parser
+PySequence_List
+PyBaseObject_Type
+_PyDict_NewPresized
+PyGC_Enable
+PyObject_SetAttr
+PyUnicode_InternFromString
+PyCFunction_Type
+PyOS_snprintf
+PyThreadState_Get
+PyExc_Exception
+PyException_GetTraceback
+PyErr_SetObject
+PyDict_SetDefault
+PyCode_NewEmpty
+PyErr_GivenExceptionMatches
+_PyObject_CallFunction_SizeT
+PyErr_WarnEx
+PyExc_RuntimeWarning
+PyThreadState_GetFrame
+PyFrame_New
+_Py_ascii_whitespace
+PyLong_AsSsize_t
+PyExc_KeyError
+Py_LeaveRecursiveCall
+PyBytes_AsString
+PyImport_ImportModuleLevelObject
+PyErr_NormalizeException
+PyObject_SelfIter
+PyErr_Occurred
+PyArg_ValidateKeywordArguments
+PyLong_FromSsize_t
+PyUnicode_DecodeUTF8
+PyList_Sort
+PyObject_GenericGetAttr
+PyUnicode_AsUTF8AndSize
+PyTraceBack_Here
+_PyThreadState_UncheckedGet
+PyExc_RuntimeError
+PyMethod_New
+PyObject_SetAttrString
+PyLong_FromLong
+PyObject_GC_UnTrack
+PyObject_Hash
+PyUnicode_Concat
+PyExc_UnboundLocalError
+PyErr_SetNone
+PyDict_GetItemWithError
+PyInterpreterState_GetID
+PyObject_GetAttr
+PyModule_GetName
+PyDict_Contains
+PyFloat_AsDouble
+PyObject_HasAttr
+_Py_NoneStruct
+PyTuple_New
+PySequence_Contains
+PyObject_GenericSetDict
+PyDict_SetItemString
+PyDict_Size
+PyLong_FromLongLong
+PyFloat_FromDouble
+PyGC_Disable
+PySet_Add
+PyExc_AttributeError
+PyTuple_GetSlice
+PyUnicode_New
+PyNumber_Multiply
+PyErr_SetString
+PyErr_WriteUnraisable
+PyObject_GetIter
+PyNumber_Add
+PyExc_ValueError
+PyUnicode_InternInPlace
+PyDict_Next
+PyErr_Format
+PyDict_Type
+PyObject_RichCompare
+PyTuple_Type
+_Py_FalseStruct
+PyImport_GetModule
+PyNumber_InPlaceAdd
+PyLong_FromDouble
+PyFloat_Type
+PyOS_string_to_double
+PyModule_NewObject
+PyMethod_Type
+PyLong_Type
+PyType_IsSubtype
+PyNumber_Subtract
+PyExc_OverflowError
+PyCode_NewWithPosOnlyArgs
+_Py_Dealloc
+PyTuple_GetItem
+PyImport_GetModuleDict
+PyModule_GetDict
+PyObject_Format
+PyErr_ExceptionMatches
+PyUnicode_FindChar
+PyNumber_And
+PyObject_GC_Del
+PyObject_GenericGetDict
+PyObject_ClearWeakRefs
+PyObject_Init
+PyObject_Vectorcall
+PyUnicode_FromFormat
+Py_Version
+PySet_New
+PyList_New
+PyObject_GC_IsFinalized
+PyImport_AddModule
+PyType_Ready
+PyUnicode_Contains
+PyObject_GetAttrString
+PyErr_Clear
+PyList_Append
+PyBytes_Type
+PyObject_RichCompareBool
+PyLong_AsDouble
+PyException_SetTraceback
+_PyObject_GenericGetAttrWithDict
+PyObject_VectorcallDict
+PyDict_SetItem
+PyDict_New
+PyUnicode_Type
+_PyUnicode_IsWhitespace
+PyObject_CallFinalizerFromDealloc
+_PyDict_GetItem_KnownHash
+PyObject_VectorcallMethod
+PyMem_Free
+PyExc_StopIteration
+PyCMethod_New
+PyList_Type
+PyErr_NoMemory
+PyDict_GetItemString
+PyObject_GetItem
+PyModuleDef_Init
+PyObject_GC_Track
+PyBytes_FromStringAndSize
+_Py_NotImplementedStruct
+PyNumber_Check
+PyDict_DelItem
+PyNumber_Long
+PyUnicode_Compare
+PyObject_IsSubclass
+PyExc_TypeError
+PyUnicode_Tailmatch
+PyType_FromModuleAndSpec
+PyMem_Realloc
+PyObject_IsTrue
+PyDict_Copy
+PyObject_Str
+PyExc_NameError
+PyTuple_Pack
+_PyByteArray_empty_string
+_PyUnicode_Ready
+PyCallable_Check
+PyMem_Malloc
+Py_EnterRecursiveCall
+PyExc_ImportError
+_Py_TrueStruct
+PyExc_SystemError
+_PyUnicode_FastCopyCharacters
+_PyObject_GC_New
+PyException_SetCause
+PyType_Modified
+PyTraceBack_Type
+PyMethodDescr_Type
+PyExc_GeneratorExit
+PyExc_FileNotFoundError
+PyUnicode_FromString
+PyObject_Call
+PyByteArray_Type
+PyNumber_Float
+PyType_Type
+PyUnicode_Substring
+PyUnicode_FromStringAndSize
+PyFloat_FromString
+PyIter_Check
+python311.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+IsProcessorFeaturePresent
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+DisableThreadLibraryCalls
+InitializeSListHead
+IsDebuggerPresent
+KERNEL32.dll
+strrchr
+__C_specific_handler
+__std_type_info_destroy_list
+memset
+VCRUNTIME140.dll
+_initterm
+_initterm_e
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_execute_onexit_table
+_cexit
+api-ms-win-crt-runtime-l1-1-0.dll
+memcmp
+memcpy
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+</assembly>

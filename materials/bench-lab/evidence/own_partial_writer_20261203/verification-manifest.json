@@ -1,0 +1,34 @@
+{
+  "scope": "First unchanged-calibration standard native bench trial validated; modified images and fast mode not qualified",
+  "production_sources": {
+    "src/PartialWrite.cs": "f0f6dd5c7dc21700096b2dc81ea3216931b15b6219af133b12672436ce322907",
+    "src/ProgrammingStream.cs": "79aca2f753601e907a5edac23ed42e232fcb7ffe0bad60972ace64b403bc82f7",
+    "src/FtdiProgramming.cs": "268e108f5ba633ea50d061b473cdd0f39acb910ccb688017010e451d9587431d",
+    "src/BenchWrite.cs": "57bcd02348be2216c87b3c31dd58933e0db415c6cbcbd143abfe3dab766a1efb",
+    "src/App.cs": "9308e5f34d702250ca150b4dc58f33caa5683e4cb035a5dad91cdf5ab60533ac",
+    "src/Protocol.cs": "532e368a65823ecf8ae68886f6490532bb564065ee4a461329239fd5209225e7",
+    "src/Ftdi.cs": "6d84144f3a2c6a00389483d35cc4fac08b469f0ba9220f9fd4ecc02583ee2456",
+    "src/Partial.cs": "9a04b09c6b33cf0307ccfa0ab74b0d2036e76ce0b59c7a4c86341978b16e1dcb",
+    "src/Full.cs": "628bf04d5d11a409fed672525038fe9ecd27831fea4c2e248e5e636fb74408a6",
+    "build.ps1": "effbc0a71e6bb882e3346612610b8c90ae230844dd842e4c30ed29ba550bf402"
+  },
+  "tests": {
+    "tests/PartialWriteTests.cs": "9979d8dcb767c02c3999f4c707ae92ae1502ececc02b920289a688a41cf75e19",
+    "tests/ProgrammingStreamTests.cs": "9e62eea47c5eca3b183d3e27553cb8730db5c340ebc21aa412696b452fcb8385",
+    "tests/FtdiProgrammingTests.cs": "b17f6fe10fbbdeda30b3442636d8bdbbcd6eda1956bf4366a46cb2824a09c42d",
+    "tests/prepare_native_write_fixture.py": "74dccacaee616e6d8d28133ab04c51abe3e07ca4e771e33fc1c4b303c2edc263",
+    "tests/fixtures/partial_write/native-standard.json": "4e1f5538ec8e005586a790c62163bd9e8b465098ed579043156f3cc23b0c1945",
+    "tests/results.txt": "1ccea77f4b1067d321abac5d73d1e7f17f4ae1612be85cd78a55d8c804737ac6"
+  },
+  "artifacts": {
+    "native-bench-capture.pcap": "7a95e0991bb8bc6d5b88633faffcad67bc1ec1f6d6fafba7a5364786c2eba825",
+    "capture-audit/native-verification.json": "8ca22137eaa66eb968f5e4c44692d7c1db188677929f28ac6e18edc607fed8f5",
+    "post-reset-verified/verification.json": "23fa93a12674330bd5867e929d6675224c373d5aad6fae49025373c9b2272717",
+    "post-reset-verified/readback-1.bin": "cf291dd1b497fdc55fbe165327680d34d75debf86134242e7d98b354c504885f",
+    "post-reset-verified/readback-2.bin": "cf291dd1b497fdc55fbe165327680d34d75debf86134242e7d98b354c504885f",
+    "usb-status-audit.json": "9516a62554d4c861060f2dfe354cdf1665c3a975249e4b793388bc8eeedf32a2"
+  },
+  "current_build_sha256": "8740130cb6d07253674a1cf39b410bdda81e929bb6928644a78a11bf4096d689",
+  "build_note": "Final rebuild adds regression assertions from the independently captured native trial; production sources unchanged since the real trial. The trial executable itself was not separately hashed before this rebuild.",
+  "test_result": "TOTAL PASSED: 2347"
+}

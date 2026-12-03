@@ -1,0 +1,1282 @@
+[
+  {
+    "command": 0,
+    "parameter_ffffc4": 1136,
+    "ds1_display_percent": 0.0
+  },
+  {
+    "command": 1,
+    "parameter_ffffc4": 1127,
+    "ds1_display_percent": 0.39062
+  },
+  {
+    "command": 2,
+    "parameter_ffffc4": 1122,
+    "ds1_display_percent": 0.78124
+  },
+  {
+    "command": 3,
+    "parameter_ffffc4": 1118,
+    "ds1_display_percent": 1.1718600000000001
+  },
+  {
+    "command": 4,
+    "parameter_ffffc4": 1113,
+    "ds1_display_percent": 1.56248
+  },
+  {
+    "command": 5,
+    "parameter_ffffc4": 1109,
+    "ds1_display_percent": 1.9531
+  },
+  {
+    "command": 6,
+    "parameter_ffffc4": 1104,
+    "ds1_display_percent": 2.3437200000000002
+  },
+  {
+    "command": 7,
+    "parameter_ffffc4": 1100,
+    "ds1_display_percent": 2.73434
+  },
+  {
+    "command": 8,
+    "parameter_ffffc4": 1096,
+    "ds1_display_percent": 3.12496
+  },
+  {
+    "command": 9,
+    "parameter_ffffc4": 1091,
+    "ds1_display_percent": 3.5155800000000004
+  },
+  {
+    "command": 10,
+    "parameter_ffffc4": 1087,
+    "ds1_display_percent": 3.9062
+  },
+  {
+    "command": 11,
+    "parameter_ffffc4": 1082,
+    "ds1_display_percent": 4.29682
+  },
+  {
+    "command": 12,
+    "parameter_ffffc4": 1078,
+    "ds1_display_percent": 4.6874400000000005
+  },
+  {
+    "command": 13,
+    "parameter_ffffc4": 1073,
+    "ds1_display_percent": 5.078060000000001
+  },
+  {
+    "command": 14,
+    "parameter_ffffc4": 1069,
+    "ds1_display_percent": 5.46868
+  },
+  {
+    "command": 15,
+    "parameter_ffffc4": 1065,
+    "ds1_display_percent": 5.8593
+  },
+  {
+    "command": 16,
+    "parameter_ffffc4": 1060,
+    "ds1_display_percent": 6.24992
+  },
+  {
+    "command": 17,
+    "parameter_ffffc4": 1056,
+    "ds1_display_percent": 6.6405400000000006
+  },
+  {
+    "command": 18,
+    "parameter_ffffc4": 1051,
+    "ds1_display_percent": 7.031160000000001
+  },
+  {
+    "command": 19,
+    "parameter_ffffc4": 1047,
+    "ds1_display_percent": 7.42178
+  },
+  {
+    "command": 20,
+    "parameter_ffffc4": 1042,
+    "ds1_display_percent": 7.8124
+  },
+  {
+    "command": 21,
+    "parameter_ffffc4": 1038,
+    "ds1_display_percent": 8.20302
+  },
+  {
+    "command": 22,
+    "parameter_ffffc4": 1033,
+    "ds1_display_percent": 8.59364
+  },
+  {
+    "command": 23,
+    "parameter_ffffc4": 1029,
+    "ds1_display_percent": 8.98426
+  },
+  {
+    "command": 24,
+    "parameter_ffffc4": 1025,
+    "ds1_display_percent": 9.374880000000001
+  },
+  {
+    "command": 25,
+    "parameter_ffffc4": 1020,
+    "ds1_display_percent": 9.765500000000001
+  },
+  {
+    "command": 26,
+    "parameter_ffffc4": 1016,
+    "ds1_display_percent": 10.156120000000001
+  },
+  {
+    "command": 27,
+    "parameter_ffffc4": 1011,
+    "ds1_display_percent": 10.54674
+  },
+  {
+    "command": 28,
+    "parameter_ffffc4": 1007,
+    "ds1_display_percent": 10.93736
+  },
+  {
+    "command": 29,
+    "parameter_ffffc4": 1002,
+    "ds1_display_percent": 11.32798
+  },
+  {
+    "command": 30,
+    "parameter_ffffc4": 998,
+    "ds1_display_percent": 11.7186
+  },
+  {
+    "command": 31,
+    "parameter_ffffc4": 994,
+    "ds1_display_percent": 12.10922
+  },
+  {
+    "command": 32,
+    "parameter_ffffc4": 989,
+    "ds1_display_percent": 12.49984
+  },
+  {
+    "command": 33,
+    "parameter_ffffc4": 985,
+    "ds1_display_percent": 12.890460000000001
+  },
+  {
+    "command": 34,
+    "parameter_ffffc4": 980,
+    "ds1_display_percent": 13.281080000000001
+  },
+  {
+    "command": 35,
+    "parameter_ffffc4": 976,
+    "ds1_display_percent": 13.671700000000001
+  },
+  {
+    "command": 36,
+    "parameter_ffffc4": 971,
+    "ds1_display_percent": 14.062320000000001
+  },
+  {
+    "command": 37,
+    "parameter_ffffc4": 967,
+    "ds1_display_percent": 14.452940000000002
+  },
+  {
+    "command": 38,
+    "parameter_ffffc4": 962,
+    "ds1_display_percent": 14.84356
+  },
+  {
+    "command": 39,
+    "parameter_ffffc4": 958,
+    "ds1_display_percent": 15.23418
+  },
+  {
+    "command": 40,
+    "parameter_ffffc4": 954,
+    "ds1_display_percent": 15.6248
+  },
+  {
+    "command": 41,
+    "parameter_ffffc4": 949,
+    "ds1_display_percent": 16.015420000000002
+  },
+  {
+    "command": 42,
+    "parameter_ffffc4": 945,
+    "ds1_display_percent": 16.40604
+  },
+  {
+    "command": 43,
+    "parameter_ffffc4": 940,
+    "ds1_display_percent": 16.79666
+  },
+  {
+    "command": 44,
+    "parameter_ffffc4": 936,
+    "ds1_display_percent": 17.18728
+  },
+  {
+    "command": 45,
+    "parameter_ffffc4": 931,
+    "ds1_display_percent": 17.5779
+  },
+  {
+    "command": 46,
+    "parameter_ffffc4": 927,
+    "ds1_display_percent": 17.96852
+  },
+  {
+    "command": 47,
+    "parameter_ffffc4": 923,
+    "ds1_display_percent": 18.35914
+  },
+  {
+    "command": 48,
+    "parameter_ffffc4": 918,
+    "ds1_display_percent": 18.749760000000002
+  },
+  {
+    "command": 49,
+    "parameter_ffffc4": 914,
+    "ds1_display_percent": 19.14038
+  },
+  {
+    "command": 50,
+    "parameter_ffffc4": 909,
+    "ds1_display_percent": 19.531000000000002
+  },
+  {
+    "command": 51,
+    "parameter_ffffc4": 905,
+    "ds1_display_percent": 19.92162
+  },
+  {
+    "command": 52,
+    "parameter_ffffc4": 900,
+    "ds1_display_percent": 20.312240000000003
+  },
+  {
+    "command": 53,
+    "parameter_ffffc4": 896,
+    "ds1_display_percent": 20.70286
+  },
+  {
+    "command": 54,
+    "parameter_ffffc4": 891,
+    "ds1_display_percent": 21.09348
+  },
+  {
+    "command": 55,
+    "parameter_ffffc4": 887,
+    "ds1_display_percent": 21.4841
+  },
+  {
+    "command": 56,
+    "parameter_ffffc4": 883,
+    "ds1_display_percent": 21.87472
+  },
+  {
+    "command": 57,
+    "parameter_ffffc4": 878,
+    "ds1_display_percent": 22.265340000000002
+  },
+  {
+    "command": 58,
+    "parameter_ffffc4": 874,
+    "ds1_display_percent": 22.65596
+  },
+  {
+    "command": 59,
+    "parameter_ffffc4": 869,
+    "ds1_display_percent": 23.046580000000002
+  },
+  {
+    "command": 60,
+    "parameter_ffffc4": 865,
+    "ds1_display_percent": 23.4372
+  },
+  {
+    "command": 61,
+    "parameter_ffffc4": 860,
+    "ds1_display_percent": 23.827820000000003
+  },
+  {
+    "command": 62,
+    "parameter_ffffc4": 856,
+    "ds1_display_percent": 24.21844
+  },
+  {
+    "command": 63,
+    "parameter_ffffc4": 852,
+    "ds1_display_percent": 24.609060000000003
+  },
+  {
+    "command": 64,
+    "parameter_ffffc4": 847,
+    "ds1_display_percent": 24.99968
+  },
+  {
+    "command": 65,
+    "parameter_ffffc4": 843,
+    "ds1_display_percent": 25.3903
+  },
+  {
+    "command": 66,
+    "parameter_ffffc4": 838,
+    "ds1_display_percent": 25.780920000000002
+  },
+  {
+    "command": 67,
+    "parameter_ffffc4": 834,
+    "ds1_display_percent": 26.17154
+  },
+  {
+    "command": 68,
+    "parameter_ffffc4": 829,
+    "ds1_display_percent": 26.562160000000002
+  },
+  {
+    "command": 69,
+    "parameter_ffffc4": 825,
+    "ds1_display_percent": 26.95278
+  },
+  {
+    "command": 70,
+    "parameter_ffffc4": 820,
+    "ds1_display_percent": 27.343400000000003
+  },
+  {
+    "command": 71,
+    "parameter_ffffc4": 816,
+    "ds1_display_percent": 27.73402
+  },
+  {
+    "command": 72,
+    "parameter_ffffc4": 812,
+    "ds1_display_percent": 28.124640000000003
+  },
+  {
+    "command": 73,
+    "parameter_ffffc4": 807,
+    "ds1_display_percent": 28.51526
+  },
+  {
+    "command": 74,
+    "parameter_ffffc4": 803,
+    "ds1_display_percent": 28.905880000000003
+  },
+  {
+    "command": 75,
+    "parameter_ffffc4": 798,
+    "ds1_display_percent": 29.2965
+  },
+  {
+    "command": 76,
+    "parameter_ffffc4": 794,
+    "ds1_display_percent": 29.68712
+  },
+  {
+    "command": 77,
+    "parameter_ffffc4": 789,
+    "ds1_display_percent": 30.077740000000002
+  },
+  {
+    "command": 78,
+    "parameter_ffffc4": 785,
+    "ds1_display_percent": 30.46836
+  },
+  {
+    "command": 79,
+    "parameter_ffffc4": 781,
+    "ds1_display_percent": 30.858980000000003
+  },
+  {
+    "command": 80,
+    "parameter_ffffc4": 776,
+    "ds1_display_percent": 31.2496
+  },
+  {
+    "command": 81,
+    "parameter_ffffc4": 772,
+    "ds1_display_percent": 31.640220000000003
+  },
+  {
+    "command": 82,
+    "parameter_ffffc4": 767,
+    "ds1_display_percent": 32.030840000000005
+  },
+  {
+    "command": 83,
+    "parameter_ffffc4": 763,
+    "ds1_display_percent": 32.42146
+  },
+  {
+    "command": 84,
+    "parameter_ffffc4": 758,
+    "ds1_display_percent": 32.81208
+  },
+  {
+    "command": 85,
+    "parameter_ffffc4": 754,
+    "ds1_display_percent": 33.2027
+  },
+  {
+    "command": 86,
+    "parameter_ffffc4": 749,
+    "ds1_display_percent": 33.59332
+  },
+  {
+    "command": 87,
+    "parameter_ffffc4": 745,
+    "ds1_display_percent": 33.983940000000004
+  },
+  {
+    "command": 88,
+    "parameter_ffffc4": 741,
+    "ds1_display_percent": 34.37456
+  },
+  {
+    "command": 89,
+    "parameter_ffffc4": 736,
+    "ds1_display_percent": 34.76518
+  },
+  {
+    "command": 90,
+    "parameter_ffffc4": 732,
+    "ds1_display_percent": 35.1558
+  },
+  {
+    "command": 91,
+    "parameter_ffffc4": 727,
+    "ds1_display_percent": 35.546420000000005
+  },
+  {
+    "command": 92,
+    "parameter_ffffc4": 723,
+    "ds1_display_percent": 35.93704
+  },
+  {
+    "command": 93,
+    "parameter_ffffc4": 718,
+    "ds1_display_percent": 36.32766
+  },
+  {
+    "command": 94,
+    "parameter_ffffc4": 714,
+    "ds1_display_percent": 36.71828
+  },
+  {
+    "command": 95,
+    "parameter_ffffc4": 710,
+    "ds1_display_percent": 37.108900000000006
+  },
+  {
+    "command": 96,
+    "parameter_ffffc4": 705,
+    "ds1_display_percent": 37.499520000000004
+  },
+  {
+    "command": 97,
+    "parameter_ffffc4": 701,
+    "ds1_display_percent": 37.89014
+  },
+  {
+    "command": 98,
+    "parameter_ffffc4": 696,
+    "ds1_display_percent": 38.28076
+  },
+  {
+    "command": 99,
+    "parameter_ffffc4": 692,
+    "ds1_display_percent": 38.67138
+  },
+  {
+    "command": 100,
+    "parameter_ffffc4": 687,
+    "ds1_display_percent": 39.062000000000005
+  },
+  {
+    "command": 101,
+    "parameter_ffffc4": 683,
+    "ds1_display_percent": 39.45262
+  },
+  {
+    "command": 102,
+    "parameter_ffffc4": 678,
+    "ds1_display_percent": 39.84324
+  },
+  {
+    "command": 103,
+    "parameter_ffffc4": 674,
+    "ds1_display_percent": 40.23386
+  },
+  {
+    "command": 104,
+    "parameter_ffffc4": 670,
+    "ds1_display_percent": 40.624480000000005
+  },
+  {
+    "command": 105,
+    "parameter_ffffc4": 665,
+    "ds1_display_percent": 41.015100000000004
+  },
+  {
+    "command": 106,
+    "parameter_ffffc4": 661,
+    "ds1_display_percent": 41.40572
+  },
+  {
+    "command": 107,
+    "parameter_ffffc4": 656,
+    "ds1_display_percent": 41.79634
+  },
+  {
+    "command": 108,
+    "parameter_ffffc4": 652,
+    "ds1_display_percent": 42.18696
+  },
+  {
+    "command": 109,
+    "parameter_ffffc4": 647,
+    "ds1_display_percent": 42.577580000000005
+  },
+  {
+    "command": 110,
+    "parameter_ffffc4": 643,
+    "ds1_display_percent": 42.9682
+  },
+  {
+    "command": 111,
+    "parameter_ffffc4": 639,
+    "ds1_display_percent": 43.35882
+  },
+  {
+    "command": 112,
+    "parameter_ffffc4": 634,
+    "ds1_display_percent": 43.74944
+  },
+  {
+    "command": 113,
+    "parameter_ffffc4": 630,
+    "ds1_display_percent": 44.140060000000005
+  },
+  {
+    "command": 114,
+    "parameter_ffffc4": 625,
+    "ds1_display_percent": 44.530680000000004
+  },
+  {
+    "command": 115,
+    "parameter_ffffc4": 621,
+    "ds1_display_percent": 44.9213
+  },
+  {
+    "command": 116,
+    "parameter_ffffc4": 616,
+    "ds1_display_percent": 45.31192
+  },
+  {
+    "command": 117,
+    "parameter_ffffc4": 612,
+    "ds1_display_percent": 45.702540000000006
+  },
+  {
+    "command": 118,
+    "parameter_ffffc4": 607,
+    "ds1_display_percent": 46.093160000000005
+  },
+  {
+    "command": 119,
+    "parameter_ffffc4": 603,
+    "ds1_display_percent": 46.48378
+  },
+  {
+    "command": 120,
+    "parameter_ffffc4": 599,
+    "ds1_display_percent": 46.8744
+  },
+  {
+    "command": 121,
+    "parameter_ffffc4": 594,
+    "ds1_display_percent": 47.26502
+  },
+  {
+    "command": 122,
+    "parameter_ffffc4": 590,
+    "ds1_display_percent": 47.655640000000005
+  },
+  {
+    "command": 123,
+    "parameter_ffffc4": 585,
+    "ds1_display_percent": 48.046260000000004
+  },
+  {
+    "command": 124,
+    "parameter_ffffc4": 581,
+    "ds1_display_percent": 48.43688
+  },
+  {
+    "command": 125,
+    "parameter_ffffc4": 576,
+    "ds1_display_percent": 48.8275
+  },
+  {
+    "command": 126,
+    "parameter_ffffc4": 572,
+    "ds1_display_percent": 49.218120000000006
+  },
+  {
+    "command": 127,
+    "parameter_ffffc4": 568,
+    "ds1_display_percent": 49.608740000000004
+  },
+  {
+    "command": 128,
+    "parameter_ffffc4": 563,
+    "ds1_display_percent": 49.99936
+  },
+  {
+    "command": 129,
+    "parameter_ffffc4": 559,
+    "ds1_display_percent": 50.38998
+  },
+  {
+    "command": 130,
+    "parameter_ffffc4": 554,
+    "ds1_display_percent": 50.7806
+  },
+  {
+    "command": 131,
+    "parameter_ffffc4": 550,
+    "ds1_display_percent": 51.171220000000005
+  },
+  {
+    "command": 132,
+    "parameter_ffffc4": 545,
+    "ds1_display_percent": 51.561840000000004
+  },
+  {
+    "command": 133,
+    "parameter_ffffc4": 541,
+    "ds1_display_percent": 51.95246
+  },
+  {
+    "command": 134,
+    "parameter_ffffc4": 536,
+    "ds1_display_percent": 52.34308
+  },
+  {
+    "command": 135,
+    "parameter_ffffc4": 532,
+    "ds1_display_percent": 52.733700000000006
+  },
+  {
+    "command": 136,
+    "parameter_ffffc4": 528,
+    "ds1_display_percent": 53.124320000000004
+  },
+  {
+    "command": 137,
+    "parameter_ffffc4": 523,
+    "ds1_display_percent": 53.51494
+  },
+  {
+    "command": 138,
+    "parameter_ffffc4": 519,
+    "ds1_display_percent": 53.90556
+  },
+  {
+    "command": 139,
+    "parameter_ffffc4": 514,
+    "ds1_display_percent": 54.29618
+  },
+  {
+    "command": 140,
+    "parameter_ffffc4": 510,
+    "ds1_display_percent": 54.686800000000005
+  },
+  {
+    "command": 141,
+    "parameter_ffffc4": 505,
+    "ds1_display_percent": 55.077420000000004
+  },
+  {
+    "command": 142,
+    "parameter_ffffc4": 501,
+    "ds1_display_percent": 55.46804
+  },
+  {
+    "command": 143,
+    "parameter_ffffc4": 497,
+    "ds1_display_percent": 55.85866
+  },
+  {
+    "command": 144,
+    "parameter_ffffc4": 492,
+    "ds1_display_percent": 56.249280000000006
+  },
+  {
+    "command": 145,
+    "parameter_ffffc4": 488,
+    "ds1_display_percent": 56.639900000000004
+  },
+  {
+    "command": 146,
+    "parameter_ffffc4": 483,
+    "ds1_display_percent": 57.03052
+  },
+  {
+    "command": 147,
+    "parameter_ffffc4": 479,
+    "ds1_display_percent": 57.42114
+  },
+  {
+    "command": 148,
+    "parameter_ffffc4": 474,
+    "ds1_display_percent": 57.81176000000001
+  },
+  {
+    "command": 149,
+    "parameter_ffffc4": 470,
+    "ds1_display_percent": 58.202380000000005
+  },
+  {
+    "command": 150,
+    "parameter_ffffc4": 465,
+    "ds1_display_percent": 58.593
+  },
+  {
+    "command": 151,
+    "parameter_ffffc4": 461,
+    "ds1_display_percent": 58.98362
+  },
+  {
+    "command": 152,
+    "parameter_ffffc4": 457,
+    "ds1_display_percent": 59.37424
+  },
+  {
+    "command": 153,
+    "parameter_ffffc4": 452,
+    "ds1_display_percent": 59.764860000000006
+  },
+  {
+    "command": 154,
+    "parameter_ffffc4": 448,
+    "ds1_display_percent": 60.155480000000004
+  },
+  {
+    "command": 155,
+    "parameter_ffffc4": 443,
+    "ds1_display_percent": 60.5461
+  },
+  {
+    "command": 156,
+    "parameter_ffffc4": 439,
+    "ds1_display_percent": 60.93672
+  },
+  {
+    "command": 157,
+    "parameter_ffffc4": 434,
+    "ds1_display_percent": 61.32734000000001
+  },
+  {
+    "command": 158,
+    "parameter_ffffc4": 430,
+    "ds1_display_percent": 61.717960000000005
+  },
+  {
+    "command": 159,
+    "parameter_ffffc4": 426,
+    "ds1_display_percent": 62.10858
+  },
+  {
+    "command": 160,
+    "parameter_ffffc4": 421,
+    "ds1_display_percent": 62.4992
+  },
+  {
+    "command": 161,
+    "parameter_ffffc4": 417,
+    "ds1_display_percent": 62.88982
+  },
+  {
+    "command": 162,
+    "parameter_ffffc4": 412,
+    "ds1_display_percent": 63.280440000000006
+  },
+  {
+    "command": 163,
+    "parameter_ffffc4": 408,
+    "ds1_display_percent": 63.671060000000004
+  },
+  {
+    "command": 164,
+    "parameter_ffffc4": 403,
+    "ds1_display_percent": 64.06168000000001
+  },
+  {
+    "command": 165,
+    "parameter_ffffc4": 399,
+    "ds1_display_percent": 64.45230000000001
+  },
+  {
+    "command": 166,
+    "parameter_ffffc4": 394,
+    "ds1_display_percent": 64.84292
+  },
+  {
+    "command": 167,
+    "parameter_ffffc4": 390,
+    "ds1_display_percent": 65.23354
+  },
+  {
+    "command": 168,
+    "parameter_ffffc4": 386,
+    "ds1_display_percent": 65.62416
+  },
+  {
+    "command": 169,
+    "parameter_ffffc4": 381,
+    "ds1_display_percent": 66.01478
+  },
+  {
+    "command": 170,
+    "parameter_ffffc4": 377,
+    "ds1_display_percent": 66.4054
+  },
+  {
+    "command": 171,
+    "parameter_ffffc4": 372,
+    "ds1_display_percent": 66.79602
+  },
+  {
+    "command": 172,
+    "parameter_ffffc4": 368,
+    "ds1_display_percent": 67.18664
+  },
+  {
+    "command": 173,
+    "parameter_ffffc4": 363,
+    "ds1_display_percent": 67.57726000000001
+  },
+  {
+    "command": 174,
+    "parameter_ffffc4": 359,
+    "ds1_display_percent": 67.96788000000001
+  },
+  {
+    "command": 175,
+    "parameter_ffffc4": 355,
+    "ds1_display_percent": 68.3585
+  },
+  {
+    "command": 176,
+    "parameter_ffffc4": 350,
+    "ds1_display_percent": 68.74912
+  },
+  {
+    "command": 177,
+    "parameter_ffffc4": 346,
+    "ds1_display_percent": 69.13974
+  },
+  {
+    "command": 178,
+    "parameter_ffffc4": 341,
+    "ds1_display_percent": 69.53036
+  },
+  {
+    "command": 179,
+    "parameter_ffffc4": 337,
+    "ds1_display_percent": 69.92098
+  },
+  {
+    "command": 180,
+    "parameter_ffffc4": 332,
+    "ds1_display_percent": 70.3116
+  },
+  {
+    "command": 181,
+    "parameter_ffffc4": 328,
+    "ds1_display_percent": 70.70222000000001
+  },
+  {
+    "command": 182,
+    "parameter_ffffc4": 323,
+    "ds1_display_percent": 71.09284000000001
+  },
+  {
+    "command": 183,
+    "parameter_ffffc4": 319,
+    "ds1_display_percent": 71.48346000000001
+  },
+  {
+    "command": 184,
+    "parameter_ffffc4": 315,
+    "ds1_display_percent": 71.87408
+  },
+  {
+    "command": 185,
+    "parameter_ffffc4": 310,
+    "ds1_display_percent": 72.2647
+  },
+  {
+    "command": 186,
+    "parameter_ffffc4": 306,
+    "ds1_display_percent": 72.65532
+  },
+  {
+    "command": 187,
+    "parameter_ffffc4": 301,
+    "ds1_display_percent": 73.04594
+  },
+  {
+    "command": 188,
+    "parameter_ffffc4": 297,
+    "ds1_display_percent": 73.43656
+  },
+  {
+    "command": 189,
+    "parameter_ffffc4": 292,
+    "ds1_display_percent": 73.82718
+  },
+  {
+    "command": 190,
+    "parameter_ffffc4": 288,
+    "ds1_display_percent": 74.21780000000001
+  },
+  {
+    "command": 191,
+    "parameter_ffffc4": 284,
+    "ds1_display_percent": 74.60842000000001
+  },
+  {
+    "command": 192,
+    "parameter_ffffc4": 279,
+    "ds1_display_percent": 74.99904000000001
+  },
+  {
+    "command": 193,
+    "parameter_ffffc4": 275,
+    "ds1_display_percent": 75.38966
+  },
+  {
+    "command": 194,
+    "parameter_ffffc4": 270,
+    "ds1_display_percent": 75.78028
+  },
+  {
+    "command": 195,
+    "parameter_ffffc4": 266,
+    "ds1_display_percent": 76.1709
+  },
+  {
+    "command": 196,
+    "parameter_ffffc4": 261,
+    "ds1_display_percent": 76.56152
+  },
+  {
+    "command": 197,
+    "parameter_ffffc4": 257,
+    "ds1_display_percent": 76.95214
+  },
+  {
+    "command": 198,
+    "parameter_ffffc4": 252,
+    "ds1_display_percent": 77.34276
+  },
+  {
+    "command": 199,
+    "parameter_ffffc4": 248,
+    "ds1_display_percent": 77.73338000000001
+  },
+  {
+    "command": 200,
+    "parameter_ffffc4": 244,
+    "ds1_display_percent": 78.12400000000001
+  },
+  {
+    "command": 201,
+    "parameter_ffffc4": 239,
+    "ds1_display_percent": 78.51462000000001
+  },
+  {
+    "command": 202,
+    "parameter_ffffc4": 235,
+    "ds1_display_percent": 78.90524
+  },
+  {
+    "command": 203,
+    "parameter_ffffc4": 230,
+    "ds1_display_percent": 79.29586
+  },
+  {
+    "command": 204,
+    "parameter_ffffc4": 226,
+    "ds1_display_percent": 79.68648
+  },
+  {
+    "command": 205,
+    "parameter_ffffc4": 221,
+    "ds1_display_percent": 80.0771
+  },
+  {
+    "command": 206,
+    "parameter_ffffc4": 217,
+    "ds1_display_percent": 80.46772
+  },
+  {
+    "command": 207,
+    "parameter_ffffc4": 213,
+    "ds1_display_percent": 80.85834
+  },
+  {
+    "command": 208,
+    "parameter_ffffc4": 208,
+    "ds1_display_percent": 81.24896000000001
+  },
+  {
+    "command": 209,
+    "parameter_ffffc4": 204,
+    "ds1_display_percent": 81.63958000000001
+  },
+  {
+    "command": 210,
+    "parameter_ffffc4": 199,
+    "ds1_display_percent": 82.03020000000001
+  },
+  {
+    "command": 211,
+    "parameter_ffffc4": 195,
+    "ds1_display_percent": 82.42082
+  },
+  {
+    "command": 212,
+    "parameter_ffffc4": 190,
+    "ds1_display_percent": 82.81144
+  },
+  {
+    "command": 213,
+    "parameter_ffffc4": 186,
+    "ds1_display_percent": 83.20206
+  },
+  {
+    "command": 214,
+    "parameter_ffffc4": 181,
+    "ds1_display_percent": 83.59268
+  },
+  {
+    "command": 215,
+    "parameter_ffffc4": 177,
+    "ds1_display_percent": 83.9833
+  },
+  {
+    "command": 216,
+    "parameter_ffffc4": 173,
+    "ds1_display_percent": 84.37392
+  },
+  {
+    "command": 217,
+    "parameter_ffffc4": 168,
+    "ds1_display_percent": 84.76454000000001
+  },
+  {
+    "command": 218,
+    "parameter_ffffc4": 164,
+    "ds1_display_percent": 85.15516000000001
+  },
+  {
+    "command": 219,
+    "parameter_ffffc4": 159,
+    "ds1_display_percent": 85.54578000000001
+  },
+  {
+    "command": 220,
+    "parameter_ffffc4": 155,
+    "ds1_display_percent": 85.9364
+  },
+  {
+    "command": 221,
+    "parameter_ffffc4": 150,
+    "ds1_display_percent": 86.32702
+  },
+  {
+    "command": 222,
+    "parameter_ffffc4": 146,
+    "ds1_display_percent": 86.71764
+  },
+  {
+    "command": 223,
+    "parameter_ffffc4": 142,
+    "ds1_display_percent": 87.10826
+  },
+  {
+    "command": 224,
+    "parameter_ffffc4": 137,
+    "ds1_display_percent": 87.49888
+  },
+  {
+    "command": 225,
+    "parameter_ffffc4": 133,
+    "ds1_display_percent": 87.8895
+  },
+  {
+    "command": 226,
+    "parameter_ffffc4": 128,
+    "ds1_display_percent": 88.28012000000001
+  },
+  {
+    "command": 227,
+    "parameter_ffffc4": 124,
+    "ds1_display_percent": 88.67074000000001
+  },
+  {
+    "command": 228,
+    "parameter_ffffc4": 119,
+    "ds1_display_percent": 89.06136000000001
+  },
+  {
+    "command": 229,
+    "parameter_ffffc4": 115,
+    "ds1_display_percent": 89.45198
+  },
+  {
+    "command": 230,
+    "parameter_ffffc4": 110,
+    "ds1_display_percent": 89.8426
+  },
+  {
+    "command": 231,
+    "parameter_ffffc4": 106,
+    "ds1_display_percent": 90.23322
+  },
+  {
+    "command": 232,
+    "parameter_ffffc4": 102,
+    "ds1_display_percent": 90.62384
+  },
+  {
+    "command": 233,
+    "parameter_ffffc4": 97,
+    "ds1_display_percent": 91.01446
+  },
+  {
+    "command": 234,
+    "parameter_ffffc4": 93,
+    "ds1_display_percent": 91.40508000000001
+  },
+  {
+    "command": 235,
+    "parameter_ffffc4": 88,
+    "ds1_display_percent": 91.79570000000001
+  },
+  {
+    "command": 236,
+    "parameter_ffffc4": 84,
+    "ds1_display_percent": 92.18632000000001
+  },
+  {
+    "command": 237,
+    "parameter_ffffc4": 79,
+    "ds1_display_percent": 92.57694000000001
+  },
+  {
+    "command": 238,
+    "parameter_ffffc4": 75,
+    "ds1_display_percent": 92.96756
+  },
+  {
+    "command": 239,
+    "parameter_ffffc4": 71,
+    "ds1_display_percent": 93.35818
+  },
+  {
+    "command": 240,
+    "parameter_ffffc4": 66,
+    "ds1_display_percent": 93.7488
+  },
+  {
+    "command": 241,
+    "parameter_ffffc4": 62,
+    "ds1_display_percent": 94.13942
+  },
+  {
+    "command": 242,
+    "parameter_ffffc4": 57,
+    "ds1_display_percent": 94.53004
+  },
+  {
+    "command": 243,
+    "parameter_ffffc4": 53,
+    "ds1_display_percent": 94.92066000000001
+  },
+  {
+    "command": 244,
+    "parameter_ffffc4": 48,
+    "ds1_display_percent": 95.31128000000001
+  },
+  {
+    "command": 245,
+    "parameter_ffffc4": 44,
+    "ds1_display_percent": 95.70190000000001
+  },
+  {
+    "command": 246,
+    "parameter_ffffc4": 39,
+    "ds1_display_percent": 96.09252000000001
+  },
+  {
+    "command": 247,
+    "parameter_ffffc4": 35,
+    "ds1_display_percent": 96.48314
+  },
+  {
+    "command": 248,
+    "parameter_ffffc4": 31,
+    "ds1_display_percent": 96.87376
+  },
+  {
+    "command": 249,
+    "parameter_ffffc4": 26,
+    "ds1_display_percent": 97.26438
+  },
+  {
+    "command": 250,
+    "parameter_ffffc4": 22,
+    "ds1_display_percent": 97.655
+  },
+  {
+    "command": 251,
+    "parameter_ffffc4": 17,
+    "ds1_display_percent": 98.04562
+  },
+  {
+    "command": 252,
+    "parameter_ffffc4": 13,
+    "ds1_display_percent": 98.43624000000001
+  },
+  {
+    "command": 253,
+    "parameter_ffffc4": 8,
+    "ds1_display_percent": 98.82686000000001
+  },
+  {
+    "command": 254,
+    "parameter_ffffc4": 4,
+    "ds1_display_percent": 99.21748000000001
+  },
+  {
+    "command": 255,
+    "parameter_ffffc4": 0,
+    "ds1_display_percent": 99.60810000000001
+  }
+]

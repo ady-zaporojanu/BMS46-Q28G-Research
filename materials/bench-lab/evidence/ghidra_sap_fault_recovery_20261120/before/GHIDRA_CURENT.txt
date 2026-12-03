@@ -1,0 +1,34 @@
+PROIECT GHIDRA CURENT — Q28G — 20.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_sap_watchdog_reload_20261120/project/Q28G_SAP_Watchdog_Reload.gpr
+Păstrează alături directorul Q28G_SAP_Watchdog_Reload.rep.
+Program intern: Q28G_SAP_reset_dispatch_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_SAP_watchdog_reload_annotated.gzf
+SHA-256 arhivă: 2706f81c81df2a126a5b50c1746d374a3168243613d7358a9ccb86c0de7dc048
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-watchdog-reload.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-watchdog-reload-project-verification.json
+Situația SAP: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-coverage-and-open-items.md
+
+1.745 de cazuri PASS, 2.807 de invocări native de nivel superior și funcțiile copil originale.
+Șapte secvențe integrate producător/watchdog. Fără înlocuirea funcțiilor apelate.
+Rutina1B3E6:157/157 instrucțiuni; watchdog1B636:38/38; CH0:84/310 în această suită.
+Șapte comentarii noi, fără redenumiri; toate758 funcțiile,45.168 instrucțiunile
+și4.751 înregistrări de comentarii precedente păstrate.
+Export/reimport separat PASS. Repository:487 fișiere sursă/383 materiale PASS.
+git diff --check PASS. ROM neschimbat.
+
+Confirmări:
+- Intrarea CH0 calificată execută resetarea completă, apoi reîncarcă8360 cu120.
+- Reîncărcarea din perioada8362: ((P >> 11) + 4) &255; revine la0 la depășirea octetului.
+- Prima etapă salvează timpul fără reîncărcare; următoarea folosește delta*250,
+  etapele ulterioare folosesc captura*2, cu aritmetică32bit.
+- Reîncărcarea înainte de fiecare tick amână resetarea în secvența verificată.
+- Setupul CH1 pune82D8=255 dar inhibă numărătoarea; dispatcherul verificat o deblochează.
+- Cele patru înregistrări CH6..9 și cererea96A8 pot declanșa ieșirea din modul special.
+
+Acestea sunt stări comune de recuperare a canalelor, nu setări specifice activării SAP.
+Legătura SAP este resetarea1BC48 ->1B8D4. Nu s-a modificat firmware-ul și nu s-a accesat ECU.
+Limite: TPU modelat, porturi RAM, CPU M68020 în harness; nu temporizare fizică/IRQ.
+Urmează scrierile96A8/980C, a doua intrare CH0 la1A976 și ceilalți apelanți1BC48.
+Posibilitatea fizică a plafonării rampei SAP rămâne nedovedită. Nimic publicat în acest pas.

@@ -1,0 +1,1121 @@
+{
+  "time": "2026-11-17T16:13:59.337630",
+  "ecu": "BMS46DS0",
+  "job": "_RESULTS",
+  "arguments": "FS_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.5,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "bms46ds0"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "76"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "BMS46DS0"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART_ANZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehlerarten des SG"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW_ANZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Umweltbedingungen des einzelnen Fehlers"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ANZ_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der gespeicherten Fehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ORT_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlercode des SG als Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ORT_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlercode des SG als Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_HFK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Haeufigkeit des einzelnen Fehlers"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_LZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerlogistikzaehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART1_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 1 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART1_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 1 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART2_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 2 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART2_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 2 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART3_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 3 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART3_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 3 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART4_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 4 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART4_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 4 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART5_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 5 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART5_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 5 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART6_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 6 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART6_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 6 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART7_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 7 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART7_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 7 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART8_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 8 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART8_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart 8  Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_VORHANDEN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Statusbit Fehler vorhanden"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART_BYTE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerartbyte als Rohwert ausgeben"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 1 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 1 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 1 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 1 Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW2_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 2 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW2_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 2 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW2_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 2 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW2_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 2 Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW3_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 3 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW3_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 3 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW3_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 3 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW3_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 3 Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW4_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 4 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW4_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 4 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW4_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 1 Umweltbedingung 4 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW4_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz  1 Umweltbedingung 4  Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW5_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 1 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW5_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 1 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW5_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 1 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW5_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz  2 Umweltbedingung 1  Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW6_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 2 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW6_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 2 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW6_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 2 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW6_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz  2 Umweltbedingung 2  Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW7_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 3 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW7_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 3 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW7_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 3 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW7_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz  2 Umweltbedingung 3  Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW8_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 4 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW8_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 4 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW8_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 2 Umweltbedingung 4 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW8_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz  2 Umweltbedingung 4  Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW9_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 1 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW9_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 1 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW9_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 1 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW9_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 1  Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW10_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 2 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW10_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 2 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW10_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 2 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW10_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz  3 Umweltbedingung 2  Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW11_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 3 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW11_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 3 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW11_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 3 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW11_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz  3 Umweltbedingung 3  Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW12_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 4 Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW12_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 4 Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW12_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 4 Einheit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW12_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Satz 3 Umweltbedingung 4  Wert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_HEX_CODE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hexdump des Fehlersatzes"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW_SATZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Umweltsaetze , Steuerung der Anzeige in der Applikation "
+      }
+    }
+  ]
+}

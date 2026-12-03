@@ -1,0 +1,13 @@
+{
+  "native_result": "native-output-phase.json",
+  "native_result_sha256": "1002e8cb5fc8adaa544c27753c157eb4a47f2d04d5fb5d4327a37ba6015ac5b3",
+  "coverage": [
+    {
+      "function": "00019F96",
+      "instructions": 67,
+      "executed": 67,
+      "missing": []
+    }
+  ],
+  "scope": "Complete19F96 and real producer integration without call stubs; channels6..9 and memory-backed registers only. Not physical timing validation or exhaustive state-space proof."
+}

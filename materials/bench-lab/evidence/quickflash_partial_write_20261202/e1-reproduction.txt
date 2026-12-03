@@ -1,0 +1,2 @@
+Input decimal: 1749; hexadecimal: 6D5; string length: 3
+Reproduced: ArgumentOutOfRangeException; HRESULT=0x80131502; parameter=length

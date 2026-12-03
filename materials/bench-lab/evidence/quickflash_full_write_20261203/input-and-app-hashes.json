@@ -1,0 +1,12 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "79AEE1F7E6BD1F132C09FF39700ECF0C8754E0D77DD604D68C8ADC8EA932B0B5",
+    "Path": "D:\\BMW Lab\\evidence\\quickflash_full_write_20261203\\UNCHANGED_0000001_full_logical.bin"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "C08337D979D225430A9353C1F7B8B09F36375861771D2A31D69489C6121B7EEB",
+    "Path": "C:\\Users\\REDACTED\\Downloads\\BMS46-Quickflash-uz3ise\\BMS46 Quickflash\\BMS46 Quickflash.exe"
+  }
+]

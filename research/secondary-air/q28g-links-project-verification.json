@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "canonical_rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "immediate_predecessor_comments_preserved": 4543,
+  "immediate_predecessor_functions_preserved": 758,
+  "functions_preserved": 757,
+  "functions_in_result": 758,
+  "instructions_preserved": 45164,
+  "prior_comments_preserved": 4531,
+  "sap_note_count": 48,
+  "sap_integration_note_count": 24,
+  "sap_lifecycle_note_count": 22,
+  "sap_links_note_count": 74,
+  "previous_functions_preserved": 757,
+  "added_function_candidates": [
+    "0002abcc"
+  ],
+  "new_disassembly_instruction_addresses": [
+    "0002abcc",
+    "0002abd2",
+    "0002abdc",
+    "0002abe6"
+  ],
+  "renamed_functions": [
+    {
+      "address": "000190b6",
+      "old": "command_Secondary_Air_Valve",
+      "new": "SAP_Pump_TPU14_Command"
+    },
+    {
+      "address": "00025068",
+      "old": "PROVISIONAL_CAL_CONSUMER_025068",
+      "new": "SAP_SystemTest_Start"
+    },
+    {
+      "address": "000250ae",
+      "old": "callback_000250ae",
+      "new": "SAP_SystemTest_Stop"
+    },
+    {
+      "address": "000250cc",
+      "old": "UNKNOWN_FUN_0250CC",
+      "new": "SAP_SystemTest_ReadAndConsumeResult"
+    },
+    {
+      "address": "0002b9b6",
+      "old": "handler_Secondary_Air_Valve",
+      "new": "SAP_AutomaticController"
+    },
+    {
+      "address": "0002c118",
+      "old": "enable_Secondary_Air_Valve",
+      "new": "SAP_InitializeOffState"
+    },
+    {
+      "address": "0002c21a",
+      "old": "PROVISIONAL_CAL_CONSUMER_02C21A",
+      "new": "SAP_DiagnosticValveCommand"
+    },
+    {
+      "address": "0002c29e",
+      "old": "control_Secondary_Air_Valve",
+      "new": "SAP_DiagnosticPumpCommand"
+    },
+    {
+      "address": "0002c336",
+      "old": "PROVISIONAL_CAL_CONSUMER_02C336",
+      "new": "SAP_UpdateFuelRamp"
+    },
+    {
+      "address": "0002d142",
+      "old": "check_AUX_Air_Pump",
+      "new": "SAP_MonitorLambdaResponse"
+    },
+    {
+      "address": "0002d936",
+      "old": "init_AUX_Air_Pump",
+      "new": "SAP_ResetMonitor"
+    }
+  ],
+  "memory_layout_preserved": true,
+  "data_types_preserved": true,
+  "fresh_packed_import_verified": true,
+  "packed_file": "Q28G_SAP_links_annotated.gzf",
+  "packed_bytes": 1830800,
+  "packed_sha256": "94b671b1d59307c0a1983be3417aaaff2cfc91e100e82e3e6e04d0ec64c41c1b",
+  "firmware_modified": false,
+  "off_prototype_applied": false,
+  "note": "Canonical annotated original program, not a modified firmware or hardware validation."
+}

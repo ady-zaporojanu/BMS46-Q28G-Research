@@ -1,0 +1,37 @@
+Ultima continuare Ghidra - 19.11.2026 - persistenta referintei clapetei
+
+Proiect cumulativ:
+D:/BMW Lab/evidence/ghidra_throttle_retention_20261119/project/Q28G_Throttle_Retention.gpr
+Program: Q28G_throttle_learning_annotated (nume mostenit).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva pentru import:
+D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_throttle_retention_annotated.gzf
+SHA256: 4a796542d01967dc48a8eea489861dee7d338c12f98b7a9d52de3b4aa31b7360
+
+Raport:
+D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/throttle-retention.md
+
+Dovezi in research/mixture:
+throttle-retention-evidence.json
+native-throttle-retention.json
+project-throttle-retention-verification.json
+throttle-retention-instruction-coverage.json
+
+FF9802: ambii octeti sunt pastrati in blocul RAM FF97A4, lungime A8, offset5E.
+2F820 RetainedState_InitializeBlockLayout: patru descriptori de blocuri.
+2EEE8 RetainedState_WriteRecord: writer cu CRC si finalizare de inregistrare.
+2E116 RetainedState_RestoreValidatedBlocks: restaurare, fallback, valori implicite.
+BIN canonic: referinta invatata6932 la4F9A; reset/default12800. Nu sunt adrese de calibrare XDF.
+CRC invalid pe blocul nou -> blocul precedent. Ambele invalide -> default12800.
+64 cazuri PASS: blocuri complete, 26 valori, 17 limite de programare, 16 coruperi de bit.
+758 functii,45168 instructiuni,4679 comentarii precedente pastrate.
+12 note noi,3 redenumiri cu aliasuri. Arhiva verificata prin reimport.
+Validare repository:324 fisiere sursa si366 materiale PASS. ROM original neschimbat; fara acces ECU.
+
+Limite: doar programarea flash FF8000 este substituita cu model AND/status succes.
+Se modifica numai NVM in memorie4000..7FFF; nu se genereaza firmware modificat.
+Fara testare de stergere, defect electric sau intrerupere la nivel de bit.
+Acoperire partiala explicita pentru writer, restore si discovery.
+Urmeaza: ciclulFF84A2, conditii si temporizare de salvare, consumatori ai semnalelor.
+Proiectul anterior si toate arhivele precedente sunt pastrate.

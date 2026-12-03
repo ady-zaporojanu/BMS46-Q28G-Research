@@ -1,0 +1,351 @@
+{
+  "time": "2026-11-17T16:15:33.814334",
+  "ecu": "ASCMK20",
+  "job": "_RESULTS",
+  "arguments": "COD_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.172,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ascmk20"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "21"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ASCMK20"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Status der Kommunikation (z.B. ACK)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_DAT_00"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Codierbyte 00"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_DAT_CS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Codierbyte 01 = Checksumme"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_DAT_02"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Codierbyte 02"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_DAT_03"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Codierbyte 03"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_DAT_BUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Codierbyte 04 = Busindex"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_AMR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antriebsmomentenregelung, Motorvariante"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_BMR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bremsmomentenregelung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_BREMSKRAFTVERTEILUNG"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "hydraulische Bremskraftverteilung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_BREMSLICHTSCHALTER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "aktiver/passiver Bremslichtschalter"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_MOTOR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Benzin/Diesel-Motor"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_SPERRE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "HA-Sperrdifferential"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_GETRIEBE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Automatik/Schaltgetriebe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_RTA_ASC"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Reifentoleranzabgleich_ASC"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_RTA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Reifentoleranzabgleich"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_CBC"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Cornering_Brake_Control"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_PRE_CBC"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Cornering_Brake_Control"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_BREMSWARNLEUCHTE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ausgabe der Bremswarnleuchte"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "COD_TYP_DV_OFFSET"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Schlupfschwellenoffset"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_AUFTRAG1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anforderungstelegramm"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_ANTWORT1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    }
+  ]
+}

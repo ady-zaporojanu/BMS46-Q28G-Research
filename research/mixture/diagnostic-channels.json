@@ -1,0 +1,209 @@
+{
+  "status": "PASS",
+  "source_prg_sha256": "fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990",
+  "extracted_instructions_sha256": "565d2069655dd654d5c78fefd5d8c0c4cb2449f79590c31c3bacc24af0a9e658",
+  "request_hex": "12050B03",
+  "channels": [
+    {
+      "job": "STATUS_LAMBDA_INTEGRATOR_1",
+      "ram_address": "00FF8502",
+      "response_offsets": [
+        17
+      ],
+      "encoding": "unsigned8_big_endian",
+      "multiplier_literal": "0.0078152",
+      "offset": 0,
+      "unit_literal": "[1]",
+      "unity_or_zero_raw": 128,
+      "captures": [
+        {
+          "file": "161618_986345_BMS46DS1_STATUS_LAMBDA_INTEGRATOR_1.json",
+          "sha256": "5dd7c4da67d560e886e3d685d6a97b16432392d76ddf1df5184ed5275cfc7a16",
+          "timestamp": "2026-11-17T16:16:18.986345",
+          "value": 1.0003456,
+          "unit": "[1]",
+          "simulation": "0",
+          "inferred_raw": 128,
+          "raw_status": "Inferred from scaled result, not a raw telegram capture"
+        }
+      ],
+      "relevant_vm_instructions": [
+        {
+          "offset": 77299,
+          "opcode": 0,
+          "mnemonic": "move",
+          "operands": [
+            "L0",
+            "#$11.L"
+          ]
+        },
+        {
+          "offset": 77460,
+          "opcode": 58,
+          "mnemonic": "a2flt",
+          "operands": [
+            "F0",
+            "\"0.0078152\""
+          ]
+        },
+        {
+          "offset": 77475,
+          "opcode": 61,
+          "mnemonic": "fmul",
+          "operands": [
+            "F1",
+            "F0"
+          ]
+        }
+      ]
+    },
+    {
+      "job": "STATUS_LAMBDA_MUL_1",
+      "ram_address": "00FF97F0",
+      "response_offsets": [
+        29,
+        30
+      ],
+      "encoding": "unsigned16_big_endian",
+      "multiplier_literal": "0.00003052",
+      "offset": 0,
+      "unit_literal": "[1]",
+      "unity_or_zero_raw": 32768,
+      "captures": [
+        {
+          "file": "161619_230393_BMS46DS1_STATUS_LAMBDA_MUL_1.json",
+          "sha256": "ffce2b2ed56ab432a66063de835b433902b51146e6c3ea36dfb84b816383a53b",
+          "timestamp": "2026-11-17T16:16:19.230393",
+          "value": 1.00007936,
+          "unit": "[1]",
+          "simulation": "0",
+          "inferred_raw": 32768,
+          "raw_status": "Inferred from scaled result, not a raw telegram capture"
+        }
+      ],
+      "relevant_vm_instructions": [
+        {
+          "offset": 78257,
+          "opcode": 0,
+          "mnemonic": "move",
+          "operands": [
+            "L0",
+            "#$1D.L"
+          ]
+        },
+        {
+          "offset": 78324,
+          "opcode": 0,
+          "mnemonic": "move",
+          "operands": [
+            "L0",
+            "#$1E.L"
+          ]
+        },
+        {
+          "offset": 78499,
+          "opcode": 58,
+          "mnemonic": "a2flt",
+          "operands": [
+            "F0",
+            "\"0.00003052\""
+          ]
+        },
+        {
+          "offset": 78515,
+          "opcode": 61,
+          "mnemonic": "fmul",
+          "operands": [
+            "F1",
+            "F0"
+          ]
+        }
+      ]
+    },
+    {
+      "job": "STATUS_LAMBDA_ADD_1",
+      "ram_address": "00FF8514",
+      "response_offsets": [
+        31,
+        32
+      ],
+      "encoding": "signed16_big_endian",
+      "multiplier_literal": "0.012755",
+      "offset": 0,
+      "unit_literal": "mgASZylinder",
+      "unity_or_zero_raw": 0,
+      "captures": [
+        {
+          "file": "161619_476947_BMS46DS1_STATUS_LAMBDA_ADD_1.json",
+          "sha256": "22a98705f6296bdbab442cd8d02b7368746b99ae4480e16bf115dd4aef4fa8fc",
+          "timestamp": "2026-11-17T16:16:19.476947",
+          "value": 0.0,
+          "unit": "mgASZylinder",
+          "simulation": "0",
+          "inferred_raw": 0,
+          "raw_status": "Inferred from scaled result, not a raw telegram capture"
+        }
+      ],
+      "relevant_vm_instructions": [
+        {
+          "offset": 79283,
+          "opcode": 0,
+          "mnemonic": "move",
+          "operands": [
+            "L0",
+            "#$1F.L"
+          ]
+        },
+        {
+          "offset": 79350,
+          "opcode": 0,
+          "mnemonic": "move",
+          "operands": [
+            "L0",
+            "#$20.L"
+          ]
+        },
+        {
+          "offset": 79461,
+          "opcode": 21,
+          "mnemonic": "jpl",
+          "operands": [
+            "__00013670"
+          ]
+        },
+        {
+          "offset": 79467,
+          "opcode": 0,
+          "mnemonic": "move",
+          "operands": [
+            "I1",
+            "#$-1.I"
+          ]
+        },
+        {
+          "offset": 79525,
+          "opcode": 58,
+          "mnemonic": "a2flt",
+          "operands": [
+            "F0",
+            "\"0.012755\""
+          ]
+        },
+        {
+          "offset": 79539,
+          "opcode": 61,
+          "mnemonic": "fmul",
+          "operands": [
+            "F1",
+            "F0"
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "BEST/2 conversion is inspected, not executed by this tool.",
+    "Recorded scaled values corroborate neutral points only, not the complete running engine algorithm.",
+    "Extra malformed result names in the old capture are ignored; only named STAT fields are used."
+  ]
+}

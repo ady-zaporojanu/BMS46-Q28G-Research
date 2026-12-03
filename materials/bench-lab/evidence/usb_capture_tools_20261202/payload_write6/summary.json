@@ -1,0 +1,697 @@
+{
+  "pcap_sha256": "9a27207e91fd2f437423a1d925932925914d4f57329791bda4646ccb526057d7",
+  "input_sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "commands": 163,
+  "echoes_and_replies_complete": true,
+  "initial_ff_transfer": {
+    "address": 32784,
+    "bytes": 96,
+    "command_index": 17
+  },
+  "data_blocks": 134,
+  "block_sizes": {
+    "246": 133,
+    "34": 1
+  },
+  "range_start": 32784,
+  "range_end_exclusive": 65536,
+  "payload_bytes": 32752,
+  "payload_matches_source_offset_0x10": true,
+  "first_16_input_bytes_not_transmitted_by_observed_07_02_commands": true,
+  "programming_payload_duration_seconds": 57.18427,
+  "usb_error_records_total": 0,
+  "usb_errors_during_payload": [],
+  "blocks": [
+    {
+      "command_index": 18,
+      "address": 32784,
+      "length": 246
+    },
+    {
+      "command_index": 19,
+      "address": 33030,
+      "length": 246
+    },
+    {
+      "command_index": 20,
+      "address": 33276,
+      "length": 246
+    },
+    {
+      "command_index": 21,
+      "address": 33522,
+      "length": 246
+    },
+    {
+      "command_index": 22,
+      "address": 33768,
+      "length": 246
+    },
+    {
+      "command_index": 23,
+      "address": 34014,
+      "length": 246
+    },
+    {
+      "command_index": 24,
+      "address": 34260,
+      "length": 246
+    },
+    {
+      "command_index": 25,
+      "address": 34506,
+      "length": 246
+    },
+    {
+      "command_index": 26,
+      "address": 34752,
+      "length": 246
+    },
+    {
+      "command_index": 27,
+      "address": 34998,
+      "length": 246
+    },
+    {
+      "command_index": 28,
+      "address": 35244,
+      "length": 246
+    },
+    {
+      "command_index": 29,
+      "address": 35490,
+      "length": 246
+    },
+    {
+      "command_index": 30,
+      "address": 35736,
+      "length": 246
+    },
+    {
+      "command_index": 31,
+      "address": 35982,
+      "length": 246
+    },
+    {
+      "command_index": 32,
+      "address": 36228,
+      "length": 246
+    },
+    {
+      "command_index": 33,
+      "address": 36474,
+      "length": 246
+    },
+    {
+      "command_index": 34,
+      "address": 36720,
+      "length": 246
+    },
+    {
+      "command_index": 35,
+      "address": 36966,
+      "length": 246
+    },
+    {
+      "command_index": 36,
+      "address": 37212,
+      "length": 246
+    },
+    {
+      "command_index": 37,
+      "address": 37458,
+      "length": 246
+    },
+    {
+      "command_index": 38,
+      "address": 37704,
+      "length": 246
+    },
+    {
+      "command_index": 39,
+      "address": 37950,
+      "length": 246
+    },
+    {
+      "command_index": 40,
+      "address": 38196,
+      "length": 246
+    },
+    {
+      "command_index": 41,
+      "address": 38442,
+      "length": 246
+    },
+    {
+      "command_index": 42,
+      "address": 38688,
+      "length": 246
+    },
+    {
+      "command_index": 43,
+      "address": 38934,
+      "length": 246
+    },
+    {
+      "command_index": 44,
+      "address": 39180,
+      "length": 246
+    },
+    {
+      "command_index": 45,
+      "address": 39426,
+      "length": 246
+    },
+    {
+      "command_index": 46,
+      "address": 39672,
+      "length": 246
+    },
+    {
+      "command_index": 47,
+      "address": 39918,
+      "length": 246
+    },
+    {
+      "command_index": 48,
+      "address": 40164,
+      "length": 246
+    },
+    {
+      "command_index": 49,
+      "address": 40410,
+      "length": 246
+    },
+    {
+      "command_index": 50,
+      "address": 40656,
+      "length": 246
+    },
+    {
+      "command_index": 51,
+      "address": 40902,
+      "length": 246
+    },
+    {
+      "command_index": 52,
+      "address": 41148,
+      "length": 246
+    },
+    {
+      "command_index": 53,
+      "address": 41394,
+      "length": 246
+    },
+    {
+      "command_index": 54,
+      "address": 41640,
+      "length": 246
+    },
+    {
+      "command_index": 55,
+      "address": 41886,
+      "length": 246
+    },
+    {
+      "command_index": 56,
+      "address": 42132,
+      "length": 246
+    },
+    {
+      "command_index": 57,
+      "address": 42378,
+      "length": 246
+    },
+    {
+      "command_index": 58,
+      "address": 42624,
+      "length": 246
+    },
+    {
+      "command_index": 59,
+      "address": 42870,
+      "length": 246
+    },
+    {
+      "command_index": 60,
+      "address": 43116,
+      "length": 246
+    },
+    {
+      "command_index": 61,
+      "address": 43362,
+      "length": 246
+    },
+    {
+      "command_index": 62,
+      "address": 43608,
+      "length": 246
+    },
+    {
+      "command_index": 63,
+      "address": 43854,
+      "length": 246
+    },
+    {
+      "command_index": 64,
+      "address": 44100,
+      "length": 246
+    },
+    {
+      "command_index": 65,
+      "address": 44346,
+      "length": 246
+    },
+    {
+      "command_index": 66,
+      "address": 44592,
+      "length": 246
+    },
+    {
+      "command_index": 67,
+      "address": 44838,
+      "length": 246
+    },
+    {
+      "command_index": 68,
+      "address": 45084,
+      "length": 246
+    },
+    {
+      "command_index": 69,
+      "address": 45330,
+      "length": 246
+    },
+    {
+      "command_index": 70,
+      "address": 45576,
+      "length": 246
+    },
+    {
+      "command_index": 71,
+      "address": 45822,
+      "length": 246
+    },
+    {
+      "command_index": 72,
+      "address": 46068,
+      "length": 246
+    },
+    {
+      "command_index": 73,
+      "address": 46314,
+      "length": 246
+    },
+    {
+      "command_index": 74,
+      "address": 46560,
+      "length": 246
+    },
+    {
+      "command_index": 75,
+      "address": 46806,
+      "length": 246
+    },
+    {
+      "command_index": 76,
+      "address": 47052,
+      "length": 246
+    },
+    {
+      "command_index": 77,
+      "address": 47298,
+      "length": 246
+    },
+    {
+      "command_index": 78,
+      "address": 47544,
+      "length": 246
+    },
+    {
+      "command_index": 79,
+      "address": 47790,
+      "length": 246
+    },
+    {
+      "command_index": 80,
+      "address": 48036,
+      "length": 246
+    },
+    {
+      "command_index": 81,
+      "address": 48282,
+      "length": 246
+    },
+    {
+      "command_index": 82,
+      "address": 48528,
+      "length": 246
+    },
+    {
+      "command_index": 83,
+      "address": 48774,
+      "length": 246
+    },
+    {
+      "command_index": 84,
+      "address": 49020,
+      "length": 246
+    },
+    {
+      "command_index": 85,
+      "address": 49266,
+      "length": 246
+    },
+    {
+      "command_index": 86,
+      "address": 49512,
+      "length": 246
+    },
+    {
+      "command_index": 87,
+      "address": 49758,
+      "length": 246
+    },
+    {
+      "command_index": 88,
+      "address": 50004,
+      "length": 246
+    },
+    {
+      "command_index": 89,
+      "address": 50250,
+      "length": 246
+    },
+    {
+      "command_index": 90,
+      "address": 50496,
+      "length": 246
+    },
+    {
+      "command_index": 91,
+      "address": 50742,
+      "length": 246
+    },
+    {
+      "command_index": 92,
+      "address": 50988,
+      "length": 246
+    },
+    {
+      "command_index": 93,
+      "address": 51234,
+      "length": 246
+    },
+    {
+      "command_index": 94,
+      "address": 51480,
+      "length": 246
+    },
+    {
+      "command_index": 95,
+      "address": 51726,
+      "length": 246
+    },
+    {
+      "command_index": 96,
+      "address": 51972,
+      "length": 246
+    },
+    {
+      "command_index": 97,
+      "address": 52218,
+      "length": 246
+    },
+    {
+      "command_index": 98,
+      "address": 52464,
+      "length": 246
+    },
+    {
+      "command_index": 99,
+      "address": 52710,
+      "length": 246
+    },
+    {
+      "command_index": 100,
+      "address": 52956,
+      "length": 246
+    },
+    {
+      "command_index": 101,
+      "address": 53202,
+      "length": 246
+    },
+    {
+      "command_index": 102,
+      "address": 53448,
+      "length": 246
+    },
+    {
+      "command_index": 103,
+      "address": 53694,
+      "length": 246
+    },
+    {
+      "command_index": 104,
+      "address": 53940,
+      "length": 246
+    },
+    {
+      "command_index": 105,
+      "address": 54186,
+      "length": 246
+    },
+    {
+      "command_index": 106,
+      "address": 54432,
+      "length": 246
+    },
+    {
+      "command_index": 107,
+      "address": 54678,
+      "length": 246
+    },
+    {
+      "command_index": 108,
+      "address": 54924,
+      "length": 246
+    },
+    {
+      "command_index": 109,
+      "address": 55170,
+      "length": 246
+    },
+    {
+      "command_index": 110,
+      "address": 55416,
+      "length": 246
+    },
+    {
+      "command_index": 111,
+      "address": 55662,
+      "length": 246
+    },
+    {
+      "command_index": 112,
+      "address": 55908,
+      "length": 246
+    },
+    {
+      "command_index": 113,
+      "address": 56154,
+      "length": 246
+    },
+    {
+      "command_index": 114,
+      "address": 56400,
+      "length": 246
+    },
+    {
+      "command_index": 115,
+      "address": 56646,
+      "length": 246
+    },
+    {
+      "command_index": 116,
+      "address": 56892,
+      "length": 246
+    },
+    {
+      "command_index": 117,
+      "address": 57138,
+      "length": 246
+    },
+    {
+      "command_index": 118,
+      "address": 57384,
+      "length": 246
+    },
+    {
+      "command_index": 119,
+      "address": 57630,
+      "length": 246
+    },
+    {
+      "command_index": 120,
+      "address": 57876,
+      "length": 246
+    },
+    {
+      "command_index": 121,
+      "address": 58122,
+      "length": 246
+    },
+    {
+      "command_index": 122,
+      "address": 58368,
+      "length": 246
+    },
+    {
+      "command_index": 123,
+      "address": 58614,
+      "length": 246
+    },
+    {
+      "command_index": 124,
+      "address": 58860,
+      "length": 246
+    },
+    {
+      "command_index": 125,
+      "address": 59106,
+      "length": 246
+    },
+    {
+      "command_index": 126,
+      "address": 59352,
+      "length": 246
+    },
+    {
+      "command_index": 127,
+      "address": 59598,
+      "length": 246
+    },
+    {
+      "command_index": 128,
+      "address": 59844,
+      "length": 246
+    },
+    {
+      "command_index": 129,
+      "address": 60090,
+      "length": 246
+    },
+    {
+      "command_index": 130,
+      "address": 60336,
+      "length": 246
+    },
+    {
+      "command_index": 131,
+      "address": 60582,
+      "length": 246
+    },
+    {
+      "command_index": 132,
+      "address": 60828,
+      "length": 246
+    },
+    {
+      "command_index": 133,
+      "address": 61074,
+      "length": 246
+    },
+    {
+      "command_index": 134,
+      "address": 61320,
+      "length": 246
+    },
+    {
+      "command_index": 135,
+      "address": 61566,
+      "length": 246
+    },
+    {
+      "command_index": 136,
+      "address": 61812,
+      "length": 246
+    },
+    {
+      "command_index": 137,
+      "address": 62058,
+      "length": 246
+    },
+    {
+      "command_index": 138,
+      "address": 62304,
+      "length": 246
+    },
+    {
+      "command_index": 139,
+      "address": 62550,
+      "length": 246
+    },
+    {
+      "command_index": 140,
+      "address": 62796,
+      "length": 246
+    },
+    {
+      "command_index": 141,
+      "address": 63042,
+      "length": 246
+    },
+    {
+      "command_index": 142,
+      "address": 63288,
+      "length": 246
+    },
+    {
+      "command_index": 143,
+      "address": 63534,
+      "length": 246
+    },
+    {
+      "command_index": 144,
+      "address": 63780,
+      "length": 246
+    },
+    {
+      "command_index": 145,
+      "address": 64026,
+      "length": 246
+    },
+    {
+      "command_index": 146,
+      "address": 64272,
+      "length": 246
+    },
+    {
+      "command_index": 147,
+      "address": 64518,
+      "length": 246
+    },
+    {
+      "command_index": 148,
+      "address": 64764,
+      "length": 246
+    },
+    {
+      "command_index": 149,
+      "address": 65010,
+      "length": 246
+    },
+    {
+      "command_index": 150,
+      "address": 65256,
+      "length": 246
+    },
+    {
+      "command_index": 151,
+      "address": 65502,
+      "length": 34
+    }
+  ],
+  "limitation": "Observed command 07/02 payload and replies only. Does not prove erase semantics, persistence after reset, checksum algorithm, safe retry/recovery, or writer readiness. Not a replay script."
+}

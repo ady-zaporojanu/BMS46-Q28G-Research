@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "serial": "DEMO0002",
+  "application_sha256": "c89337549ca53de0e6158f85feb843294e12567bc1084d3f1a9398e064ef07b2",
+  "same_process": true,
+  "inter_read_delay_seconds": 1,
+  "runs": [
+    {
+      "run": 1,
+      "total_seconds": 61.7878329,
+      "transfer_seconds": 60.522218,
+      "retries": 0,
+      "partial_native_segments": 0,
+      "bytes": 32768,
+      "crc": "E868",
+      "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+      "log": "D:\\BMW Lab\\logs\\identify_20261115_120706_993_23db7d.log",
+      "binary": "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261115_120808_786_196e70ac_partial.bin"
+    },
+    {
+      "run": 2,
+      "total_seconds": 61.412638199999996,
+      "transfer_seconds": 60.220198,
+      "retries": 0,
+      "partial_native_segments": 0,
+      "bytes": 32768,
+      "crc": "E868",
+      "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+      "log": "D:\\BMW Lab\\logs\\identify_20261115_120809_820_71176d.log",
+      "binary": "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261115_120911_235_99c53fb1_partial.bin"
+    }
+  ],
+  "mean_total_seconds": 61.600235549999994,
+  "mean_transfer_seconds": 60.371208,
+  "quickflash_historical_transfer_seconds": 60.316,
+  "quickflash_62_seconds_source": "User-reported UI time, not independently measured in this series",
+  "limits": "Successful reads do not establish the cause of earlier failures or guarantee future reliability. Power state was not independently measured."
+}

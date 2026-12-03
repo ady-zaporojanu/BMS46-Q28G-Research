@@ -1,0 +1,18 @@
+Ultima continuare Ghidra - 19.11.2026
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_mixture_context_20261119\project\Q28G_Mixture_Context.gpr
+
+Program in proiect: Q28G_thermal_system_annotated (nume mostenit; include noua analiza de amestec).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva Ghidra pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_mixture_context_annotated.gzf
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\README.md
+
+Verificare: research/mixture/project-verification.json si native-fault-context.json.
+758 functii, 45168 instructiuni si 4613 comentarii anterioare pastrate; 10 note noi.
+8982 cazuri native pentru 01E05A; 100/100 instructiuni atinse in ansamblul testelor.
+Firmware neschimbat, fara acces ECU. Nu este analiza completa a amestecului.

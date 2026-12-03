@@ -1,0 +1,108 @@
+{
+  "programming_duration_seconds": 77.615605,
+  "usb_status_records_during_programming": [],
+  "usb_status_records_before_programming": [
+    {
+      "index": 19,
+      "time_us": 1796249673901912,
+      "irp": 18446716640819355664,
+      "status": 3221291008,
+      "function": 9,
+      "info": 1,
+      "bus": 2,
+      "device": 2,
+      "endpoint": 129,
+      "transfer": 3
+    },
+    {
+      "index": 20,
+      "time_us": 1796249673901919,
+      "irp": 18446716639283527696,
+      "status": 3221291008,
+      "function": 9,
+      "info": 1,
+      "bus": 2,
+      "device": 2,
+      "endpoint": 129,
+      "transfer": 3
+    },
+    {
+      "index": 21,
+      "time_us": 1796249673901922,
+      "irp": 18446716640812198176,
+      "status": 3221291008,
+      "function": 9,
+      "info": 1,
+      "bus": 2,
+      "device": 2,
+      "endpoint": 129,
+      "transfer": 3
+    },
+    {
+      "index": 22,
+      "time_us": 1796249673901924,
+      "irp": 18446716640983317088,
+      "status": 3221291008,
+      "function": 9,
+      "info": 1,
+      "bus": 2,
+      "device": 2,
+      "endpoint": 129,
+      "transfer": 3
+    }
+  ],
+  "usb_status_records_after_final_reply": [
+    {
+      "index": 27871,
+      "time_us": 1796249882613801,
+      "irp": 18446716640813219856,
+      "status": 3221291008,
+      "function": 9,
+      "info": 1,
+      "bus": 2,
+      "device": 2,
+      "endpoint": 129,
+      "transfer": 3
+    },
+    {
+      "index": 27872,
+      "time_us": 1796249882613836,
+      "irp": 18446716640818955616,
+      "status": 3221291008,
+      "function": 9,
+      "info": 1,
+      "bus": 2,
+      "device": 2,
+      "endpoint": 129,
+      "transfer": 3
+    },
+    {
+      "index": 27873,
+      "time_us": 1796249882613840,
+      "irp": 18446716640824500240,
+      "status": 3221291008,
+      "function": 9,
+      "info": 1,
+      "bus": 2,
+      "device": 2,
+      "endpoint": 129,
+      "transfer": 3
+    },
+    {
+      "index": 27874,
+      "time_us": 1796249882613844,
+      "irp": 18446716640819140656,
+      "status": 3221291008,
+      "function": 9,
+      "info": 1,
+      "bus": 2,
+      "device": 2,
+      "endpoint": 129,
+      "transfer": 3
+    }
+  ],
+  "finalizer_0A_requests": 2,
+  "ds2_tx_frames": 851,
+  "ds2_rx_frames": 1702,
+  "echo_reply_pairing": true
+}

@@ -1,0 +1,34 @@
+Ultima continuare Ghidra - 19.11.2026 - conversia RPM si variatia turatiei
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_rpm_signals_20261119\project\Q28G_Rpm_Signals.gpr
+Program: Q28G_overrun_sources_annotated (nume mostenit; include noua analiza).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_rpm_signals_annotated.gzf
+SHA256: c66fed881de89b64465c89ef5620a5ead15d89a73a540cf63b7b1a194e290032
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\rpm-signal-scaling.md
+Dovezi in research/mixture:
+rpm-signal-evidence.json
+native-rpm-signals.json
+project-rpm-signals-verification.json
+rpm-signals-instruction-coverage.json
+
+FF8338: valoarea de diagnoza pe16 biti are factor0.15625 rpm.
+FF8334: pas nominal40 rpm, cu rotunjire si protectie la limita superioara.
+A40E/A456/A468: axe de intrare convertite nominal in RPM; iesirile raman brute.
+FF8358/FF8359: variatie intre valori filtrate; ramura negativa encodeaza -d-1.
+Rutina alternativa1A5FE pastreaza variatia/semnul anterior si FF835C.
+204776 cazuri PASS; 187/187 instructiuni ale celor doi producatori atinse.
+Helper11842 executat real, fara substituire in cele doua rutine RPM.
+758 functii,45168 instructiuni si4652 comentarii anterioare pastrate.
+16 note noi,2 redenumiri cu aliasuri vechi pastrate.
+Arhiva verificata prin reimport; ROM neschimbat; fara acces ECU.
+
+Limite: timestamp/captura sunt RAM sintetica; perifericele nu sunt emulate complet.
+BEST/2 inspectat, nu executat de VM; builderul analog substituie doar interogarea1E8F6 nelegata de RPM.
+Rotunjirea exclude echivalenta exacta intre byte*40 si citirea RPM; nu sunt viteze fizice de interventie validate.
+Urmeaza: FF8316 (temperatura), FF8374/FF837C (sarcina/ponderare), timpul real dintre esantioane si scrierile suprapuse din rutinele timpurii.

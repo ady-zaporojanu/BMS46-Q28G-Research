@@ -1,0 +1,20 @@
+Ultima continuare Ghidra - 19.11.2026 - activare si monitorizare lambda
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_lambda_permission_20261119\project\Q28G_Lambda_Permission.gpr
+
+Program in proiect: Q28G_lambda_controller_annotated (nume mostenit; include noile constatari).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva Ghidra pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_lambda_permission_annotated.gzf
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\lambda-readiness-permission.md
+
+Verificari: research/mixture/project-permission-verification.json, native-lambda-permission.json, permission-instruction-coverage.json.
+758 functii, 45168 instructiuni si 4632 comentarii anterioare pastrate; 15 note noi, 2 functii redenumite cu aliasurile vechi pastrate.
+24960 cazuri native; 309/309 instructiuni ale rutinei1D552 si18/18 ale helperului19A94 atinse.
+Filtru si helper de canale reale; doar254CE substituit pentru observarea cererilor DTC, fara stocare erori.
+GZF reimportat si verificat; firmware neschimbat; fara acces ECU.
+Raman: provenienta parametrilor P/I/faza/intarziere, unele stari externe, influenta celei de-a doua sonde, perioada reala a taskurilor, persistenta adaptarilor si imbogatirile.

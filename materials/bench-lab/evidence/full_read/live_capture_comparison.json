@@ -1,0 +1,463 @@
+{
+  "source": "comparison of live captures; excluded bad frames remain unverified by QuickFlash",
+  "bmw_lab_bin": "reads\\WBA00000000000001_BMS46_20261115_133549_355_c5ce2439_full_logical.bin",
+  "quickflash_log": "evidence\\full_read\\quickflash106_live\\proxy.log",
+  "quickflash_bin": "evidence\\full_read\\quickflash106_live\\QuickFlash_full_READ_ERROR_DO_NOT_FLASH.bin",
+  "valid_rx_compared_bytes": 211040,
+  "valid_rx_differences": [],
+  "unverified_quickflash_blocks": [
+    {
+      "address": "01EC20",
+      "bytes": 96
+    }
+  ],
+  "saved_bin_different_bytes": 89,
+  "saved_bin_differences": [
+    {
+      "address": "01EC20",
+      "bmw_lab": "08",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC21",
+      "bmw_lab": "11",
+      "quickflash_saved": "FF"
+    },
+    {
+      "address": "01EC22",
+      "bmw_lab": "00",
+      "quickflash_saved": "85"
+    },
+    {
+      "address": "01EC23",
+      "bmw_lab": "03",
+      "quickflash_saved": "5C"
+    },
+    {
+      "address": "01EC24",
+      "bmw_lab": "66",
+      "quickflash_saved": "08"
+    },
+    {
+      "address": "01EC25",
+      "bmw_lab": "48",
+      "quickflash_saved": "11"
+    },
+    {
+      "address": "01EC26",
+      "bmw_lab": "08",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC27",
+      "bmw_lab": "11",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC28",
+      "bmw_lab": "00",
+      "quickflash_saved": "67"
+    },
+    {
+      "address": "01EC29",
+      "bmw_lab": "04",
+      "quickflash_saved": "48"
+    },
+    {
+      "address": "01EC2A",
+      "bmw_lab": "66",
+      "quickflash_saved": "08"
+    },
+    {
+      "address": "01EC2B",
+      "bmw_lab": "42",
+      "quickflash_saved": "39"
+    },
+    {
+      "address": "01EC2C",
+      "bmw_lab": "08",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC2D",
+      "bmw_lab": "11",
+      "quickflash_saved": "06"
+    },
+    {
+      "address": "01EC2F",
+      "bmw_lab": "05",
+      "quickflash_saved": "FF"
+    },
+    {
+      "address": "01EC30",
+      "bmw_lab": "66",
+      "quickflash_saved": "85"
+    },
+    {
+      "address": "01EC31",
+      "bmw_lab": "3C",
+      "quickflash_saved": "55"
+    },
+    {
+      "address": "01EC32",
+      "bmw_lab": "10",
+      "quickflash_saved": "67"
+    },
+    {
+      "address": "01EC33",
+      "bmw_lab": "10",
+      "quickflash_saved": "08"
+    },
+    {
+      "address": "01EC34",
+      "bmw_lab": "B0",
+      "quickflash_saved": "10"
+    },
+    {
+      "address": "01EC35",
+      "bmw_lab": "39",
+      "quickflash_saved": "B9"
+    },
+    {
+      "address": "01EC39",
+      "bmw_lab": "57",
+      "quickflash_saved": "25"
+    },
+    {
+      "address": "01EC3A",
+      "bmw_lab": "65",
+      "quickflash_saved": "4E"
+    },
+    {
+      "address": "01EC3B",
+      "bmw_lab": "2A",
+      "quickflash_saved": "75"
+    },
+    {
+      "address": "01EC3C",
+      "bmw_lab": "00",
+      "quickflash_saved": "08"
+    },
+    {
+      "address": "01EC3F",
+      "bmw_lab": "20",
+      "quickflash_saved": "01"
+    },
+    {
+      "address": "01EC40",
+      "bmw_lab": "00",
+      "quickflash_saved": "66"
+    },
+    {
+      "address": "01EC41",
+      "bmw_lab": "11",
+      "quickflash_saved": "18"
+    },
+    {
+      "address": "01EC42",
+      "bmw_lab": "00",
+      "quickflash_saved": "08"
+    },
+    {
+      "address": "01EC43",
+      "bmw_lab": "01",
+      "quickflash_saved": "11"
+    },
+    {
+      "address": "01EC45",
+      "bmw_lab": "11",
+      "quickflash_saved": "02"
+    },
+    {
+      "address": "01EC46",
+      "bmw_lab": "00",
+      "quickflash_saved": "66"
+    },
+    {
+      "address": "01EC47",
+      "bmw_lab": "04",
+      "quickflash_saved": "12"
+    },
+    {
+      "address": "01EC48",
+      "bmw_lab": "00",
+      "quickflash_saved": "08"
+    },
+    {
+      "address": "01EC4B",
+      "bmw_lab": "02",
+      "quickflash_saved": "03"
+    },
+    {
+      "address": "01EC4C",
+      "bmw_lab": "42",
+      "quickflash_saved": "66"
+    },
+    {
+      "address": "01EC4D",
+      "bmw_lab": "39",
+      "quickflash_saved": "0C"
+    },
+    {
+      "address": "01EC4E",
+      "bmw_lab": "00",
+      "quickflash_saved": "08"
+    },
+    {
+      "address": "01EC4F",
+      "bmw_lab": "FF",
+      "quickflash_saved": "11"
+    },
+    {
+      "address": "01EC50",
+      "bmw_lab": "85",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC51",
+      "bmw_lab": "69",
+      "quickflash_saved": "06"
+    },
+    {
+      "address": "01EC52",
+      "bmw_lab": "42",
+      "quickflash_saved": "66"
+    },
+    {
+      "address": "01EC53",
+      "bmw_lab": "39",
+      "quickflash_saved": "06"
+    },
+    {
+      "address": "01EC54",
+      "bmw_lab": "00",
+      "quickflash_saved": "08"
+    },
+    {
+      "address": "01EC55",
+      "bmw_lab": "FF",
+      "quickflash_saved": "11"
+    },
+    {
+      "address": "01EC56",
+      "bmw_lab": "85",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC57",
+      "bmw_lab": "68",
+      "quickflash_saved": "04"
+    },
+    {
+      "address": "01EC58",
+      "bmw_lab": "42",
+      "quickflash_saved": "67"
+    },
+    {
+      "address": "01EC59",
+      "bmw_lab": "39",
+      "quickflash_saved": "18"
+    },
+    {
+      "address": "01EC5A",
+      "bmw_lab": "00",
+      "quickflash_saved": "08"
+    },
+    {
+      "address": "01EC5B",
+      "bmw_lab": "FF",
+      "quickflash_saved": "39"
+    },
+    {
+      "address": "01EC5C",
+      "bmw_lab": "85",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC5D",
+      "bmw_lab": "6A",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC5E",
+      "bmw_lab": "13",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC5F",
+      "bmw_lab": "D0",
+      "quickflash_saved": "FF"
+    },
+    {
+      "address": "01EC60",
+      "bmw_lab": "00",
+      "quickflash_saved": "98"
+    },
+    {
+      "address": "01EC61",
+      "bmw_lab": "FF",
+      "quickflash_saved": "05"
+    },
+    {
+      "address": "01EC62",
+      "bmw_lab": "85",
+      "quickflash_saved": "67"
+    },
+    {
+      "address": "01EC63",
+      "bmw_lab": "64",
+      "quickflash_saved": "08"
+    },
+    {
+      "address": "01EC64",
+      "bmw_lab": "60",
+      "quickflash_saved": "10"
+    },
+    {
+      "address": "01EC65",
+      "bmw_lab": "08",
+      "quickflash_saved": "B9"
+    },
+    {
+      "address": "01EC67",
+      "bmw_lab": "11",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC68",
+      "bmw_lab": "00",
+      "quickflash_saved": "82"
+    },
+    {
+      "address": "01EC69",
+      "bmw_lab": "08",
+      "quickflash_saved": "26"
+    },
+    {
+      "address": "01EC6A",
+      "bmw_lab": "00",
+      "quickflash_saved": "4E"
+    },
+    {
+      "address": "01EC6B",
+      "bmw_lab": "11",
+      "quickflash_saved": "75"
+    },
+    {
+      "address": "01EC6C",
+      "bmw_lab": "00",
+      "quickflash_saved": "10"
+    },
+    {
+      "address": "01EC6D",
+      "bmw_lab": "10",
+      "quickflash_saved": "B9"
+    },
+    {
+      "address": "01EC6E",
+      "bmw_lab": "08",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC6F",
+      "bmw_lab": "11",
+      "quickflash_saved": "00"
+    },
+    {
+      "address": "01EC70",
+      "bmw_lab": "00",
+      "quickflash_saved": "82"
+    },
+    {
+      "address": "01EC71",
+      "bmw_lab": "03",
+      "quickflash_saved": "27"
+    },
+    {
+      "address": "01EC72",
+      "bmw_lab": "66",
+      "quickflash_saved": "4E"
+    },
+    {
+      "address": "01EC73",
+      "bmw_lab": "1E",
+      "quickflash_saved": "75"
+    },
+    {
+      "address": "01EC74",
+      "bmw_lab": "08",
+      "quickflash_saved": "22"
+    },
+    {
+      "address": "01EC75",
+      "bmw_lab": "11",
+      "quickflash_saved": "7C"
+    },
+    {
+      "address": "01EC77",
+      "bmw_lab": "04",
+      "quickflash_saved": "FF"
+    },
+    {
+      "address": "01EC78",
+      "bmw_lab": "66",
+      "quickflash_saved": "85"
+    },
+    {
+      "address": "01EC79",
+      "bmw_lab": "18",
+      "quickflash_saved": "55"
+    },
+    {
+      "address": "01EC7A",
+      "bmw_lab": "08",
+      "quickflash_saved": "20"
+    },
+    {
+      "address": "01EC7B",
+      "bmw_lab": "11",
+      "quickflash_saved": "7C"
+    },
+    {
+      "address": "01EC7D",
+      "bmw_lab": "05",
+      "quickflash_saved": "FF"
+    },
+    {
+      "address": "01EC7E",
+      "bmw_lab": "67",
+      "quickflash_saved": "83"
+    },
+    {
+      "address": "01EC7F",
+      "bmw_lab": "12",
+      "quickflash_saved": "16"
+    },
+    {
+      "address": "028E27",
+      "bmw_lab": "1E",
+      "quickflash_saved": "30"
+    },
+    {
+      "address": "02905B",
+      "bmw_lab": "EA",
+      "quickflash_saved": "FC"
+    },
+    {
+      "address": "02965E",
+      "bmw_lab": "60",
+      "quickflash_saved": "67"
+    },
+    {
+      "address": "02968A",
+      "bmw_lab": "4E",
+      "quickflash_saved": "66"
+    },
+    {
+      "address": "02968B",
+      "bmw_lab": "71",
+      "quickflash_saved": "1C"
+    }
+  ],
+  "bmw_lab_sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5"
+}

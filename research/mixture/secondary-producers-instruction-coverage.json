@@ -1,0 +1,19 @@
+{
+  "native_result": "native-secondary-lambda-state.json",
+  "native_result_sha256": "d8b7bd3dd81b9e0443eef815c99a80d653418e1542d3d75910ca7a31f4f27992",
+  "coverage": [
+    {
+      "function": "0002AD0A",
+      "instructions": 345,
+      "executed": 345,
+      "missing": []
+    },
+    {
+      "function": "0002ACE4",
+      "instructions": 8,
+      "executed": 8,
+      "missing": []
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

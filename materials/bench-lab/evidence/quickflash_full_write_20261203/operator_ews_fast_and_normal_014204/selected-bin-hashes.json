@@ -1,0 +1,12 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "A8D31985D9CDFB0AD708F1A5F8CCA68F5BDF478CE2204F7F20DDD17757F0CA57",
+    "Path": "C:\\Users\\REDACTED\\Documents\\WBA00000000000001_BMS46_1430940_fullread.bin"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "A8D31985D9CDFB0AD708F1A5F8CCA68F5BDF478CE2204F7F20DDD17757F0CA57",
+    "Path": "D:\\BMW Lab\\evidence\\quickflash_full_write_20261203\\operator_ews_fast_and_normal_014204\\operator-selected-full.bin"
+  }
+]

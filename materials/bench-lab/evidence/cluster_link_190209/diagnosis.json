@@ -1,0 +1,24 @@
+{
+  "conclusion": "Intermittent diagnostic communication reproduced with IDENT alone; root cause not established.",
+  "test": "First IDENT OKAY, second IDENT after 1 second failed IFH-0003.",
+  "driver": {
+    "port": "COM1",
+    "FTDI_latency_ms": 1,
+    "version": "2.12.36.20",
+    "pnp_status": "OK"
+  },
+  "trace_observation": "Interface accepts setup command but returns 71 03 00 on failing transmit; not exclusively caused by STATUS_CAN_SIGNALE_LESEN.",
+  "local_documentation": {
+    "source": "C:/EDIABAS/Doku/English/FAQ.pdf",
+    "page": 5,
+    "section": "1.2",
+    "possible_causes": [
+      "incorrect interface type",
+      "transmission/line fault",
+      "connector disconnected or unpowered",
+      "COM FIFO disabled (legacy serial guidance)"
+    ]
+  },
+  "changes_made": [],
+  "next_required": "Confirm bench power source, measured voltage, common ground and diagnostic wiring before further hardware-dependent tests."
+}

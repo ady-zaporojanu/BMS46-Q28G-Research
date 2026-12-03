@@ -1,0 +1,48 @@
+{
+  "source_sha256": "2d99ceefecbdcc28a730b216a024964b55a19e502cbdb384873f5ffc70684d32",
+  "output_sha256": "dd0a308082edf13c212f8635ce23a12399b2c411b3bbbb997ed5a94ef826d4fc",
+  "changes": [
+    {
+      "address": "0000991E",
+      "old_title": "SAI Pump Min RunTime",
+      "new_title": "SAI Start Delay vs Coolant - elapsed engine ticks"
+    },
+    {
+      "address": "000099F4",
+      "old_title": "SAI Enable Max Airflow vs Throttle Derived State",
+      "new_title": "SAI Monitor Maximum Airflow vs Input State"
+    },
+    {
+      "address": "000099DA",
+      "old_title": "SAI Diagnostic Max RPM Gate",
+      "new_title": "SAI Diagnostic Minimum RPM - exclusive"
+    },
+    {
+      "address": "000099DB",
+      "old_title": "SAI Diagnostic Min RPM Gate",
+      "new_title": "SAI Diagnostic Maximum RPM - exclusive"
+    },
+    {
+      "address": "000099DC",
+      "old_title": "SAI Diagnostic Max Load Gate",
+      "new_title": "SAI Diagnostic Minimum Load - exclusive"
+    },
+    {
+      "address": "000099DD",
+      "old_title": "SAI Diagnostic Min Load Gate",
+      "new_title": "SAI Diagnostic Maximum Load - exclusive"
+    },
+    {
+      "address": "000099DF",
+      "old_title": "SAI Diagnostic Max IAT Gate",
+      "new_title": "SAI Diagnostic Minimum IAT - exclusive"
+    },
+    {
+      "address": "000099E0",
+      "old_title": "SAI Diagnostic Max Coolant Gate",
+      "new_title": "SAI Diagnostic Minimum Coolant - exclusive"
+    }
+  ],
+  "metadata_only": true,
+  "firmware_modified": false
+}

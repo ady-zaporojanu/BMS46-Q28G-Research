@@ -1,0 +1,19 @@
+{
+  "native_result": "native-output-driver.json",
+  "native_result_sha256": "f6c244856470918b22686492872a350171530a2d006eeddb71bb01ca23d232fa",
+  "coverage": [
+    {
+      "function": "0001A250",
+      "instructions": 77,
+      "executed": 77,
+      "missing": []
+    },
+    {
+      "function": "0001A05E",
+      "instructions": 46,
+      "executed": 46,
+      "missing": []
+    }
+  ],
+  "scope": "Complete1A250 and1A05E bodies; memory-backed peripheral registers, channels6..9 and explicit event stubs. Not physical TPU validation or exhaustive state-space proof."
+}

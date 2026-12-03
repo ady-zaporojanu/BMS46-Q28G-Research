@@ -1,0 +1,1331 @@
+{
+  "source": "valid live RX only versus offline fixture, missing block excluded",
+  "compared_bytes": 211053,
+  "differences": [
+    {
+      "address": "003F64",
+      "wire": "30",
+      "offline_reference": "D7"
+    },
+    {
+      "address": "003F65",
+      "wire": "31",
+      "offline_reference": "A8"
+    },
+    {
+      "address": "003F66",
+      "wire": "31",
+      "offline_reference": "C7"
+    },
+    {
+      "address": "003F67",
+      "wire": "31",
+      "offline_reference": "B4"
+    },
+    {
+      "address": "003F68",
+      "wire": "39",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "003F69",
+      "wire": "37",
+      "offline_reference": "BC"
+    },
+    {
+      "address": "003F6A",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "003F6B",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "003F6C",
+      "wire": "46",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "003F6D",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "003F6E",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "003F6F",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "010BA6",
+      "wire": "DF",
+      "offline_reference": "11"
+    },
+    {
+      "address": "010BA7",
+      "wire": "0A",
+      "offline_reference": "14"
+    },
+    {
+      "address": "010BF6",
+      "wire": "E0",
+      "offline_reference": "03"
+    },
+    {
+      "address": "010BF7",
+      "wire": "9A",
+      "offline_reference": "4E"
+    },
+    {
+      "address": "0144B0",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144B1",
+      "wire": "31",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144B2",
+      "wire": "31",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144B3",
+      "wire": "31",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144B4",
+      "wire": "39",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144B5",
+      "wire": "37",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144B6",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144B7",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144B8",
+      "wire": "46",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144B9",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144BA",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144BB",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144BC",
+      "wire": "31",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144BD",
+      "wire": "34",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144BE",
+      "wire": "33",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144BF",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144C0",
+      "wire": "39",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144C1",
+      "wire": "34",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144C2",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144C3",
+      "wire": "31",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144C4",
+      "wire": "34",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144C5",
+      "wire": "33",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144C6",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144C7",
+      "wire": "39",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144C8",
+      "wire": "34",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "0144C9",
+      "wire": "30",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "015280",
+      "wire": "00",
+      "offline_reference": "40"
+    },
+    {
+      "address": "015292",
+      "wire": "00",
+      "offline_reference": "0E"
+    },
+    {
+      "address": "028E27",
+      "wire": "1E",
+      "offline_reference": "30"
+    },
+    {
+      "address": "02905B",
+      "wire": "EA",
+      "offline_reference": "FC"
+    },
+    {
+      "address": "02965E",
+      "wire": "60",
+      "offline_reference": "67"
+    },
+    {
+      "address": "02968A",
+      "wire": "4E",
+      "offline_reference": "66"
+    },
+    {
+      "address": "02968B",
+      "wire": "71",
+      "offline_reference": "1C"
+    },
+    {
+      "address": "02DF0A",
+      "wire": "4E",
+      "offline_reference": "2F"
+    },
+    {
+      "address": "02DF0B",
+      "wire": "B9",
+      "offline_reference": "0A"
+    },
+    {
+      "address": "02DF0C",
+      "wire": "00",
+      "offline_reference": "24"
+    },
+    {
+      "address": "02DF0D",
+      "wire": "02",
+      "offline_reference": "7C"
+    },
+    {
+      "address": "02DF0E",
+      "wire": "E0",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02DF0F",
+      "wire": "20",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "02DF10",
+      "wire": "08",
+      "offline_reference": "89"
+    },
+    {
+      "address": "02DF11",
+      "wire": "38",
+      "offline_reference": "9C"
+    },
+    {
+      "address": "02DF12",
+      "wire": "00",
+      "offline_reference": "22"
+    },
+    {
+      "address": "02DF13",
+      "wire": "00",
+      "offline_reference": "7C"
+    },
+    {
+      "address": "02DF14",
+      "wire": "83",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02DF15",
+      "wire": "D8",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "02DF16",
+      "wire": "67",
+      "offline_reference": "89"
+    },
+    {
+      "address": "02DF17",
+      "wire": "1E",
+      "offline_reference": "A0"
+    },
+    {
+      "address": "02DF18",
+      "wire": "08",
+      "offline_reference": "20"
+    },
+    {
+      "address": "02DF19",
+      "wire": "38",
+      "offline_reference": "79"
+    },
+    {
+      "address": "02DF1B",
+      "wire": "07",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "02DF1C",
+      "wire": "84",
+      "offline_reference": "89"
+    },
+    {
+      "address": "02DF1D",
+      "wire": "E5",
+      "offline_reference": "98"
+    },
+    {
+      "address": "02DF1E",
+      "wire": "67",
+      "offline_reference": "10"
+    },
+    {
+      "address": "02DF1F",
+      "wire": "16",
+      "offline_reference": "28"
+    },
+    {
+      "address": "02DF20",
+      "wire": "08",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02DF21",
+      "wire": "38",
+      "offline_reference": "03"
+    },
+    {
+      "address": "02DF22",
+      "wire": "00",
+      "offline_reference": "0C"
+    },
+    {
+      "address": "02DF23",
+      "wire": "04",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02DF24",
+      "wire": "84",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02DF25",
+      "wire": "E5",
+      "offline_reference": "01"
+    },
+    {
+      "address": "02DF26",
+      "wire": "67",
+      "offline_reference": "66"
+    },
+    {
+      "address": "02DF27",
+      "wire": "0E",
+      "offline_reference": "1A"
+    },
+    {
+      "address": "02DF28",
+      "wire": "08",
+      "offline_reference": "20"
+    },
+    {
+      "address": "02DF29",
+      "wire": "38",
+      "offline_reference": "52"
+    },
+    {
+      "address": "02DF2A",
+      "wire": "00",
+      "offline_reference": "11"
+    },
+    {
+      "address": "02DF2B",
+      "wire": "00",
+      "offline_reference": "79"
+    },
+    {
+      "address": "02DF2C",
+      "wire": "84",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02DF2D",
+      "wire": "98",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "02DF2E",
+      "wire": "67",
+      "offline_reference": "85"
+    },
+    {
+      "address": "02DF2F",
+      "wire": "06",
+      "offline_reference": "30"
+    },
+    {
+      "address": "02DF30",
+      "wire": "11",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02DF31",
+      "wire": "FC",
+      "offline_reference": "03"
+    },
+    {
+      "address": "02DF32",
+      "wire": "00",
+      "offline_reference": "20"
+    },
+    {
+      "address": "02DF33",
+      "wire": "04",
+      "offline_reference": "52"
+    },
+    {
+      "address": "02DF34",
+      "wire": "84",
+      "offline_reference": "11"
+    },
+    {
+      "address": "02DF35",
+      "wire": "E8",
+      "offline_reference": "7C"
+    },
+    {
+      "address": "02DF36",
+      "wire": "4E",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02DF37",
+      "wire": "F9",
+      "offline_reference": "A0"
+    },
+    {
+      "address": "02DF3A",
+      "wire": "11",
+      "offline_reference": "12"
+    },
+    {
+      "address": "02DF3B",
+      "wire": "14",
+      "offline_reference": "BC"
+    },
+    {
+      "address": "02E010",
+      "wire": "20",
+      "offline_reference": "22"
+    },
+    {
+      "address": "02E011",
+      "wire": "54",
+      "offline_reference": "7C"
+    },
+    {
+      "address": "02E012",
+      "wire": "11",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E013",
+      "wire": "7C",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E014",
+      "wire": "00",
+      "offline_reference": "8B"
+    },
+    {
+      "address": "02E015",
+      "wire": "B0",
+      "offline_reference": "47"
+    },
+    {
+      "address": "02E016",
+      "wire": "00",
+      "offline_reference": "20"
+    },
+    {
+      "address": "02E017",
+      "wire": "02",
+      "offline_reference": "79"
+    },
+    {
+      "address": "02E018",
+      "wire": "42",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E019",
+      "wire": "13",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "02E01A",
+      "wire": "4C",
+      "offline_reference": "89"
+    },
+    {
+      "address": "02E01B",
+      "wire": "DF",
+      "offline_reference": "98"
+    },
+    {
+      "address": "02E01C",
+      "wire": "1C",
+      "offline_reference": "12"
+    },
+    {
+      "address": "02E01D",
+      "wire": "00",
+      "offline_reference": "28"
+    },
+    {
+      "address": "02E01E",
+      "wire": "4E",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E01F",
+      "wire": "75",
+      "offline_reference": "03"
+    },
+    {
+      "address": "02E020",
+      "wire": "4A",
+      "offline_reference": "0C"
+    },
+    {
+      "address": "02E021",
+      "wire": "38",
+      "offline_reference": "01"
+    },
+    {
+      "address": "02E022",
+      "wire": "83",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E023",
+      "wire": "DB",
+      "offline_reference": "01"
+    },
+    {
+      "address": "02E025",
+      "wire": "0E",
+      "offline_reference": "28"
+    },
+    {
+      "address": "02E026",
+      "wire": "11",
+      "offline_reference": "08"
+    },
+    {
+      "address": "02E027",
+      "wire": "FC",
+      "offline_reference": "39"
+    },
+    {
+      "address": "02E029",
+      "wire": "01",
+      "offline_reference": "02"
+    },
+    {
+      "address": "02E02A",
+      "wire": "83",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E02B",
+      "wire": "DB",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E02C",
+      "wire": "11",
+      "offline_reference": "85"
+    },
+    {
+      "address": "02E02D",
+      "wire": "F8",
+      "offline_reference": "D4"
+    },
+    {
+      "address": "02E02E",
+      "wire": "85",
+      "offline_reference": "67"
+    },
+    {
+      "address": "02E02F",
+      "wire": "DB",
+      "offline_reference": "0A"
+    },
+    {
+      "address": "02E030",
+      "wire": "83",
+      "offline_reference": "20"
+    },
+    {
+      "address": "02E031",
+      "wire": "D9",
+      "offline_reference": "54"
+    },
+    {
+      "address": "02E032",
+      "wire": "60",
+      "offline_reference": "11"
+    },
+    {
+      "address": "02E033",
+      "wire": "4A",
+      "offline_reference": "7C"
+    },
+    {
+      "address": "02E034",
+      "wire": "08",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E035",
+      "wire": "38",
+      "offline_reference": "A2"
+    },
+    {
+      "address": "02E037",
+      "wire": "06",
+      "offline_reference": "02"
+    },
+    {
+      "address": "02E038",
+      "wire": "85",
+      "offline_reference": "60"
+    },
+    {
+      "address": "02E039",
+      "wire": "DB",
+      "offline_reference": "42"
+    },
+    {
+      "address": "02E03A",
+      "wire": "67",
+      "offline_reference": "13"
+    },
+    {
+      "address": "02E03B",
+      "wire": "10",
+      "offline_reference": "F9"
+    },
+    {
+      "address": "02E03C",
+      "wire": "08",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E03D",
+      "wire": "38",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "02E03E",
+      "wire": "00",
+      "offline_reference": "85"
+    },
+    {
+      "address": "02E03F",
+      "wire": "06",
+      "offline_reference": "30"
+    },
+    {
+      "address": "02E040",
+      "wire": "83",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E041",
+      "wire": "D9",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "02E042",
+      "wire": "66",
+      "offline_reference": "98"
+    },
+    {
+      "address": "02E043",
+      "wire": "30",
+      "offline_reference": "59"
+    },
+    {
+      "address": "02E044",
+      "wire": "08",
+      "offline_reference": "20"
+    },
+    {
+      "address": "02E045",
+      "wire": "F8",
+      "offline_reference": "54"
+    },
+    {
+      "address": "02E046",
+      "wire": "00",
+      "offline_reference": "11"
+    },
+    {
+      "address": "02E047",
+      "wire": "06",
+      "offline_reference": "7C"
+    },
+    {
+      "address": "02E048",
+      "wire": "83",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E049",
+      "wire": "D9",
+      "offline_reference": "A0"
+    },
+    {
+      "address": "02E04A",
+      "wire": "60",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E04B",
+      "wire": "0E",
+      "offline_reference": "02"
+    },
+    {
+      "address": "02E04C",
+      "wire": "08",
+      "offline_reference": "60"
+    },
+    {
+      "address": "02E04D",
+      "wire": "38",
+      "offline_reference": "2E"
+    },
+    {
+      "address": "02E04E",
+      "wire": "00",
+      "offline_reference": "0C"
+    },
+    {
+      "address": "02E04F",
+      "wire": "06",
+      "offline_reference": "01"
+    },
+    {
+      "address": "02E050",
+      "wire": "83",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E051",
+      "wire": "D9",
+      "offline_reference": "02"
+    },
+    {
+      "address": "02E052",
+      "wire": "67",
+      "offline_reference": "66"
+    },
+    {
+      "address": "02E054",
+      "wire": "08",
+      "offline_reference": "10"
+    },
+    {
+      "address": "02E055",
+      "wire": "B8",
+      "offline_reference": "12"
+    },
+    {
+      "address": "02E056",
+      "wire": "00",
+      "offline_reference": "B0"
+    },
+    {
+      "address": "02E057",
+      "wire": "06",
+      "offline_reference": "39"
+    },
+    {
+      "address": "02E058",
+      "wire": "83",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E059",
+      "wire": "D9",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E05A",
+      "wire": "4A",
+      "offline_reference": "8B"
+    },
+    {
+      "address": "02E05B",
+      "wire": "38",
+      "offline_reference": "46"
+    },
+    {
+      "address": "02E05C",
+      "wire": "83",
+      "offline_reference": "63"
+    },
+    {
+      "address": "02E05D",
+      "wire": "DA",
+      "offline_reference": "06"
+    },
+    {
+      "address": "02E05E",
+      "wire": "67",
+      "offline_reference": "14"
+    },
+    {
+      "address": "02E05F",
+      "wire": "0C",
+      "offline_reference": "B9"
+    },
+    {
+      "address": "02E060",
+      "wire": "08",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E061",
+      "wire": "78",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E062",
+      "wire": "00",
+      "offline_reference": "8B"
+    },
+    {
+      "address": "02E063",
+      "wire": "00",
+      "offline_reference": "46"
+    },
+    {
+      "address": "02E064",
+      "wire": "83",
+      "offline_reference": "10"
+    },
+    {
+      "address": "02E065",
+      "wire": "D8",
+      "offline_reference": "12"
+    },
+    {
+      "address": "02E066",
+      "wire": "42",
+      "offline_reference": "B0"
+    },
+    {
+      "address": "02E067",
+      "wire": "38",
+      "offline_reference": "11"
+    },
+    {
+      "address": "02E068",
+      "wire": "83",
+      "offline_reference": "64"
+    },
+    {
+      "address": "02E069",
+      "wire": "DA",
+      "offline_reference": "02"
+    },
+    {
+      "address": "02E06A",
+      "wire": "60",
+      "offline_reference": "14"
+    },
+    {
+      "address": "02E06B",
+      "wire": "12",
+      "offline_reference": "91"
+    },
+    {
+      "address": "02E06C",
+      "wire": "11",
+      "offline_reference": "13"
+    },
+    {
+      "address": "02E06D",
+      "wire": "FC",
+      "offline_reference": "D2"
+    },
+    {
+      "address": "02E06F",
+      "wire": "3C",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "02E070",
+      "wire": "83",
+      "offline_reference": "98"
+    },
+    {
+      "address": "02E071",
+      "wire": "DA",
+      "offline_reference": "5A"
+    },
+    {
+      "address": "02E073",
+      "wire": "0A",
+      "offline_reference": "D0"
+    },
+    {
+      "address": "02E074",
+      "wire": "4A",
+      "offline_reference": "20"
+    },
+    {
+      "address": "02E075",
+      "wire": "38",
+      "offline_reference": "54"
+    },
+    {
+      "address": "02E076",
+      "wire": "83",
+      "offline_reference": "11"
+    },
+    {
+      "address": "02E077",
+      "wire": "DA",
+      "offline_reference": "7C"
+    },
+    {
+      "address": "02E078",
+      "wire": "67",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E079",
+      "wire": "04",
+      "offline_reference": "B0"
+    },
+    {
+      "address": "02E07A",
+      "wire": "53",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E07B",
+      "wire": "38",
+      "offline_reference": "02"
+    },
+    {
+      "address": "02E07C",
+      "wire": "83",
+      "offline_reference": "42"
+    },
+    {
+      "address": "02E07D",
+      "wire": "DA",
+      "offline_reference": "13"
+    },
+    {
+      "address": "02E07E",
+      "wire": "4E",
+      "offline_reference": "4C"
+    },
+    {
+      "address": "02E07F",
+      "wire": "75",
+      "offline_reference": "DF"
+    },
+    {
+      "address": "02E080",
+      "wire": "4E",
+      "offline_reference": "1C"
+    },
+    {
+      "address": "02E081",
+      "wire": "71",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E083",
+      "wire": "71",
+      "offline_reference": "75"
+    },
+    {
+      "address": "02E09A",
+      "wire": "08",
+      "offline_reference": "2F"
+    },
+    {
+      "address": "02E09B",
+      "wire": "38",
+      "offline_reference": "0A"
+    },
+    {
+      "address": "02E09C",
+      "wire": "00",
+      "offline_reference": "24"
+    },
+    {
+      "address": "02E09D",
+      "wire": "00",
+      "offline_reference": "7C"
+    },
+    {
+      "address": "02E09E",
+      "wire": "83",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E09F",
+      "wire": "D8",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "02E0A0",
+      "wire": "67",
+      "offline_reference": "89"
+    },
+    {
+      "address": "02E0A1",
+      "wire": "1C",
+      "offline_reference": "9C"
+    },
+    {
+      "address": "02E0A2",
+      "wire": "08",
+      "offline_reference": "22"
+    },
+    {
+      "address": "02E0A3",
+      "wire": "38",
+      "offline_reference": "7C"
+    },
+    {
+      "address": "02E0A5",
+      "wire": "07",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "02E0A6",
+      "wire": "84",
+      "offline_reference": "98"
+    },
+    {
+      "address": "02E0A7",
+      "wire": "E5",
+      "offline_reference": "56"
+    },
+    {
+      "address": "02E0A8",
+      "wire": "67",
+      "offline_reference": "20"
+    },
+    {
+      "address": "02E0A9",
+      "wire": "14",
+      "offline_reference": "52"
+    },
+    {
+      "address": "02E0AA",
+      "wire": "08",
+      "offline_reference": "11"
+    },
+    {
+      "address": "02E0AB",
+      "wire": "38",
+      "offline_reference": "79"
+    },
+    {
+      "address": "02E0AD",
+      "wire": "00",
+      "offline_reference": "FF"
+    },
+    {
+      "address": "02E0AE",
+      "wire": "84",
+      "offline_reference": "98"
+    },
+    {
+      "address": "02E0AF",
+      "wire": "98",
+      "offline_reference": "56"
+    },
+    {
+      "address": "02E0B0",
+      "wire": "67",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E0B1",
+      "wire": "0C",
+      "offline_reference": "03"
+    },
+    {
+      "address": "02E0B2",
+      "wire": "4A",
+      "offline_reference": "20"
+    },
+    {
+      "address": "02E0B3",
+      "wire": "38",
+      "offline_reference": "52"
+    },
+    {
+      "address": "02E0B4",
+      "wire": "84",
+      "offline_reference": "11"
+    },
+    {
+      "address": "02E0B5",
+      "wire": "E8",
+      "offline_reference": "69"
+    },
+    {
+      "address": "02E0B6",
+      "wire": "67",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E0B7",
+      "wire": "06",
+      "offline_reference": "01"
+    },
+    {
+      "address": "02E0B8",
+      "wire": "11",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E0B9",
+      "wire": "FC",
+      "offline_reference": "04"
+    },
+    {
+      "address": "02E0BA",
+      "wire": "00",
+      "offline_reference": "20"
+    },
+    {
+      "address": "02E0BB",
+      "wire": "06",
+      "offline_reference": "52"
+    },
+    {
+      "address": "02E0BC",
+      "wire": "84",
+      "offline_reference": "11"
+    },
+    {
+      "address": "02E0BD",
+      "wire": "18",
+      "offline_reference": "69"
+    },
+    {
+      "address": "02E0BE",
+      "wire": "4E",
+      "offline_reference": "00"
+    },
+    {
+      "address": "02E0BF",
+      "wire": "F9",
+      "offline_reference": "02"
+    },
+    {
+      "address": "02E0C1",
+      "wire": "02",
+      "offline_reference": "05"
+    },
+    {
+      "address": "02E0C2",
+      "wire": "03",
+      "offline_reference": "20"
+    },
+    {
+      "address": "02E0C3",
+      "wire": "4E",
+      "offline_reference": "52"
+    },
+    {
+      "address": "037560",
+      "wire": "82",
+      "offline_reference": "54"
+    },
+    {
+      "address": "037561",
+      "wire": "94",
+      "offline_reference": "BC"
+    },
+    {
+      "address": "03FD20",
+      "wire": "30",
+      "offline_reference": "33"
+    },
+    {
+      "address": "03FD21",
+      "wire": "37",
+      "offline_reference": "34"
+    },
+    {
+      "address": "03FD22",
+      "wire": "30",
+      "offline_reference": "39"
+    },
+    {
+      "address": "03FD23",
+      "wire": "30",
+      "offline_reference": "39"
+    },
+    {
+      "address": "03FD25",
+      "wire": "31",
+      "offline_reference": "32"
+    },
+    {
+      "address": "03FD26",
+      "wire": "38",
+      "offline_reference": "36"
+    },
+    {
+      "address": "03FD48",
+      "wire": "34",
+      "offline_reference": "33"
+    },
+    {
+      "address": "03FD49",
+      "wire": "32",
+      "offline_reference": "34"
+    },
+    {
+      "address": "03FD4A",
+      "wire": "31",
+      "offline_reference": "30"
+    },
+    {
+      "address": "03FD4D",
+      "wire": "39",
+      "offline_reference": "37"
+    },
+    {
+      "address": "03FD6E",
+      "wire": "C1",
+      "offline_reference": "24"
+    },
+    {
+      "address": "03FD6F",
+      "wire": "00",
+      "offline_reference": "E3"
+    },
+    {
+      "address": "03FD7F",
+      "wire": "34",
+      "offline_reference": "30"
+    },
+    {
+      "address": "03FD80",
+      "wire": "32",
+      "offline_reference": "30"
+    },
+    {
+      "address": "03FD81",
+      "wire": "33",
+      "offline_reference": "30"
+    },
+    {
+      "address": "03FD82",
+      "wire": "32",
+      "offline_reference": "30"
+    },
+    {
+      "address": "03FD83",
+      "wire": "34",
+      "offline_reference": "30"
+    },
+    {
+      "address": "03FD85",
+      "wire": "30",
+      "offline_reference": "00"
+    },
+    {
+      "address": "03FD86",
+      "wire": "21",
+      "offline_reference": "61"
+    }
+  ]
+}

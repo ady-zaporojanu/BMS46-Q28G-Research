@@ -1,0 +1,18 @@
+[
+  {
+    "name": "TPURM",
+    "source": "https://www.nxp.com/docs/en/reference-manual/TPURM.pdf",
+    "scope": "Motorola/NXP TPU reference manual",
+    "pages": 142,
+    "bytes": 1714496,
+    "sha256": "457a5528c020fedd88997ae8500d12b7393cc69f82b35ed1764d3c91a300450a",
+    "status": "verified_pdf"
+  },
+  {
+    "name": "TLE4267",
+    "source": "https://www.infineon.com/dgdl/Infineon-TLE4267-DS-v02_60-EN.pdf?fileId=5546d46259d9a4bf0159f967db593e49",
+    "scope": "Infineon alternative official URL",
+    "status": "failed",
+    "error": "Response is not PDF"
+  }
+]

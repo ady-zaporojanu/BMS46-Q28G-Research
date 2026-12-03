@@ -1,0 +1,37 @@
+{
+  "native_result": "native-start-factor-counter.json",
+  "native_result_sha256": "5c020c115737cb5e01dc49a253d02a325e1912f550c8fb92dd4b9214af7839ab",
+  "coverage": [
+    {
+      "function": "0001149C",
+      "instructions": 10,
+      "executed": 10,
+      "missing": []
+    },
+    {
+      "function": "000115A2",
+      "instructions": 28,
+      "executed": 28,
+      "missing": []
+    },
+    {
+      "function": "00011602",
+      "instructions": 2,
+      "executed": 2,
+      "missing": []
+    },
+    {
+      "function": "00010DBC",
+      "instructions": 42,
+      "executed": 42,
+      "missing": []
+    },
+    {
+      "function": "0001C346",
+      "instructions": 21,
+      "executed": 21,
+      "missing": []
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases;1C346 is only prefix before1C390, not full function. Not exhaustive states or branch edges"
+}

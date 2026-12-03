@@ -1,0 +1,11 @@
+{
+  "outcome": "STOP_NO_BIN",
+  "log": "D:\\BMW Lab\\logs\\identify_20261115_131931_770_56b0d6.log",
+  "failed_address": "000208A0",
+  "completed_blocks": 1185,
+  "requested_body_bytes": 98,
+  "received_body_bytes": 84,
+  "retries": 0,
+  "ft_close": 0,
+  "root_cause": "NOT ESTABLISHED"
+}

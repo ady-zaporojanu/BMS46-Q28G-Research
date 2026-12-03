@@ -1,0 +1,11 @@
+{
+  "status": "PASS_OFFLINE_ACQUISITION_ONLY",
+  "blocks": 342,
+  "bytes": 32768,
+  "range": "0x8000:0x10000",
+  "sequential_log_lines": 5319,
+  "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "matches_input_partial": true,
+  "saved_by_quickflash": false,
+  "write_test_success": false
+}

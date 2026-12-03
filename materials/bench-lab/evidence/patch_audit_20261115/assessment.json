@@ -1,0 +1,81 @@
+{
+  "title": "Audit patch BMS46 Q28G v1.34F",
+  "date": "2026-11-15",
+  "verdict": "Nu este validat ca implementare finală. Există o problemă demonstrată de integrare a avansului în ciclul curent și limite de revenire/control care trebuie rezolvate înaintea extinderii. Nu s-a demonstrat o corupere a stivei sau că patchul provoacă erorile lambda observate.",
+  "scope": "Analiză statică și execuție offline a fragmentelor din citirea salvată. Nicio conectare, scriere sau probă pe ECU. Nu este o simulare completă a motorului sau a perifericelor CPU32.",
+  "findings": [
+    {
+      "id": "F01",
+      "priority": "Ridicată",
+      "status": "DEMONSTRAT pentru ordinea codului și efectul asupra parametrilor din ciclul curent; efectul fizic nu a fost măsurat",
+      "title": "Modificarea avansului este plasată după calculul și transmiterea valorilor pentru cilindri",
+      "evidence": [
+        "La 010BEC se apelează 017314. Această rutină calculează FF8472..FF8475 și media diagnostică FF8476.",
+        "La 01748C se apelează 0194CC cu FF8472; la 019582 se scriu valorile în memoria de parametri TPU pentru canalele 2..5.",
+        "Abia la 010BF2 se intră în patchul de la 02E09A, care scrie 06 în FF8418 și continuă în 02034E. Acea continuare nu retransmite FF8418 către parametrii TPU.",
+        "Opt scenarii cu codul original și continuarea reală: FF8418 devine 06, dar FF8472..FF8476 și memoria parametrilor TPU rămân identice în acel ciclu.",
+        "În scenariile construite cu FF84A2=1, următoarea execuție originală restabilește valoarea calculată și patchul nu impune nici atunci valoarea 06 la ieșire. Cu FF84A2=0, valoarea modificată poate influența ciclul următor prin calea originală; exemplul testat produce 07 după limitare, nu 06. Nu este demonstrată atingerea acestor stări pe mașină în timpul funcției."
+      ],
+      "impact": "Observarea FF8418=06 nu dovedește aprindere fizică la −18°. Poate exista efect întârziat, filtrat sau anulat, dependent de calea originală. Consumul ulterior al FF8418 de rutina 02093C poate modifica și calcule interne de cuplu fără actualizarea simultană a parametrilor de aprindere.",
+      "recommendation": "Revizuirea punctului de integrare și a datelor care ajung efectiv la ieșire, cu păstrarea limitelor originale. O simplă mutare în alt spațiu Flash nu rezolvă ordinea execuției. Nu se propune aici un patch executabil."
+    },
+    {
+      "id": "F02",
+      "priority": "Medie",
+      "status": "DEMONSTRAT local; latența totală pe ECU rămâne necunoscută",
+      "title": "Dezactivarea nu restaurează explicit valorile modificate",
+      "evidence": [
+        "Când starea ACTIVE devine 0, wrapperul de combustibil sare în rutina originală fără să restaureze FF84E8. În cazul testat, ACTIVE=0 și FF84E8=04 coexistă la ieșirea din wrapper.",
+        "Patchul de avans lasă FF8418 neschimbat când condițiile nu se mai îndeplinesc; nu păstrează o copie originală și nu o restaurează.",
+        "Rutina originală 01C80A poate rescrie FF84E8 cu 00/40 și este apelată de altă sarcină, la 010902. Rutina 01CC7E gestionează și rampa. Nu s-a emulat întregul scheduler cu întreruperi."
+      ],
+      "impact": "Revenirea se bazează pe programul original și pe ordinea sarcinilor. Nu este corectă promisiunea de revenire instantanee doar din comutarea bitului ACTIVE. Acest test nu demonstrează persistență permanentă sau durata efectului pe mașină.",
+      "recommendation": "Definirea unei reveniri coerente cu stările originale și validarea tranzitorie ON→OFF, clapetă deschisă și ieșire din DFCO. Nu se restaurează arbitrar o valoare fixă peste o cerere legitimă de tăiere/rampă."
+    },
+    {
+      "id": "F03",
+      "priority": "Medie",
+      "status": "COMPORTAMENT INTENȚIONAT CONFIRMAT",
+      "title": "Funcții de diagnoză originale sacrificate",
+      "evidence": [
+        "Intrările comenzilor 40 și 0E sunt schimbate în 00. Dispatcherul caută prima potrivire în 27 de intrări, astfel încât acestea sunt mascate de identificarea originală 00.",
+        "Comanda 42 păstrează intrarea, dar handlerul returnează B0 și lungime de date zero. Prologul/epilogul său a fost verificat în execuție offline.",
+        "Comanda 41 păstrează posibilitatea de scriere a reglajelor sale; serviciul de aplicare 42 nu mai are comportamentul original.",
+        "Scanarea referințelor rezolvate și a pointerilor lungi aliniați nu a găsit un apel extern suplimentar către codul reutilizat. Există ramificații originale reziduale în corpurile vechi, inaccesibile prin intrările originale dezactivate; aceasta nu constituie dovada absenței tuturor apelurilor indirecte."
+      ],
+      "impact": "Unele operații BMW care depind de aceste servicii nu mai funcționează ca în firmware-ul original. Nu rezultă de aici că reglarea automată lambda este dezactivată.",
+      "recommendation": "Inventarierea și restaurarea compatibilității diagnostice într-o reproiectare; rezervarea întregului corp reutilizat, inclusiv cozile vechi, nu doar a octeților diferiți."
+    },
+    {
+      "id": "F04",
+      "priority": "Medie",
+      "status": "LIMITĂ DE PROIECTARE CONFIRMATĂ",
+      "title": "Condiții locale limitate și fereastră A/C măsurată în apeluri",
+      "evidence": [
+        "Combustibil: ACTIVE, FF84E5.bit7, FF84E5.bit4 și FF8498.bit0 conduc la scrierea FF84E8=04.",
+        "Avans: ACTIVE, FF84E5.bit7, FF8498.bit0 și FF84E8 diferit de zero conduc la FF8418=06. Nu impune FF84E8=40 și nu verifică separat bitul CUT.",
+        "Codul adăugat nu are propriile limite de temperatură, turație sau durată maximă; unele condiții pot fi moștenite indirect din logica DFCO originală.",
+        "Comutarea urmărește două tranziții ale FF85DB.bit6, nu două evenimente fizice de buton identificate separat. Contorul este 60 de apeluri fără tranziție; timpul în secunde nu a fost validat pentru toate regimurile."
+      ],
+      "impact": "Nu putem garanta fereastra de două secunde în orice regim, filtrarea tuturor tranzițiilor nedorite ori un domeniu complet definit pentru activarea efectului.",
+      "recommendation": "Cerințe explicite pentru activare/dezactivare, proveniența semnalului A/C, limite și interacțiunea cu protecțiile înainte de adăugarea launch control/2-step."
+    }
+  ],
+  "passed": [
+    "18 ramificații locale decodate ajung la începuturi valide de instrucțiuni.",
+    "2.048 tranziții de stare și 256 inițializări pe RAM zero verifică logica contorului și a comutării.",
+    "4.096 combinații pentru fiecare dintre cele două gate-uri verifică exact valorile scrise și condițiile de ocolire.",
+    "Registrele generale și stiva sunt păstrate la continuările testate; modificarea flagurilor CCR nu este echivalată cu păstrarea lor.",
+    "128 comparații diferențiale cu continuările originale reale nu au produs alte diferențe RAM decât câmpurile intenționate, starea privată și octeții de stivă deja eliberați.",
+    "32 scenarii ale respingerii serviciului42 confirmă răspunsul B0, lungimea zero și restaurarea registrelor salvate."
+  ],
+  "lambda_assessment": "Patchul adăugat scrie direct starea FF83D8..DB, factorul FF84E8 și variabila FF8418; nu scrie direct adaptările analizate. Există posibile influențe indirecte prin combustibil, calcule de cuplu și stările de tăiere, dar nu s-a demonstrat cauzalitatea pentru LTFT +20,31%, P0130 sau P0135. Defectele sondei/cablajului trebuie evaluate separat.",
+  "not_proven": [
+    "Siguranța întregului firmware ori toate căile indirecte către RAM/cod reutilizat.",
+    "Avansul fizic la bujie, debitul real injectat sau efectul asupra motorului/evacuării.",
+    "6,25% din combustibilul fizic: 04/40 este un factor intern înaintea altor pași de calcul, nu o măsurare a debitului.",
+    "Schedulerul complet, întreruperile, cazurile tranzitorii reale și timpii de revenire.",
+    "Identitatea firmware-ului instalat în prezent, dincolo de cele două citiri salvate analizate."
+  ],
+  "next_action": "Nu extindem această variantă ca bază validată. Pregătim întâi o revizuire offline a integrării avansului și a revenirii, cu teste la nivelul parametrilor de ieșire. Păstrăm diagnoza/loggerul independent de modificările de control. Nu s-a generat sau instalat un BIN nou."
+}

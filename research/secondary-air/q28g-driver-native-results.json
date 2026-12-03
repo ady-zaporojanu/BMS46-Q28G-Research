@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "canonical_rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": {
+    "real_qspi_setup_receive_all_byte_values_per_slot": 2048,
+    "all_two_bit_fields_previous_and_current_values": 256,
+    "busy_transaction_queue_and_full_queue": 7
+  },
+  "total": 2311,
+  "findings": {
+    "receive_count": 8,
+    "receive_destination": "00FF88B4",
+    "completion_callback": "000287A2",
+    "format": "low byte of each QSPI receive word",
+    "transition_filter": "For each two-bit field: previous 0 and current 1 becomes 3; otherwise current is retained.",
+    "queue_capacity": 6
+  },
+  "limits": [
+    "Receive handler explicitly called with synthetic register data; actual interrupt and SPI hardware not modeled.",
+    "Status preprocessing and decoder tests are separate slices; no physical fault classification claim.",
+    "No ECU communication, ROM modification or flash write."
+  ]
+}

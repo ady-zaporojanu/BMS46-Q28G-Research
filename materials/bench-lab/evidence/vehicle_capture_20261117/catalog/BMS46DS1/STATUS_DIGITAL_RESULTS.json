@@ -1,0 +1,673 @@
+{
+  "time": "2026-11-17T16:15:25.667970",
+  "ecu": "BMS46DS1",
+  "job": "_RESULTS",
+  "arguments": "STATUS_DIGITAL",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.313,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "bms46ds1"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "44"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "BMS46DS1"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KL15_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "STAT Klemme 15, 0=Aus / 1=Ein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_START_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Start 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Leerlauf 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Teillast 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_VL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Beschleunigungsanreicherung 0=Aus / 1=Ein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHUBAB_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "STAT Schubabschaltung 0=Aus / 1=Ein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEV_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "STAT Tankentlueftungsventil 0=Aus / 1=Ein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LAMBDAREGELUNG_1_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Lambdaregelung 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EGS_VORHANDEN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "EGS verbaut 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ASC_VORHANDEN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "ASC verbaut 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KAT_VORHANDEN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "KAT verbaut 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLIMA_VORHANDEN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Klima verbaut 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KO_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Klima-Anforderung 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AC_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anforderung Klimabereitschaft 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KO_ANSTEUERUNG_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Klimakompressor angesteuert 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DISA_ANSTEUERUNG_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Disa-Ansteuerung 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AD_GUT_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Geberradadaption abgeschlossen 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LU_AKTIV_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Laufunruhe aktiv 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FAHRSTUFE_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fahrstufe EIN 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLOPFREGELUNG_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Klopfregelung EIN 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LAMBDASONDENHEIZUNG_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Lambdasondenheizung EIN 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LAMBDASONDENHEIZUNG_GETAKTET_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Lambdasondenheizunggetaktet 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LAMBDASONDENBEREITSCHAFT_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Lambdasondenbereitschaft 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FEHLERLAMPE_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerlampe an 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ASC_EINGRIFF_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "ASC Eingriff 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EKP_ANSTEUERUNG_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "EKP angesteuert 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TAUPUNKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Taupunkt ueberschritten 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EWS_OK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "EWS ok 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SSP"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "SSP geschlossen 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_IN_OUT_FZG_TYP"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "EKP angesteuert 0=E46 / 1=E36"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_OV_B_AUTOMAT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Automat erkannt 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_OV_B_KLIMA"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Klima erkannt 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SLV_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Automat erkannt 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SLP_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Klima erkannt 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TAUPUNKT_NKAT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Taupunkt nach KAT  ueberschritten 0=Nein / 1=Ja"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SG_JUNGF"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Status Steuergeraet "
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STATUS_KO_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Nicht verwenden"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STATUS_AC_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Nicht verwenden"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STATUS_LL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Nicht verwenden"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STATUS_TL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Nicht verwenden"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STATUS_VL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Nicht verwenden"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STATUS_MILANSTEUERUNG"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "MIL 0=nicht angest./ 1=angest."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STATUS_SLS_TEST"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "SLS 0=nicht angest./ 1=angest."
+      }
+    }
+  ]
+}

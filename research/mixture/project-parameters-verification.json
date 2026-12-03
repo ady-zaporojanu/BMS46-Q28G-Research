@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4639,
+  "new_notes": 15,
+  "renamed_functions": [
+    {
+      "address": "0001d50a",
+      "old": "PROVISIONAL_CAL_CONSUMER_01D50A",
+      "new": "Lambda_LoadFrontControlParameters",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0002b212",
+      "old": "PROVISIONAL_CAL_CONSUMER_02B212",
+      "new": "Lambda_UpdateSecondaryPhaseContribution",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0002ac5c",
+      "old": "UNKNOWN_FUN_02AC5C",
+      "new": "Lambda_StepSecondaryAccumulator",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "32d92637bfcb996f166ae116386ec51be8243936729a7fecad2395806d3cb596",
+  "fresh_import_verified": true,
+  "native_cases": 141612,
+  "firmware_modified": false,
+  "ecu_access": false
+}

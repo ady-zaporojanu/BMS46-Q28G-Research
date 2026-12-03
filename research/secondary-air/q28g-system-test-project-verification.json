@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4727,
+  "new_notes": 9,
+  "renamed_functions": [
+    {
+      "address": "000252da",
+      "old": "lookup_and_call_CallbackEntry5a",
+      "new": "SAP_DispatchSystemTestStart",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0002537c",
+      "old": "lookup_and_call_CallbackEntry5b",
+      "new": "SAP_DispatchSystemTestStop",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0002541e",
+      "old": "lookup_and_call_CallbackEntry5c",
+      "new": "SAP_DispatchSystemTestResult",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "b1692538b210466765d02b488b3981bee19986ed8b2d609cb4f949df9f7f7ae5",
+  "fresh_import_verified": true,
+  "native_cases": 75584,
+  "firmware_modified": false,
+  "ecu_access": false
+}

@@ -1,0 +1,21 @@
+Ultima continuare Ghidra - 19.11.2026 - reglaj lambda frontal
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_lambda_controller_20261119\project\Q28G_Lambda_Controller.gpr
+
+Program in proiect: Q28G_mixture_adaptation_annotated (nume mostenit; include noile constatari lambda).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva Ghidra pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_lambda_controller_annotated.gzf
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\front-lambda-controller.md
+
+Verificari: research/mixture/project-lambda-verification.json, native-lambda-integrator.json, lambda-instruction-coverage.json.
+758 functii, 45168 instructiuni si 4623 comentarii anterioare pastrate; 16 note noi.
+get_Lambda (1D9CE) redenumita Lambda_UpdateFrontClosedLoopController; aliasul vechi pastrat.
+34223 cazuri native; toate cele 262 instructiuni din rutina atinse in ansamblul testelor.
+Filtre reale; doar helperul DTC 254CE substituit cu inregistrarea argumentelor, fara stocare erori.
+GZF reimportat si verificat. Firmware neschimbat, fara acces ECU.
+Nu reprezinta analiza completa a amestecului, toate starile posibile sau validare fizica a modificarilor de tuning.

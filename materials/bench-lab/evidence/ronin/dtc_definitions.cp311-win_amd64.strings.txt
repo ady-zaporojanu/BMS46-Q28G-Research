@@ -1,0 +1,791 @@
+!This program cannot be run in DOS mode.
+`Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+VWAVH
+L9d$hH
+@SUVWAVH
+A^_^][
+UWAWI
+t$PH;
+t<H;=
+|$8E3
+d$pD+
+t$pD+
+@SUVWAVH
+A^_^][
+UATAUH
+D9axt
+@A]A\]
+D$hL9``tB
+@A]A\]
+@USVWATAUAWH
+d$8H;5g
+gfffffffI
+A_A]A\_^[]
+l$8I;u
+H9H0u
+l$ VH
+t%H).u H
+l$ VWAUAVAWH
+A_A^A]_^
+|$ ATAVAWH
+ A_A^A\
+t$ ATAVAWH
+D$0E3
+T$8E3
+D$0H9
+A_A^A\
+L$ UVWATAUAVAWH
+L$pff
+tTH98tLH
+0A_A^A]A\_^]
+@UAVH
+I94$tNL
+L9Y A
+UVWATAUAVAWH
+@A_A^A]A\_^]
+|$ E3
+@tZH;
+|$ AVH
+@tbH;
+@UAVH
+@SVATAUAVH
+|$8H;
+|$pE3
+D$8H;
+L$`H3
+A^A]A\^[
+VATAUAWH
+HA_A]A\^
+l$@L#
+t$xfff
+HA_A]A\^
+\$ UVWATAWH
+ A_A\_^]
+ A_A\_^]
+SVWAUAVH
+`A^A]_^[
+`A^A]_^[
+`A^A]_^[
+\$ VH
+H;=AM
+t$ WH
+WATAUAVAWH
+}%9t/
+0A_A^A]A\_
+ _^]H
+@t*L;
+@VWAWH
+ A__^
+ A__^
+ A__^
+tyH;5
+T$ E3
+|$@E3
+tqH;-K2
+T$ E3
+\$PH9B
+@SWAVH
+ A^_[
+H90t9H
+ A^_[
+@UWATAWH
+D$0E3
+L$`H3
+A_A\_]
+Fp9Cxu
+VWAUAVAWH
+A_A^A]_^
+AVAWH
+l$Ht1H
+(A_A^
+(A_A^
+|$8H;
+|$ AVH
+VWAVH
+@A^_^
+@SVWH
+t$ WH
+C:\Users\REDACTED\ronin-suite\dtc_definitions.c
+dtc_definitions.py
+decode_dtc_status
+status_byte
+dtc_definitions.decode_dtc_status
+resolve_dtc_description
+code_byte
+dtc_definitions.resolve_dtc_description
+ecu_family
+parse_dtc_payload
+dtc_definitions.parse_dtc_payload
+dtc_definitions.parse_dtc_payload.genexpr
+genexpr
+dtc_definitions.__pyx_scope_struct__genexpr
+dtc_definitions
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+__loader__
+loader
+__file__
+origin
+__package__
+parent
+__path__
+submodule_search_locations
+Module 'dtc_definitions' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+init dtc_definitions
+ while calling a Python object
+NULL result without error in PyObject_Call
+%s() got multiple values for keyword argument '%U'
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+Argument '%.200s' has incorrect type (expected %.5s, got %.200s)
+Expected %.5s, got %.200s
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)%s%U
+Expected %.42s, got %.200s
+join() result is too long for a Python string
+name '%U' is not defined
+local variable '%s' referenced before assignment
+generator raised StopIteration
+cannot fit '%.200s' into an index-sized integer
+'%.200s' object is not subscriptable
+cannot create %.200s instances
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+_cython_3_3_0
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+__module__
+_cython_3_3_0._common_types_metatype
+keywords must be strings
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+__defaults__ must be set to a tuple object
+changes to cyfunction.__defaults__ will not currently affect the values used in function calls
+__kwdefaults__ must be set to a dict object
+changes to cyfunction.__kwdefaults__ will not currently affect the values used in function calls
+__annotations__ must be set to a dict object
+ cyfunction __annotations__.__get__
+__annotate__ must return a dict
+cython __annotate__ called without 'self' argument
+ in cyfunction annotate
+__annotate__ cannot be deleted
+__annotate__ must be callable or None
+%.200s() %s (%zd given)
+%.200s() %s
+func_doc
+__doc__
+func_name
+__name__
+__qualname__
+func_dict
+__dict__
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__annotate__
+__dictoffset__
+__vectorcalloffset__
+__weaklistoffset__
+__annotate_cython__
+Placeholder __annotate__ function to allow 'functools.wraps' to work on Cython functions.
+__reduce__
+Bad call flags for CyFunction
+<cyfunction %U at %p>
+takes no arguments
+takes exactly one argument
+takes no keyword arguments
+unbound method %.200S() needs an argument
+needs an argument
+_cython_3_3_0.cython_function_or_method
+raise: arg 3 must be a traceback or None
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+generator already executing
+generator ignored GeneratorExit
+throw takes between 1 and 3 positional arguments
+cannot pickle '%.200s' object
+send(arg) -> send 'arg' into generator,
+return next yielded value or raise StopIteration.
+throw
+throw(typ[,val[,tb]]) -> raise exception in generator,
+return next yielded value or raise StopIteration.
+close
+close() -> raise GeneratorExit inside generator.
+__reduce_ex__
+gi_yieldfrom
+object being iterated by 'yield from', or None
+gi_code
+name of the generator
+qualified name of the generator
+gi_frame
+Frame of the generator
+gi_running
+_cython_3_3_0.generator
+does not match
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+LZSS string data decompression failed
+    Resolve authentic factory fault description for a given code byte and ECU family.
+    Searches target ECU dictionary first, falling back across platforms if undefined.
+Ronin Suite - Multi-Platform BMW Diagnostic Trouble Code (DTC) Definitions
+Authentic factory fault dictionaries reverse-engineered directly from BMW EDIABAS PRG databases:
+- BMS46: bms46ds1.prg (62 tables)
+- MS41:  ms410ds3.prg (96 tables)
+- MS42:  ms420ds0.prg (148 tables)
+- MS43:  ms430ds0.prg (169 tables)
+    Decode BMW DS2 fault status byte (F_ART_BYTE) according to EDIABAS specification:
+    Bit 7 (0x80): F_VORHANDEN (Fault currently present / active static fault)
+    Bit 6 (0x40): F_ENTPRELLT (Fault debounced)
+    Bit 5 (0x20): F_SPORADISCH (Sporadic / intermittent fault)
+    Bit 4 (0x10): F_MIL (Malfunction Indicator Lamp / Check Engine Light commanded)
+    Parse BMW DS2 Service 0x04 (FS_LESEN) fault memory response payload.
+    Verified against BMS46 ROM @0x027324, bms46ds1.prg, ms420ds0.prg, and ms430ds0.prg:
+    1. Header query response (`FS_QUICK_LESEN` / `0x04 [0x00]`):
+       5 bytes: `[F_ANZ_NR, F_BSZ_ALT_HI, F_BSZ_ALT_LO, F_BSZ_AKT_HI, F_BSZ_AKT_LO]`.
+       If `F_ANZ_NR == 0`, returns `[]` immediately (never misinterprets operating hours as faults).
+    2. Authentic 20-byte (`0x14`) detail records (`FS_LESEN` / `0x04 [start_idx]`):
+       `[F_ANZ_NR] + N * 20-byte records` where each 20-byte record is:
+       `rec[0]` = `F_ORT_NR` (Fault Code), `rec[1]` = `F_ART_ANZ` (Status flags),
+       `rec[2]` = Env table index, `rec[3]` = `F_HFK` (Frequency counter),
+       `rec[4]` = Logistics counter, `rec[5..19]` = 3x 5-byte Freeze-Frame snapshots.
+    3. Legacy / Simulation 2-byte tuple streams: `[status_byte, fault_code]`.
+    4. Single-byte fault code streams.
+ ( /  [ 
+Freq:
+ (3/2 We
+ge)Magne
+tventil 
+Running 
+losses)0
+2X02x0X0_x0x01
+F0x10
+`D10xD2
+0xXY?A/C
+ Compres
+sor Clut
+ch (Anst
+euerung 
+Klimak
+Pulswei
+tenmodul
+iertes E
+ingangss
+ignal Sc
+halter-%R
+elais\$)
+SC - S
+riff zu
+nation u
+nplausib
+elAbsper
+Aktivk
+ohlefi
+mmt, ges
+ (Curren
+tly P
+)Lambd
+asondenh
+AT Bank 
+@/ oeff
+ Spul
+!iess
+Abgask
+lappG
+aftstoff
+kreis
+ekunda
+ck-Diagn
+ose-Pum
+otordr
+Einlas
+sBLS-BTS
+ilisi
+CAN Bus
+que Re
+GS Trans
+IKE In
+strument
+ -Bau
+stein
+el errei
+chtCamsh
+aft Posi
+ckenwell
+engeber 
+talyst-
+Damag
+sfire Cy
+linder 1
+setze
+r kat
+igend ZyWl.1!!2&
+2f!U3k
+Overall
+Summe
+c Con1
+Efficie
+ncy (Ka
+atork&
+Crank
+DISA Int
+ake Mani
+l Valve
+augrohr
+DME - EW
+S Immobi
+ce (Schn
+EPROM Em
+Self-
+`ete C
+ampe (MI
+L)Drehza
+r 1/2
+chsatz 
+?system
+*2E-Lu
+efterEML
+EVAP Pu
+ung)7
+/ Ali
+ EWS)E
+WS-Code
+Bvorha
+tragun
+g/-Parit
+yElectri
+c Radi
+ 'Fan
+Relevant) 
+Endstufe
+ngine Co
+Temp 
+(ECT) 
+hlmittelytO
+NW_A -
+enoid
+NW)Fahre
+rwunsch
+?1 Adap
+@e Dr
+nnen_
+Aromy
+ mehr al
+im Absau
+einleck 
+0,5mmFue
+l Inject
+Einsp
+2W (E
+.3O$3
+Suppl
+ty ?(Pruef
+-Versor
+lstan
+Reserv
+alw Ch
+svenzil
+Heizleis
+ NachO-Kat
+dle Air
+_/ ICV
+73 (@
+AL)aI
+Gesamt
+wirkungs
+Kat-W3
+bei A
+zeit Bk1
+?Hauptk
+2Knock
+Klopf-R
+egelung
+ erkannt
+kleine
+defwekt
+achla
+gLLFS
+Mecha
+ el>s
+risch5
+1-Betrie
+bsberei
+ft waehr
+em LR
+osed-Loo
+Limit U(
+grenz
+egeb. Z
+ener.
+trimm
+menMAF
+eference
+ Voltage
+r Luft
+)oMDK 
+MFL-To
+ggle-Bit~
+Wippta
+sWMIL
+MTC-L
+r PI-
+zMain
+Battery
+)Map-
+tat Heat
+ennfelCdk
+)Mass
+onzept E
+bene1Mon
+TQI_AV_M
+N_MAX
+_NVMY.
+!5&!6K!7M
+ (sch
+wergaeng
+haeltnis
+Multifun
+Note tha
+thon is
+ delib
+ PEP-484
+ and re
+s subc
+s of bui
+ltin typ
+es. If y
+ou need 
+en set
+ 'annot
+ing' d
+Fal?se.Oxy
+ODevi
+29 _#'
+Pedalwer)t
+Bremsl
+nd 2a
+fuel|
+Umgeb
+Vmaximal
+Pos?t-Cat 
+rcuit Pe
+rforma
+T)Pre
+ iod 
+/ Respon
+se Time =(
+OutlCet
+/ SDK
+vanos
+verzo
+Second
+toert#Se
+ (INSTR
+ Kurz
+tritt
+indigkeiLY
+n'ter
+52l92l92 
+d-swi
+Wider
+oradic
+Stored
+History{Su
+!strahl
+W-MAX 
+Start
+Tacho
+deckel
+(TDS)
+opfte
+KFKThrotgtle
+Zimeo
+SG - 
+ANUnknow
+n Fault 
+Poti 1
+ble Sau
+erbrenn
+2Waehlh
+ebelp
+defin
+Messw
+d_notedi
+sabledtc
+.pyen
+BMS46
+DTC_MAPD
+ebouncedT
+?LM_HFM
+PLATF
+STRYPVS_
+RATIO
+TEG_DOWNk_1
+__Pyx
+ict_Next
+Ref__
+fun=c
+oroutine
+asyncio.
+sbcline
+traceb
+datadec
+usdes
+/scri
+ecu_fami
+lyfall`
+upper
+s_to_tr
+ylistn
+arse_
+yload
+locals>.
+prpop
+primary
+rawrecrewc_b
+dsresolv
+$retur
+etdef
+atus_
+nfostr
+tagsth
+"valu
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.pdata
+.rsrc$01
+.rsrc$02
+dtc_definitions.cp311-win_amd64.pyd
+PyInit_dtc_definitions
+Py_GenericAlias
+PySequence_List
+PyBaseObject_Type
+_PyDict_NewPresized
+PyGC_Enable
+PyObject_SetAttr
+PyUnicode_InternFromString
+PyCFunction_Type
+PyOS_snprintf
+PyThreadState_Get
+PyExc_Exception
+PyException_GetTraceback
+PyErr_SetObject
+PyDict_SetDefault
+PyCode_NewEmpty
+PyErr_GivenExceptionMatches
+_PyObject_CallFunction_SizeT
+PyErr_WarnEx
+PyExc_RuntimeWarning
+PyThreadState_GetFrame
+PyFrame_New
+PyLong_AsSsize_t
+PyExc_KeyError
+Py_LeaveRecursiveCall
+PyBytes_AsString
+PyErr_NormalizeException
+PyObject_SelfIter
+PyErr_Occurred
+PyArg_ValidateKeywordArguments
+PyLong_FromSsize_t
+PyUnicode_DecodeUTF8
+PyObject_GenericGetAttr
+PyTraceBack_Here
+_PyThreadState_UncheckedGet
+PyExc_RuntimeError
+PyMethod_New
+PyObject_SetAttrString
+PyLong_FromLong
+PyObject_GC_UnTrack
+PyObject_Hash
+PyUnicode_Concat
+PyExc_UnboundLocalError
+PyErr_SetNone
+PyDict_GetItemWithError
+PyInterpreterState_GetID
+PyObject_GetAttr
+PyDict_Contains
+_Py_NoneStruct
+PyTuple_New
+PySequence_Contains
+PyObject_GenericSetDict
+PyDict_SetItemString
+PyDict_Size
+PyLong_FromLongLong
+PyFloat_FromDouble
+PyGC_Disable
+PyExc_AttributeError
+PyTuple_GetSlice
+PyUnicode_New
+PyErr_SetString
+PyErr_WriteUnraisable
+PyObject_GetIter
+PyNumber_Add
+PyExc_ValueError
+PyUnicode_InternInPlace
+PyDict_Next
+PyErr_Format
+PyDict_Type
+PyObject_RichCompare
+PyTuple_Type
+_Py_FalseStruct
+PyFloat_Type
+PyModule_NewObject
+PyMethod_Type
+PyLong_Type
+PyType_IsSubtype
+PyUnicode_Join
+PyExc_OverflowError
+PyCode_NewWithPosOnlyArgs
+_Py_Dealloc
+PyTuple_GetItem
+PyImport_GetModuleDict
+PyModule_GetDict
+PyObject_Format
+PyErr_ExceptionMatches
+PyNumber_And
+PyObject_GC_Del
+PyObject_GenericGetDict
+PyObject_ClearWeakRefs
+PyObject_Init
+PyUnicode_FromFormat
+Py_Version
+PyList_New
+PyObject_GC_IsFinalized
+PyImport_AddModule
+PyType_Ready
+PyUnicode_Contains
+PyObject_GetAttrString
+PyErr_Clear
+PyList_Append
+PyObject_RichCompareBool
+PyException_SetTraceback
+_PyObject_GenericGetAttrWithDict
+PyObject_VectorcallDict
+PyDict_SetItem
+PyDict_New
+PyUnicode_Type
+PyObject_CallFinalizerFromDealloc
+_PyDict_GetItem_KnownHash
+PyObject_VectorcallMethod
+PyNumber_Index
+PyMem_Free
+PyExc_StopIteration
+PyCMethod_New
+PyList_Type
+PyErr_NoMemory
+PyDict_GetItemString
+PyObject_GetItem
+PyModuleDef_Init
+PyObject_GC_Track
+PyBytes_FromStringAndSize
+PyNumber_Check
+PyDict_DelItem
+PyNumber_Long
+PyUnicode_Compare
+PyObject_IsSubclass
+PyExc_TypeError
+PyType_FromModuleAndSpec
+PyMem_Realloc
+PyObject_IsTrue
+PyExc_NameError
+PyTuple_Pack
+_PyUnicode_Ready
+PyCallable_Check
+PyMem_Malloc
+PyExc_IndexError
+Py_EnterRecursiveCall
+PyExc_ImportError
+_Py_TrueStruct
+PyExc_SystemError
+_PyUnicode_FastCopyCharacters
+_PyObject_GC_New
+PyException_SetCause
+PyType_Modified
+PyTraceBack_Type
+PyExc_GeneratorExit
+PyRange_Type
+PyUnicode_FromString
+PyObject_Size
+PyObject_Call
+PyType_Type
+PyUnicode_FromStringAndSize
+PyIter_Check
+python311.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+IsProcessorFeaturePresent
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+DisableThreadLibraryCalls
+InitializeSListHead
+IsDebuggerPresent
+KERNEL32.dll
+strrchr
+__C_specific_handler
+__std_type_info_destroy_list
+memset
+VCRUNTIME140.dll
+_initterm
+_initterm_e
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_execute_onexit_table
+_cexit
+api-ms-win-crt-runtime-l1-1-0.dll
+memcmp
+memcpy
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+</assembly>

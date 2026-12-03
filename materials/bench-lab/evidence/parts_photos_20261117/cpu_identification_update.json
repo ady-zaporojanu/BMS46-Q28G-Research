@@ -1,0 +1,15 @@
+{
+  "observed_marking": "ZC439505MFT20",
+  "marking_confidence": "Probable transcription; partial adhesive residue remains",
+  "second_line": "1F76K",
+  "third_line": "QQAP0001",
+  "manufacturer": "Motorola logo visible",
+  "family_assessment": "MC68336-family CPU32 is a strong candidate, consistent with existing firmware CPU32/TPU/QADC analysis; exact custom part equivalence not established",
+  "limitations": [
+    "No official ZC439505MFT20 cross-reference located",
+    "Suffix 20 does not prove actual configured clock",
+    "No hardware access or measurement performed"
+  ],
+  "reference": "https://www.nxp.com/docs/en/user-guide/MC68336376UM.pdf",
+  "inspection_image": "cpu_marking_new.jpg"
+}

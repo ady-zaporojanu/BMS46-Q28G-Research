@@ -1,0 +1,3 @@
+interface {value=\\.\USBPcap1}{display=USBPcap1}
+interface {value=\\.\USBPcap2}{display=USBPcap2}
+interface {value=\\.\USBPcap3}{display=USBPcap3}

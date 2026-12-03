@@ -1,0 +1,36 @@
+{
+  "native_result": "native-coolant-signals.json",
+  "native_result_sha256": "bdbd70091ec3a16bacb245c7b5c378b5f6e4c0332d23ba93de3df1a5392edee8",
+  "coverage": [
+    {
+      "function": "0001786E",
+      "instructions": 123,
+      "executed": 123,
+      "missing": []
+    },
+    {
+      "function": "00017A10",
+      "instructions": 54,
+      "executed": 54,
+      "missing": []
+    },
+    {
+      "function": "00017F0E",
+      "instructions": 35,
+      "executed": 33,
+      "missing": [
+        "00017f52",
+        "00017f54"
+      ]
+    },
+    {
+      "function": "00015ABC",
+      "instructions": 45,
+      "executed": 44,
+      "missing": [
+        "00015b06"
+      ]
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

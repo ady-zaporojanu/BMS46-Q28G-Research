@@ -1,0 +1,32 @@
+PROIECT GHIDRA CURENT — Q28G — 19.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_sap_actuation_chain_20261119/project/Q28G_SAP_Actuation_Chain.gpr
+Păstrează alături directorul Q28G_SAP_Actuation_Chain.rep.
+Program intern: Q28G_output_recovery_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_SAP_actuation_chain_annotated.gzf
+SHA-256 arhivă: 5f84ec8ad13736ebc390d1ed9d6e56c4f9efbaa541a925f80af6306d62f706b5
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-actuation-chain.md
+Situația SAP: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-coverage-and-open-items.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-actuation-chain-project-verification.json
+
+Etapă: cerere internă de diagnoză SAP -> dispatcher -> comandă pompă/supapă -> ieșire.
+26.632 verificări native/model PASS; un control suplimentar fără confirmare.
+182 din188 instrucțiuni atinse; șase instrucțiuni excluse prin gate-urile ROM canonice.
+Fără funcții înlocuite; confirmarea TPU este modelată explicit la185C4.
+Opt note noi; o funcție redenumită, cu aliasul vechi păstrat.
+758 funcții,45.168 instrucțiuni și4.725 comentarii anterioare păstrate.
+Include integral etapele intermediare de amestec și recuperare a ieșirilor.
+Export și reimport separat verificate.
+Validare repository:423 fișiere sursă /376 materiale PASS; git diff --check PASS.
+ROM nemodificat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Rezultat: răspunsul0 confirmă acceptarea cererii, nu activarea fizică.
+Blocarea8290.bit15 poate împiedica schimbarea parametrilor pompei fără eroare în răspuns.
+Cererile eligibile invalide reîncarcă8858=30 și setează8926.bit7 înainte de respingere.
+
+Limite: fără transport serial complet, microcod TPU, feedback fizic sau măsurători electrice.
+Fără acces ECU, modificare firmware, dezvoltare SAP OFF sau publicare în acest pas.
+Următorul pas SAP: integrarea sistem-test/controller cu funcțiile reale, corelarea
+intrărilor cu producătorii verificați ulterior și reachability ramură rampă combustibil.
+Lista completă a limitelor este în raportul de acoperire SAP de mai sus.

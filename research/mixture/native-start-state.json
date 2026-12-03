@@ -1,0 +1,888 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "total_cases": 42328,
+  "counts": {
+    "initial_bit0_preserves_other_bits": 256,
+    "temperature_speed_state_grid": 22528,
+    "flag_and_timer_boundaries": 7168,
+    "random_complete_state": 3000,
+    "coupled_start_state": 80,
+    "coupled_reference_update": 80,
+    "shutdown_dispatch_boundaries": 9216
+  },
+  "evidence_sha256": "7d91935fa9bc5e18af33590bfa861c2e4c7a0b749a66998069b6731f6119ba71",
+  "learning_evidence_sha256": "14fdae55bba3dcac384b2d790ca59ba4b81318bc2f9b878cf4a9f50183f2b6cf",
+  "intake_evidence_sha256": "57582a15a4744ab70b0c9a1e0e596db7da8316c119b3d0efe3dc0a0bed97e767",
+  "executed_addresses": [
+    "00011602",
+    "00011608",
+    "00011842",
+    "00011848",
+    "00013126",
+    "00015A42",
+    "00015A46",
+    "00015A4A",
+    "00015A4C",
+    "00015A4E",
+    "00015A50",
+    "00015A52",
+    "00015A54",
+    "00015A56",
+    "00015A5A",
+    "00015A5C",
+    "00015A60",
+    "00015A62",
+    "00015A66",
+    "00015A6A",
+    "00015A6E",
+    "00015A72",
+    "00015A76",
+    "00015A78",
+    "00015A7A",
+    "00015A7C",
+    "00015A80",
+    "00015A82",
+    "00015A88",
+    "00015A8A",
+    "00015A8C",
+    "00015A8E",
+    "00015A90",
+    "00015A92",
+    "00015A96",
+    "00015A9A",
+    "00015A9C",
+    "00015AA0",
+    "00015AA2",
+    "00015AA4",
+    "00015AA6",
+    "00015AA8",
+    "00015AAA",
+    "00015AAC",
+    "00015AB0",
+    "00015AB2",
+    "00015AB4",
+    "00015AB6",
+    "00015ABA",
+    "00018172",
+    "00018176",
+    "0001817C",
+    "00018182",
+    "00018188",
+    "0001818E",
+    "00018190",
+    "00018196",
+    "00018198",
+    "0001819A",
+    "000181A0",
+    "000181A2",
+    "000181A8",
+    "000181B4",
+    "000181BA",
+    "000181C6",
+    "000181CE",
+    "000181E0",
+    "000181E2",
+    "000181EE",
+    "000181F4",
+    "00018200",
+    "00018208",
+    "0001821A",
+    "00018220",
+    "00018226",
+    "00018234",
+    "0001823A",
+    "0001823E",
+    "00018240",
+    "00018246",
+    "0001824A",
+    "0001824C",
+    "00018254",
+    "0001829C",
+    "000182A2",
+    "000182A4",
+    "000182AA",
+    "000182AC",
+    "000182AE",
+    "000182B4",
+    "000182B6",
+    "000182B8",
+    "000182C2",
+    "000182C6",
+    "0001BE88",
+    "0001BE90",
+    "0001BE92",
+    "0001BE96",
+    "0001BE9C",
+    "0001BEA2",
+    "0001BEA8",
+    "0001BEAE",
+    "0001BEB0",
+    "0001BEB2",
+    "0001BEB8",
+    "0001BEBE",
+    "0001BEC0",
+    "0001BEC4",
+    "0001BEC6",
+    "0001BECA",
+    "0001BECE",
+    "0001BED4",
+    "0001BED6",
+    "0001BED8",
+    "0001BEDE",
+    "0001BEE0",
+    "0001BEE4",
+    "0001BEE6",
+    "0001BEE8",
+    "0001BEEC",
+    "0001BEEE",
+    "0001BEF4",
+    "0001BEF6",
+    "0001BEF8",
+    "0001BEFA",
+    "0001BEFC",
+    "0001BF00",
+    "0001BF02",
+    "0001BF06",
+    "0001BF0A",
+    "0001BF0E",
+    "0001BF10",
+    "0001BF16",
+    "0001BF18",
+    "0001BF1C",
+    "0001BF1E",
+    "0001BF22",
+    "0001BF26",
+    "0001BF2A",
+    "0001BF30",
+    "0001BF36",
+    "0001BF38",
+    "0001BF3A",
+    "0001BF40",
+    "0001BF44",
+    "0001BF46",
+    "0001BF4A",
+    "0001BF4C",
+    "0001BF4E",
+    "0001BF54",
+    "0001BF56",
+    "0001BF5C",
+    "0001BF5E",
+    "0001BF60",
+    "0001BF66",
+    "0001BF6A",
+    "0001BF6C",
+    "0001BF6E",
+    "0001BF70",
+    "0001BF74",
+    "0001BF76",
+    "0001BF7A",
+    "0001BF7C",
+    "0001BF86",
+    "0001BF8A",
+    "0001BF8E",
+    "0001BF92",
+    "0001BF94",
+    "0001BF98",
+    "0001BF9A",
+    "0001BF9E",
+    "0001BFA4",
+    "0001BFA6",
+    "0001BFAC",
+    "0001BFB0",
+    "0001BFB2",
+    "0001BFB8",
+    "0001BFBA",
+    "0001BFBC",
+    "0001BFC2",
+    "0001BFC6",
+    "0001BFC8",
+    "0001BFCA",
+    "0001BFCC",
+    "0001BFCE",
+    "0001BFD2",
+    "0001BFD4",
+    "0001BFD6",
+    "0001BFD8",
+    "0001BFDA",
+    "0001BFDC",
+    "0001BFE2",
+    "0001BFE8",
+    "0001BFEA",
+    "0001BFEC",
+    "0001BFEE",
+    "0001BFF0",
+    "0001BFF4",
+    "0001BFF6",
+    "0001BFF8",
+    "0001BFFE",
+    "0001C004",
+    "0001C00A",
+    "0001C00C",
+    "0001C012",
+    "0001C014",
+    "0001C01A",
+    "0001C01C",
+    "0001C022",
+    "0001C024",
+    "0001C028",
+    "0001C030",
+    "0001C034",
+    "0001C036",
+    "0001C03C",
+    "0001C03E",
+    "0001C042",
+    "0001C048",
+    "0001C04A",
+    "0001C04C",
+    "0001C050",
+    "0001C6A8",
+    "0001C6AC",
+    "0001C6B2",
+    "0001C6B8",
+    "0001C6BE",
+    "0001C6C4",
+    "0001C6CC",
+    "0001C6CE",
+    "0001C6D2",
+    "0001C6D4",
+    "0001C6DC",
+    "0001C6DE",
+    "0001C6E2",
+    "0001C6E6",
+    "0001C6EC",
+    "0001C6EE",
+    "0001C6F0",
+    "0001C6F2",
+    "0001C6F4",
+    "0001C6F8",
+    "0001C6FC",
+    "0001C6FE",
+    "0001C702",
+    "0001C704",
+    "0001C708",
+    "0001C70E",
+    "0001C710",
+    "0001C714",
+    "0001C718",
+    "0001C71A",
+    "0001C71E",
+    "0001C720",
+    "0001C722",
+    "0001C724",
+    "0001C728",
+    "0001C72E",
+    "0001C730",
+    "0001C734",
+    "0001C738",
+    "0001C73A",
+    "0001C73E",
+    "0001C740",
+    "0001C742",
+    "0001C744",
+    "0001C746",
+    "0001C74A"
+  ],
+  "trajectories": [
+    {
+      "temperature_raw": 0,
+      "initial_reference": 3000,
+      "fault": 0,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 6,
+          "reference": 3000,
+          "history": 6
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 3000,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 3768,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 3768,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 0,
+      "initial_reference": 3000,
+      "fault": 524288,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 6,
+          "reference": 3000,
+          "history": 6
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 3000,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 3000,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 3000,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 0,
+      "initial_reference": 64768,
+      "fault": 0,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 6,
+          "reference": 64768,
+          "history": 6
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 64768,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 0,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 0,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 0,
+      "initial_reference": 64768,
+      "fault": 524288,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 6,
+          "reference": 64768,
+          "history": 6
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 64768,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 64768,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 64768,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 88,
+      "initial_reference": 3000,
+      "fault": 0,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 3000,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 3768,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 3768,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 88,
+      "initial_reference": 3000,
+      "fault": 524288,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 3000,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 3000,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 3000,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 88,
+      "initial_reference": 64768,
+      "fault": 0,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 64768,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 0,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 0,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 88,
+      "initial_reference": 64768,
+      "fault": 524288,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 64768,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 64768,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 64768,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 117,
+      "initial_reference": 3000,
+      "fault": 0,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 3000,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 3768,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 3768,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 117,
+      "initial_reference": 3000,
+      "fault": 524288,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 3000,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 3000,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 3000,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 117,
+      "initial_reference": 64768,
+      "fault": 0,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 64768,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 0,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 0,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 117,
+      "initial_reference": 64768,
+      "fault": 524288,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 64768,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 64768,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 64768,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 255,
+      "initial_reference": 3000,
+      "fault": 0,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 3000,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 3768,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 3768,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 255,
+      "initial_reference": 3000,
+      "fault": 524288,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 3000,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 3000,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 3000,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 3000,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 255,
+      "initial_reference": 64768,
+      "fault": 0,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 64768,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 0,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 0,
+          "history": 0
+        }
+      ]
+    },
+    {
+      "temperature_raw": 255,
+      "initial_reference": 64768,
+      "fault": 524288,
+      "steps": [
+        {
+          "speed": 0,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 10,
+          "state": 1,
+          "reference": 64768,
+          "history": 1
+        },
+        {
+          "speed": 15,
+          "state": 6,
+          "reference": 64768,
+          "history": 6
+        },
+        {
+          "speed": 24,
+          "state": 0,
+          "reference": 64768,
+          "history": 0
+        },
+        {
+          "speed": 30,
+          "state": 0,
+          "reference": 64768,
+          "history": 0
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "1BE92,1BE88,1C6A8 execute original instructions. Lookup15A42 and timer getters11602/11842 execute original instructions.",
+    "Shutdown13126 and event helpers199DA/19A1C return through explicit stubs. Dispatch verified, not hardware shutdown.",
+    "Coupled18172 uses diagnostic254CE stub; real fault side effects and task cadence unverified.",
+    "Timer counts and ADC raw thresholds have no physical time/voltage units assigned.",
+    "1B8D4 and1A44A writer links inspected statically here; other consumers and indirect aliases not exhaustively proven.",
+    "No ECU access, ROM edits or output firmware."
+  ]
+}

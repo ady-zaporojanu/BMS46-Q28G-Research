@@ -1,0 +1,25 @@
+{
+  "native_result": "native-lambda-parameters.json",
+  "native_result_sha256": "2a7e48915ab3a8932f73f5304b7ecc4a6952088e843c6717f6c069b085ada137",
+  "coverage": [
+    {
+      "function": "0001D50A",
+      "instructions": 17,
+      "executed": 17,
+      "missing": []
+    },
+    {
+      "function": "0002B212",
+      "instructions": 42,
+      "executed": 42,
+      "missing": []
+    },
+    {
+      "function": "0002AC5C",
+      "instructions": 26,
+      "executed": 26,
+      "missing": []
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

@@ -4,6 +4,14 @@ Reproducible, **offline** reverse-engineering workspace for the BMW/Siemens BMS4
 firmware revision **01119700F000Q28G**. Share and review annotations in Git, then
 rebuild a local Ghidra project from a firmware image you are entitled to use.
 
+## Current update — 3 December 2026
+
+See [the v0.3.0 research update](docs/UPDATE_2026-12-03.md) for 50 additional topic reports, cumulative Ghidra checkpoints, corrected XDFs, and [reader/writer source and bench evidence](materials/bench-lab/README.md).
+
+Download the [v0.3.0 repository and research bundle](https://github.com/ady-zaporojanu/BMS46-Q28G-Research/releases/tag/v0.3.0). The older v0.2.0 historical collection remains available separately.
+
+**Latest Ghidra:** [Q28G_SAP_channel_events_annotated.gzf](materials/ghidra/Q28G_SAP_channel_events_annotated.gzf). The counts and JSONL reconstruction below describe the original baseline; later findings are in the cumulative program and linked reports. Full-write captures are not a qualified native full writer.
+
 **Download and browse the actual research materials:**
 [full/partial BINs, XDF/XML and annotated Ghidra program](materials/README.md) are
 included in this repository. The [complete v0.2.0 collection](https://github.com/ady-zaporojanu/BMS46-Q28G-Research/releases/tag/v0.2.0) also
@@ -20,9 +28,9 @@ sole authorship. The isolated CPU32 language derives from Ghidra and the
 [CPU32 patch by Brad Ackerman](https://github.com/NationalSecurityAgency/ghidra/commit/fafd1bb00aaca30ee546de0485896ba4de1bacab).
 See [NOTICE.md](NOTICE.md) for licensing and the scope of our additions.
 
-## What is included
+## Original reconstruction baseline
 
-| Item | Current snapshot |
+| Item | Reconstruction baseline snapshot |
 | --- | ---: |
 | Functions and body ranges | 756 |
 | Address/type comment records | 4,523 |
@@ -87,8 +95,9 @@ revisions. See [ROADMAP](docs/ROADMAP.md).
 
 ## Scope
 
-This repository does not flash, patch or code an ECU, and does not connect to
-EDIABAS. Disassembly, decompilation and emulator behavior are analysis evidence,
+The reconstruction toolkit is offline. The separately documented bench collection now
+includes guarded reader/partial-writer source and historical captures; it is not a universal
+flashing utility or a qualified full writer. Disassembly, decompilation and emulator behavior are analysis evidence,
 not a guarantee of hardware behavior. The reconstruction preserves the documented
 annotation contract, not every internal Ghidra database object.
 

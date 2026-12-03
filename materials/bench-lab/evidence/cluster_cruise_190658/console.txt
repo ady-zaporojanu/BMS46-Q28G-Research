@@ -1,0 +1,4 @@
+IDENT {"state": 1, "error": "0: ", "sets": [{"ID_HW_NR": {"type": 2, "value": "6"}, "ID_SW_NR": {"type": 2, "value": "15"}, "ID_BMW_NR": {"type": 6, "value": "6901921"}, "ID_LIEF_NR": {"type": 2, "value": "26"}, "JOB_STATUS": {"type": 6, "value": "OKAY"}, "ID_DATUM_KW": {"type": 2, "value": "28"}, "ID_BUS_INDEX": {"type": 2, "value": "10"}, "ID_CAN_INDEX": {"type": 2, "value": "3"}, "ID_COD_INDEX": {"type": 2, "value": "3"}, "ID_LIEF_TEXT": {"type": 6, "value": "MotoMeter"}, "ID_DATUM_JAHR": {"type": 2, "value": "7"}, "ID_DIAG_INDEX": {"type": 2, "value": "51"}, "ID_AENDERUNGSINDEX": {"type": 2, "value": "39"}}]}
+LAMP_ON {"state": 1, "error": "0: ", "sets": [{"TELEGRAMM": {"type": 7, "value": "80090c0900000800"}, "JOB_STATUS": {"type": 6, "value": "OKAY"}}]}
+LAMP_OFF {"state": 3, "error": "13: IFH-0003: DATATRANSMISSION TO INTERFACE DISTURBED", "sets": []}
+DIAGNOSE_ENDE {"state": 1, "error": "0: ", "sets": [{"JOB_STATUS": {"type": 6, "value": "OKAY"}}]}

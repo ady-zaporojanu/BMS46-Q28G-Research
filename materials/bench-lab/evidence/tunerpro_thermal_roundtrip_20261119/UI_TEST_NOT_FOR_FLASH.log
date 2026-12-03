@@ -1,0 +1,8 @@
+Edit Log for UI_TEST_NOT_FOR_FLASH.bin created by TunerPro.
+**************************************************************************
+11/19/2026 11:51:45  Scalar:    VMAX - main vehicle speed threshold changed from 205 km/h (0xCD) to 204 km/h (0xCC).
+11/19/2026 11:53:24  Scalar:    Thermostat - high intake air temperature request changed from 60.00 deg C (0x90) to 60.75 deg C (0x91).
+11/19/2026 11:54:02  Scalar:    Thermostat - speed request release delay changed from 300 task calls (0x012C) to 513 task calls (0x0201).
+11/19/2026 11:54:40  Scalar:    Thermostat - outlet temperature request hysteresis changed from 0.75 deg C difference (0x01) to 1.50 deg C difference (0x02).
+11/19/2026 11:55:15  Table:     Thermostat - throttle request threshold vs RPM (RAW throttle) changed.
+11/19/2026 11:55:54  Table:     Thermostat - throttle request threshold vs RPM (RAW throttle) changed.

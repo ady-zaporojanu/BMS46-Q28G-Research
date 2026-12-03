@@ -1,0 +1,69 @@
+{
+  "result": "MISMATCH",
+  "different_bytes": 4,
+  "first_difference_offsets": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "matches_original_backup": false,
+  "differences": [
+    {
+      "offset": "0x0000",
+      "written": "FF",
+      "readback": "AA"
+    },
+    {
+      "offset": "0x0001",
+      "written": "FF",
+      "readback": "55"
+    },
+    {
+      "offset": "0x0002",
+      "written": "FF",
+      "readback": "AA"
+    },
+    {
+      "offset": "0x0003",
+      "written": "FF",
+      "readback": "55"
+    }
+  ],
+  "identical_after_first_four_bytes": true,
+  "calibration_crc": {
+    "readback": {
+      "stored": "E868",
+      "calculated": "E868",
+      "valid": true
+    },
+    "written_input": {
+      "stored": "E868",
+      "calculated": "E868",
+      "valid": true
+    },
+    "original_backup": {
+      "stored": "E868",
+      "calculated": "E868",
+      "valid": true
+    }
+  },
+  "files": {
+    "readback": {
+      "path": "D:\\BMW Lab\\evidence\\quickflash107_live_write_20261202\\POST_FLASH_VERIFY\\WBA00000000000001_BMS46_1430940_partial.bin",
+      "bytes": 32768,
+      "sha256": "cf291dd1b497fdc55fbe165327680d34d75debf86134242e7d98b354c504885f"
+    },
+    "written_input": {
+      "path": "D:\\BMW Lab\\evidence\\quickflash107_live_write_20261202\\WBA00000000000001_BMS46_1430940_partial.bin",
+      "bytes": 32768,
+      "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a"
+    },
+    "original_backup": {
+      "path": "D:\\BMW Lab\\evidence\\quickflash107_live_write_20261202\\UNCHANGED_0000001_partial.bin",
+      "bytes": 32768,
+      "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a"
+    }
+  },
+  "scope": "32 KiB partial calibration readback after operator-reported power cycle; not full flash verification or a captured write protocol."
+}

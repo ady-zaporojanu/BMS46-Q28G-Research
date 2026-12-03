@@ -1,0 +1,111 @@
+{
+  "time": "2026-11-17T19:06:58.784408",
+  "ecu": "KOMBI46",
+  "job": "IDENT",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.141,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\cluster_cruise_190658\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "kombi46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "IDENT"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "KOMBI46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "ID_HW_NR": {
+        "type": 2,
+        "value": "6"
+      },
+      "ID_SW_NR": {
+        "type": 2,
+        "value": "15"
+      },
+      "ID_BMW_NR": {
+        "type": 6,
+        "value": "6901921"
+      },
+      "ID_LIEF_NR": {
+        "type": 2,
+        "value": "26"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "ID_DATUM_KW": {
+        "type": 2,
+        "value": "28"
+      },
+      "ID_BUS_INDEX": {
+        "type": 2,
+        "value": "10"
+      },
+      "ID_CAN_INDEX": {
+        "type": 2,
+        "value": "3"
+      },
+      "ID_COD_INDEX": {
+        "type": 2,
+        "value": "3"
+      },
+      "ID_LIEF_TEXT": {
+        "type": 6,
+        "value": "MotoMeter"
+      },
+      "ID_DATUM_JAHR": {
+        "type": 2,
+        "value": "7"
+      },
+      "ID_DIAG_INDEX": {
+        "type": 2,
+        "value": "51"
+      },
+      "ID_AENDERUNGSINDEX": {
+        "type": 2,
+        "value": "39"
+      }
+    }
+  ]
+}

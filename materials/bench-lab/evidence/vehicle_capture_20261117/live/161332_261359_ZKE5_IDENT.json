@@ -1,0 +1,111 @@
+{
+  "time": "2026-11-17T16:13:32.261359",
+  "ecu": "ZKE5",
+  "job": "IDENT",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.109,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "zke5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "IDENT"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ZKE5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "ID_HW_NR": {
+        "type": 2,
+        "value": "11"
+      },
+      "ID_SW_NR": {
+        "type": 2,
+        "value": "12"
+      },
+      "ID_BMW_NR": {
+        "type": 6,
+        "value": "8385543"
+      },
+      "ID_LIEF_NR": {
+        "type": 2,
+        "value": "19"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "ID_DATUM_KW": {
+        "type": 2,
+        "value": "46"
+      },
+      "ID_VARIANTE": {
+        "type": 6,
+        "value": "ZKE5_LOW"
+      },
+      "_TEL_ANTWORT": {
+        "type": 7,
+        "value": "0010a08838554311015008469919128a"
+      },
+      "ID_BUS_INDEX": {
+        "type": 2,
+        "value": "8"
+      },
+      "ID_COD_INDEX": {
+        "type": 2,
+        "value": "1"
+      },
+      "ID_LIEF_TEXT": {
+        "type": 6,
+        "value": "Elektromatik Suedafrika"
+      },
+      "ID_DATUM_JAHR": {
+        "type": 2,
+        "value": "99"
+      },
+      "ID_DIAG_INDEX": {
+        "type": 2,
+        "value": "50"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+2026-11-15T12:47:44.3595903Z Serial=DEMO0002; count=1; same process PID=6384; application_sha256=4bb2c047329e261920014386c41cca42af1ebf97f60a5997e163eea4f3cf0bac
+2026-11-15T12:47:44.3605913Z START run=1
+2026-11-15T12:47:44.3825935Z STOP: System.InvalidOperationException: Inchide mai intai BMS46 Quickflash dupa terminarea operatiei sale.
+   at BmwLab.FtdiWire.CheckOtherApps()
+   at BmwLab.FtdiWire..ctor(String serial, Action`1 logger)
+   at BmwLab.Program.ReadPartial(String serial, Action`1 display, Action`1 identified, Action`1 progress, CancellationToken cancel, Int32 passes)
+   at ReadSeries.Main(String[] args)

@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "readiness": "EMULATOR_ONLY_NOT_FLASH_READY",
+  "canonical_rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "candidate_memory_sha256": "60cecc5c485a6e627227240365f52cbd4919db8c56a33100cc972344315a81c3",
+  "cases": {
+    "automatic_entry_matches_native_off_initializer": 1152,
+    "actuator_and_system_test_requests_unavailable": 768,
+    "native_dispatcher_reports_sap_unavailable": 512,
+    "thermostat_dispatch_retains_stock_behavior": 256,
+    "postcat_heater_behavior_matches_stock": 512,
+    "stateful_repeated_start_attempts": 1000
+  },
+  "total": 4200,
+  "manifest_span_bytes": 18,
+  "actual_differing_bytes": 17,
+  "restoration_to_original_verified": true,
+  "calibration_region_unchanged": true,
+  "limits": [
+    "Pump TPU wrapper substituted to capture commands, not physical hardware execution.",
+    "Native off initializer runs every task invocation; runtime cost and interrupt races not measured.",
+    "Does not simulate complete ECU boot, all interrupt contexts or every indirect caller.",
+    "DTC/readiness behavior and checksum acceptance not validated; fault and monitor code not disabled.",
+    "No patched BIN created, no ECU connection or flash performed."
+  ]
+}

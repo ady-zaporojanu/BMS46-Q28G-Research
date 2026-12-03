@@ -1,0 +1,1555 @@
+{
+  "time": "2026-11-17T16:15:29.672907",
+  "ecu": "LSZ",
+  "job": "_RESULTS",
+  "arguments": "STATUS_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.625,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "lsz"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "107"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "LSZ"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME_15_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_WBL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Warnblinklicht"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_BLS2_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "2. Bremslichtschalter"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER2_AL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "2. Abblendlichtschalterkontakt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_SL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Standlicht"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_AL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Abblendlicht"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LICHTSCHALTER_POS_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "vercodeter Wert der Lichtschalterposition, 0=aus, 1=SL, 2=AL, 3=SL+AL"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TASTER_NSW_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TASTER_NSL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EINGANG_BLS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bremslichtschalter"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME_R_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FL_LH_POS_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "vercodeter Wert der FL_LH-Schalterposition, 0=aus, 1=LH, 2=FL, 3=Kurzschluss"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_FL_LH_KURZSCHLUSS_MASSE_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_FL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_LH_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Lichthupe"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_FL_LH_RUHE_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_FL_LH_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_FL_LH_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BLK_POS_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "vercodeter Wert der Blinker-Schalterposition, 0=aus, 1=rechts, 2=links, 3=Kurzschluss"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_BLK_KURZSCHLUSS_MASSE_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_BLK_LINKS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_BLK_RECHTS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_BLK_RUHE_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_BLK_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SCHALTER_BLK_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_BREMSLICHT_MITTE_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_SL_RECHTS_VORN_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_BREMSLICHT_LINKS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_BREMSLICHT_RECHTS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_BLK_LINKS_VORN_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_BLK_RECHTS_VORN_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_LWR_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Leuchtweitenregulierung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_AL_RECHTS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "bis Codierindex 24 (Funktionsbau) FL_RECHTS"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_AL_LINKS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "bis Codierindex 24 (Funktionsbau) FL_LINKS"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_SL_LINKS_VORN_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_FL_LINKS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "bis Codierindex 24 (Funktionsbau) AL_LINKS"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_FL_RECHTS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "bis Codierindex 24 (Funktionsbau) AL_RECHTS"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_SL_LINKS_HINTEN_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_NSW_RELAIS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_KZL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_SL_RECHTS_HINTEN_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_NSL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_BLK_LINKS_HINTEN_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AUSGANG_BLK_RECHTS_HINTEN_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SPANNUNG_BELADUNGSSENSOR_VORN_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0.0 bis 5.0 Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SPANNUNG_BELADUNGSSENSOR_VORN_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NOTFUNKTION_PER_DIAGNOSE_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DIMMUNG_KL58g_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DIMMUNG_WBL_SUCHBELEUCHTUNG_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DIMMUNG_LICHTSCHALTERBELEUCHTUNG_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NSL_ANHAENGER_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Nebelschlusslicht"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WARNBLINKEN_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_U_BATT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 bis 18 Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_U_BATT_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BLINKLICHT_LINKS_ANHAENGER_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BLINKLICHT_RECHTS_ANHAENGER_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BREMSLICHT_ANHAENGER_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_STANDLICHT_LINKS_ANHAENGER_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_STANDLICHT_RECHTS_ANHAENGER_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NSL_RFS_ANHAENGER_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Nebelschlussleuchte, Rueckfahrscheinwerfer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_PARITY_AHM"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "odd ueber Bit 0 bis 6 von Byte 14"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BL_MITTE_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SL_RECHTS_VORN_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BL_LINKS_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BL_RECHTS_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BLK_LINKS_VORN_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BLK_RECHTS_VORN_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AL_RECHTS_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_AL_LINKS_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SL_LINKS_VORN_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FL_LINKS_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FL_RECHTS_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SL_LINKS_HINTEN_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BLK_ZUSATZ_LINKS_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KZL_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BLK_ZUSATZ_RECHTS_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SL_RECHTS_HINTEN_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NSL_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BLK_LINKS_HINTEN_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BLK_RECHTS_HINTEN_DEFEKT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EINGANGSSPANNUNG_DIMMER_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 bis 5 Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EINGANGSSPANNUNG_DIMMER_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EINGANGSSPANNUNG_LWR_POTI_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 bis 5 Volt, bei Xenon-Licht hinterer Beladungssensor"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SPANNUNG_BELADUNGSSENSOR_HINTEN_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0.0 bis 5.0 Volt = LWR_POTI"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EINGANGSSPANNUNG_LWR_POTI_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_CRASH_WARNBLINKEN_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DWA_WARNBLINKEN_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DWA_AL_BLINKEN_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DWA_FL_BLINKEN_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_CRASHSENSOR_AKTIV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DWA_AUSGELOEST"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EINGANGSSPANNUNG_FOTOZELLE_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 bis 5 Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_EINGANGSSPANNUNG_FOTOZELLE_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 bis 5 Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_SCHALTER_SL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_SCHALTER_AL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_TASTER_NSW_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_TASTER_NSL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_DIMMER_POTI_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_LWR_POTI_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_SCHALTER_FL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_SCHALTER_LH_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_SCHALTER_BLK_LINKS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_SCHALTER_BLK_RECHTS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_EINGANG_BLS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bremslichtschalter"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TEST_SCHALTER_WBL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "antworttelegramm"
+      }
+    }
+  ]
+}

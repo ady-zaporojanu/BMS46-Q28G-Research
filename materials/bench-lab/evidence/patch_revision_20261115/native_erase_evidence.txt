@@ -1,0 +1,386 @@
+
+SOURCE 031B54-031C4A exclusive; captured bytes equal stock
+031B54 48 e7 30 38                  movem.l   d2-d3/a2-a4, -(a7)
+031B58 26 2f 00 1c                  move.l    $1c(a7), d3
+031B5C 26 6f 00 18                  movea.l   $18(a7), a3
+031B60 28 6f 00 24                  movea.l   $24(a7), a4
+031B64 22 7c 00 01 45 2c            movea.l   #$1452c, a1
+031B6A 42 02                        clr.b     d2
+031B6C 24 49                        movea.l   a1, a2
+031B6E b6 12                        cmp.b     (a2), d3
+031B70 67 0c                        beq.b     $31b7e
+031B72 70 0a                        moveq     #$a, d0
+031B74 d5 c0                        adda.l    d0, a2
+031B76 52 02                        addq.b    #$1, d2
+031B78 0c 02 00 0b                  cmpi.b    #$b, d2
+031B7C 65 f0                        bcs.b     $31b6e
+031B7E 0c 02 00 0b                  cmpi.b    #$b, d2
+031B82 65 0a                        bcs.b     $31b8e
+031B84 10 3c 00 ff                  move.b    #$ff, d0
+031B88 4c df 1c 0c                  movem.l   (a7)+, d2-d3/a2-a4
+031B8C 4e 75                        rts       
+031B8E 70 00                        moveq     #$0, d0
+031B90 10 02                        move.b    d2, d0
+031B92 22 00                        move.l    d0, d1
+031B94 e5 88                        lsl.l     #$2, d0
+031B96 d0 81                        add.l     d1, d0
+031B98 4a b1 0a 02                  tst.l     $2(a1, d0.l)
+031B9C 66 10                        bne.b     $31bae
+031B9E 70 00                        moveq     #$0, d0
+031BA0 10 02                        move.b    d2, d0
+031BA2 22 00                        move.l    d0, d1
+031BA4 e5 88                        lsl.l     #$2, d0
+031BA6 d0 81                        add.l     d1, d0
+031BA8 4a b1 0a 06                  tst.l     $6(a1, d0.l)
+031BAC 67 d6                        beq.b     $31b84
+031BAE 76 00                        moveq     #$0, d3
+031BB0 16 02                        move.b    d2, d3
+031BB2 20 03                        move.l    d3, d0
+031BB4 e5 8b                        lsl.l     #$2, d3
+031BB6 d6 80                        add.l     d0, d3
+031BB8 d6 83                        add.l     d3, d3
+031BBA 20 43                        movea.l   d3, a0
+031BBC d1 c9                        adda.l    a1, a0
+031BBE 20 28 00 02                  move.l    $2(a0), d0
+031BC2 20 43                        movea.l   d3, a0
+031BC4 d1 c9                        adda.l    a1, a0
+031BC6 b0 a8 00 06                  cmp.l     $6(a0), d0
+031BCA 62 b8                        bhi.b     $31b84
+031BCC 70 00                        moveq     #$0, d0
+031BCE 10 02                        move.b    d2, d0
+031BD0 22 00                        move.l    d0, d1
+031BD2 e5 88                        lsl.l     #$2, d0
+031BD4 d0 81                        add.l     d1, d0
+031BD6 b7 f1 0a 02                  cmpa.l    $2(a1, d0.l), a3
+031BDA 65 a8                        bcs.b     $31b84
+031BDC 70 00                        moveq     #$0, d0
+031BDE 10 02                        move.b    d2, d0
+031BE0 22 00                        move.l    d0, d1
+031BE2 e5 88                        lsl.l     #$2, d0
+031BE4 d0 81                        add.l     d1, d0
+031BE6 b7 f1 0a 06                  cmpa.l    $6(a1, d0.l), a3
+031BEA 64 98                        bcc.b     $31b84
+031BEC 18 af 00 23                  move.b    $23(a7), (a4)
+031BF0 0c 02 00 02                  cmpi.b    #$2, d2
+031BF4 67 06                        beq.b     $31bfc
+031BF6 0c 02 00 06                  cmpi.b    #$6, d2
+031BFA 66 44                        bne.b     $31c40
+031BFC b7 fc 00 00 40 00            cmpa.l    #$4000, a3
+031C02 65 0a                        bcs.b     $31c0e
+031C04 b7 fc 00 00 80 00            cmpa.l    #$8000, a3
+031C0A 65 00 ff 78                  bcs.w     $31b84
+031C0E 70 00                        moveq     #$0, d0
+031C10 10 14                        move.b    (a4), d0
+031C12 d0 8b                        add.l     a3, d0
+031C14 0c 80 00 00 40 00            cmpi.l    #$4000, d0
+031C1A 65 24                        bcs.b     $31c40
+031C1C 70 00                        moveq     #$0, d0
+031C1E 10 14                        move.b    (a4), d0
+031C20 d0 8b                        add.l     a3, d0
+031C22 0c 80 00 00 80 00            cmpi.l    #$8000, d0
+031C28 64 16                        bcc.b     $31c40
+031C2A 70 00                        moveq     #$0, d0
+031C2C 30 0b                        move.w    a3, d0
+031C2E 22 3c 00 00 40 00            move.l    #$4000, d1
+031C34 92 80                        sub.l     d0, d1
+031C36 18 81                        move.b    d1, (a4)
+031C38 70 01                        moveq     #$1, d0
+031C3A 4c df 1c 0c                  movem.l   (a7)+, d2-d3/a2-a4
+031C3E 4e 75                        rts       
+031C40 70 00                        moveq     #$0, d0
+031C42 10 02                        move.b    d2, d0
+031C44 22 00                        move.l    d0, d1
+031C46 e5 88                        lsl.l     #$2, d0
+031C48 d0 81                        add.l     d1, d0
+
+SOURCE 0320CE-032170 exclusive; captured bytes equal stock
+0320CE b5 fc 00 00 3f ff            cmpa.l    #$3fff, a2
+0320D4 62 30                        bhi.b     $32106
+0320D6 00 39 00 08 00 ff 8a 32      ori.b     #$8, $ff8a32.l
+0320DE 40 c0                        move.w    sr, d0
+0320E0 00 7c 07 00                  ori.w     #$700, sr
+0320E4 48 79 00 ff 81 7e            pea.l     $ff817e.l
+0320EA 42 a7                        clr.l     -(a7)
+0320EC 42 a7                        clr.l     -(a7)
+0320EE 48 79 00 01 00 00            pea.l     $10000.l
+0320F4 48 78 00 09                  pea.l     $9.w
+0320F8 4e b9 00 03 25 a0            jsr       $325a0.l
+0320FE 4f ef 00 14                  lea.l     $14(a7), a7
+032102 60 00 00 56                  bra.w     $3215a
+032106 00 39 00 08 00 ff 8a 32      ori.b     #$8, $ff8a32.l
+03210E b5 fc 00 01 00 00            cmpa.l    #$10000, a2
+032114 65 0a                        bcs.b     $32120
+032116 40 c0                        move.w    sr, d0
+032118 00 7c 07 00                  ori.w     #$700, sr
+03211C 60 00 ff c6                  bra.w     $320e4
+032120 b5 fc 00 01 00 00            cmpa.l    #$10000, a2
+032126 64 00 fd 48                  bcc.w     $31e70
+03212A b5 fc 00 00 80 10            cmpa.l    #$8010, a2
+032130 65 00 fd 3e                  bcs.w     $31e70
+032134 40 c0                        move.w    sr, d0
+032136 00 7c 07 00                  ori.w     #$700, sr
+03213A 48 79 00 ff 81 7e            pea.l     $ff817e.l
+032140 42 a7                        clr.l     -(a7)
+032142 42 a7                        clr.l     -(a7)
+032144 2f 0a                        move.l    a2, -(a7)
+032146 48 78 00 09                  pea.l     $9.w
+03214A 4e b9 00 03 25 a0            jsr       $325a0.l
+032150 4f ef 00 14                  lea.l     $14(a7), a7
+032154 4e b9 00 01 2f f4            jsr       $12ff4.l
+03215A 4e b9 00 03 25 72            jsr       $32572.l
+032160 00 7c 07 00                  ori.w     #$700, sr
+032164 4e 70                        reset     
+032166 4e b9 00 03 1b 04            jsr       $31b04.l
+03216C 60 00 02 da                  bra.w     $32448
+
+SOURCE 0325A0-032740 exclusive; captured bytes equal stock
+0325A0 48 e7 30 38                  movem.l   d2-d3/a2-a4, -(a7)
+0325A4 24 2f 00 18                  move.l    $18(a7), d2
+0325A8 26 2f 00 24                  move.l    $24(a7), d3
+0325AC 24 6f 00 28                  movea.l   $28(a7), a2
+0325B0 26 6f 00 1c                  movea.l   $1c(a7), a3
+0325B4 28 6f 00 20                  movea.l   $20(a7), a4
+0325B8 70 00                        moveq     #$0, d0
+0325BA 30 02                        move.w    d2, d0
+0325BC 72 02                        moveq     #$2, d1
+0325BE b0 41                        cmp.w     d1, d0
+0325C0 67 08                        beq.b     $325ca
+0325C2 72 09                        moveq     #$9, d1
+0325C4 b0 41                        cmp.w     d1, d0
+0325C6 67 1e                        beq.b     $325e6
+0325C8 60 38                        bra.b     $32602
+0325CA 2f 02                        move.l    d2, -(a7)
+0325CC 4e b9 00 03 27 40            jsr       $32740.l
+0325D2 2e 8a                        move.l    a2, (a7)
+0325D4 2f 03                        move.l    d3, -(a7)
+0325D6 2f 0c                        move.l    a4, -(a7)
+0325D8 2f 0b                        move.l    a3, -(a7)
+0325DA 61 30                        bsr.b     $3260c
+0325DC 4f ef 00 10                  lea.l     $10(a7), a7
+0325E0 4c df 1c 0c                  movem.l   (a7)+, d2-d3/a2-a4
+0325E4 4e 75                        rts       
+0325E6 2f 02                        move.l    d2, -(a7)
+0325E8 4e b9 00 03 27 40            jsr       $32740.l
+0325EE 2e 8a                        move.l    a2, (a7)
+0325F0 2f 0b                        move.l    a3, -(a7)
+0325F2 20 79 00 ff 81 8e            movea.l   $ff818e.l, a0
+0325F8 4e 90                        jsr       (a0)
+0325FA 50 8f                        addq.l    #$8, a7
+0325FC 4c df 1c 0c                  movem.l   (a7)+, d2-d3/a2-a4
+032600 4e 75                        rts       
+032602 34 bc ff ff                  move.w    #$ffff, (a2)
+032606 4c df 1c 0c                  movem.l   (a7)+, d2-d3/a2-a4
+03260A 4e 75                        rts       
+03260C 4e 56 ff fc                  link.w    a6, #$fffc
+032610 48 e7 3f 3c                  movem.l   d2-d7/a2-a5, -(a7)
+032614 2a 2e 00 10                  move.l    $10(a6), d5
+032618 24 6e 00 08                  movea.l   $8(a6), a2
+03261C 28 6e 00 0c                  movea.l   $c(a6), a4
+032620 2a 6e 00 14                  movea.l   $14(a6), a5
+032624 42 43                        clr.w     d3
+032626 2b 4a 00 02                  move.l    a2, $2(a5)
+03262A 20 0a                        move.l    a2, d0
+03262C 08 00 00 00                  btst.b    #$0, d0
+032630 67 04                        beq.b     $32636
+032632 42 02                        clr.b     d2
+032634 60 02                        bra.b     $32638
+032636 74 01                        moveq     #$1, d2
+032638 08 05 00 00                  btst.b    #$0, d5
+03263C 67 04                        beq.b     $32642
+03263E 42 04                        clr.b     d4
+032640 60 02                        bra.b     $32644
+032642 78 01                        moveq     #$1, d4
+032644 4a 02                        tst.b     d2
+032646 67 0a                        beq.b     $32652
+032648 4a 04                        tst.b     d4
+03264A 67 06                        beq.b     $32652
+03264C 7c 01                        moveq     #$1, d6
+03264E 7e 01                        moveq     #$1, d7
+032650 60 2a                        bra.b     $3267c
+032652 4a 02                        tst.b     d2
+032654 66 0a                        bne.b     $32660
+032656 4a 04                        tst.b     d4
+032658 67 06                        beq.b     $32660
+03265A 42 06                        clr.b     d6
+03265C 42 07                        clr.b     d7
+03265E 60 1a                        bra.b     $3267a
+032660 4a 02                        tst.b     d2
+032662 67 0a                        beq.b     $3266e
+032664 4a 04                        tst.b     d4
+032666 66 06                        bne.b     $3266e
+032668 7c 01                        moveq     #$1, d6
+03266A 42 07                        clr.b     d7
+03266C 60 0e                        bra.b     $3267c
+03266E 4a 02                        tst.b     d2
+032670 66 0a                        bne.b     $3267c
+032672 4a 04                        tst.b     d4
+032674 66 06                        bne.b     $3267c
+032676 42 06                        clr.b     d6
+032678 7e 01                        moveq     #$1, d7
+03267A 53 8a                        subq.l    #$1, a2
+03267C 78 00                        moveq     #$0, d4
+03267E 74 00                        moveq     #$0, d2
+032680 60 00 00 9e                  bra.w     $32720
+032684 4a 82                        tst.l     d2
+032686 66 10                        bne.b     $32698
+032688 4a 06                        tst.b     d6
+03268A 66 0c                        bne.b     $32698
+03268C 1d 52 ff fe                  move.b    (a2), -$2(a6)
+032690 1d 54 ff ff                  move.b    (a4), -$1(a6)
+032694 52 82                        addq.l    #$1, d2
+032696 60 3e                        bra.b     $326d6
+032698 20 05                        move.l    d5, d0
+03269A 53 80                        subq.l    #$1, d0
+03269C b4 80                        cmp.l     d0, d2
+03269E 66 22                        bne.b     $326c2
+0326A0 4a 07                        tst.b     d7
+0326A2 66 1e                        bne.b     $326c2
+0326A4 1d 74 28 00 ff fe            move.b    (a4, d2.l), -$2(a6)
+0326AA 4a 06                        tst.b     d6
+0326AC 66 0c                        bne.b     $326ba
+0326AE 20 45                        movea.l   d5, a0
+0326B0 d1 ca                        adda.l    a2, a0
+0326B2 1d 68 00 01 ff ff            move.b    $1(a0), -$1(a6)
+0326B8 60 da                        bra.b     $32694
+0326BA 1d 72 58 00 ff ff            move.b    (a2, d5.l), -$1(a6)
+0326C0 60 d2                        bra.b     $32694
+0326C2 20 02                        move.l    d2, d0
+0326C4 52 82                        addq.l    #$1, d2
+0326C6 1d 74 08 00 ff fe            move.b    (a4, d0.l), -$2(a6)
+0326CC 20 02                        move.l    d2, d0
+0326CE 52 82                        addq.l    #$1, d2
+0326D0 1d 74 08 00 ff ff            move.b    (a4, d0.l), -$1(a6)
+0326D6 26 44                        movea.l   d4, a3
+0326D8 d7 ca                        adda.l    a2, a3
+0326DA 30 2e ff fe                  move.w    -$2(a6), d0
+0326DE 2f 00                        move.l    d0, -(a7)
+0326E0 2f 0b                        move.l    a3, -(a7)
+0326E2 20 79 00 ff 81 8a            movea.l   $ff818a.l, a0
+0326E8 4e 90                        jsr       (a0)
+0326EA 50 8f                        addq.l    #$8, a7
+0326EC 36 00                        move.w    d0, d3
+0326EE 67 14                        beq.b     $32704
+0326F0 30 2e ff fe                  move.w    -$2(a6), d0
+0326F4 2f 00                        move.l    d0, -(a7)
+0326F6 2f 0b                        move.l    a3, -(a7)
+0326F8 20 79 00 ff 81 8a            movea.l   $ff818a.l, a0
+0326FE 4e 90                        jsr       (a0)
+032700 50 8f                        addq.l    #$8, a7
+032702 36 00                        move.w    d0, d3
+032704 4a 43                        tst.w     d3
+032706 67 06                        beq.b     $3270e
+032708 2b 4b 00 02                  move.l    a3, $2(a5)
+03270C 60 1c                        bra.b     $3272a
+03270E 30 13                        move.w    (a3), d0
+032710 b0 6e ff fe                  cmp.w     -$2(a6), d0
+032714 67 08                        beq.b     $3271e
+032716 2b 4b 00 02                  move.l    a3, $2(a5)
+03271A 76 01                        moveq     #$1, d3
+03271C 60 0c                        bra.b     $3272a
+03271E 54 84                        addq.l    #$2, d4
+032720 b4 85                        cmp.l     d5, d2
+032722 64 06                        bcc.b     $3272a
+032724 4a 43                        tst.w     d3
+032726 67 00 ff 5c                  beq.w     $32684
+03272A 3a 83                        move.w    d3, (a5)
+03272C b4 85                        cmp.l     d5, d2
+03272E 64 02                        bcc.b     $32732
+032730 2a 02                        move.l    d2, d5
+032732 2b 45 00 06                  move.l    d5, $6(a5)
+032736 4c ee 3c fc ff d4            movem.l   -$2c(a6), d2-d7/a2-a5
+03273C 4e 5e                        unlk      a6
+03273E 4e 75                        rts       
+
+SOURCE 032740-0327BC exclusive; captured bytes equal stock
+032740 48 e7 20 3c                  movem.l   d2/a2-a5, -(a7)
+032744 24 2f 00 18                  move.l    $18(a7), d2
+032748 26 7c 00 ff 81 88            movea.l   #$ff8188, a3
+03274E 28 7c 00 ff 81 8a            movea.l   #$ff818a, a4
+032754 2a 7c 00 ff 80 00            movea.l   #$ff8000, a5
+03275A 0c 42 00 02                  cmpi.w    #$2, d2
+03275E 66 20                        bne.b     $32780
+032760 30 3c 00 9e                  move.w    #$9e, d0
+032764 36 80                        move.w    d0, (a3)
+032766 20 3c 00 03 27 bc            move.l    #$327bc, d0
+03276C 24 40                        movea.l   d0, a2
+03276E 20 0d                        move.l    a5, d0
+032770 72 10                        moveq     #$10, d1
+032772 d0 81                        add.l     d1, d0
+032774 28 80                        move.l    d0, (a4)
+032776 30 13                        move.w    (a3), d0
+032778 2f 00                        move.l    d0, -(a7)
+03277A 2f 0a                        move.l    a2, -(a7)
+03277C 2f 14                        move.l    (a4), -(a7)
+03277E 60 2c                        bra.b     $327ac
+032780 0c 42 00 09                  cmpi.w    #$9, d2
+032784 66 30                        bne.b     $327b6
+032786 30 3c 00 d6                  move.w    #$d6, d0
+03278A 36 80                        move.w    d0, (a3)
+03278C 20 3c 00 03 28 5a            move.l    #$3285a, d0
+032792 24 40                        movea.l   d0, a2
+032794 20 0d                        move.l    a5, d0
+032796 72 10                        moveq     #$10, d1
+032798 d0 81                        add.l     d1, d0
+03279A 23 c0 00 ff 81 8e            move.l    d0, $ff818e.l
+0327A0 30 13                        move.w    (a3), d0
+0327A2 2f 00                        move.l    d0, -(a7)
+0327A4 2f 0a                        move.l    a2, -(a7)
+0327A6 2f 39 00 ff 81 8e            move.l    $ff818e.l, -(a7)
+0327AC 4e b9 00 03 1a d6            jsr       $31ad6.l
+0327B2 4f ef 00 0c                  lea.l     $c(a7), a7
+0327B6 4c df 3c 04                  movem.l   (a7)+, d2/a2-a5
+0327BA 4e 75                        rts       
+
+SOURCE 03285A-032930 exclusive; captured bytes equal stock
+03285A 4e 56 ff fc                  link.w    a6, #$fffc
+03285E 48 e7 3e 30                  movem.l   d2-d6/a2-a3, -(a7)
+032862 24 6e 00 08                  movea.l   $8(a6), a2
+032866 26 6e 00 0c                  movea.l   $c(a6), a3
+03286A 40 c0                        move.w    sr, d0
+03286C 3c 00                        move.w    d0, d6
+03286E 00 7c 07 00                  ori.w     #$700, sr
+032872 00 79 60 00 00 ff fa 4e      ori.w     #$6000, $fffa4e.l
+03287A 33 fc 00 aa 00 00 aa aa      move.w    #$aa, $aaaa.l
+032882 31 fc 00 55 55 54            move.w    #$55, $5554.w
+032888 33 fc 00 80 00 00 aa aa      move.w    #$80, $aaaa.l
+032890 33 fc 00 aa 00 00 aa aa      move.w    #$aa, $aaaa.l
+032898 31 fc 00 55 55 54            move.w    #$55, $5554.w
+03289E 34 bc 00 30                  move.w    #$30, (a2)
+0328A2 11 fc 00 55 fa 27            move.b    #$55, $fa27.w
+0328A8 11 fc 00 aa fa 27            move.b    #$aa, $fa27.w
+0328AE 42 02                        clr.b     d2
+0328B0 42 03                        clr.b     d3
+0328B2 30 39 00 ff f4 60            move.w    $fff460.l, d0
+0328B8 02 40 80 00                  andi.w    #$8000, d0
+0328BC 67 0a                        beq.b     $328c8
+0328BE 52 02                        addq.b    #$1, d2
+0328C0 02 79 7f ff 00 ff f4 60      andi.w    #$7fff, $fff460.l
+0328C8 0c 02 00 04                  cmpi.b    #$4, d2
+0328CC 65 16                        bcs.b     $328e4
+0328CE 0c 03 00 19                  cmpi.b    #$19, d3
+0328D2 64 10                        bcc.b     $328e4
+0328D4 52 03                        addq.b    #$1, d3
+0328D6 42 02                        clr.b     d2
+0328D8 11 fc 00 55 fa 27            move.b    #$55, $fa27.w
+0328DE 11 fc 00 aa fa 27            move.b    #$aa, $fa27.w
+0328E4 3d 7c ff ff ff fe            move.w    #$ffff, -$2(a6)
+0328EA 3a 12                        move.w    (a2), d5
+0328EC 30 05                        move.w    d5, d0
+0328EE 02 40 00 80                  andi.w    #$80, d0
+0328F2 67 04                        beq.b     $328f8
+0328F4 42 44                        clr.w     d4
+0328F6 60 10                        bra.b     $32908
+0328F8 30 05                        move.w    d5, d0
+0328FA 02 40 00 20                  andi.w    #$20, d0
+0328FE 67 00 ff b2                  beq.w     $328b2
+032902 78 02                        moveq     #$2, d4
+032904 34 bc 00 f0                  move.w    #$f0, (a2)
+032908 27 4a 00 02                  move.l    a2, $2(a3)
+03290C 42 ab 00 06                  clr.l     $6(a3)
+032910 36 84                        move.w    d4, (a3)
+032912 02 79 9f ff 00 ff fa 4e      andi.w    #$9fff, $fffa4e.l
+03291A 33 c6 00 ff 82 32            move.w    d6, $ff8232.l
+032920 46 f9 00 ff 82 32            move.w    $ff8232.l, sr
+032926 4c ee 0c 7c ff e0            movem.l   -$20(a6), d2-d6/a2-a3
+03292C 4e 5e                        unlk      a6
+03292E 4e 75                        rts       

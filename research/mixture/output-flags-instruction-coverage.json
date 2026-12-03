@@ -1,0 +1,53 @@
+{
+  "native_result": "native-output-flags.json",
+  "native_result_sha256": "3607f9906f16e704502858229b6c3991abda0254f40ec739f31de551e063fc75",
+  "coverage": [
+    {
+      "function": "00019992",
+      "instructions": 11,
+      "executed": 11,
+      "missing": []
+    },
+    {
+      "function": "00019A1C",
+      "instructions": 12,
+      "executed": 12,
+      "missing": []
+    },
+    {
+      "function": "000199B0",
+      "instructions": 13,
+      "executed": 13,
+      "missing": []
+    },
+    {
+      "slice_start": "0001AB00",
+      "exclusive_end": "0001AB16",
+      "instructions": 6,
+      "executed": 6,
+      "missing": []
+    },
+    {
+      "slice_start": "0001BAAA",
+      "exclusive_end": "0001BAD2",
+      "instructions": 11,
+      "executed": 11,
+      "missing": []
+    },
+    {
+      "slice_start": "0001B558",
+      "exclusive_end": "0001B562",
+      "instructions": 3,
+      "executed": 3,
+      "missing": []
+    },
+    {
+      "slice_start": "0001B576",
+      "exclusive_end": "0001B586",
+      "instructions": 4,
+      "executed": 4,
+      "missing": []
+    }
+  ],
+  "scope": "Complete mask helpers and selected reference-writer slices; no-stub pipeline checks. Parent synchronization lifecycle and hardware are not validated."
+}

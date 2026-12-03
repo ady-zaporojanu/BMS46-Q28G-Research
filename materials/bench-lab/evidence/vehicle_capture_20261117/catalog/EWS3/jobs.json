@@ -1,0 +1,339 @@
+{
+  "time": "2026-11-17T16:14:06.554322",
+  "ecu": "EWS3",
+  "job": "_JOBS",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.125,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ews3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "47"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_JOBS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "EWS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INFO"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "IDENT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "INITIALISIERUNG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FS_LOESCHEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DIAGNOSE_ENDE"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "DIAGNOSE_FORTSETZEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "COD_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "HERSTELLDATEN_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "HERSTELLDATEN_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PRUEFSTEMPEL_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PRUEFSTEMPEL_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_DIGITAL"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ISN_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ISN_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "WECHSELCODE_SYNC_DME"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "SCHL_SPERREN_FREIGEBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PASSWORT_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "PASSWORT_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "SCHL_DATEN_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "SCHL_DATEN_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "KD_DATEN_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "KD_DATEN_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "KD_INIT"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "KD_INIT_R50"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FGNR_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FGNR_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "FGNR_K_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "ZCS_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "SCHLUESSEL_DATEN_0_BIS_3_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "COD_ZEIT_WS_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "COD_EWS_DME3_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_SELBSTTEST"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_SW_VERSION"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_FG_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_FG_AUFTRAG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_ZCS_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_ZCS_AUFTRAG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_C_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_C_AUFTRAG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_AZCS_LESEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "C_AZCS_AUFTRAG"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "KD_POLSTER_LACK_SCHREIBEN"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_EWS"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_EWS4_SK"
+      }
+    },
+    {
+      "JOBNAME": {
+        "type": 6,
+        "value": "STEUERN_EWS4_SK"
+      }
+    }
+  ]
+}

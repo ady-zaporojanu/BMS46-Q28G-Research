@@ -1,0 +1,197 @@
+{
+  "time": "2026-11-17T16:15:33.981379",
+  "ecu": "ASCMK20",
+  "job": "_RESULTS",
+  "arguments": "STATUS_IO_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.078,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ascmk20"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "10"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ASCMK20"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, oder FEHLER"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_RAD_GESCHW_VL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Radgeschwindigkeit vorne links"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_RAD_GESCHW_VR_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Radgeschwindigkeit vorne rechts"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_RAD_GESCHW_HL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Radgeschwindigkeit hinten links"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_RAD_GESCHW_HR_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Radgeschwindigkeit hinten rechts"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_RAD_GESCHW_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit = km/h"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BREMSLICHT_SCHALTER_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 oder 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ASC_TASTER_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 oder 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_AUFTRAG1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anforderungstelegramm"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_ANTWORT1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    }
+  ]
+}

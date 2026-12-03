@@ -1,0 +1,169 @@
+{
+  "completed": true,
+  "read_only": true,
+  "responses": {
+    "0100": {
+      "status": "valid",
+      "frame_hex": "486b124100be1ff810eb",
+      "payloads_hex": [
+        "be1ff810"
+      ],
+      "raw_hex": "303130300d42555320494e49543a204f4b3438200d3642203132200d3431203030200d4245203146200d4638203130200d4542200d0d3e"
+    },
+    "020000": {
+      "status": "valid",
+      "frame_hex": "486b124200007e1800009d",
+      "payloads_hex": [
+        "7e180000"
+      ],
+      "raw_hex": "3032303030300d3438203642200d3132200d3432200d3030200d3030200d3745203138200d3030200d3030200d3944200d0d3e"
+    },
+    "020200": {
+      "status": "valid",
+      "frame_hex": "486b1242020001707a",
+      "payloads_hex": [
+        "0170"
+      ],
+      "raw_hex": "3032303230300d3438200d3642203132200d3432203032200d3030200d3031200d3730203741200d0d3e"
+    },
+    "0500": {
+      "status": "NO DATA",
+      "raw_hex": "303530300d4e4f20444154410d0d3e"
+    },
+    "050100": {
+      "status": "NO DATA",
+      "raw_hex": "3035303130300d4e4f20444154410d0d3e"
+    },
+    "0600": {
+      "status": "unvalidated",
+      "reason": "Header, service, identifier or checksum mismatch",
+      "frame_hex": "486b124600e4000000ee",
+      "raw_hex": "303630300d3438200d3642203132200d3436203030200d4534200d3030200d3030200d3030200d4545200d0d3e"
+    },
+    "0A": {
+      "status": "NO DATA",
+      "raw_hex": "30410d4e4f20444154410d0d3e"
+    },
+    "0902": {
+      "status": "NO DATA",
+      "raw_hex": "303930320d4e4f20444154410d0d3e"
+    },
+    "0904": {
+      "status": "NO DATA",
+      "raw_hex": "303930340d4e4f20444154410d0d3e"
+    },
+    "0906": {
+      "status": "NO DATA",
+      "raw_hex": "303930360d4e4f20444154410d0d3e"
+    },
+    "020300": {
+      "status": "valid",
+      "frame_hex": "486b1242030002000c",
+      "payloads_hex": [
+        "0200"
+      ],
+      "raw_hex": "3032303330300d3438200d3642203132200d3432203033200d3030200d3032200d3030200d3043200d0d3e"
+    },
+    "020400": {
+      "status": "valid",
+      "frame_hex": "486b124204005b66",
+      "payloads_hex": [
+        "5b"
+      ],
+      "raw_hex": "3032303430300d3438203642200d3132200d3432200d3034200d3030200d3542203636200d0d3e"
+    },
+    "020500": {
+      "status": "valid",
+      "frame_hex": "486b124205007682",
+      "payloads_hex": [
+        "76"
+      ],
+      "raw_hex": "3032303530300d3438203642200d3132203432200d3035200d3030200d3736203832200d0d3e"
+    },
+    "020600": {
+      "status": "valid",
+      "frame_hex": "486b124206009aa7",
+      "payloads_hex": [
+        "9a"
+      ],
+      "raw_hex": "3032303630300d3438200d3642203132200d3432203036200d3030200d3941200d4137200d0d3e"
+    },
+    "020700": {
+      "status": "valid",
+      "frame_hex": "486b124207009aa8",
+      "payloads_hex": [
+        "9a"
+      ],
+      "raw_hex": "3032303730300d3438203642200d3132200d3432200d3037200d3030200d3941200d4138200d0d3e"
+    },
+    "020C00": {
+      "status": "valid",
+      "frame_hex": "486b12420c001ceb1a",
+      "payloads_hex": [
+        "1ceb"
+      ],
+      "raw_hex": "3032304330300d3438200d3642203132200d3432200d3043200d3030200d3143200d4542200d3141200d0d3e"
+    },
+    "020D00": {
+      "status": "valid",
+      "frame_hex": "486b12420d003448",
+      "payloads_hex": [
+        "34"
+      ],
+      "raw_hex": "3032304430300d3438200d3642203132200d3432200d3044203030200d3334200d3438200d0d3e"
+    }
+  },
+  "freeze_frame": {
+    "trigger_dtc": [
+      "P0170"
+    ],
+    "stored_frame_indicated": true,
+    "supported_pids": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "0C",
+      "0D"
+    ],
+    "03": {
+      "fuel_system_1": "closed loop",
+      "fuel_system_2": "not reported"
+    },
+    "04": {
+      "name": "calculated_engine_load",
+      "value": 35.68627450980392,
+      "unit": "%"
+    },
+    "05": {
+      "name": "coolant_temperature",
+      "value": 78,
+      "unit": "C"
+    },
+    "06": {
+      "name": "short_term_fuel_trim_bank1",
+      "value": 20.3125,
+      "unit": "%"
+    },
+    "07": {
+      "name": "long_term_fuel_trim_bank1",
+      "value": 20.3125,
+      "unit": "%"
+    },
+    "0C": {
+      "name": "rpm",
+      "value": 1850.75,
+      "unit": "rpm"
+    },
+    "0D": {
+      "name": "vehicle_speed",
+      "value": 52,
+      "unit": "km/h"
+    }
+  },
+  "vehicle_info": {},
+  "adapter_voltage": "12.9V",
+  "port_closed": true
+}

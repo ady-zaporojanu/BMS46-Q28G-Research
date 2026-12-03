@@ -1,0 +1,14 @@
+[
+  {
+    "path": "D:\\BMS46_LAB\\13_BMS46_Q28G_REVERSE_ENGINEERING_MASTER\\firmware\\01119700F000Q28G_CANONICAL.bin",
+    "sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d"
+  },
+  {
+    "path": "D:\\BMW Lab\\evidence\\patch_audit_20261115\\audit_patch.py",
+    "sha256": "9906a7213f3e4ddcfa91017be30460d3eda22b6091b75bda6cadffe4e080fef9"
+  },
+  {
+    "path": "D:\\BMW Lab\\evidence\\ghidra_tpu_fan_20261117\\final\\_Q28G_MC68020.bin\\all_instructions.jsonl",
+    "sha256": "54e60dd1e37f383fd0cb90c28288d1e82b60164fdb87a8e70652f961fbdca63c"
+  }
+]

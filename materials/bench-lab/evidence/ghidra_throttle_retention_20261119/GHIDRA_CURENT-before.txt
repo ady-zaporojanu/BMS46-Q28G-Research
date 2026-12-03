@@ -1,0 +1,40 @@
+Ultima continuare Ghidra - 19.11.2026 - referinta invatata si praguri clapeta
+
+Proiect cumulativ:
+D:/BMW Lab/evidence/ghidra_throttle_learning_20261119/project/Q28G_Throttle_Learning.gpr
+Program: Q28G_intake_throttle_annotated (nume mostenit).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva pentru import:
+D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_throttle_learning_annotated.gzf
+SHA256: 7776a9bda7cb19f49577a863bdf6c198a2a77b8d480b9d5d54a55193c36019bb
+
+Raport:
+D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/throttle-reference-learning.md
+
+Dovezi in research/mixture:
+throttle-adaptation-evidence.json
+native-throttle-adaptation.json
+project-throttle-learning-verification.json
+throttle-learning-instruction-coverage.json
+
+18172 Throttle_CheckSignalsAndLearnReference: diagnostic, invatare, limite, increment separat.
+18156 Throttle_RefreshStateThresholds: curbe858A/859A, nu unghi comandat.
+1813A Throttle_InitializeThresholdsAndState: initializare cu rutine reale si suprascriere finala.
+9802: invatare limitata2304..12800 pe ramura bit0, cu helper18006 si coeficient3.
+Increment separat768 la tranzitia84A0!=0/84A2=0, fara plafonare; word wrap verificat.
+8499:2 pentru8334=0..32,3 pentru33..69,4 pentru70..255.849A:160 constant.
+Reset selectat bit5 din primul argument2DD0C:9802=12800, nu zero.
+Diagnoza referinta: numai highbyte9802, factor0.3922, unitate[1]; default19.61.
+Stari8498: legatura cu etichetele BEST2 LL/TL/VL; comentariul VL este ambiguu.
+
+216484 cazuri PASS. Updater97/102, loader6/6, initializer5/5, helper37/37, lookup41/45.
+9 excluderi:5 din ramura dezactivata de ROM canonic;4 din interpolare (axe distincte, iesiri nedescrescatoare).
+758 functii,45168 instructiuni,4671 comentarii precedente pastrate.
+16 note noi,3 redenumiri cu aliasuri; referinte, apeluri, bookmark-uri, date, tipuri si variabile pastrate.
+Arhiva verificata prin reimport; ROM neschimbat; fara acces ECU.
+Validare repository:314 fisiere sursa si365 materiale PASS.
+
+Limite:254CE substituit, efectele reale asupra flagurilor nu sunt emulate.
+1E8F6 substituit doar pentru raspunsuri; BEST2 inspectat static. Ordine cuplata sintetica, fara temporizare reala.
+Urmeaza: persistenta nevolatila9802, sursa/ciclul84A2, consumatori si programarea reala a apelurilor.

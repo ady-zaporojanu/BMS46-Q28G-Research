@@ -1,0 +1,35 @@
+{
+  "schema": "bms46-sap-off-prototype-v1",
+  "status": "EMULATOR_ONLY_NOT_FLASH_READY",
+  "canonical_rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "canonical_size": 262144,
+  "checksum_recalculated": false,
+  "hardware_validated": false,
+  "physical_output_verified": false,
+  "entries": [
+    {
+      "address": "0002b9b6",
+      "expected": "48e7003c247c",
+      "replacement": "4ef90002c118",
+      "reason": "Tail-jump normal SAP task to existing off/state initializer"
+    },
+    {
+      "address": "0002c29e",
+      "expected": "48e72038",
+      "replacement": "70014e75",
+      "reason": "Pump diagnostic callback returns unavailable"
+    },
+    {
+      "address": "0002c21a",
+      "expected": "48e70030",
+      "replacement": "70014e75",
+      "reason": "Valve diagnostic callback returns unavailable"
+    },
+    {
+      "address": "00025068",
+      "expected": "2f0a247c",
+      "replacement": "70014e75",
+      "reason": "System-test start returns unavailable"
+    }
+  ]
+}

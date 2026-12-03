@@ -1,0 +1,10 @@
+{
+  "firmware_instructions_checked": 45151,
+  "direct_response_fields": 35,
+  "annotations_prepared": 72,
+  "fan_synthetic_vectors": 1024,
+  "fan_actual_vehicle_capture": false,
+  "hardware_or_vehicle_access": false,
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "prg_sha256": "fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990"
+}

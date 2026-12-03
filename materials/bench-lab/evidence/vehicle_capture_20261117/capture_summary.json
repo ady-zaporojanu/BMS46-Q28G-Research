@@ -1,0 +1,587 @@
+[
+  {
+    "ecu": "ZKE5",
+    "job": "FS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161614_842363_ZKE5_FS_LESEN.json",
+    "sets": 3
+  },
+  {
+    "ecu": "ZKE5",
+    "job": "COD_LESEN",
+    "args": "0",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161615_119947_ZKE5_COD_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "ZKE5",
+    "job": "COD_LESEN",
+    "args": "1",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161615_281006_ZKE5_COD_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "ZKE5",
+    "job": "C_FG_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161615_350535_ZKE5_C_FG_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "ZKE5",
+    "job": "STATUS_ANALOG",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161615_509063_ZKE5_STATUS_ANALOG.json",
+    "sets": 2
+  },
+  {
+    "ecu": "ZKE5",
+    "job": "STATUS_DIGITAL",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161615_857182_ZKE5_STATUS_DIGITAL.json",
+    "sets": 2
+  },
+  {
+    "ecu": "ZKE5",
+    "job": "STATUS_KEY_MEMORY",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161615_968701_ZKE5_STATUS_KEY_MEMORY.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "FS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161616_197742_BMS46DS1_FS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "AIF_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161617_075431_BMS46DS1_AIF_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_UBATT",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161617_287469_BMS46DS1_STATUS_UBATT.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_KL15_SPANNUNG",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161617_531509_BMS46DS1_STATUS_KL15_SPANNUNG.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_MOTORDREHZAHL",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161617_778081_BMS46DS1_STATUS_MOTORDREHZAHL.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_MOTORTEMPERATUR",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161618_022127_BMS46DS1_STATUS_MOTORTEMPERATUR.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_AN_LUFTTEMPERATUR",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161618_268695_BMS46DS1_STATUS_AN_LUFTTEMPERATUR.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_LS_VKAT_SIGNAL_1",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161618_493740_BMS46DS1_STATUS_LS_VKAT_SIGNAL_1.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_LS_NKAT_SIGNAL_1",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161618_721782_BMS46DS1_STATUS_LS_NKAT_SIGNAL_1.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_LAMBDA_INTEGRATOR_1",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161618_986345_BMS46DS1_STATUS_LAMBDA_INTEGRATOR_1.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_LAMBDA_MUL_1",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161619_230393_BMS46DS1_STATUS_LAMBDA_MUL_1.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_LAMBDA_ADD_1",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161619_476947_BMS46DS1_STATUS_LAMBDA_ADD_1.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_LMM_MASSE",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161619_724986_BMS46DS1_STATUS_LMM_MASSE.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_EINSPRITZZEIT",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161619_948036_BMS46DS1_STATUS_EINSPRITZZEIT.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_DKP_WINKEL",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161620_177601_BMS46DS1_STATUS_DKP_WINKEL.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_LL_ADAPTION",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161620_397640_BMS46DS1_STATUS_LL_ADAPTION.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_DK_ADAPTION",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161620_642685_BMS46DS1_STATUS_DK_ADAPTION.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_TE_ADAPTION",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161620_889254_BMS46DS1_STATUS_TE_ADAPTION.json",
+    "sets": 2
+  },
+  {
+    "ecu": "BMS46DS1",
+    "job": "STATUS_DIGITAL",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161621_121302_BMS46DS1_STATUS_DIGITAL.json",
+    "sets": 2
+  },
+  {
+    "ecu": "KOMBI46",
+    "job": "FS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161621_234824_KOMBI46_FS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "KOMBI46",
+    "job": "CODIERDATEN_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161621_356343_KOMBI46_CODIERDATEN_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "KOMBI46",
+    "job": "ZCS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161621_475875_KOMBI46_ZCS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "KOMBI46",
+    "job": "AIF_FG_NR_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161621_552394_KOMBI46_AIF_FG_NR_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "KOMBI46",
+    "job": "AIF_GWSZ_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161621_628917_KOMBI46_AIF_GWSZ_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "KOMBI46",
+    "job": "AIF_SIA_DATEN_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161621_730439_KOMBI46_AIF_SIA_DATEN_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "KOMBI46",
+    "job": "KALIBRIERFAKTOR_VERBRAUCH_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161621_835961_KOMBI46_KALIBRIERFAKTOR_VERBRAUCH_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "KOMBI46",
+    "job": "STATUS_ANALOG_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161621_928481_KOMBI46_STATUS_ANALOG_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "LSZ",
+    "job": "FS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161621_996003_LSZ_FS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "LSZ",
+    "job": "CODIERUNG_LESEN_ALLES",
+    "args": "0",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161622_146527_LSZ_CODIERUNG_LESEN_ALLES.json",
+    "sets": 2
+  },
+  {
+    "ecu": "LSZ",
+    "job": "FG_NR_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161622_221049_LSZ_FG_NR_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "LSZ",
+    "job": "SIA_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161622_338576_LSZ_SIA_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "LSZ",
+    "job": "STATUS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161622_632141_LSZ_STATUS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "EWS3",
+    "job": "FS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161622_703664_EWS3_FS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "EWS3",
+    "job": "FGNR_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161622_818185_EWS3_FGNR_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "EWS3",
+    "job": "ZCS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161623_026225_EWS3_ZCS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "EWS3",
+    "job": "COD_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161623_141750_EWS3_COD_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "MRS3",
+    "job": "FS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161623_580843_MRS3_FS_LESEN.json",
+    "sets": 4
+  },
+  {
+    "ecu": "MRS3",
+    "job": "AUSSTATTUNG_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161623_804405_MRS3_AUSSTATTUNG_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "MRS3",
+    "job": "HERSTELLERDATEN_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161624_068447_MRS3_HERSTELLERDATEN_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "MRS3",
+    "job": "TYP_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161624_266496_MRS3_TYP_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "MRS3",
+    "job": "STATUS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161624_463060_MRS3_STATUS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "MRS3",
+    "job": "VERRIEGELUNG_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161624_605105_MRS3_VERRIEGELUNG_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "IHKA46",
+    "job": "FS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161624_670104_IHKA46_FS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "IHKA46",
+    "job": "CODIERUNG_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161624_809147_IHKA46_CODIERUNG_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "IHKA46",
+    "job": "STATUS_ANALOGEINGAENGE",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161624_956669_IHKA46_STATUS_ANALOGEINGAENGE.json",
+    "sets": 2
+  },
+  {
+    "ecu": "IHKA46",
+    "job": "STATUS_REGLERGROESSEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161625_114719_IHKA46_STATUS_REGLERGROESSEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "IHKA46",
+    "job": "STATUS_IO",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161625_201238_IHKA46_STATUS_IO.json",
+    "sets": 2
+  },
+  {
+    "ecu": "ASCMK20",
+    "job": "FS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161625_428279_ASCMK20_FS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "ASCMK20",
+    "job": "COD_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161625_708364_ASCMK20_COD_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "ASCMK20",
+    "job": "STATUS_IO_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161625_944447_ASCMK20_STATUS_IO_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "ASCMK20",
+    "job": "STATUS_SPANNUNGSWERTE_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161626_199499_ASCMK20_STATUS_SPANNUNGSWERTE_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "SHD46",
+    "job": "FS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161626_303538_SHD46_FS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "SHD46",
+    "job": "COD_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161626_377540_SHD46_COD_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "SHD46",
+    "job": "STATUS_ANALOG",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161626_494069_SHD46_STATUS_ANALOG.json",
+    "sets": 2
+  },
+  {
+    "ecu": "SHD46",
+    "job": "STATUS_DIGITAL",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161626_617109_SHD46_STATUS_DIGITAL.json",
+    "sets": 2
+  },
+  {
+    "ecu": "SZM46",
+    "job": "FS_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161626_683108_SZM46_FS_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "SZM46",
+    "job": "CODIERUNG_LESEN",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161626_792640_SZM46_CODIERUNG_LESEN.json",
+    "sets": 2
+  },
+  {
+    "ecu": "SZM46",
+    "job": "STATUS_IO",
+    "args": "",
+    "state": 1,
+    "error": "0: ",
+    "file": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\live\\161626_941674_SZM46_STATUS_IO.json",
+    "sets": 2
+  }
+]

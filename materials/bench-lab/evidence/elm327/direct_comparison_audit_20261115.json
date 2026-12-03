@@ -1,0 +1,127 @@
+{
+  "source_direct": "direct_iso_20261115_145851_7a855bcf",
+  "serial": "DEMO0001",
+  "port": "COM1",
+  "comparison": {
+    "0100": {
+      "elm_source": "extended_20261115_144955_983acab0",
+      "elm_hex": "486b124100be1ff810eb",
+      "direct_hex": "486b124100be1ff810eb",
+      "direct_validation": {
+        "frame_hex": "486b124100be1ff810eb",
+        "length": 10,
+        "expected_length": 10,
+        "length_valid": true,
+        "header_valid": true,
+        "service_pid_valid": true,
+        "checksum_valid": true,
+        "valid": true,
+        "checksum_calculated": "EB",
+        "checksum_received": "EB",
+        "payload_hex": "be1ff810"
+      },
+      "missing_ff_offsets": [],
+      "direct_without_ff_equals_elm": true
+    },
+    "0111": {
+      "elm_source": "diagnostics_20261115_143641_2e67eedf",
+      "elm_hex": "486b12411116",
+      "direct_hex": "486b124111ff16",
+      "direct_validation": {
+        "frame_hex": "486b124111ff16",
+        "length": 7,
+        "expected_length": 7,
+        "length_valid": true,
+        "header_valid": true,
+        "service_pid_valid": true,
+        "checksum_valid": true,
+        "valid": true,
+        "checksum_calculated": "16",
+        "checksum_received": "16",
+        "payload_hex": "ff"
+      },
+      "missing_ff_offsets": [
+        5
+      ],
+      "direct_without_ff_equals_elm": true
+    },
+    "0115": {
+      "elm_source": "diagnostics_20261115_143722_1ae4d416",
+      "elm_hex": "486b1241155d77",
+      "direct_hex": "486b1241155dff77",
+      "direct_validation": {
+        "frame_hex": "486b1241155dff77",
+        "length": 8,
+        "expected_length": 8,
+        "length_valid": true,
+        "header_valid": true,
+        "service_pid_valid": true,
+        "checksum_valid": true,
+        "valid": true,
+        "checksum_calculated": "77",
+        "checksum_received": "77",
+        "payload_hex": "5dff"
+      },
+      "missing_ff_offsets": [
+        6
+      ],
+      "direct_without_ff_equals_elm": true
+    },
+    "0600": {
+      "elm_source": "extended_20261115_145052_0d234d80",
+      "elm_hex": "486b124600e4000000ee",
+      "direct_hex": "486b124600ffe4000000ee",
+      "direct_validation": {
+        "frame_hex": "486b124600ffe4000000ee",
+        "length": 11,
+        "expected_length": 11,
+        "length_valid": true,
+        "header_valid": true,
+        "service_pid_valid": true,
+        "checksum_valid": true,
+        "valid": true,
+        "support_marker_valid": true,
+        "checksum_calculated": "EE",
+        "checksum_received": "EE",
+        "payload_hex": "ffe4000000",
+        "support_bitmap_hex": "e4000000"
+      },
+      "missing_ff_offsets": [
+        5
+      ],
+      "direct_without_ff_equals_elm": true
+    }
+  },
+  "initial_parser_mode06_length_corrected_offline": true,
+  "new_ecu_requests_for_reanalysis": 0,
+  "decoded_direct": {
+    "throttle": {
+      "name": "throttle_position",
+      "value": 100.0,
+      "unit": "%"
+    },
+    "oxygen_sensor_2": {
+      "name": "oxygen_sensor_2",
+      "voltage_V": 0.465,
+      "short_term_trim_pct": null
+    },
+    "mode06_supported_tids": [
+      "01",
+      "02",
+      "03",
+      "06"
+    ]
+  },
+  "slow_init_host_bit_duration_range_s": [
+    0.2029999999995198,
+    0.2039999999997235
+  ],
+  "application_requests": [
+    "0100",
+    "0111",
+    "0115",
+    "0600"
+  ],
+  "port_closed": true,
+  "main_executable_sha256": "5b9ea8f990462b12f3c3c3d1c9936c654341fe92121beab3ae8209445769a786"
+}

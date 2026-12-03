@@ -1,0 +1,14 @@
+{
+  "file": "D:\\BMW Lab\\evidence\\quickflash106\\live\\WBA00000000000001_BMS46_1430940_partialnounou.bin",
+  "reference": "D:\\BMW Lab\\evidence\\quickflash106\\live\\QuickFlash106_20261115_partial.bin",
+  "bytes": 32768,
+  "identical": true,
+  "different_bytes_in_overlap": 0,
+  "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "reference_sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "crc_stored": "E868",
+  "crc_calculated": "E868",
+  "crc_valid": true,
+  "user_reported_sequence": "QuickFlash failed after 16 s; user cycled bench power; next read completed in 1 min 2 s. No TX/RX capture for these two attempts.",
+  "timing_source": "User report, not independently measured"
+}

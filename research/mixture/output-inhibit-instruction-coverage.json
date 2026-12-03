@@ -1,0 +1,38 @@
+{
+  "native_result": "native-output-inhibit.json",
+  "native_result_sha256": "236d009752183dd531d6319048e75b1a732059ff42d5e6fc7ae6748950f3f7e9",
+  "coverage": [
+    {
+      "function": "00018B4E",
+      "instructions": 48,
+      "executed": 48,
+      "missing": []
+    },
+    {
+      "function": "00018BF0",
+      "instructions": 15,
+      "executed": 15,
+      "missing": []
+    },
+    {
+      "function": "00019BC0",
+      "instructions": 64,
+      "executed": 64,
+      "missing": []
+    },
+    {
+      "function": "0001989C",
+      "instructions": 33,
+      "executed": 33,
+      "missing": []
+    },
+    {
+      "slice_start": "0001BC96",
+      "exclusive_end": "0001BC9A",
+      "instructions": 1,
+      "executed": 1,
+      "missing": []
+    }
+  ],
+  "scope": "Four complete transition bodies; single4000-clear instruction; actual helpers with explicit immediate request completion model. No TPU microcode or full recovery proof."
+}

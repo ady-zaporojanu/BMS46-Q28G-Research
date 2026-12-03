@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4618,
+  "new_notes": 15,
+  "renamed_functions": [
+    {
+      "address": "0001dd7c",
+      "old": "UNKNOWN_FUN_01DD7C",
+      "new": "Mixture_InitLearnedFactorsUnity",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001dd9e",
+      "old": "handler_Emission_System",
+      "new": "Mixture_UpdateLearnedCorrections",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001df34",
+      "old": "PROVISIONAL_CAL_CONSUMER_01DF34",
+      "new": "Mixture_EvaluateLearningEligibility",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "00031a48",
+      "old": "UNKNOWN_FUN_031A48",
+      "new": "Mixture_IntegrateFeedbackStep",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "ff306d98fa2e4baa31c3ad49d2ac37f8c5c62f8e03de931b361a461e3210f338",
+  "fresh_import_verified": true,
+  "firmware_modified": false,
+  "ecu_access": false
+}

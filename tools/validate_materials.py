@@ -6,6 +6,8 @@ import re
 
 MATERIAL_SUFFIXES = {'.bin', '.xdf', '.xml', '.css', '.xsd', '.kp', '.ols',
                      '.gzf', '.json', '.csv', '.md', '.txt'}
+BENCH_SUFFIXES = MATERIAL_SUFFIXES | {'.py', '.cs', '.cpp', '.h', '.c', '.asm',
+                                    '.html', '.log', '.def', '.ps1'}
 
 
 def validate_materials(root):
@@ -26,7 +28,7 @@ def validate_materials(root):
         if (path.is_absolute() or '..' in path.parts or '\\' in name
                 or ':' in name or len(path.parts) < 2 or path.parts[0] != 'materials'
                 or path.as_posix() != name
-                or (path.suffix.lower() not in MATERIAL_SUFFIXES
+                or (path.suffix.lower() not in (BENCH_SUFFIXES if path.parts[:2] == ('materials', 'bench-lab') else MATERIAL_SUFFIXES)
                     and not (path.suffix == '' and path.parts[:3] == ('materials', 'library', 'firmware')))):
             raise ValueError('Invalid material path: ' + name)
         if name in expected:

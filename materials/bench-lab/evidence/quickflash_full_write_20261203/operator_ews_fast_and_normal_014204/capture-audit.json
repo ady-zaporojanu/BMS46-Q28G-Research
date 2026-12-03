@@ -1,0 +1,415 @@
+{
+  "pcap_sha256": "82a5ba7dd8ad7a564188f4c729c8f3964a6f63070904616c394198a448428d9c",
+  "source_sha256": "a8d31985d9cdfb0ad708f1a5f8cca68f5bdf478ce2204f7f20ddd17757f0ca57",
+  "usb_errors": 0,
+  "tx_frames": 1857,
+  "rx_frames_with_echo": 3710,
+  "echo_only_indices": [
+    13,
+    14,
+    942,
+    943
+  ],
+  "fast_normal_data_identical": true,
+  "modes": {
+    "fast": {
+      "first_erase_index": 13,
+      "last_finalize_index": 928,
+      "interval_seconds": 98.398105,
+      "interval_note": "First captured full-erase request through final control response; excludes identification/preparation.",
+      "data_blocks": 892,
+      "matching_positive_data_acks": 892,
+      "payload_size_histogram": {
+        "246": 851,
+        "148": 1,
+        "112": 1,
+        "216": 1,
+        "196": 1,
+        "100": 1,
+        "38": 1,
+        "128": 1,
+        "4": 1,
+        "91": 30,
+        "6": 1,
+        "96": 1,
+        "34": 1
+      },
+      "has_baud_change_command": true,
+      "changed_payload_bytes_vs_nonpatch": 7,
+      "changed_blocks_vs_nonpatch": [
+        {
+          "block_ordinal": 468,
+          "changed_bytes": 1,
+          "category": "BIN-addressed"
+        },
+        {
+          "block_ordinal": 471,
+          "changed_bytes": 1,
+          "category": "BIN-addressed"
+        },
+        {
+          "block_ordinal": 477,
+          "changed_bytes": 3,
+          "category": "BIN-addressed"
+        },
+        {
+          "block_ordinal": 710,
+          "changed_bytes": 2,
+          "category": "BIN-addressed"
+        }
+      ],
+      "non_A0_or_missing_control_responses": [
+        {
+          "index": 13,
+          "tx": "12090706000000001a",
+          "response": ""
+        },
+        {
+          "index": 14,
+          "tx": "12049f89",
+          "response": ""
+        },
+        {
+          "index": 780,
+          "tx": "12049f89",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 920,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 921,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 923,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        }
+      ],
+      "non_data_commands": [
+        {
+          "index": 13,
+          "tx": "12090706000000001a",
+          "response": ""
+        },
+        {
+          "index": 14,
+          "tx": "12049f89",
+          "response": ""
+        },
+        {
+          "index": 15,
+          "tx": "12040016",
+          "response": "120aa0060000000001bf"
+        },
+        {
+          "index": 16,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 17,
+          "tx": "12089101e8480329",
+          "response": "1204a0b6"
+        },
+        {
+          "index": 775,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 776,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 777,
+          "tx": "1209070f0080100083",
+          "response": "120aa00f008010000126"
+        },
+        {
+          "index": 778,
+          "tx": "1209070f0080100083",
+          "response": "120aa00f008010000126"
+        },
+        {
+          "index": 779,
+          "tx": "12090706008010008a",
+          "response": "120aa00600801000012f"
+        },
+        {
+          "index": 780,
+          "tx": "12049f89",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 781,
+          "tx": "12040016",
+          "response": "122ea0313433303934303631ffffffffffff303730303030313032313335313046303030303030343231373439e9"
+        },
+        {
+          "index": 782,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 918,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 919,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 920,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 921,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 922,
+          "tx": "12040a1c",
+          "response": "1205a000b7"
+        },
+        {
+          "index": 923,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 924,
+          "tx": "120906000020010c30",
+          "response": "1210a05111420038243c00003fe62079"
+        },
+        {
+          "index": 925,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 926,
+          "tx": "120890424d570cde",
+          "response": "1205a000b7"
+        },
+        {
+          "index": 927,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 928,
+          "tx": "1209070f03fd60008d",
+          "response": "120aa00f03fd60000128"
+        }
+      ]
+    },
+    "normal": {
+      "first_erase_index": 942,
+      "last_finalize_index": 1856,
+      "interval_seconds": 387.163507,
+      "interval_note": "First captured full-erase request through final control response; excludes identification/preparation.",
+      "data_blocks": 892,
+      "matching_positive_data_acks": 892,
+      "payload_size_histogram": {
+        "246": 851,
+        "148": 1,
+        "112": 1,
+        "216": 1,
+        "196": 1,
+        "100": 1,
+        "38": 1,
+        "128": 1,
+        "4": 1,
+        "91": 30,
+        "6": 1,
+        "96": 1,
+        "34": 1
+      },
+      "has_baud_change_command": false,
+      "changed_payload_bytes_vs_nonpatch": 7,
+      "changed_blocks_vs_nonpatch": [
+        {
+          "block_ordinal": 468,
+          "changed_bytes": 1,
+          "category": "BIN-addressed"
+        },
+        {
+          "block_ordinal": 471,
+          "changed_bytes": 1,
+          "category": "BIN-addressed"
+        },
+        {
+          "block_ordinal": 477,
+          "changed_bytes": 3,
+          "category": "BIN-addressed"
+        },
+        {
+          "block_ordinal": 710,
+          "changed_bytes": 2,
+          "category": "BIN-addressed"
+        }
+      ],
+      "non_A0_or_missing_control_responses": [
+        {
+          "index": 942,
+          "tx": "12090706000000001a",
+          "response": ""
+        },
+        {
+          "index": 943,
+          "tx": "12049f89",
+          "response": ""
+        },
+        {
+          "index": 1708,
+          "tx": "12049f89",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 1848,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 1849,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 1851,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        }
+      ],
+      "non_data_commands": [
+        {
+          "index": 942,
+          "tx": "12090706000000001a",
+          "response": ""
+        },
+        {
+          "index": 943,
+          "tx": "12049f89",
+          "response": ""
+        },
+        {
+          "index": 944,
+          "tx": "12040016",
+          "response": "120aa0060000000001bf"
+        },
+        {
+          "index": 945,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 1703,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 1704,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 1705,
+          "tx": "1209070f0080100083",
+          "response": "120aa00f008010000126"
+        },
+        {
+          "index": 1706,
+          "tx": "1209070f0080100083",
+          "response": "120aa00f008010000126"
+        },
+        {
+          "index": 1707,
+          "tx": "12090706008010008a",
+          "response": "120aa00600801000012f"
+        },
+        {
+          "index": 1708,
+          "tx": "12049f89",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 1709,
+          "tx": "12040016",
+          "response": "122ea0313433303934303631ffffffffffff303730303030313032313335313046303030303030343231373439e9"
+        },
+        {
+          "index": 1710,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 1846,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 1847,
+          "tx": "1209070f0000000013",
+          "response": "120aa00f0000000001b6"
+        },
+        {
+          "index": 1848,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 1849,
+          "tx": "12040a1c",
+          "response": "1204a1b7"
+        },
+        {
+          "index": 1850,
+          "tx": "12040a1c",
+          "response": "1205a000b7"
+        },
+        {
+          "index": 1851,
+          "tx": "1204a2b4",
+          "response": "1204ffe9"
+        },
+        {
+          "index": 1852,
+          "tx": "120906000020010c30",
+          "response": "1210a05111420038243c00003fe62079"
+        },
+        {
+          "index": 1853,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 1854,
+          "tx": "120890424d5716c4",
+          "response": "1205a000b7"
+        },
+        {
+          "index": 1855,
+          "tx": "12040d1b",
+          "response": "124ca000373affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0080100144b000373c003fe603fcb003fd6000373d03fd20003f205e"
+        },
+        {
+          "index": 1856,
+          "tx": "1209070f03fd60008d",
+          "response": "120aa00f03fd60000128"
+        }
+      ]
+    }
+  },
+  "independent_post_write_readback": false,
+  "limitation": "Traffic observation only. No verification of immobilizer behavior, engine operation, recovery or a native full writer."
+}

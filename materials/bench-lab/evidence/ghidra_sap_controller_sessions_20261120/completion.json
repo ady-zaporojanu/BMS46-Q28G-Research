@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "source_files": 441,
+  "material_files": 378,
+  "project": "D:\\BMW Lab\\evidence\\ghidra_sap_controller_sessions_20261120\\project\\Q28G_SAP_Controller_Sessions.gpr",
+  "verification": {
+    "status": "PASS",
+    "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+    "functions_preserved": 758,
+    "instructions_preserved": 45168,
+    "previous_comments_preserved": 4727,
+    "new_notes": 8,
+    "renamed_functions": [],
+    "gzf_sha256": "3447abeebf44a1abb5ef84c48bad4017b985ad58a089e56fb39512b0819c4fee",
+    "fresh_import_verified": true,
+    "native_sessions": 90,
+    "completed_calls": 34738,
+    "firmware_modified": false,
+    "ecu_access": false
+  },
+  "readme_recovery": "Recovered original tracked body, recorded local additions and26 prior research updates from task history; pre-error first40 lines matched."
+}

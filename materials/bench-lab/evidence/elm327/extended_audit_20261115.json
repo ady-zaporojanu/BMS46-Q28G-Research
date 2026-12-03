@@ -1,0 +1,78 @@
+{
+  "sessions": {
+    "extended_20261115_144955_983acab0": {
+      "commands": [
+        "ATI",
+        "ATDPN",
+        "ATRV",
+        "ATPC",
+        "ATIB10",
+        "ATH1",
+        "0100",
+        "020000",
+        "020200",
+        "0500",
+        "050100",
+        "0600",
+        "0A",
+        "0902",
+        "0904",
+        "0906",
+        "020300",
+        "020400",
+        "020500",
+        "020600",
+        "020700",
+        "020C00",
+        "020D00",
+        "ATPC",
+        "ATH0"
+      ],
+      "verified_status": {
+        "0100": "valid",
+        "020000": "valid",
+        "020200": "valid",
+        "0500": "NO DATA",
+        "050100": "NO DATA",
+        "0600": "unvalidated",
+        "0A": "NO DATA",
+        "0902": "NO DATA",
+        "0904": "NO DATA",
+        "0906": "NO DATA",
+        "020300": "valid",
+        "020400": "valid",
+        "020500": "valid",
+        "020600": "valid",
+        "020700": "valid",
+        "020C00": "valid",
+        "020D00": "valid"
+      }
+    },
+    "extended_20261115_145052_0d234d80": {
+      "commands": [
+        "ATI",
+        "ATDPN",
+        "ATRV",
+        "ATPC",
+        "ATIB10",
+        "ATH1",
+        "0100",
+        "0600",
+        "ATPC",
+        "ATH0"
+      ],
+      "verified_status": {
+        "0100": "valid",
+        "0600": "unvalidated"
+      }
+    }
+  },
+  "no_destructive_commands": true,
+  "port_closed": true,
+  "mode06_checksum": {
+    "calculated": "EF",
+    "received": "EE",
+    "identical_on_recheck": true
+  },
+  "bmw_lab_exe_unchanged": true
+}

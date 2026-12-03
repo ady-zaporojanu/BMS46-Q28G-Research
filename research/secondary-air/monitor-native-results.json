@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "canonical_rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": {
+    "all_raw_rpm_load_gate_values": 512,
+    "all_raw_coolant_iat_gate_values": 512,
+    "all_lambda_high_byte_gate_values": 256,
+    "word_gate_boundaries": 18,
+    "state_inhibit_branches": 3,
+    "individual_inhibiting_fault_bits": 21,
+    "monitor_session_step": 920,
+    "completed_monitor_no_repeat_dtc": 18,
+    "last_sample_pass_precedence": 1,
+    "system_test_gate_bypass": 1,
+    "system_test_readiness_gate": 1,
+    "all_system_test_result_states": 256,
+    "fuel_ramp_down_boundaries": 36,
+    "fuel_ramp_all_flag_combinations": 256,
+    "fuel_ramp_cap_resets_accumulator": 1,
+    "automatic_start_delay_boundaries": 3,
+    "automatic_start_all_rpm_load_airflow_bytes": 768,
+    "normal_pump_before_delayed_valve_phase": 21,
+    "automatic_maximum_elapsed_boundary": 2,
+    "system_test_1200_call_timeout_boundary": 1,
+    "real_dtc33_zero_enable_no_application_ram_change": 1024
+  },
+  "total": 4631,
+  "findings": {
+    "monitor_sessions": [
+      {
+        "lambda_high_byte": 0,
+        "previous_fault": false,
+        "calls_to_completion": 120,
+        "passed": true,
+        "dtc_calls": []
+      },
+      {
+        "lambda_high_byte": 0,
+        "previous_fault": true,
+        "calls_to_completion": 120,
+        "passed": true,
+        "dtc_calls": [
+          [
+            51,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "lambda_high_byte": 79,
+        "previous_fault": false,
+        "calls_to_completion": 120,
+        "passed": true,
+        "dtc_calls": []
+      },
+      {
+        "lambda_high_byte": 79,
+        "previous_fault": true,
+        "calls_to_completion": 120,
+        "passed": true,
+        "dtc_calls": [
+          [
+            51,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "lambda_high_byte": 103,
+        "previous_fault": false,
+        "calls_to_completion": 220,
+        "passed": false,
+        "dtc_calls": [
+          [
+            51,
+            8,
+            1
+          ]
+        ]
+      },
+      {
+        "lambda_high_byte": 103,
+        "previous_fault": true,
+        "calls_to_completion": 220,
+        "passed": false,
+        "dtc_calls": [
+          [
+            51,
+            8,
+            1
+          ]
+        ]
+      }
+    ],
+    "ramp_cap": "Native cap branch sets factor to target, then subtracts equal bytes and clears accumulator; reachability under stock trajectories not established.",
+    "valve_phase": "Stock table bound 20: pump commanded on at start; valve off shadow persists for 20 following controller calls, opens on following call 21. No elapsed-time increment in this isolated phase test.",
+    "plausibility_dtc_gate": {
+      "address": "0000AA17",
+      "stock_raw": 0,
+      "internal_dtc_index": "33",
+      "effect": "Canonical BIN suppresses this DTC in shared set_DTC despite valid monitor windows; monitor outcome and system-test result still exist.",
+      "provenance_limit": "Canonical research BIN identity is verified; OEM originality or author intent is not established."
+    }
+  },
+  "limits": [
+    "Synthetic RAM inputs, original ROM only; not a complete engine or scheduler simulation.",
+    "Monitor sessions capture set_DTC arguments; separate real set_DTC early-return tests cover the zero gate only. Full persistence, MIL and readiness not validated.",
+    "Pump wrapper190B6 also intercepted; valve peripheral is passive memory, not an electrical output.",
+    "Raw sensor domains; no claim about physical sensing accuracy or emissions compliance.",
+    "System-test read callback verified; transport framing and connected vehicle not executed."
+  ]
+}

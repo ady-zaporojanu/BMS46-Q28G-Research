@@ -1,0 +1,267 @@
+[
+  {
+    "inputs": {
+      "received_level": 0,
+      "temperature_raw": 0,
+      "speed_raw": 0,
+      "voltage_raw": 145,
+      "extra_request": false
+    },
+    "timeline": [
+      {
+        "call": 1,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 2,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 10,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 50,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 100,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 200,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 320,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      }
+    ]
+  },
+  {
+    "inputs": {
+      "received_level": 15,
+      "temperature_raw": 0,
+      "speed_raw": 0,
+      "voltage_raw": 145,
+      "extra_request": false
+    },
+    "timeline": [
+      {
+        "call": 1,
+        "filtered": 2,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 2,
+        "filtered": 4,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 10,
+        "filtered": 17,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 50,
+        "filtered": 57,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 100,
+        "filtered": 107,
+        "command": 51,
+        "tpu_parameter": 905
+      },
+      {
+        "call": 200,
+        "filtered": 204,
+        "command": 167,
+        "tpu_parameter": 390
+      },
+      {
+        "call": 320,
+        "filtered": 204,
+        "command": 167,
+        "tpu_parameter": 390
+      }
+    ]
+  },
+  {
+    "inputs": {
+      "received_level": 0,
+      "temperature_raw": 224,
+      "speed_raw": 0,
+      "voltage_raw": 145,
+      "extra_request": false
+    },
+    "timeline": [
+      {
+        "call": 1,
+        "filtered": 2,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 2,
+        "filtered": 4,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 10,
+        "filtered": 17,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 50,
+        "filtered": 57,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 100,
+        "filtered": 107,
+        "command": 51,
+        "tpu_parameter": 905
+      },
+      {
+        "call": 200,
+        "filtered": 204,
+        "command": 167,
+        "tpu_parameter": 390
+      },
+      {
+        "call": 320,
+        "filtered": 204,
+        "command": 167,
+        "tpu_parameter": 390
+      }
+    ]
+  },
+  {
+    "inputs": {
+      "received_level": 15,
+      "temperature_raw": 224,
+      "speed_raw": 170,
+      "voltage_raw": 145,
+      "extra_request": false
+    },
+    "timeline": [
+      {
+        "call": 1,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 2,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 10,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 50,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 100,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 200,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 320,
+        "filtered": 0,
+        "command": 0,
+        "tpu_parameter": 1136
+      }
+    ]
+  },
+  {
+    "inputs": {
+      "received_level": 0,
+      "temperature_raw": 0,
+      "speed_raw": 0,
+      "voltage_raw": 145,
+      "extra_request": true
+    },
+    "timeline": [
+      {
+        "call": 1,
+        "filtered": 2,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 2,
+        "filtered": 4,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 10,
+        "filtered": 17,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 50,
+        "filtered": 57,
+        "command": 0,
+        "tpu_parameter": 1136
+      },
+      {
+        "call": 100,
+        "filtered": 107,
+        "command": 51,
+        "tpu_parameter": 905
+      },
+      {
+        "call": 200,
+        "filtered": 204,
+        "command": 167,
+        "tpu_parameter": 390
+      },
+      {
+        "call": 320,
+        "filtered": 204,
+        "command": 167,
+        "tpu_parameter": 390
+      }
+    ]
+  }
+]

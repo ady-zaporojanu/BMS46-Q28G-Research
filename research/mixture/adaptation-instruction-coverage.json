@@ -1,0 +1,49 @@
+{
+  "native_result": "native-adaptation.json",
+  "coverage": [
+    {
+      "function": "0001DD7C",
+      "instructions": 7,
+      "executed": 7,
+      "missing": []
+    },
+    {
+      "function": "0001DD9E",
+      "instructions": 105,
+      "executed": 93,
+      "missing": [
+        "0001de18",
+        "0001df08",
+        "0001df0a",
+        "0001df10",
+        "0001df12",
+        "0001df16",
+        "0001df18",
+        "0001df1e",
+        "0001df20",
+        "0001df22",
+        "0001df24",
+        "0001df28"
+      ]
+    },
+    {
+      "function": "0001DF34",
+      "instructions": 72,
+      "executed": 72,
+      "missing": []
+    },
+    {
+      "function": "00031A24",
+      "instructions": 15,
+      "executed": 15,
+      "missing": []
+    },
+    {
+      "function": "00031A48",
+      "instructions": 43,
+      "executed": 43,
+      "missing": []
+    }
+  ],
+  "scope": "Instruction reachability only, not all program states"
+}

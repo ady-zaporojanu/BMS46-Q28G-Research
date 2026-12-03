@@ -1,0 +1,60 @@
+WINDOW id= class=#32770
+ControlType.Button id=HelpButton name=&Help enabled=True offscreen=False
+ControlType.Button id=SplitMenuButton name=View Slider enabled=True offscreen=False
+ControlType.Button id={7DDC1264-7E4D-4F74-BBC0-D191987C8D0F} name=Organize enabled=True offscreen=False
+ControlType.Button id={E44616AD-6DF1-4B94-85A4-E465AE8A19DB} name=New folder enabled=True offscreen=False
+ControlType.Button id=SmallDecrement name=Back by small amount enabled=True offscreen=False
+ControlType.Button id=LargeDecrement name=Back by large amount enabled=True offscreen=True
+ControlType.Button id=LargeIncrement name=Forward by large amount enabled=True offscreen=False
+ControlType.Button id=SmallIncrement name=Forward by small amount enabled=True offscreen=False
+ControlType.Button id=DropDown name=Filter dropdown enabled=True offscreen=False
+ControlType.Button id=DropDown name=Filter dropdown enabled=True offscreen=False
+ControlType.Button id=DropDown name=Filter dropdown enabled=True offscreen=False
+ControlType.Button id=DropDown name=Filter dropdown enabled=True offscreen=False
+ControlType.Edit id=System.ItemNameDisplay name=Name enabled=True offscreen=False
+VALUE WBA00000000000001_BMS46_1430940_partial.bin
+ControlType.Edit id=System.DateModified name=Date modified enabled=True offscreen=False
+VALUE ?14.?11.?2026 ??23:44
+ControlType.Edit id=System.ItemTypeText name=Type enabled=True offscreen=False
+VALUE BIN File
+ControlType.Edit id=System.Size name=Size enabled=True offscreen=False
+VALUE 32 KB
+ControlType.Text id=SaveDialogLabel name=File name: enabled=True offscreen=False
+ControlType.Edit id=1001 name=File name: enabled=True offscreen=False
+VALUE WBA00000000000001_unknown_1430940_partial.bin
+ControlType.Button id=DropDown name=Drop Down Button enabled=True offscreen=False
+ControlType.Text id=SaveDialogLabel name=Save as type: enabled=True offscreen=False
+ControlType.Button id=DropDown name=Drop Down Button enabled=True offscreen=False
+ControlType.Button id=Item 103 name=Hide Folders enabled=True offscreen=False
+ControlType.Button id=1 name=Save enabled=True offscreen=False
+ControlType.Button id=2 name=Cancel enabled=True offscreen=False
+ControlType.Button id=Item 256 name=Back (Alt + Left Arrow) enabled=False offscreen=False
+ControlType.Button id=Item 257 name=Forward (Alt + Right Arrow) enabled=False offscreen=False
+ControlType.Button id=Item 258 name=Recent locations enabled=False offscreen=False
+ControlType.Button id=Item 256 name=Up to "Desktop" (Alt + Up Arrow) enabled=True offscreen=False
+ControlType.ProgressBar id= name=Loading enabled=True offscreen=False
+ControlType.Button id=Item 202 name=Previous Locations enabled=True offscreen=False
+ControlType.Button id=Item 102 name=Refresh "mape" (F5) enabled=True offscreen=False
+ControlType.Edit id=SearchEditBox name=Search Box enabled=True offscreen=False
+VALUE 
+ControlType.Button id=SearchBoxSearchButton name=Search enabled=True offscreen=False
+ControlType.Button id=Close name=Close enabled=True offscreen=False
+WINDOW id= class=WindowsForms10.Window.8.app.0.3e799b_r6_ad1
+ControlType.Button id=Minimize name=Minimize enabled=False offscreen=True
+ControlType.Button id=Maximize name=Maximize enabled=False offscreen=True
+ControlType.Button id=Close name=Close enabled=False offscreen=True
+WINDOW id= class=WorkerW
+WINDOW id=Form1 class=WindowsForms10.Window.8.app.0.3e799b_r6_ad1
+ControlType.Text id=label13 name=  enabled=False offscreen=False
+ControlType.Text id=label9 name=? enabled=False offscreen=False
+ControlType.Text id=label4 name=Cable connected! enabled=False offscreen=False
+ControlType.Button id=button13 name=Identify enabled=False offscreen=False
+ControlType.Button id=SmallDecrement name=Back by small amount enabled=False offscreen=False
+ControlType.Button id=SmallIncrement name=Forward by small amount enabled=False offscreen=False
+ControlType.Button id=button3 name=Read Full enabled=False offscreen=False
+ControlType.Button id=button1 name=Read Tune enabled=False offscreen=False
+ControlType.Text id=label1 name=Time: 01:05 enabled=False offscreen=False
+ControlType.ProgressBar id=pBar name=Time: 01:05 enabled=False offscreen=False
+ControlType.Button id=Minimize name=Minimize enabled=False offscreen=False
+ControlType.Button id=Maximize name=Maximize enabled=False offscreen=False
+ControlType.Button id=Close name=Close enabled=False offscreen=False

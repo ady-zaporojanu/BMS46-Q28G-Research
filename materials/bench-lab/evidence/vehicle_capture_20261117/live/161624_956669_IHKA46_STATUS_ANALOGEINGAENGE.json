@@ -1,0 +1,179 @@
+{
+  "time": "2026-11-17T16:16:24.956669",
+  "ecu": "IHKA46",
+  "job": "STATUS_ANALOGEINGAENGE",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.157,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ihka46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_ANALOGEINGAENGE"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "IHKA46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "TELEGRAMM": {
+        "type": 7,
+        "value": "5b13a08185813e0c6b7b157bfc4cd20a002c65"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "STAT_WT_EINH": {
+        "type": 6,
+        "value": "Grad Celsius"
+      },
+      "STAT_WT_WERT": {
+        "type": 8,
+        "value": 15.5
+      },
+      "STAT_AUC_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_AUC_WERT": {
+        "type": 8,
+        "value": 2.411764705882353
+      },
+      "STAT_TINNEN_EINH": {
+        "type": 6,
+        "value": "Grad Celsius"
+      },
+      "STAT_TINNEN_WERT": {
+        "type": 8,
+        "value": 12.0
+      },
+      "STAT_KLEMME15_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_KLEMME15_WERT": {
+        "type": 8,
+        "value": 13.666666666666666
+      },
+      "STAT_KLEMME30_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_KLEMME30_WERT": {
+        "type": 8,
+        "value": 13.642649903288202
+      },
+      "STAT_KLEMME30G_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_KLEMME30G_WERT": {
+        "type": 8,
+        "value": 13.96916488222698
+      },
+      "STAT_AUC_HEIZUNG_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_AUC_HEIZUNG_WERT": {
+        "type": 8,
+        "value": 5.0588235294117645
+      },
+      "STAT_DRUCKSENSOR_EINH": {
+        "type": 6,
+        "value": "bar"
+      },
+      "STAT_DRUCKSENSOR_WERT": {
+        "type": 8,
+        "value": 2.927986906710311
+      },
+      "STAT_TVERDAMPFER_EINH": {
+        "type": 6,
+        "value": "Grad Celsius"
+      },
+      "STAT_TVERDAMPFER_WERT": {
+        "type": 8,
+        "value": 11.4
+      },
+      "STAT_GEBLAESE_PWM_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_GEBLAESE_PWM_WERT": {
+        "type": 8,
+        "value": 2.066666666666667
+      },
+      "STAT_ABSPERRVENTIL_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_ABSPERRVENTIL_WERT": {
+        "type": 8,
+        "value": 4.117647058823529
+      },
+      "STAT_AUC_VERSORGUNG_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_AUC_VERSORGUNG_WERT": {
+        "type": 8,
+        "value": 5.0588235294117645
+      },
+      "STAT_UMSCHALTVENTIL_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_UMSCHALTVENTIL_WERT": {
+        "type": 8,
+        "value": 4.9411764705882355
+      },
+      "STAT_TINNEN_SPANNUNG_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_TINNEN_SPANNUNG_WERT": {
+        "type": 8,
+        "value": 0.19607843137254902
+      }
+    }
+  ]
+}

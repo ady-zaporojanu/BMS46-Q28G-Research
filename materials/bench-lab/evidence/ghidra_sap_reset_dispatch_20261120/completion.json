@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "source_files": 478,
+  "material_files": 382,
+  "project": "D:/BMW Lab/evidence/ghidra_sap_reset_dispatch_20261120/project/Q28G_SAP_Reset_Dispatch.gpr",
+  "verification": {
+    "status": "PASS",
+    "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+    "functions_preserved": 758,
+    "instructions_preserved": 45168,
+    "previous_comments_preserved": 4748,
+    "new_notes": 7,
+    "renamed_functions": [],
+    "gzf_sha256": "dcbd411a85f82517102d201e5a734adb0146556247ac1643d57d5c2afc0ae2de",
+    "fresh_import_verified": true,
+    "native_calls": 4008,
+    "native_cases": 3406,
+    "firmware_modified": false,
+    "ecu_access": false
+  },
+  "published": false,
+  "ecu_access": false,
+  "next": "Trace8360/82D8 reloads and833B.bit7 writers; integrate with watchdog, other reset callers and10C26."
+}

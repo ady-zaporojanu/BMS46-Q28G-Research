@@ -1,0 +1,23 @@
+{
+  "file": "D:\\BMW Lab\\evidence\\quickflash106\\live\\WBA00000000000001_BMS46_1430940_partialnu inchis .bin",
+  "bytes": 32768,
+  "reference_bytes": 32768,
+  "identical_to_reference": false,
+  "different_bytes_in_overlap": 1,
+  "differences_first_20": [
+    {
+      "file_offset": "0x0D31",
+      "ecu_address": "0x008D31",
+      "reference": "59",
+      "new_read": "FF"
+    }
+  ],
+  "sha256": "4fe44e49bd278c0a506567822ce7f58f109cb2e476f6b286b3eca0844abf9110",
+  "reference_sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "crc_stored": "E868",
+  "crc_calculated": "FA86",
+  "crc_valid": false,
+  "byte_at_previous_error_offset_109d": "7A",
+  "user_reported_conditions": "QuickFlash kept open; approximately one minute wait before starting next read. Exact timing and power/USB state not independently captured.",
+  "traffic_capture_available": false
+}

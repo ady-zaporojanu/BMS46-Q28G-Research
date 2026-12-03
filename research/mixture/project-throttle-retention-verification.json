@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4679,
+  "new_notes": 12,
+  "renamed_functions": [
+    {
+      "address": "0002f820",
+      "old": "UNKNOWN_FUN_02F820",
+      "new": "RetainedState_InitializeBlockLayout",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0002e116",
+      "old": "get_checksums",
+      "new": "RetainedState_RestoreValidatedBlocks",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0002eee8",
+      "old": "UNKNOWN_FUN_02EEE8",
+      "new": "RetainedState_WriteRecord",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "4a796542d01967dc48a8eea489861dee7d338c12f98b7a9d52de3b4aa31b7360",
+  "fresh_import_verified": true,
+  "native_cases": 64,
+  "firmware_modified": false,
+  "ecu_access": false
+}

@@ -1,0 +1,118 @@
+{
+  "success": false,
+  "read_only": true,
+  "port": "COM7",
+  "pids": {
+    "01": {
+      "raw_hex": "83076921",
+      "decoded": {
+        "mil_commanded_on": true,
+        "stored_dtc_count": 3,
+        "monitor_bytes_hex": "076921"
+      }
+    },
+    "03": {
+      "raw_hex": "0100",
+      "decoded": {
+        "fuel_system_1": "open loop: insufficient temperature",
+        "fuel_system_2": "not reported"
+      }
+    },
+    "04": {
+      "raw_hex": "00",
+      "decoded": {
+        "name": "calculated_engine_load",
+        "value": 0.0,
+        "unit": "%"
+      }
+    },
+    "05": {
+      "raw_hex": "00",
+      "decoded": {
+        "name": "coolant_temperature",
+        "value": -40,
+        "unit": "C"
+      }
+    },
+    "06": {
+      "raw_hex": "80",
+      "decoded": {
+        "name": "short_term_fuel_trim_bank1",
+        "value": 0.0,
+        "unit": "%"
+      }
+    },
+    "07": {
+      "raw_hex": "9a",
+      "decoded": {
+        "name": "long_term_fuel_trim_bank1",
+        "value": 20.3125,
+        "unit": "%"
+      }
+    },
+    "0C": {
+      "raw_hex": "0000",
+      "decoded": {
+        "name": "rpm",
+        "value": 0.0,
+        "unit": "rpm"
+      }
+    },
+    "0D": {
+      "raw_hex": "00",
+      "decoded": {
+        "name": "vehicle_speed",
+        "value": 0,
+        "unit": "km/h"
+      }
+    },
+    "0E": {
+      "raw_hex": "53",
+      "decoded": {
+        "name": "timing_advance",
+        "value": -22.5,
+        "unit": "degrees"
+      }
+    },
+    "0F": {
+      "raw_hex": "00",
+      "decoded": {
+        "name": "intake_air_temperature",
+        "value": -40,
+        "unit": "C"
+      }
+    },
+    "10": {
+      "raw_hex": "0000",
+      "decoded": {
+        "name": "mass_air_flow",
+        "value": 0.0,
+        "unit": "g/s"
+      }
+    }
+  },
+  "dtc": {},
+  "vehicle_info": {},
+  "adapter_voltage": "12.7V",
+  "supported_pids": [
+    "01",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "0C",
+    "0D",
+    "0E",
+    "0F",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "1C"
+  ],
+  "error": "ValueError: Incomplete frame or unexpected length",
+  "port_closed": true
+}

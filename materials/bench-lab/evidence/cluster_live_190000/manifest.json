@@ -1,0 +1,242 @@
+[
+  {
+    "path": "capture.py",
+    "bytes": 850,
+    "sha256": "5533754f033d5a06ebe3753134d8882589f8af63aaf0cf14627cbb9f86e3dc20"
+  },
+  {
+    "path": "console.txt",
+    "bytes": 5020,
+    "sha256": "ce1722a68d0bc53f5833cca97a0f7d02338ca949c1c2ac5345c4b60a80fa432b"
+  },
+  {
+    "path": "verification.json",
+    "bytes": 3284,
+    "sha256": "5bb425470617a0cbb8c8e191160d36b348c35635bf2162aca373c99794f57d65"
+  },
+  {
+    "path": "live\\IDENT.json",
+    "bytes": 2143,
+    "sha256": "b8e639a9f5298b8f6f84aa90f69d2df54c80bf6aea0970661c4367848b91c13b"
+  },
+  {
+    "path": "live\\STATUS_ANALOG_LESEN.json",
+    "bytes": 2589,
+    "sha256": "d505de01d50b1d6b45f0e322fabca05353f8d0320c8b7cf8c3bdb3966a709805"
+  },
+  {
+    "path": "live\\STATUS_AUSSENTEMP_LESEN.json",
+    "bytes": 1519,
+    "sha256": "51efb9bd96ef0a4adb89819f4fd6ff36a0395279134c4d1aae314ea7b72d307a"
+  },
+  {
+    "path": "live\\STATUS_CAN_EINSPRITZMENGE_LESEN.json",
+    "bytes": 1523,
+    "sha256": "920c023899e491ee44d8787162270f5195a1cd158f50a002272e263807336f93"
+  },
+  {
+    "path": "live\\STATUS_CAN_GETRIEBEINFO_LESEN.json",
+    "bytes": 2090,
+    "sha256": "0505e17c1ac8fac6b1ea5a650d5f6e252bf582a06b9931c7b5ebeba28afe9286"
+  },
+  {
+    "path": "live\\STATUS_CAN_KUEHLMITTELTEMP_LESEN.json",
+    "bytes": 1533,
+    "sha256": "dd52758d4d98d54751bc2a0ce3e89b59647ba8ad26e3eff9278501dc92fd4c27"
+  },
+  {
+    "path": "live\\STATUS_CAN_MOTORDREHZAHL_LESEN.json",
+    "bytes": 1521,
+    "sha256": "706a36eaaceeca3646fe682c709b5fc816b856da31e216ca675749344b4ab536"
+  },
+  {
+    "path": "live\\STATUS_CAN_SIGNALE_LESEN.json",
+    "bytes": 483,
+    "sha256": "a604cc6b7ae319833f428475d37832cb4cd67a1f49cc96f8545598ab3b6ca343"
+  },
+  {
+    "path": "live\\STATUS_IO_LESEN.json",
+    "bytes": 2730,
+    "sha256": "0a57854bd198e35d09ec120ecfe6a1eea8918c6e868839c49a49b231f985d4e0"
+  },
+  {
+    "path": "live\\STATUS_TANKINHALT_LESEN.json",
+    "bytes": 1916,
+    "sha256": "39eefec207b2143bd1fdf2980978ec899d98f98fc4f6f86a637962ba65566c30"
+  },
+  {
+    "path": "metadata\\STATUS_ANALOG_LESEN_ARGUMENTS.json",
+    "bytes": 1141,
+    "sha256": "952a7bc351f3bb7dc056732cec781bf36518a744d0a17741d56a416447a9adbe"
+  },
+  {
+    "path": "metadata\\STATUS_ANALOG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1268,
+    "sha256": "4b4dd94dd3c7af7396f9490e1a585b2458f722474e690b8c3163ec083b49706f"
+  },
+  {
+    "path": "metadata\\STATUS_ANALOG_LESEN_RESULTS.json",
+    "bytes": 5747,
+    "sha256": "451ce3e4b681dcd20b0d565a93cb531a873a6efefb377a72459da53430271be2"
+  },
+  {
+    "path": "metadata\\STATUS_AUSSENTEMP_LESEN_ARGUMENTS.json",
+    "bytes": 1146,
+    "sha256": "0cbe53c54e35075b361a08c7862486f64b9f2616a43cd43123a412094f641679"
+  },
+  {
+    "path": "metadata\\STATUS_AUSSENTEMP_LESEN_JOBCOMMENTS.json",
+    "bytes": 1261,
+    "sha256": "711a72eadbec7f4f90f5cc623a5386b563bd8a452b9b669db1e10d4f91607921"
+  },
+  {
+    "path": "metadata\\STATUS_AUSSENTEMP_LESEN_RESULTS.json",
+    "bytes": 2306,
+    "sha256": "fdaf3f49fa9c7df92fc27622b5b5ad4c10701ff212e0b1948a86fbee9b58becd"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_EINSPRITZMENGE_LESEN_ARGUMENTS.json",
+    "bytes": 1154,
+    "sha256": "bbe0cc3b7f3925ce29e88752d1e0e14a6f0136e62628f3ffce8baa24e9b5c7bd"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_EINSPRITZMENGE_LESEN_JOBCOMMENTS.json",
+    "bytes": 1292,
+    "sha256": "5c4f4be4e76c2b65d69bdb424f10f852e2a8af151508fee0bad4e5213e3f1a27"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_EINSPRITZMENGE_LESEN_RESULTS.json",
+    "bytes": 2264,
+    "sha256": "755800e990002ef6a10543d8510c363cfdf5abbdc8ec1c342306c66d974e3be9"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_GETRIEBEINFO_LESEN_ARGUMENTS.json",
+    "bytes": 1152,
+    "sha256": "fbc300c2e941644ecfb34280cd6a0d8f9e7c3d57ff091aa7e2f481a373c381bc"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_GETRIEBEINFO_LESEN_JOBCOMMENTS.json",
+    "bytes": 1284,
+    "sha256": "48afd8b22443ad8e862ec463b6a801201fc24f9a87c7b0c5039ce10368f44fb7"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_GETRIEBEINFO_LESEN_RESULTS.json",
+    "bytes": 4257,
+    "sha256": "26c2adbd83f028407ce2e20d10430dfe53a5cee29eba07dd7b8c45a67103735b"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_KUEHLMITTELTEMP_LESEN_ARGUMENTS.json",
+    "bytes": 1155,
+    "sha256": "507db91cd8b95e0ca6b3a671dc605c2002b689c866f49bae98d32b9f7db99a62"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_KUEHLMITTELTEMP_LESEN_JOBCOMMENTS.json",
+    "bytes": 1288,
+    "sha256": "1cab528a6e0147871137fec3e6008954dc92ef38557fa3efdfc702dabcbc5096"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_KUEHLMITTELTEMP_LESEN_RESULTS.json",
+    "bytes": 2294,
+    "sha256": "f39b1d803046334f91d13e163efaa70d32d64c625eb349e63eebdda7c1fbe9f5"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_MOTORDREHZAHL_LESEN_ARGUMENTS.json",
+    "bytes": 1152,
+    "sha256": "a72e94f3f0bb6c780369c9dc5b737abdac9ab5c898e2aacd0d09c9190095d53c"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_MOTORDREHZAHL_LESEN_JOBCOMMENTS.json",
+    "bytes": 1278,
+    "sha256": "db6711ed31bc0064f9399b6f6d1e51f3e92810780864b92dbcaa3578321e4992"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_MOTORDREHZAHL_LESEN_RESULTS.json",
+    "bytes": 2278,
+    "sha256": "2109e2a003249f767846ad9077047d9ada2d4cba25cd29bd7d7d397baf055a2e"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_SIGNALE_LESEN_ARGUMENTS.json",
+    "bytes": 1147,
+    "sha256": "95779b54f3bff21c5d2b35be19f1205bf31482cca97808749c7b40b639cadd39"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_SIGNALE_LESEN_JOBCOMMENTS.json",
+    "bytes": 1268,
+    "sha256": "1c23837e1b8adb89fb947c2924c3f21312960b5548872e3f9c083a1a03b54314"
+  },
+  {
+    "path": "metadata\\STATUS_CAN_SIGNALE_LESEN_RESULTS.json",
+    "bytes": 5283,
+    "sha256": "310a578f9822c5824e2df5fdc1542392651090f6d0bb692bcbb55c8f53d3a277"
+  },
+  {
+    "path": "metadata\\STATUS_IO_LESEN_ARGUMENTS.json",
+    "bytes": 1137,
+    "sha256": "9477657fa30546c26441dacc09b0ed88fc69f0fbb0445471b34631234a814adc"
+  },
+  {
+    "path": "metadata\\STATUS_IO_LESEN_JOBCOMMENTS.json",
+    "bytes": 1264,
+    "sha256": "08f52c926ee552e01150a2aaafb8696426530a85c1e686196b3b46eb54107179"
+  },
+  {
+    "path": "metadata\\STATUS_IO_LESEN_RESULTS.json",
+    "bytes": 6653,
+    "sha256": "c050cf8f19c28bbcf114a3532f69a3f40dbb91baa7e4ff35e1fd92336d7e69a1"
+  },
+  {
+    "path": "metadata\\STATUS_TANKINHALT_LESEN_ARGUMENTS.json",
+    "bytes": 1146,
+    "sha256": "a040a1e42ab509544455158021511acd6a4fb35450826bbf7844cb0841c1124f"
+  },
+  {
+    "path": "metadata\\STATUS_TANKINHALT_LESEN_JOBCOMMENTS.json",
+    "bytes": 1254,
+    "sha256": "a3439c98bf3c8f4fa02be318bcb7a66e8071761c80de4bf8bbccfc3bb4bb4714"
+  },
+  {
+    "path": "metadata\\STATUS_TANKINHALT_LESEN_RESULTS.json",
+    "bytes": 3468,
+    "sha256": "bc11e25b254955eadbf88f9995cd56deb56f1d1ef05bce8c8b3110ed33e7bd88"
+  },
+  {
+    "path": "metadata\\STATUS_TOENS_IO_ARGUMENTS.json",
+    "bytes": 1138,
+    "sha256": "66dd9343a0579ebbf7eb7d083486ca7e1ba881a441596f0d9b4d23a6c21abc27"
+  },
+  {
+    "path": "metadata\\STATUS_TOENS_IO_JOBCOMMENTS.json",
+    "bytes": 1275,
+    "sha256": "db833cf8140dd27a0fbdd48ad0606b73407cdc1ab9e77b9451c3bb114e00cf0b"
+  },
+  {
+    "path": "metadata\\STATUS_TOENS_IO_RESULTS.json",
+    "bytes": 3314,
+    "sha256": "c8430591152338fa27adb0a1961497a074317008bc4ffc2ea55cfd2babb625b5"
+  },
+  {
+    "path": "metadata\\STATUS_TOENS_SG_ARGUMENTS.json",
+    "bytes": 1137,
+    "sha256": "a22e696aaa10f01d2143328b2e0648dd2baf8ed8ec8a82f913110c5cc7af7f9a"
+  },
+  {
+    "path": "metadata\\STATUS_TOENS_SG_JOBCOMMENTS.json",
+    "bytes": 1274,
+    "sha256": "cd6c95716104398a1c2fd50b5d20d7efc18304f5e61900d2de2e01f2d5c5fa10"
+  },
+  {
+    "path": "metadata\\STATUS_TOENS_SG_RESULTS.json",
+    "bytes": 11613,
+    "sha256": "3c9e87e562740e6b96dec5133f63c5ee1ee51f1b4617781202faa5ade99882e9"
+  },
+  {
+    "path": "traces\\api.trc",
+    "bytes": 718933,
+    "sha256": "fd316e294d41dca9431355db524e11ddf82f24487b47c2ccd69f9321621d8ece"
+  },
+  {
+    "path": "traces\\ifh.trc",
+    "bytes": 11661,
+    "sha256": "a0cf43c795dca700c769e835d982f6d4004aaabe6463447b5071bf0083f2be2c"
+  }
+]

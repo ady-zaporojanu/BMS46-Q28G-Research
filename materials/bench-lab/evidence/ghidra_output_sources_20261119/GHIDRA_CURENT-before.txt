@@ -1,0 +1,27 @@
+PROIECT GHIDRA CURENT — Q28G — 19.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_output_driver_20261119/project/Q28G_Output_Driver.gpr
+Păstrează alături directorul Q28G_Output_Driver.rep.
+Program intern: Q28G_output_chain_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_output_driver_annotated.gzf
+SHA-256 arhivă: 7462ee7fb2d8a439ab47202118edcc69ade4673f623e8c3b2eb2e3a254286fc5
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/output-driver-and-slew.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/project-output-driver-verification.json
+
+Etapă: 1A250 (limite, scriere pe canal și acumulare) și 1A05E (apropiere de țintă).
+136.917 cazuri native/model PASS; toate cele 123 instrucțiuni atinse.
+2.000 cazuri integrate cu 1C346 și ambele rutine reale, fără înlocuirea lor.
+Nouă note noi; două funcții redenumite cu aliasurile vechi păstrate.
+758 funcții, 45.168 instrucțiuni și 4.702 comentarii anterioare păstrate.
+Export și reimport separat verificate.
+Validare repository: 362 fișiere sursă / 370 materiale PASS; git diff --check PASS.
+ROM canonic nemodificat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Limite: registrele periferice sunt simulate în memorie; nu este emulat TPU.
+Doar canalele 6..9 sunt validate. Apelurile pentru evenimente sunt înlocuite
+cu funcții care revin imediat, iar argumentele și ordinea sunt verificate.
+Temporizarea electrică, unitățile fizice și ordinea cilindrilor nu sunt confirmate.
+Fără acces ECU, fără scriere firmware și fără publicare în acest pas.
+Următorul pas: producătorii și unitățile FF84B4, FF84B1, FFFFFC;
+efectele funcțiilor pentru evenimente și configurarea temporizării periferice.

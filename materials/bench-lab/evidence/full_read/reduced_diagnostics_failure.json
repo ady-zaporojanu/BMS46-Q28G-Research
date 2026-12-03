@@ -1,0 +1,13 @@
+{
+  "outcome": "STOP_NO_BIN",
+  "log": "D:\\BMW Lab\\logs\\identify_20261115_132430_836_13ecf3.log",
+  "failed_address": "000015C0",
+  "completed_blocks": 58,
+  "requested_body_bytes": 98,
+  "received_body_bytes": 84,
+  "continuous_diagnostics": false,
+  "diagnostic_samples": 5,
+  "retries": 0,
+  "ft_close": 0,
+  "conclusion": "Removing per-segment modem-status polling did not prevent the fault"
+}

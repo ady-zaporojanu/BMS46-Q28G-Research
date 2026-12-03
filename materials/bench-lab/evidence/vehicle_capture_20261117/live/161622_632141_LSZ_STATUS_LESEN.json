@@ -1,0 +1,487 @@
+{
+  "time": "2026-11-17T16:16:22.632141",
+  "ecu": "LSZ",
+  "job": "STATUS_LESEN",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.296,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "lsz"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LESEN"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "LSZ"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "_ANTWORT": {
+        "type": 7,
+        "value": "d024a01040fefe0000003600b900000405002b3a0000000000000000000000000000009b"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "STAT_BLK_POS_NR": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KZL_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_NSL_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_PARITY_AHM": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_U_BATT_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_U_BATT_WERT": {
+        "type": 8,
+        "value": 13.058823529411764
+      },
+      "STAT_FL_LH_POS_NR": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KLEMME_R_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KLEMME_15_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_DWA_AUSGELOEST": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TASTER_NSL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TASTER_NSW_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AL_LINKS_DEFEKT": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_AUSGANG_KZL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_LWR_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_NSL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BL_LINKS_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BL_MITTE_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_EINGANG_BLS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FL_LINKS_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_AL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_FL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_LH_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_SL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AL_RECHTS_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BL_RECHTS_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FL_RECHTS_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER2_AL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_WBL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_CRASHSENSOR_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DIMMUNG_KL58g_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_NSL_ANHAENGER_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_BLK_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_SCHALTER_BLK_WERT": {
+        "type": 8,
+        "value": 4.980392156862745
+      },
+      "STAT_SCHALTER_BLS2_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TEST_LWR_POTI_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_WARNBLINKEN_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_FL_LH_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_SCHALTER_FL_LH_WERT": {
+        "type": 8,
+        "value": 4.980392156862745
+      },
+      "STAT_TEST_TASTER_NSL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TEST_TASTER_NSW_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_AL_LINKS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_FL_LINKS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DWA_AL_BLINKEN_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DWA_FL_BLINKEN_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LICHTSCHALTER_POS_NR": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SL_LINKS_VORN_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TEST_DIMMER_POTI_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TEST_EINGANG_BLS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TEST_SCHALTER_AL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TEST_SCHALTER_FL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TEST_SCHALTER_LH_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TEST_SCHALTER_SL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_AL_RECHTS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_FL_RECHTS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BLK_LINKS_VORN_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DWA_WARNBLINKEN_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_NSL_RFS_ANHAENGER_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_BLK_RUHE_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_SL_RECHTS_VORN_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TEST_SCHALTER_WBL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_NSW_RELAIS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BLK_RECHTS_VORN_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_BLK_LINKS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SL_LINKS_HINTEN_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BLK_LINKS_HINTEN_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BLK_ZUSATZ_LINKS_DEFEKT": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_CRASH_WARNBLINKEN_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_BLK_RECHTS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_FL_LH_RUHE_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_SL_RECHTS_HINTEN_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BLK_RECHTS_HINTEN_DEFEKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BLK_ZUSATZ_RECHTS_DEFEKT": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_BREMSLICHT_ANHAENGER_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_AUSGANG_SL_LINKS_VORN_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_BLK_LINKS_VORN_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_SL_RECHTS_VORN_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_BLK_RECHTS_VORN_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_SL_LINKS_HINTEN_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TEST_SCHALTER_BLK_LINKS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_BLK_LINKS_HINTEN_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_BREMSLICHT_LINKS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_BREMSLICHT_MITTE_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_SL_RECHTS_HINTEN_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_EINGANGSSPANNUNG_DIMMER_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_EINGANGSSPANNUNG_DIMMER_WERT": {
+        "type": 8,
+        "value": 0.8431372549019608
+      },
+      "STAT_TEST_SCHALTER_BLK_RECHTS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_BLK_RECHTS_HINTEN_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_AUSGANG_BREMSLICHT_RECHTS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BLINKLICHT_LINKS_ANHAENGER_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_EINGANGSSPANNUNG_LWR_POTI_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_EINGANGSSPANNUNG_LWR_POTI_WERT": {
+        "type": 8,
+        "value": 1.1372549019607843
+      },
+      "STAT_NOTFUNKTION_PER_DIAGNOSE_AKTIV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_STANDLICHT_LINKS_ANHAENGER_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_BLINKLICHT_RECHTS_ANHAENGER_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_DIMMUNG_WBL_SUCHBELEUCHTUNG_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_EINGANGSSPANNUNG_FOTOZELLE_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_EINGANGSSPANNUNG_FOTOZELLE_WERT": {
+        "type": 8,
+        "value": 0.0
+      },
+      "STAT_STANDLICHT_RECHTS_ANHAENGER_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_SCHALTER_BLK_KURZSCHLUSS_MASSE_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SPANNUNG_BELADUNGSSENSOR_VORN_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_SPANNUNG_BELADUNGSSENSOR_VORN_WERT": {
+        "type": 8,
+        "value": 1.0588235294117647
+      },
+      "STAT_DIMMUNG_LICHTSCHALTERBELEUCHTUNG_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHALTER_FL_LH_KURZSCHLUSS_MASSE_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SPANNUNG_BELADUNGSSENSOR_HINTEN_WERT": {
+        "type": 8,
+        "value": 1.1372549019607843
+      }
+    }
+  ]
+}

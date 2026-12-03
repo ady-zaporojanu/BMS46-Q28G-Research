@@ -1,0 +1,81 @@
+{
+  "selected_sha256": "a8d31985d9cdfb0ad708f1a5f8cca68f5bdf478ce2204f7f20ddd17757f0ca57",
+  "before_sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5",
+  "selected_differs_from_before": true,
+  "regions": [
+    {
+      "region": "Boot",
+      "different_bytes": 0,
+      "first_addresses": []
+    },
+    {
+      "region": "Gap",
+      "different_bytes": 0,
+      "first_addresses": []
+    },
+    {
+      "region": "Calibration",
+      "different_bytes": 0,
+      "first_addresses": []
+    },
+    {
+      "region": "ProgramAndData",
+      "different_bytes": 234,
+      "first_addresses": [
+        "010BA6",
+        "010BA7",
+        "010BF6",
+        "010BF7",
+        "0144B0",
+        "0144B1",
+        "0144B2",
+        "0144B3",
+        "0144B4",
+        "0144B5",
+        "0144B6",
+        "0144B7",
+        "0144B8",
+        "0144B9",
+        "0144BA",
+        "0144BB",
+        "0144BC",
+        "0144BD",
+        "0144BE",
+        "0144BF",
+        "0144C0",
+        "0144C1",
+        "0144C2",
+        "0144C3",
+        "0144C4",
+        "0144C5",
+        "0144C6",
+        "0144C7",
+        "0144C8",
+        "0144C9",
+        "015280",
+        "015292"
+      ]
+    }
+  ],
+  "checksums": [
+    {
+      "region": "Boot",
+      "stored": "3B15",
+      "calculated": "3B15",
+      "valid": true
+    },
+    {
+      "region": "Program",
+      "stored": "54BC",
+      "calculated": "54BC",
+      "valid": true
+    },
+    {
+      "region": "Calibration",
+      "stored": "E868",
+      "calculated": "E868",
+      "valid": true
+    }
+  ],
+  "note": "Operator selected a different BIN. Do not describe this trial as unchanged firmware. CRCs use previously reviewed Q28G ranges; this does not prove general compatibility or post-write state."
+}

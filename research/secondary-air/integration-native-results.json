@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "canonical_rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": {
+    "readiness_all_masks_and_valid_event_states": 6144,
+    "failed_completion_edge_sequence": 4,
+    "all_saved_monitor_scores": 512,
+    "obd_pid01_all_readiness_bytes": 256,
+    "obd_pid12_all_sap_flags": 256,
+    "obd_mode06_test03_all_scores": 256,
+    "bmw_digital_output_vs_session_flags": 1024,
+    "real_tpu14_wrapper_all_byte_commands": 2048,
+    "no_tpu_completion_wait_boundary": 1,
+    "voltage_adc_max_producer_boundaries": 162,
+    "monitor_input_word_clamp_grid": 264,
+    "broad_adaptation_reset_vs_live_monitor_latch": 8
+  },
+  "total": 10935,
+  "findings": {
+    "readiness_failed_sequence": [
+      {
+        "completion": 1,
+        "events": 1,
+        "incomplete_mask": 105
+      },
+      {
+        "completion": 1,
+        "events": 1,
+        "incomplete_mask": 105
+      },
+      {
+        "completion": 0,
+        "events": 1,
+        "incomplete_mask": 105
+      },
+      {
+        "completion": 1,
+        "events": 2,
+        "incomplete_mask": 97
+      }
+    ],
+    "no_service_completion": {
+      "instructions_budget": 2000,
+      "stopped_pc": "000185CC",
+      "meaning": "Still waiting at the TPU service loop; no timeout/physical completion proven."
+    },
+    "monitor_input_word": {
+      "address": "00FF8654",
+      "lower_raw": 23040,
+      "upper_raw": 36096,
+      "monitor_requires_above": 23298,
+      "physical_unit": "Not established by this audit"
+    }
+  },
+  "limits": [
+    "Synthetic RAM/MMIO and intercepted final transport. No ECU I/O.",
+    "Real pump wrapper executed, but TPU microengine acknowledgement explicitly injected.",
+    "Readiness edge count is not a physical drive-cycle or persistence proof.",
+    "Canonical research image identity is verified; OEM originality is not established."
+  ]
+}

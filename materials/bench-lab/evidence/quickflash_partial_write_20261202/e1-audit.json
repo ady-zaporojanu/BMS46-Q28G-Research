@@ -1,0 +1,57 @@
+{
+  "status": "PASS_E1_DIAGNOSIS_ONLY",
+  "identity_matches_prior_real_capture": true,
+  "decimal_operand": 1749,
+  "format": "X",
+  "formatted": "6D5",
+  "substring_start": 1,
+  "substring_length": 3,
+  "range_invalid": true,
+  "input_files_unchanged": true,
+  "simulated_write_completed": false,
+  "real_write_performed": false,
+  "runs": {
+    "run05": {
+      "log_lines": 2846,
+      "tx_frames": 347,
+      "log_sha256": "e02c822eb277ebb57cf32a071c11d8cbb82d849410757f51d4d07dfe95a96b03",
+      "no_programming_commands": true
+    },
+    "run06": {
+      "log_lines": 5319,
+      "tx_frames": 347,
+      "log_sha256": "29fd5eb0f52d1f08ef7ef79a96eb81bfaf4a6d4a066979d366e5cbf01f2f231b",
+      "no_programming_commands": true
+    },
+    "run07": {
+      "log_lines": 1075,
+      "tx_frames": 6,
+      "log_sha256": "bc4240ff1b9d276a7bf27ff37881fd923453005e93414d2d5e4d8eee46e7028a",
+      "no_programming_commands": true
+    },
+    "run08": {
+      "log_lines": 713,
+      "tx_frames": 3,
+      "log_sha256": "89bb8409861c8e7e3b6661592e9cb2fc6f5e156527baed624e16d60e95585701",
+      "no_programming_commands": true
+    },
+    "run09": {
+      "log_lines": 779,
+      "tx_frames": 3,
+      "log_sha256": "ce6a9471dad8bf73e22cf23e7fd90fd81899194d8bef260b0e970460d2869da4",
+      "no_programming_commands": true
+    },
+    "run10": {
+      "log_lines": 1442,
+      "tx_frames": 3,
+      "log_sha256": "42a62359c20fc7b2b1393581943bd61f3c3ebc72aeebba2f0428ea1052cba9cc",
+      "no_programming_commands": true
+    },
+    "run11": {
+      "log_lines": 1444,
+      "tx_frames": 3,
+      "log_sha256": "c2d6f28f552af8825b2f1d908371abe57822ab4ee53c3d0c97b9dd95373f9d0e",
+      "no_programming_commands": true
+    }
+  }
+}

@@ -1,0 +1,1361 @@
+!This program cannot be run in DOS mode.
+hRich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+UVWATAUAVAWH
+H9] u
+A_A^A]A\_^]
+@UWAWH
+ A__]
+t$ WH
+t$ WH
+UVWATAUAVAWH
+l$8E3
+PA_A^A]A\_^]
+t$ WH
+USAWH
+d$XD+
+|$XD+
+t$XD+
+@USVWAVH
+A^_^[]
+ATAUH
+@USVWAVH
+A^_^[]
+ATAWH
+H;=6K
+H;=dJ
+L$hH3
+t$ WH
+VATAUH
+D9axt
+@A]A\^
+D$hL9``tB
+@A]A\^
+t$ WH
+t$ WAVAWH
+ A_A^_
+SAVAWH
+D9qxt
+`A_A^[
+L9p`tB
+`A_A^[
+t$ WAVAWH
+ A_A^_
+@VATAUAWH
+D9yxt
+(A_A]A\^
+t}H;o
+(A_A]A\^
+M9|$`
+t$ WAVAWH
+ A_A^_
+@VATAUAWH
+D9yxt
+(A_A]A\^
+(A_A]A\^
+M9|$`
+t$ WAVAWH
+ A_A^_
+SAVAWH
+D9yxt
+`A_A^[
+L9x`tB
+`A_A^[
+t$ WAVAWH
+ A_A^_
+VAUAVH
+PA^A]^
+)t$ M
+D$xH9p`tB
+(t$ H
+PA^A]^
+t$ WAVAWH
+ A_A^_
+@WATAUAWH
+D9yxt
+(A_A]A\_
+(A_A]A\_
+M9|$`
+t$ WAVAWH
+ A_A^_
+@UAUH
+L$@9ixt
+D$0I;D$
+D$8H9h`t=
+L$`H3
+t$ WAVAWH
+ A_A^_
+@WATAUAWH
+D9yxt
+(A_A]A\_
+(A_A]A\_
+M9|$`
+t$ WAVAWH
+ A_A^_
+@VATAUAWH
+D9yxt
+(A_A]A\^
+t}H;o
+(A_A]A\^
+M9|$`
+UATAUAVAWH
+D$@E3
+l$@E3
+d$@E3
+\$@E3
+d$8E3
+\$@E3
+t$@E3
+\$@E3
+\$@E3
+D$@E3
+\$@E3
+\$@E3
+t$@E3
+D$@E3
+L$@E3
+L$@E3
+D$@E3
+D$@E3
+L$@E3
+L$@E3
+T$`E3
+D$@E3
+D$@E3
+d$@E3
+D$8E3
+A_A^A]A\]
+@SUVWH
+SVWATAUAVH
+xA^A]A\_^[
+|$HD+
+I9O ~'I
+xA^A]A\_^[
+USAWH
+t5H;=
+t$ WH
+|$ UATAUAVAWH
+l$XuaH
+M)4$u
+A_A^A]A\]
+t$ WH
+|$PuaH
+M),$u
+M),$u
+M),$u
+M),$u
+|$hE3
+|$PH9C
+t$ WH
+|$ UATAUAVAWH
+L$HH)2u
+\$8H)2u
+t>H)0u
+T$hH)2u
+T$hH)2u
+t=~'H
+T$(H)2u
+t-H)0u
+tQ~/H
+T$(H)2u
+T$(H)2u
+T$0H)2u
+|$@E3
+T$(H)2u
+\$(H)2u
+\$0H)2u
+|$@E3
+L$`H)2u
+\$(H)2u
+T$0E3
+\$8H)2u
+L$8H)2u
+A_A^A]A\]
+t$ WH
+|$ UATAUAVAWH
+t$XuaH
+L$PL)*u
+t$pL)*u
+t;L)(u
+T$HL)*u
+T$HL)*u
+tQ~1H
+T$@L)*u
+t=L)(u
+T$@L)*u
+T$@L)*u
+t$@I9G
+T$@L)*u
+D$hL))u
+T$hL)*u
+L$HL)*u
+t$PL)*u
+t$HH9t$xu
+T$HL)*u
+H9t$@u
+A_A^A]A\]
+t$ WH
+|$ UATAUAVAWH
+t$PuaH
+t$pE3
+\$PE3
+|$pE3
+A_A^A]A\]
+t$ WH
+L;%R'
+L;%s)
+\$@L+
+l$HE3
+l$HE3
+t$ WH
+|$ UATAUAVAWH
+t$0E3
+L$@E3
+d$HE3
+L$@E3
+L$8E3
+d$HE3
+d$HE3
+D$`E3
+D$`E3
+D$0E3
+D$`E3
+D$0E3
+D$`E3
+D$0E3
+D$`E3
+d$HE3
+A_A^A]A\]
+t$ WH
+|$ UATAUAVAWH
+}8uaH
+|$0H9|$Pu
+|$PL):u
+|$XL)>u
+H9|$0u
+L$0E3
+T$0L):u
+T$0M)>H
+|$0M)u
+H9|$Pu
+T$PE3
+|$@L)2u
+L$@L)2u
+A_A^A]A\]
+t$ WH
+d$HH9|$@u
+d$8H9|$@u
+\$HH9A
+\$@H;
+l$8L;5^
+l$HL9|$8u
+\$XH9A
+l$XH;
+D$HL;
+\$XH9A
+@USVWAVH
+A^_^[]
+UVWATAUAVAWH
+0A_A^A]A\_^]
+t$ WH
+|$ UATAUAVAWH
+ePuaH
+D$PL)!u
+t$PL9l$0u
+T$0L)"u
+D$0L)#u
+T$0L)"u
+uwH9C
+L$PE3
+T$PL)"u
+D$PL)"u
+T$pL)"u
+|$pH9A
+L$`L)"u
+|$xL)"u
+|$0L)'u
+L9|$Pu
+D$0L)!u
+|$0L9|$Pu
+T$`L)"u
+|$`H9G
+T$xE3
+L9d$Pu
+L$PE3
+T$PH;r
+L$pH)2u
+d$hH)2u
+T$0H)2u
+L$0E3
+L$0H)2u
+d$hH)2u
+d$xH)2u
+d$`H)2u
+D$@H)0u
+d$0H9C
+|$0H9C
+l$HE3
+l$HE3
+t$8E3
+|$XE3
+l$HE3
+l$HE3
+|$XE3
+L$`E3
+L$PE3
+D$`H)1u
+l$`L9l$h
+A_A^A]A\]
+@SUVWH
+UWAUI
+t<H)8u
+tK~.H
+t>L;%xI
+@USVWAVAWH
+H;5.:
+A_A^_^[]
+UVWATAUAVAWH
+T$hE3
+T$hH9\$Pu
+T$PE3
+T$PH9\$pu
+L$XL+
+T$XE3
+T$XH9\$pu
+T$hH):u
+t=~-H
+T$pH;5#2
+T$PE3
+T$XE3
+T$XL9d$pu
+T$hE3
+T$hH9|$pu
+L$pE3
+L$XL+
+T$XE3
+T$XL9d$pu
+T$PE3
+T$hL9d$pu
+T$hE3
+T$hH9\$Pu
+L$PE3
+T$hL9T$Pu
+L;5-*
+L;5{'
+|$pH9|$P
+\$Xt4
+T$XL9T$Pu
+\$PE3
+L$pE3
+T$pL9|$Pu
+L;5Y 
+L$`E3
+T$XL9|$Pu
+l$xuM
+L9T$Pu
+D$PE3
+T$`H9\$Pu
+l$xt4I
+L$ E3
+d$0E3
+d$XL9d$Pu
+d$ t8H
+\$0E3
+\$`H9\$X
+T$hH9\$`u
+l$xu<3
+L$ E3
+T$PL9T$`u
+T$XL9T$`u
+l$xu<3
+L$ E3
+d$PL9d$`u
+d$XE3
+T$XL9T$`u
+T$PL9T$`u
+|$XH9|$`u
+T$hL9T$`u
+T$PL9T$`u
+T$hL9T$`u
+\$hE3
+\$hH9\$`u
+L$`E3
+D$pL+
+|$8E3
+|$PH9|$p
+T$pH9\$`u
+T$PH9t$pu
+L$pE3
+T$`L9U
+H9\$pu
+T$PH9\$pu
+A_A^A]A\_^]
+@SUVWH
+UVWATAUAVAWH
+D$PH;
+t5H;=$
+t5L) u
+tR~0H
+\$(D+
+d$(D+
+t6L;=m
+L$PE3
+|$ D+
+\$(D+
+L$PE3
+l$(D+
+D$XE3
+A_A^A]A\_^]
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+UVWATAUAVAWH
+|$(uhH
+L9|$`
+\$`E3
+\$pE3
+t;H;5X
+A_A^A]A\_^]
+\$`E3
+\$pE3
+UAUAVI
+t$8uaL
+D9t$ht
+A^A]]
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+@USVAUAWH
+x0H)>
+A_A]^[]
+SUVWATAUAVAWH
+xA_A^A]A\_^][
+UVWATAUAVAWH
+D$@L+
+D$0Pxf
+A_A^A]A\_^]
+|$ UH
+|$ E3
+@tZH;
+|$ AVH
+@tbH;
+|$ ATAVAWH
+ A_A^A\
+t$ ATAVAWH
+D$0E3
+T$8E3
+D$0H9
+A_A^A\
+L$ UVWATAUAVAWH
+L$pff
+tTH98tLH
+0A_A^A]A\_^]
+@UAVH
+I94$tNL
+UVWATAUAVAWH
+@A_A^A]A\_^]
+t$ WAVAWH
+'9\$pt
+?9|$xt2I
+ A_A^_
+H9Q ~
+L9Y A
+t$ WATAVH
+ A^A\_
+L$PH3
+D$  I
+L$PH3
+|$ UAVAWH
+@A_A^]
+tjH9J
+\$8E3
+ _^]H
+@t*L;
+L$@H3
+D$ 0I
+L$@H3
+\$0E3
+)t$0H
+(t$03
+(t$0H
+(t$0H
+(t$03
+(t$0H
+(t$0H
+(t$0H
+(t$0H
+H;=Cd
+)t$0I;
+(t$0H
+(t$03
+(t$0H
+(t$0H
+(t$0H
+H;=I_
+H;=g]
+t$ WAVAWH
+ A_A^_
+L9A ~
+SVATAUAVH
+|$xE3
+D$@H;
+L$hH3
+A^A]A\^[
+VATAUAWH
+HA_A]A\^
+l$@L#
+t$xfff
+HA_A]A\^
+VWATAVAWH
+0A_A^A\_^
+@SUWH
+\$ UVWATAUAVAWH
+0A_A^A]A\_^]
+|$ AVH
+@SUVWAVAWH
+L$@H3
+XA_A^_^][
+L$@H3
+\$ UVWATAWH
+ A_A\_^]
+ A_A\_^]
+SVWAUAVH
+`A^A]_^[
+`A^A]_^[
+`A^A]_^[
+\$ VH
+t$ WH
+WATAUAVAWH
+}%9t/
+0A_A^A]A\_
+@VWAWH
+ A__^
+ A__^
+ A__^
+tyH;5L&
+T$ E3
+|$@E3
+tqH;-
+T$ E3
+\$PH9B
+@SWAVH
+ A^_[
+H90t9H
+ A^_[
+@UWATAWH
+D$0E3
+L$`H3
+A_A\_]
+Fp9Cxu
+SUVWAUAVAWH
+A_A^A]_^][
+AVAWH
+l$Ht1H
+(A_A^
+(A_A^
+|$8H;
+|$ AVH
+VWAVH
+@A^_^
+@SVWH
+t$ WH
+C:\Users\REDACTED\ronin-suite\checksum.c
+checksum.py
+__init__
+stored_crc
+calculated_crc
+crc_address
+stored_add32
+calculated_add32
+add32_address
+checksum.ChecksumResult.__init__
+ecu_type
+file_type
+bypass_reason
+details
+sha256_hash
+__repr__
+checksum.ChecksumResult.__repr__
+checksum.CorrectionAudit.__init__
+original_sha256
+corrected_sha256
+patched_addresses
+to_dict
+checksum.CorrectionAudit.to_dict
+summary
+checksum.CorrectionAudit.summary
+_crc16_step_arc
+start
+init_crc
+checksum._crc16_step_arc
+_crc16_modbus
+checksum._crc16_modbus
+_is_blank_image
+checksum._is_blank_image
+checksum._is_blank_image.genexpr
+first
+genexpr
+detect_ecu_type
+checksum.detect_ecu_type
+checksum.detect_ecu_type.genexpr
+sw_id_bms46
+sw_210
+sw_010
+sw_id_cal
+sw_id_me92
+sw_id_210
+sw_id_par
+sw_id_c210
+sw_id_e210
+sw_id_bdm
+_validate_binary_layout
+checksum._validate_binary_layout
+checksum._validate_binary_layout.genexpr
+verify_bms46_checksum
+checksum.verify_bms46_checksum
+calculate_bms46_program_crc
+checksum.calculate_bms46_program_crc
+verify_bms46_program_checksum
+checksum.verify_bms46_program_checksum
+correct_bms46_program_checksum
+checksum.correct_bms46_program_checksum
+verify_ms42_checksum
+checksum.verify_ms42_checksum
+calculate_ms43_add32
+checksum.calculate_ms43_add32
+calculate_ms43_crc16
+checksum.calculate_ms43_crc16
+verify_ms43_checksum
+checksum.verify_ms43_checksum
+find_me92_checksum_table
+checksum.find_me92_checksum_table
+_map_me92_block_bounds
+checksum._map_me92_block_bounds
+verify_me92_checksum
+checksum.verify_me92_checksum
+verify_checksum
+checksum.verify_checksum
+correct_checksum
+checksum.correct_checksum
+tuple
+'NoneType' object is not subscriptable
+assess_image
+checksum.assess_image
+expected_ecu
+process_file
+checksum.process_file
+filepath
+out_path
+checksum.main
+checksum.__pyx_scope_struct___is_blank_image
+checksum.__pyx_scope_struct_1_genexpr
+checksum.__pyx_scope_struct_2_detect_ecu_type
+checksum.__pyx_scope_struct_3_genexpr
+checksum.__pyx_scope_struct_4_genexpr
+checksum.__pyx_scope_struct_5_genexpr
+checksum.__pyx_scope_struct_6_genexpr
+checksum.__pyx_scope_struct_7_genexpr
+checksum.__pyx_scope_struct_8_genexpr
+checksum.__pyx_scope_struct_9_genexpr
+checksum.__pyx_scope_struct_10_genexpr
+checksum.__pyx_scope_struct_11_genexpr
+checksum.__pyx_scope_struct_12_genexpr
+checksum
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+__loader__
+loader
+__file__
+origin
+__package__
+parent
+__path__
+submodule_search_locations
+Module 'checksum' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+__orig_bases__
+init checksum
+name '%U' is not defined
+ while calling a Python object
+NULL result without error in PyObject_Call
+CythonUnboundCMethod
+%s() got multiple values for keyword argument '%U'
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+Argument '%.200s' has incorrect type (expected %.5s, got %.200s)
+Expected %.5s, got %.200s
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)%s%U
+join() result is too long for a Python string
+'%.200s' object is unsliceable
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+cannot fit '%.200s' into an index-sized integer
+'%.200s' object is not subscriptable
+unsupported operand type(s) for %.3s: '%.200s' and '%.200s'
+local variable '%s' referenced before assignment
+free variable '%s' referenced before assignment in enclosing scope
+generator raised StopIteration
+Expected %.42s, got %.200s
+keywords must be strings
+raise: arg 3 must be a traceback or None
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+strings are too large to concat
+'%.200s' object does not support slice assignment
+'%.200s' object does not support slice deletion
+cannot create %.200s instances
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+cannot import name %S
+__mro_entries__ must return a tuple
+metaclass conflict: the metaclass of a derived class must be a (non-strict) subclass of the metaclasses of all its bases
+_cython_3_3_0
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+__module__
+_cython_3_3_0._common_types_metatype
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+__defaults__ must be set to a tuple object
+changes to cyfunction.__defaults__ will not currently affect the values used in function calls
+__kwdefaults__ must be set to a dict object
+changes to cyfunction.__kwdefaults__ will not currently affect the values used in function calls
+__annotations__ must be set to a dict object
+ cyfunction __annotations__.__get__
+__annotate__ must return a dict
+cython __annotate__ called without 'self' argument
+ in cyfunction annotate
+__annotate__ cannot be deleted
+__annotate__ must be callable or None
+%.200s() %s (%zd given)
+%.200s() %s
+func_doc
+__doc__
+func_name
+__name__
+__qualname__
+func_dict
+__dict__
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__annotate__
+__dictoffset__
+__vectorcalloffset__
+__weaklistoffset__
+__annotate_cython__
+Placeholder __annotate__ function to allow 'functools.wraps' to work on Cython functions.
+__reduce__
+Bad call flags for CyFunction
+<cyfunction %U at %p>
+takes no arguments
+takes exactly one argument
+takes no keyword arguments
+unbound method %.200S() needs an argument
+needs an argument
+_cython_3_3_0.cython_function_or_method
+generator already executing
+generator ignored GeneratorExit
+throw takes between 1 and 3 positional arguments
+cannot pickle '%.200s' object
+send(arg) -> send 'arg' into generator,
+return next yielded value or raise StopIteration.
+throw
+throw(typ[,val[,tb]]) -> raise exception in generator,
+return next yielded value or raise StopIteration.
+close
+close() -> raise GeneratorExit inside generator.
+__reduce_ex__
+gi_yieldfrom
+object being iterated by 'yield from', or None
+gi_code
+name of the generator
+qualified name of the generator
+gi_frame
+Frame of the generator
+gi_running
+_cython_3_3_0.generator
+does not match
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+LZSS string data decompression failed
+    Calculate chained CRC-16/MODBUS across Program Sector blocks 1 and 2 for a 256KB BMS46 Full ROM.
+    Reads descriptor entries 1 and 2 at 0x014210..0x01422F (used by ROM routine at 0x003152).
+    Returns (calculated_prog_crc, stored_prog_crc, crc_address, (p1_start, p1_end, p2_start, p2_end)).
+    Calculate 32-bit addition monitoring checksum for Siemens MS43 calibration.
+    Returns (calculated_add32, stored_add32, add32_address).
+    Compute CRC-16/MODBUS (reflected polynomial 0xA001) over exclusive end range [start, end).
+    Used by Bosch BMS46 firmware at ROM 0x3254.
+Verify bitwise CRC-16/ARC checksum for Siemens MS42 binary.
+Ronin Suite - Multi-ECU Checksum Engine
+Supports Bosch BMS46, Siemens MS43, and Siemens MS42.
+Handles both partial calibration reads and full binary flash dumps.
+Architecture and Safety Specifications:
+- Strict fail-closed platform resolution: Unrecognized, blank, random, or ambiguous
+  binaries are designated as 'unknown' and will never be guessed or auto-corrected.
+- Explicit verification vs. correction separation: Physical flash pre-flight checks
+  fail closed on checksum mismatches without modifying or rewriting flash bytes.
+- Independent representation of checksum bypass states: MS42/MS43 bypassed binaries
+  are categorized as ChecksumStatus.BYPASSED (is_valid = False) and rejected by physical
+  flashing safety gates.
+Supported architectures:
+- Bosch BMS46:
+  - CRC-16/MODBUS (Polynomial 0xA001, Init 0x0000).
+  - 32KB Partial: range 0x0040 to 0x7FF9, stored at 0x7FFA (Big-Endian).
+  - 256KB Full: range 0x8040 to 0xFFF9, stored at 0xFFFA (Big-Endian).
+- Siemens MS42:
+  - CRC-16/ARC (Polynomial 0xA001, bitwise reflected).
+  - Chained across descriptor blocks with initial CRC read from SW offset 0x0C.
+  - 32KB Partial: descriptor at 0x7EE0, range 0x0000 to (end_offset - 0x8000).
+  - 512KB Full: descriptor at 0x4FEE0, range 0x048000 to (0x040000 | end_offset).
+  - Stored as 16-bit Little-Endian word.
+  - Bypass detection: 16-bit word at 0x7EFE (partial) / 0x4FEFE (full) (0xFFFF = active).
+- Siemens MS43:
+  - Two-stage validation: 32-bit addition monitoring checksum + CRC-16/ARC.
+  - 32-bit Addition: 16-bit word summation with carry from initial value 0xA5A5A5A5.
+    - 64KB Partial: stored at 0x2FFC (Little-Endian).
+    - 512KB Full: stored at 0x72FFC (Little-Endian).
+  - CRC-16/ARC: Chained across descriptor blocks with initial CRC from SW offset 0x0C (or 0x7000C).
+    - 64KB Partial: descriptor at 0x3FE0, stored at 0x3FE0 (Little-Endian).
+    - 512KB Full: descriptor at 0x73FE0, stored at 0x73FE0 (Little-Endian).
+  - Bypass detection: word at 0x3FFE / 0x73FFE (0xFFFF), or lc_swi_cal_mon_cks (0xA5)
+    at 0x0E07 (partial) / 0x70E07 (full).
+    Compute CRC-16/ARC (reflected polynomial 0xA001) over inclusive byte range [start, end].
+    Used by Siemens MS42 and MS43 firmware routines.
+Validate expected binary size and boundaries for the requested ECU platform.
+Verify chained CRC-16/MODBUS checksum for Bosch BMS46 256KB Program Sector.
+0123456789abcdef0123456789ABCDEF
+00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
+    Verify Bosch ME9.2 multi-block 16-bit big-endian word-sum checksums and 32-bit complements.
+    Supports 128KB partial, 256KB calibration, 1MB full OBD/parallel, and 1.44MB BDM dumps.
+Correct chained CRC-16/MODBUS checksum for Bosch BMS46 256KB Program Sector.
+Verify two-stage checksum (ADD-32 and CRC-16/ARC) for Siemens MS43 binary.
+    Process a local binary file: verify checksum and optionally correct to a separate file.
+    Preserves original input file by default.
+Map a Bosch ME9.2 logical block range [s, e] to physical file offsets [fs, fe].
+[CORRE
+CTION CO
+MPLETED]
+     - O
+ffset 0x
+  ADD-32
+ted=7
+tched Lo
+cationsm
+!= stor
+ks valid
+) but th
+e conn
+CU was i
+dentifi
+ bytes
+for plat6
+ padd
+ing) to
+'. Suppo
+bms4W6, 
+e9.2.)).
+). An ex
+plicith
+', '=
+D. Che
+ill NEVE
+R be att
+Aafte
+r an unv
+#heuri
+stic gue
+`firm
+ware mus
+t notU
+`cally
+ repa
+.): +,
+0x, Calc
+ 0x--
+--e?cu--fi
+e-f-o.
+`ed C
+RC 0x. D=o
+ . Th
+ad may
+!corrupt
+image
+.]..0x/0
+087150
+10110T
+26102X04
+X05X06X0
+8X0x1.44
+MB BDM D
+ump128KB
+ Partial
+ (Prog
+ram Sect
+or)32O
+82484300
+7508292
+5: : c
+<H<I===
+>4I>H>I?
+fAmbigu
+icting S
+iemens sgoft
+MS42 
+6 sign
+atures d
+$(262o,144
+boROM 
+ze Blan}k
+unini
+ized#
+osch ME9
+.2 16-bi
+t word-s
+um table
+fdesc
+riptor#
+ontai
+@-bounds
+ODBUS ch
+range4
+ulti-
+SMATCH:
+appea
+rs dis
+Au?dit Re
+verage: 
+`led 
+`grap
+vel a:
+ict[str,
+ Any]
+ecogn
+outpu
+ inte?grity 
+.File
+ ed re
+sults of
+ries: [0
+or mis
+KB)Li
+st[Tuplee[
+monitor
+ activ}e
+FFFF 
+MS43 
+c_swi_ca
+ (fai
+l-closed
+).NoneNo
+@that Cy
+Bly st
+EP-484
+Bbuil
+ypes. 
+If you n
+tOhen 
+_typing
+ False.O
+str]P
+  Post-
+!ed! R
+cRe;fu
+outine (
+ Reason:
+ Ronin S?uite M
+3) - S
+b Edqi
+array,
+aTwo-st
+ across>
+s: Un
+MPC55=5
+tloaderJ
+neithe*
+ID ('v
+si#ze
+)WARNI
+ looks l
+ike [[-]
+.[?OUTPUT
+success
+ skipp
+ed.]] ]
+[0x].add
+_note
+rserBOSC=H
+ummary
+o_dict
+P24IP
+P2?FGQ20F
+KNOWNVAL
+IDWBAX28
+G___Pyx
+_NextReWf__
+_getitem
+#__ma{in=
+meta?
+modulS
+m?ro_ent
+Wnamj
+crc16_mo
+p_arc_is
+d32_addr
+sascii
+#asyncio
+#strs
+_suffi
+antsboolGbuf
+edcaslc
+bchoices
+cline_in
+_trac
+_data
+ _rc1cr
+strcurre
+eecu8
+d_off
+yenume
+sexcexis
+fixfs~
+gethas
+r?_magic4
+hlibh
+elphex
+idxig
+inti8
+3is_p
+skleng
+neslow
+nextn
+`okoldv
+openori
+ thpop1_e
+/_ptr
+e/sses
+s_applie
+poppri
+ntpro
+bread
+rnssampl
+lfsends?etdefa
+_true
+allsum
+s_w_010
+tag2targ
+throw
+unknow
+uppGerv
+`erww
+_count
+swritew
+UUUU2
+    Calculate chained CRC-16/ARC checksum across descriptor blocks for Siemens MS43.
+    Returns (calculated_crc, stored_crc, desc_address, block_ranges).
+    Produce a corrected copy of binary image with re-calculated checksums.
+    Preserves the original input data.
+    Computes SHA-256 for original and corrected images.
+    Re-verifies corrected image and returns (corrected_bytes, after_result, audit).
+    Refuses auto-correction if platform detection is ambiguous or if the
+    image has an active checksum bypass (unless allow_bypassed=True is explicitly set).
+    Verify checksums for a binary image with fail-closed platform resolution.
+    If ecu_type is omitted, detect_ecu_type() is used. If detection is ambiguous
+    or unknown, raises ValueError rather than guessing.
+    Classify a dump against the ECU it was read from. Never guesses and never raises.
+    Returns a dict with:
+      verdict: 'ok' | 'checksum_mismatch' | 'bypassed' | 'wrong_ecu' | 'unverified'
+      detected_ecu, expected_ecu, file_type, status (ChecksumStatus value or ''), message
+    'ok' means the signatures match the expected ECU AND the checksum stored in the
+    image matches the independently computed value. It does not prove the firmware
+    is correct for the vehicle.
+    Locate the Bosch ME9.2 multi-block checksum descriptor table in a calibration or full ROM image.
+    Each entry is 16 bytes (Big-Endian):
+      [ start_address (uint32), end_address (uint32), checksum (uint32), complement (uint32) ]
+    Returns a list of (entry_offset, start_addr, end_addr, stored_chk, stored_comp) or None.
+Verify CRC-16/MODBUS checksum for Bosch BMS46 binary.
+Return True if image consists entirely of 0x00 or entirely of 0xFF bytes.
+00010203040506071011121314151617202122232425262730313233343536374041424344454647505152535455565760616263646566677071727374757677
+    Detect ECU family and file layout from binary content with strict fail-closed safety.
+    Returns (ecu_type, file_type), e.g. ('ms43', '512KB Full Dump').
+    Returns ('unknown', reason) if signatures are missing, ambiguous, contradictory, or unsupported.
+    Never guesses based on file size alone.
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.pdata
+.rsrc$01
+.rsrc$02
+checksum.cp311-win_amd64.pyd
+PyInit_checksum
+Py_GenericAlias
+PyBaseObject_Type
+_PyDict_NewPresized
+PyGC_Enable
+PyObject_SetAttr
+PyUnicode_InternFromString
+PyCFunction_Type
+PyOS_snprintf
+PyThreadState_Get
+PyExc_Exception
+PyException_GetTraceback
+PyErr_SetObject
+PyDict_SetDefault
+PyCode_NewEmpty
+PyErr_GivenExceptionMatches
+_PyObject_CallFunction_SizeT
+PyUnicode_Resize
+PyErr_WarnEx
+PyExc_RuntimeWarning
+PyThreadState_GetFrame
+PyFrame_New
+PyLong_AsSsize_t
+_PyDict_SetItem_KnownHash
+PyExc_KeyError
+Py_LeaveRecursiveCall
+PyBytes_AsString
+PyImport_ImportModuleLevelObject
+PyErr_NormalizeException
+PyObject_SelfIter
+PyErr_Occurred
+PyArg_ValidateKeywordArguments
+PyLong_FromSsize_t
+PyUnicode_DecodeUTF8
+PyObject_GenericGetAttr
+PyTraceBack_Here
+PyList_SetSlice
+_PyThreadState_UncheckedGet
+PyExc_RuntimeError
+PyMethod_New
+PyObject_SetAttrString
+PyNumber_FloorDivide
+PyLong_FromLong
+PyObject_GC_UnTrack
+PyObject_Hash
+PyUnicode_Concat
+PyNumber_Xor
+PyExc_UnboundLocalError
+PyErr_SetNone
+PyDict_GetItemWithError
+PyInterpreterState_GetID
+PyObject_GetAttr
+PyModule_GetName
+PyDict_Contains
+PyUnicode_FromOrdinal
+PyObject_HasAttr
+_Py_NoneStruct
+PyTuple_New
+PySequence_Contains
+PyObject_GenericSetDict
+PyDict_SetItemString
+PyDict_Size
+PyLong_FromLongLong
+PyFloat_FromDouble
+PyGC_Disable
+PyExc_AttributeError
+PyTuple_GetSlice
+PyUnicode_New
+PyNumber_Multiply
+PyErr_SetString
+PyErr_WriteUnraisable
+PyObject_GetIter
+PyNumber_Add
+PyNumber_InPlaceRshift
+PyExc_ValueError
+PyUnicode_InternInPlace
+PyDict_Next
+PyErr_Format
+PyDict_Type
+PyObject_RichCompare
+PyTuple_Type
+_Py_FalseStruct
+PyImport_GetModule
+PyNumber_InPlaceAdd
+PyFloat_Type
+PyModule_NewObject
+PyMethod_Type
+PyLong_Type
+PyType_IsSubtype
+PyNumber_Subtract
+PyUnicode_Join
+PyExc_OverflowError
+PyCode_NewWithPosOnlyArgs
+_Py_Dealloc
+PyTuple_GetItem
+PyImport_GetModuleDict
+PyModule_GetDict
+PyObject_Format
+PySequence_GetSlice
+PyErr_ExceptionMatches
+PyUnicode_FindChar
+PyNumber_And
+PyObject_GC_Del
+PyObject_GenericGetDict
+PyObject_ClearWeakRefs
+PyObject_Init
+PyObject_Vectorcall
+PyUnicode_FromFormat
+Py_Version
+PyList_New
+PyNumber_Rshift
+PySlice_New
+PyObject_GC_IsFinalized
+PyImport_AddModule
+PyType_Ready
+PyObject_GetAttrString
+PyErr_Clear
+PyList_Append
+PyBytes_Type
+PyObject_RichCompareBool
+PyLong_AsDouble
+PyException_SetTraceback
+_PyObject_GenericGetAttrWithDict
+PyObject_VectorcallDict
+PyDict_SetItem
+PyDict_New
+PyUnicode_Type
+PyObject_CallFinalizerFromDealloc
+_PyDict_GetItem_KnownHash
+PyObject_VectorcallMethod
+PyNumber_Index
+PyMem_Free
+PyExc_StopIteration
+PyCMethod_New
+PyList_Type
+PyErr_NoMemory
+PyDict_GetItemString
+PyObject_GetItem
+PyModuleDef_Init
+PyObject_GC_Track
+PyBytes_FromStringAndSize
+_Py_NotImplementedStruct
+PyNumber_InPlaceXor
+PyNumber_Check
+PyDict_DelItem
+PyNumber_Long
+PyUnicode_Compare
+PyObject_IsSubclass
+PyExc_TypeError
+PyType_FromModuleAndSpec
+PyNumber_Lshift
+PyMem_Realloc
+PyObject_IsTrue
+PyExc_NameError
+PyTuple_Pack
+_PyByteArray_empty_string
+_PyUnicode_Ready
+PyCallable_Check
+PyMem_Malloc
+PyList_AsTuple
+PyExc_IndexError
+Py_EnterRecursiveCall
+PyExc_ImportError
+_Py_TrueStruct
+PyExc_SystemError
+_PyUnicode_FastCopyCharacters
+PyObject_SetItem
+_PyObject_GC_New
+PyException_SetCause
+PyType_Modified
+PyTraceBack_Type
+PyMethodDescr_Type
+PyExc_GeneratorExit
+PyNumber_Or
+PyRange_Type
+PyUnicode_FromString
+_PyType_Lookup
+PyObject_Size
+PyObject_Call
+PyByteArray_Type
+PyNumber_InPlaceSubtract
+PyType_Type
+PyUnicode_Substring
+PyUnicode_FromStringAndSize
+PyIter_Check
+python311.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+IsProcessorFeaturePresent
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+DisableThreadLibraryCalls
+InitializeSListHead
+IsDebuggerPresent
+KERNEL32.dll
+strrchr
+__C_specific_handler
+__std_type_info_destroy_list
+memset
+VCRUNTIME140.dll
+_initterm
+_initterm_e
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_execute_onexit_table
+_cexit
+api-ms-win-crt-runtime-l1-1-0.dll
+memcmp
+memcpy
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+</assembly>

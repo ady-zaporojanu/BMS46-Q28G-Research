@@ -1,0 +1,123 @@
+{
+  "time": "2026-11-17T16:16:21.928481",
+  "ecu": "KOMBI46",
+  "job": "STATUS_ANALOG_LESEN",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.093,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "kombi46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_ANALOG_LESEN"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "KOMBI46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "ANTWORT": {
+        "type": 7,
+        "value": "800ea0743076000000016300007e"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "STAT_5V_EINH": {
+        "type": 6,
+        "value": "ADC-Wert"
+      },
+      "STAT_5V_WERT": {
+        "type": 2,
+        "value": "116"
+      },
+      "STAT_AUSSENTEMP_EINH": {
+        "type": 6,
+        "value": "ADC-Wert"
+      },
+      "STAT_AUSSENTEMP_WERT": {
+        "type": 2,
+        "value": "99"
+      },
+      "STAT_WEGEINGANG_EINH": {
+        "type": 6,
+        "value": "ADC-Wert"
+      },
+      "STAT_WEGEINGANG_WERT": {
+        "type": 4,
+        "value": "0"
+      },
+      "STAT_HEBELGEBER1_EINH": {
+        "type": 6,
+        "value": "ADC-Wert"
+      },
+      "STAT_HEBELGEBER1_WERT": {
+        "type": 2,
+        "value": "48"
+      },
+      "STAT_HEBELGEBER2_EINH": {
+        "type": 6,
+        "value": "ADC-Wert"
+      },
+      "STAT_HEBELGEBER2_WERT": {
+        "type": 2,
+        "value": "118"
+      },
+      "STAT_GESCHWINDIGKEIT_EINH": {
+        "type": 6,
+        "value": "km/h"
+      },
+      "STAT_GESCHWINDIGKEIT_WERT": {
+        "type": 4,
+        "value": "0"
+      },
+      "STAT_BREMSVERSCHLEISS1_EINH": {
+        "type": 6,
+        "value": "ADC-Wert"
+      },
+      "STAT_BREMSVERSCHLEISS1_WERT": {
+        "type": 2,
+        "value": "1"
+      }
+    }
+  ]
+}

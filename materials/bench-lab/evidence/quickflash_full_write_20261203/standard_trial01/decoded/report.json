@@ -1,0 +1,93 @@
+{
+  "pcap_sha256": "431d354fe5a28805c5966f89364b6d0261d9eb20f47302d450e3bd8e6d6e4735",
+  "selection": {
+    "bus": 2,
+    "device": 2,
+    "in_endpoint": 129,
+    "out_endpoint": 2,
+    "usb_packet_size": 64
+  },
+  "selected_packets": 5454,
+  "usb_errors": [],
+  "ds2": {
+    "TX": {
+      "frames": [
+        {
+          "offset": 0,
+          "length": 4,
+          "command_or_reply": "00",
+          "hex": "12 04 00 16"
+        },
+        {
+          "offset": 4,
+          "length": 4,
+          "command_or_reply": "0D",
+          "hex": "12 04 0D 1B"
+        },
+        {
+          "offset": 8,
+          "length": 9,
+          "command_or_reply": "06",
+          "hex": "12 09 06 00 03 FD 60 0D 8E"
+        }
+      ],
+      "rejected_byte_offsets": [],
+      "trailing_bytes": ""
+    },
+    "RX": {
+      "frames": [
+        {
+          "offset": 0,
+          "length": 4,
+          "command_or_reply": "00",
+          "hex": "12 04 00 16"
+        },
+        {
+          "offset": 4,
+          "length": 46,
+          "command_or_reply": "A0",
+          "hex": "12 2E A0 31 34 33 30 39 34 30 36 31 30 30 41 37 36 30 30 37 30 30 30 30 31 30 32 31 33 35 31 30 46 30 30 30 30 30 30 34 32 31 37 34 39 99"
+        },
+        {
+          "offset": 50,
+          "length": 4,
+          "command_or_reply": "0D",
+          "hex": "12 04 0D 1B"
+        },
+        {
+          "offset": 54,
+          "length": 76,
+          "command_or_reply": "A0",
+          "hex": "12 4C A0 01 45 9A FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 00 80 10 01 44 B0 01 45 9C 00 3F E6 03 FC B0 03 FD 60 01 45 9D 03 FD 20 00 3F 20 8D"
+        },
+        {
+          "offset": 130,
+          "length": 9,
+          "command_or_reply": "06",
+          "hex": "12 09 06 00 03 FD 60 0D 8E"
+        },
+        {
+          "offset": 139,
+          "length": 17,
+          "command_or_reply": "A0",
+          "hex": "12 11 A0 20 2C A0 00 00 00 00 00 00 00 00 00 01 0E"
+        }
+      ],
+      "rejected_byte_offsets": [],
+      "trailing_bytes": ""
+    }
+  },
+  "tx_command_counts": {
+    "00": 1,
+    "0D": 1,
+    "06": 1
+  },
+  "limitation": "Offline extraction only. TX means USB submission, not proof of flash success. RX includes cable echo. Capture loss cannot be ruled out from PCAP framing alone. No protocol replay or hardware writer is implemented.",
+  "publication_note": {
+    "removed_raw_usb_records": {
+      "transfers": 2724,
+      "usb_control_records": 6
+    },
+    "reason": "USB fragments/descriptors may contain split identity fields. Complete privacy-transformed DS2 frames are retained; original PCAP hash remains provenance."
+  }
+}

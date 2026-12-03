@@ -1,0 +1,268 @@
+[
+  {
+    "archive": "BMWLab_20261115_175148_77ceef6e.zip",
+    "sha256": "4beb8f338b8bfb1c89fc351d9dc539a4f13354aaf0145d24dee9097083540462",
+    "device": "00:00:00:00:00:00",
+    "wire_rows": 1850,
+    "sample_rows": 918,
+    "end": "Sesiune încheiată",
+    "validated_obd_frames": 814,
+    "live_samples": 918,
+    "historical_samples": 0,
+    "invalid_obd_frames": {
+      "0111": 63,
+      "0115": 42
+    },
+    "sample_status_counts": {
+      "VALID": 813,
+      "INVALID": 105
+    },
+    "raw_variants": [
+      {
+        "command": "0111",
+        "frame": "486B12411116",
+        "valid": false,
+        "count": 63
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241155DFF77",
+        "valid": true,
+        "count": 34
+      },
+      {
+        "command": "0111",
+        "frame": "486B124111FF16",
+        "valid": true,
+        "count": 13
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241155D77",
+        "valid": false,
+        "count": 42
+      }
+    ],
+    "values": {
+      "04": [
+        0.0
+      ],
+      "05": [
+        -40.0
+      ],
+      "06": [
+        0.0
+      ],
+      "07": [
+        20.3125
+      ],
+      "0C": [
+        0.0
+      ],
+      "0D": [
+        0.0
+      ],
+      "0E": [
+        -22.5
+      ],
+      "0F": [
+        -40.0
+      ],
+      "10": [
+        0.0
+      ],
+      "11": [
+        100.0
+      ],
+      "14": [
+        0.465
+      ],
+      "15": [
+        0.465
+      ]
+    },
+    "commands": {
+      "ATI": 1,
+      "ATDPN": 1,
+      "ATPC": 2,
+      "ATIB10": 1,
+      "ATH1": 1,
+      "0100": 1,
+      "0104": 77,
+      "0105": 77,
+      "0106": 77,
+      "0107": 77,
+      "010C": 77,
+      "010D": 77,
+      "010E": 76,
+      "010F": 76,
+      "0110": 76,
+      "0111": 76,
+      "0114": 76,
+      "0115": 76
+    },
+    "wire_duration_seconds": 454.885,
+    "live_query_median_seconds": 0.426,
+    "live_query_range_seconds": [
+      0.361,
+      0.689
+    ],
+    "uninterrupted_cycle_count": 76,
+    "live_pid_count": 12,
+    "uninterrupted_cycle_median_seconds": 5.865,
+    "uninterrupted_cycle_range_seconds": [
+      5.666,
+      6.722
+    ],
+    "max_rx_to_next_tx_gap_seconds": 0.113,
+    "scope": "Bench only, user supplied. Screen state is not recorded by this app; user confirmation is separate evidence. Vehicle operation not established."
+  },
+  {
+    "archive": "BMWLab_20261115_174606_a31fc74c.zip",
+    "sha256": "ffd104d7ecd1f1ec669fc949f2a44a8ac8061e0a36b3dcb3227990185130953f",
+    "device": "00:00:00:00:00:00",
+    "wire_rows": 406,
+    "sample_rows": 191,
+    "end": "Sesiune încheiată",
+    "validated_obd_frames": 181,
+    "live_samples": 185,
+    "historical_samples": 6,
+    "invalid_obd_frames": {
+      "0115": 5,
+      "0111": 11
+    },
+    "sample_status_counts": {
+      "VALID": 175,
+      "INVALID": 16
+    },
+    "raw_variants": [
+      {
+        "command": "0111",
+        "frame": "486B124111FF16",
+        "valid": true,
+        "count": 4
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241155D77",
+        "valid": false,
+        "count": 5
+      },
+      {
+        "command": "0111",
+        "frame": "486B12411116",
+        "valid": false,
+        "count": 11
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241155DFF77",
+        "valid": true,
+        "count": 10
+      }
+    ],
+    "values": {
+      "04": [
+        0.0
+      ],
+      "05": [
+        -40.0
+      ],
+      "06": [
+        0.0
+      ],
+      "07": [
+        20.3125
+      ],
+      "0C": [
+        0.0
+      ],
+      "0D": [
+        0.0
+      ],
+      "0E": [
+        -22.5
+      ],
+      "0F": [
+        -40.0
+      ],
+      "10": [
+        0.0
+      ],
+      "11": [
+        100.0
+      ],
+      "14": [
+        0.465
+      ],
+      "15": [
+        0.465
+      ],
+      "FF_04": [
+        35.68627450980392
+      ],
+      "FF_05": [
+        78.0
+      ],
+      "FF_06": [
+        20.3125
+      ],
+      "FF_07": [
+        20.3125
+      ],
+      "FF_0C": [
+        1850.75
+      ],
+      "FF_0D": [
+        52.0
+      ]
+    },
+    "commands": {
+      "ATI": 1,
+      "ATDPN": 1,
+      "ATPC": 2,
+      "ATIB10": 1,
+      "ATH1": 1,
+      "0100": 1,
+      "0104": 16,
+      "0105": 16,
+      "0106": 16,
+      "0107": 16,
+      "010C": 16,
+      "010D": 15,
+      "010E": 15,
+      "010F": 15,
+      "0110": 15,
+      "0111": 15,
+      "0114": 15,
+      "0115": 15,
+      "0101": 1,
+      "03": 1,
+      "07": 1,
+      "020000": 1,
+      "020200": 1,
+      "020400": 1,
+      "020500": 1,
+      "020600": 1,
+      "020700": 1,
+      "020C00": 1,
+      "020D00": 1
+    },
+    "wire_duration_seconds": 101.244,
+    "live_query_median_seconds": 0.425,
+    "live_query_range_seconds": [
+      0.365,
+      0.774
+    ],
+    "uninterrupted_cycle_count": 14,
+    "live_pid_count": 12,
+    "uninterrupted_cycle_median_seconds": 5.9065,
+    "uninterrupted_cycle_range_seconds": [
+      5.663,
+      7.367
+    ],
+    "max_rx_to_next_tx_gap_seconds": 0.073,
+    "diagnostics": "Citire: 2026-11-15T15:47:30.278Z\nFără ștergerea erorilor.\n\nMIL: ON; număr DTC: 3\nMemorate: [P0170, P0170, P0130]\nÎn așteptare: [P0135, P0120, P0111]\nFreeze frame PID suportate: [2, 3, 4, 5, 6, 7, 12, 13]\nFreeze frame 00: P0170\nValori ISTORICE, nu date live:\nSarcină motor: 35.69 %\nLichid răcire: 78.00 °C\nCorecție scurtă B1: 20.31 %\nCorecție lungă B1: 20.31 %\nTurație: 1851 rpm\nViteză: 52.00 km/h\n",
+    "scope": "Bench only, user supplied. Screen state is not recorded by this app; user confirmation is separate evidence. Vehicle operation not established."
+  }
+]

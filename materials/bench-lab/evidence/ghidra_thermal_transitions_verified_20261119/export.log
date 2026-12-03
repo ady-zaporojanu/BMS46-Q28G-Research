@@ -1,0 +1,59 @@
+[0.046s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "ghidra.GhidraClassLoader"). To use archived non-system classes, this property must not be set
+INFO  Using log config file: jar:file:/D:/BMS46/ghidra_12.1.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\REDACTED\AppData\Roaming\ghidra\ghidra_12.1.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\REDACTED\AppData\Roaming\ghidra\ghidra_12.1.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2070 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (5200 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/D:/BMS46/ghidra_12.1.2_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\BMW Lab\evidence\ghidra_thermal_transitions_verified_20261119\project\Q28G_Thermal_Transitions (HeadlessAnalyzer)  
+INFO  Opening project: D:\BMW Lab\evidence\ghidra_thermal_transitions_verified_20261119\project\Q28G_Thermal_Transitions (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /Q28G_SAP_links_annotated (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ApplySecondaryAirQ28gLifecycle.java 'verify'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts\ApplySecondaryAirQ28gLifecycle.java (HeadlessAnalyzer)  
+INFO  ApplySecondaryAirQ28gLifecycle.java> BMS46_SAP_Q28G_LIFECYCLE_VERIFIED notes=22 functions=758 ROM_UNCHANGED=d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d (GhidraScript)  
+INFO  REPORT: Execute script: ApplySecondaryAirQ28gLinks.java 'D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\secondary-air\q28g-resolved-links.json' 'verify'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts\ApplySecondaryAirQ28gLinks.java (HeadlessAnalyzer)  
+INFO  ApplySecondaryAirQ28gLinks.java> BMS46_SAP_Q28G_LINKS_VERIFIED notes=74 ROM_UNCHANGED=d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d (GhidraScript)  
+INFO  REPORT: Execute script: ApplyThermostatTransitionFindings.java 'verify'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts\ApplyThermostatTransitionFindings.java (HeadlessAnalyzer)  
+INFO  ApplyThermostatTransitionFindings.java> BMS46_THERMOSTAT_TRANSITIONS_VERIFIED notes=15 ROM_UNCHANGED=d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d (GhidraScript)  
+INFO  REPORT: Execute script: ExportReadyProgram.java 'D:\BMW Lab\evidence\ghidra_thermal_transitions_verified_20261119\Q28G_thermal_transitions_annotated.gzf'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts\ExportReadyProgram.java (HeadlessAnalyzer)  
+INFO  ExportReadyProgram.java> BMS46_READY_PROGRAM_PACKED Q28G_thermal_transitions_annotated.gzf (GhidraScript)  
+INFO  REPORT: Execute script: ExportPrivateEvidence.java 'D:\BMW Lab\evidence\ghidra_thermal_transitions_verified_20261119\raw'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts\ExportPrivateEvidence.java (HeadlessAnalyzer)  
+INFO  ExportPrivateEvidence.java> BMS46_READ_ONLY_SNAPSHOT_COMPLETE D:\BMW Lab\evidence\ghidra_thermal_transitions_verified_20261119\raw\_Q28G_SAP_links_annotated (GhidraScript)  

@@ -1,0 +1,28 @@
+PROIECT GHIDRA CURENT — Q28G — 19.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_output_inhibit_20261119/project/Q28G_Output_Inhibit.gpr
+Păstrează alături directorul Q28G_Output_Inhibit.rep.
+Program intern: Q28G_output_flags_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_output_inhibit_annotated.gzf
+SHA-256 arhivă: 98ec6c6d5aca4fbeadd2116bb588c7a9ea1f18a68c82898eaaedf205c131e66c
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/output-inhibit-transitions.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/project-output-inhibit-verification.json
+
+Etapă: patru rutine complete pentru tranzițiile biților4000/8000 și
+secvența de confirmare a cererilor perifericului, cu funcțiile originale executate.
+79.680 cazuri native/model PASS; două verificări suplimentare fără confirmare
+rămân în bucla originală după 2.000 de instrucțiuni.
+160 instrucțiuni ale celor patru rutine atinse; ștergerea4000 verificată separat.
+10 note noi; trei funcții redenumite cu aliasurile vechi păstrate.
+758 funcții, 45.168 instrucțiuni și 4.721 comentarii anterioare păstrate.
+Export și reimport separat verificate.
+Validare repository: 402 fișiere sursă / 374 materiale PASS; git diff --check PASS.
+ROM nemodificat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Limite: confirmarea perifericului este modelată explicit prin ștergerea biților
+cererii la citirea originală185C4; fără emulare de microcod TPU sau timpi fizici.
+Ștergerea4000 este testată ca instrucțiune; recuperarea părinte nu este complet verificată.
+Fără acces ECU, scriere firmware sau publicare în acest pas.
+Următorul pas: apelanții și recuperarea/sincronizarea completă, sursa D2
+pentru scrierea octetului inferior în FFFF1A și celelalte tranziții ale stărilor.

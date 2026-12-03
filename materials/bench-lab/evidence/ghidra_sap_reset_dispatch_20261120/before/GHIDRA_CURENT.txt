@@ -1,0 +1,39 @@
+PROIECT GHIDRA CURENT — Q28G — 20.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_sap_counter_lifecycle_20261120/project/Q28G_SAP_Counter_Lifecycle.gpr
+Păstrează alături directorul Q28G_SAP_Counter_Lifecycle.rep.
+Program intern: Q28G_SAP_ramp_reachability_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_SAP_counter_lifecycle_annotated.gzf
+SHA-256 arhivă: fc694ad4b5ea1b75bcc9d14c0e42b09a095f6ec2f1963227c634383bbec8accd
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-counter-lifecycle.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-counter-lifecycle-project-verification.json
+Situația SAP: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-coverage-and-open-items.md
+
+4.356 cazuri PASS, 98.674 apeluri originale:
+- 4.096 cazuri stare de pornire → contor;
+- 240 cazuri resetare → rampă;
+- 4 tipare pentru ștergerea RAM la boot;
+- 10 cazuri producător de turație → stare/contor;
+- 6 sesiuni integrate.
+Șapte comentarii noi; cele 758 funcții, 45.168 instrucțiuni și 4.744 comentarii
+precedente păstrate. Export/reimport separat PASS.
+Repository: 469 fișiere sursă / 381 materiale PASS; git diff --check PASS.
+ROM neschimbat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Confirmări:
+- 84A2 este stare de pornire cu mai mulți biți, nu comutator SAP independent.
+- La turația brută20 din scenariile precedente, 1BE92 șterge starea injectată;
+  contorul avansează și plafonarea nu se mai atinge în cele două sesiuni.
+- Rutina reală1A44A, cu intrări sintetice de turație foarte mică, produce starea10hex,
+  apoi1BE92 produce12hex și contorul rămâne blocat în modelul selectat.
+- Resetarea1B8D4 golește acumulatorul SAP și resetează factorul la128, păstrând8254.
+  Toate cele55 de instrucțiuni ale rutinei au fost atinse cu funcțiile copil originale.
+- Inserarea acestei resetări blochează acumularea în cele două sesiuni de control.
+- Bucla de boot10550..1057C șterge atât8254 cât și84A2 și891C.
+
+Limite: inventar de referințe explicite, nu dovada tuturor aliasurilor calculate.
+Callbackurile complete, dispatchul resetării și hardware-ul nu sunt executate integral.
+Intrările de captură/tensiune sunt sintetice; TPU confirmat prin model; fără acces ECU.
+Urmează condițiile de dispatch1BC48 și efectele funcțiilor precedente din10C26,
+apoi producătorul real al intrării de tensiune. Fezabilitatea pe motor rămâne nedovedită.

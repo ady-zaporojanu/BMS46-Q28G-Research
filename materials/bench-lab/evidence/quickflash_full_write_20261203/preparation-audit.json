@@ -1,0 +1,14 @@
+{
+  "audit": "PASS",
+  "outcome": "QuickFlash UI: E1 / Error preparing ECU. Try restarting.",
+  "pcap_sha256": "431d354fe5a28805c5966f89364b6d0261d9eb20f47302d450e3bd8e6d6e4735",
+  "requests": 3,
+  "positive_responses": 3,
+  "complete_echo_response_pairs": true,
+  "usb_errors": 0,
+  "erase_or_program_commands_observed": false,
+  "flash_data_bytes_transmitted": 0,
+  "full_write_completed": false,
+  "source_sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5",
+  "limitation": "No full-write protocol captured. Similarity to older E1 failures does not prove the same internal exception. No automatic retry or compatibility bypass."
+}

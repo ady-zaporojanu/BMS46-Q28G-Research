@@ -1,0 +1,3057 @@
+[
+  {
+    "file": "baseline/EDIABAS.INI",
+    "bytes": 26287,
+    "sha256": "11606dc5acc838b332a898f5dd8b23965ccf822c61e76642309d3bbd59ab7a98"
+  },
+  {
+    "file": "baseline/gm5_0000002_20261117_152755/FSW_PSW_original.TRC",
+    "bytes": 3124,
+    "sha256": "574094e235d47e23f43ddc26f2f6032ab237c592213e1ba85b79595858eb601a"
+  },
+  {
+    "file": "baseline/gm5_0000002_20261117_152755/FSW_PSW_readback_153816.TRC",
+    "bytes": 3118,
+    "sha256": "1ef40a8f1c348504161f29bf4b31e14dfb70937314fa127935674f71d7308227"
+  },
+  {
+    "file": "baseline/NCSEXPER.INI",
+    "bytes": 74,
+    "sha256": "48f6e6ad790a211f13a7c1b8da0f0acfaadfc59b9068dfd505d3252116ce0bd0"
+  },
+  {
+    "file": "baseline/obd.ini",
+    "bytes": 1012,
+    "sha256": "35f7faa2138b8775052475f1919d770f769986bd62860126937256e6240eb1df"
+  },
+  {
+    "file": "baseline/WORK/ABLAUF.TRC",
+    "bytes": 24,
+    "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+  },
+  {
+    "file": "baseline/WORK/ASW.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "baseline/WORK/ASW1.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "baseline/WORK/ASW2.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "baseline/WORK/FSW_PSW.MAN",
+    "bytes": 3118,
+    "sha256": "1ef40a8f1c348504161f29bf4b31e14dfb70937314fa127935674f71d7308227"
+  },
+  {
+    "file": "baseline/WORK/FSW_PSW.TRC",
+    "bytes": 3118,
+    "sha256": "1ef40a8f1c348504161f29bf4b31e14dfb70937314fa127935674f71d7308227"
+  },
+  {
+    "file": "baseline/WORK/NETTODAT.TRC",
+    "bytes": 94,
+    "sha256": "39aa8d8279131b2147ac4a1892a76d84e854ec060f2968a95d5bb8d9549deab2"
+  },
+  {
+    "file": "baseline/WORK/SYSDATEN.TRC",
+    "bytes": 431,
+    "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+  },
+  {
+    "file": "baseline_manifest.json",
+    "bytes": 2945,
+    "sha256": "c3dac3a89c4cc88c90dc3fcc34b6695f90d5d3284d571982cc254f238c54e1f6"
+  },
+  {
+    "file": "capture_live.py",
+    "bytes": 736,
+    "sha256": "2782af4a8bb7c1634f7f9f34a31116c61d33d1cc0e6eea159af708f6aeae2795"
+  },
+  {
+    "file": "capture_summary.json",
+    "bytes": 15999,
+    "sha256": "d5829b2316249006c21693614d4157bb35ad4b071764dd5aba96a60db6fecee5"
+  },
+  {
+    "file": "catalog/ASC5/COD_LESEN_ARGUMENTS.json",
+    "bytes": 1632,
+    "sha256": "1481784df29e46ed7f267eb834a0c367883936d2aefd01e73ad31fde3b99c1ba"
+  },
+  {
+    "file": "catalog/ASC5/COD_LESEN_JOBCOMMENTS.json",
+    "bytes": 1246,
+    "sha256": "2acd55c32422a19b5d87b99732a43df7b3e591168385fe10e71208dac4e861cf"
+  },
+  {
+    "file": "catalog/ASC5/COD_LESEN_RESULTS.json",
+    "bytes": 2459,
+    "sha256": "7907920278220e028360a7f2ff5087bd468973987d8f960e9ee423c82266e8de"
+  },
+  {
+    "file": "catalog/ASC5/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "d0ec5de6a42734f9a6e55b4b6ebc408159d1d3df0a4e6d9fa5c0e9ab3d8a357b"
+  },
+  {
+    "file": "catalog/ASC5/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1376,
+    "sha256": "0ec81b89244d66fb77b0851cdae5b3c0a28d2f3b0d9c6bed917fc89b4d560291"
+  },
+  {
+    "file": "catalog/ASC5/FS_LESEN_RESULTS.json",
+    "bytes": 6710,
+    "sha256": "9ddf0dbb4eacda40e3678d5ce128e2cae4a6c7cef04222d3a59aa543c7f252bd"
+  },
+  {
+    "file": "catalog/ASC5/IDENT_ARGUMENTS.json",
+    "bytes": 1124,
+    "sha256": "a33b17e843f5d629e6c805b5c48b481a4ecd08b8dcab5f7563d2ae9fe449c8ef"
+  },
+  {
+    "file": "catalog/ASC5/IDENT_JOBCOMMENTS.json",
+    "bytes": 1242,
+    "sha256": "53c9d63e4a0cdb4fcd92e81057859681158c319761d78a4a45e04fba9376811f"
+  },
+  {
+    "file": "catalog/ASC5/IDENT_RESULTS.json",
+    "bytes": 5665,
+    "sha256": "40c9ef16fd7cfa288c3f4adc87e16e0ea239721547cb040e5111298018782300"
+  },
+  {
+    "file": "catalog/ASC5/jobs.json",
+    "bytes": 4874,
+    "sha256": "4ced99bb947dd46faed97cc73e2e7d0f139d0b30c8dd0707d49d1aa95e206883"
+  },
+  {
+    "file": "catalog/ASCMK20/COD_LESEN_ARGUMENTS.json",
+    "bytes": 1137,
+    "sha256": "586483f01f996cf58455c326c6f7021f96ac636f06d2a5e67c22efc2638d0905"
+  },
+  {
+    "file": "catalog/ASCMK20/COD_LESEN_JOBCOMMENTS.json",
+    "bytes": 1255,
+    "sha256": "21808d9eec5031f4ee2371c3bb8989e8fdad951b479123cfd94639da7286e323"
+  },
+  {
+    "file": "catalog/ASCMK20/COD_LESEN_RESULTS.json",
+    "bytes": 7003,
+    "sha256": "acc2d301bc4cea884f28aa4257d27596a38f06cdfafed22f1b00d3d2824d6f7a"
+  },
+  {
+    "file": "catalog/ASCMK20/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1136,
+    "sha256": "3381d6ccac5cac5b89c93a25fcd98a4f9632baa2029220929566bc962326e085"
+  },
+  {
+    "file": "catalog/ASCMK20/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1263,
+    "sha256": "c78ab9307b9220965b51d2486849d316b018d229000531aec7677376f8d17008"
+  },
+  {
+    "file": "catalog/ASCMK20/FS_LESEN_RESULTS.json",
+    "bytes": 6352,
+    "sha256": "0ae4bf3fce7ea52ae9fbdb6e40ec63ac533712d70c6211c7a041abfe139f750d"
+  },
+  {
+    "file": "catalog/ASCMK20/HERSTELLDATEN_LESEN_ARGUMENTS.json",
+    "bytes": 1147,
+    "sha256": "1c5e652edb22ea32fadb20c3edfb719e302f1be711bf4e90af60eb533498e668"
+  },
+  {
+    "file": "catalog/ASCMK20/HERSTELLDATEN_LESEN_JOBCOMMENTS.json",
+    "bytes": 1267,
+    "sha256": "c242d63434b08d02a186910ec6cbd73c55533c1eea381a549bdfc5a33c46e6a8"
+  },
+  {
+    "file": "catalog/ASCMK20/HERSTELLDATEN_LESEN_RESULTS.json",
+    "bytes": 4935,
+    "sha256": "91e6a41d7c912233d9a409fb140d069763eda464fd30d0e3fbfa48b57bf579fa"
+  },
+  {
+    "file": "catalog/ASCMK20/IDENT_ARGUMENTS.json",
+    "bytes": 1133,
+    "sha256": "cafd2c126475b995cedcce7093b29cae9840921eddd90d1f2226c9998ce4c5d9"
+  },
+  {
+    "file": "catalog/ASCMK20/IDENT_JOBCOMMENTS.json",
+    "bytes": 1251,
+    "sha256": "75be5410e44def1b3f6492fc0494623d7627adde69018412fe9cfac402065b9c"
+  },
+  {
+    "file": "catalog/ASCMK20/IDENT_RESULTS.json",
+    "bytes": 4890,
+    "sha256": "0280ca01bbcb008a010d7ae9c2f5116e163cb02551f4ac3f48e8793ceac65a40"
+  },
+  {
+    "file": "catalog/ASCMK20/jobs.json",
+    "bytes": 4597,
+    "sha256": "7e6d87e809cfff3559ce406b7f86ae1792ac6daf7617ceb2d800bd4aee664aed"
+  },
+  {
+    "file": "catalog/ASCMK20/STATUS_IO_LESEN_ARGUMENTS.json",
+    "bytes": 1143,
+    "sha256": "8873d6719a80656e5e6addf36b14ce569a4a656920c9f5293a30e2da0e10b87c"
+  },
+  {
+    "file": "catalog/ASCMK20/STATUS_IO_LESEN_JOBCOMMENTS.json",
+    "bytes": 1261,
+    "sha256": "7acce7e9e6f7d96ec6871b1d06c71cfc462bfa3490eceafee0f67691af0626ff"
+  },
+  {
+    "file": "catalog/ASCMK20/STATUS_IO_LESEN_RESULTS.json",
+    "bytes": 3941,
+    "sha256": "468558cbf682673c67f2023f534c163ca4edabe78e1a3b7cb1a63973ac0428c1"
+  },
+  {
+    "file": "catalog/ASCMK20/STATUS_SPANNUNGSWERTE_LESEN_ARGUMENTS.json",
+    "bytes": 1155,
+    "sha256": "cbce9f7424020f03b853492a6d09c698970794830ea6600242f7b52e0d93f38d"
+  },
+  {
+    "file": "catalog/ASCMK20/STATUS_SPANNUNGSWERTE_LESEN_JOBCOMMENTS.json",
+    "bytes": 1294,
+    "sha256": "e384fbd0c9f6cf167771797a6ffdd3568428e34fda1708b0e2b0e6e24b3cb49f"
+  },
+  {
+    "file": "catalog/ASCMK20/STATUS_SPANNUNGSWERTE_LESEN_RESULTS.json",
+    "bytes": 4318,
+    "sha256": "65711c3e5e3ffde2c927aced33c9cb604fb01b2809e1e4b34861648cae0602d3"
+  },
+  {
+    "file": "catalog/BMS46DS0/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1139,
+    "sha256": "0fe3ecb8474caea70017c2d2d462832e4bd6dae974abcaf9bedff74f69cac8ef"
+  },
+  {
+    "file": "catalog/BMS46DS0/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1260,
+    "sha256": "65a8e0ee8f3ead0941471240f5c7eef4d595d1d4ed0bde520f6beef980923561"
+  },
+  {
+    "file": "catalog/BMS46DS0/FS_LESEN_RESULTS.json",
+    "bytes": 22234,
+    "sha256": "c0dc6ef23feb62b236cc8f688b247dcf3aea0f7c28bb064948db99a48710d0b1"
+  },
+  {
+    "file": "catalog/BMS46DS0/IDENT_ARGUMENTS.json",
+    "bytes": 1136,
+    "sha256": "582475d3805872660bb625dee8fb3bfb5fc87ac4c0c00c3370ba8189ec8fe5de"
+  },
+  {
+    "file": "catalog/BMS46DS0/IDENT_JOBCOMMENTS.json",
+    "bytes": 1249,
+    "sha256": "1ebc422d4a9d898a413f4d4fec4f742c2177cc98728daa328635aa236e92f827"
+  },
+  {
+    "file": "catalog/BMS46DS0/IDENT_RESULTS.json",
+    "bytes": 6712,
+    "sha256": "eb14824364afe6337ebbb751f93a32c0146a34da2c015ed362e976b1ee53b0f5"
+  },
+  {
+    "file": "catalog/BMS46DS0/jobs.json",
+    "bytes": 10883,
+    "sha256": "36c3af11c3f06363dacc8f63a698ee1541607018839cd6bc9f2e4531c222a84d"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_DIGITAL_ARGUMENTS.json",
+    "bytes": 1145,
+    "sha256": "757a9825502ec0868cdb81844a1f42939c1e1d04ea4e896faaedd21ff75b4530"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_DIGITAL_JOBCOMMENTS.json",
+    "bytes": 1259,
+    "sha256": "bc817810ef4988a24929d44ae6eb6900120af65f4abf2a93603628ea7cd9a39b"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_DIGITAL_RESULTS.json",
+    "bytes": 12488,
+    "sha256": "41b84907913ddc9bfa50882989c2839642ec9a5fcf7abd5b72a845b768c41200"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_DK_ADAPTION_ARGUMENTS.json",
+    "bytes": 1149,
+    "sha256": "4d2201984bd7464fc471f7fd3c5cf141d57fdb1ab42ecff40d7eeadac291214e"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_DK_ADAPTION_JOBCOMMENTS.json",
+    "bytes": 1287,
+    "sha256": "9d4430ba5475286628c89e5dfaaabc32023610f959a73fb104b7addb7faef33f"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_DK_ADAPTION_RESULTS.json",
+    "bytes": 1962,
+    "sha256": "5e62e0c7d9f60630c1d198b8b0d451eff343662a75207e9263c6d3183a22b480"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_DKP_SPANNUNG_ARGUMENTS.json",
+    "bytes": 1150,
+    "sha256": "7546689f148ab3dbdee2182b1280b2b61af7ad4facc602e308ec1305e4358498"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_DKP_SPANNUNG_JOBCOMMENTS.json",
+    "bytes": 1274,
+    "sha256": "99cb31722b87b1ab4f9b91200b4b5d6431ede5cab7fd63daf69d1a9cd57dd52e"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_DKP_SPANNUNG_RESULTS.json",
+    "bytes": 1974,
+    "sha256": "c5d5f47a475ac0d11baa62136951869778b51812512bf5e7f80282fa80c667a5"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_KL15_SPANNUNG_ARGUMENTS.json",
+    "bytes": 1151,
+    "sha256": "27ed577ee455d76a591efd4d5a76dc3d778fa1844eebbc1009be92de17fa1075"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_KL15_SPANNUNG_JOBCOMMENTS.json",
+    "bytes": 1267,
+    "sha256": "47214f11260ba48bb98503b5c8190e70901910d8f987e876e5403e2c5ef09f18"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_KL15_SPANNUNG_RESULTS.json",
+    "bytes": 1968,
+    "sha256": "0e250017d08708f4a51f755b29d975493c3761c061fbca79be509bfa95f45b70"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_LL_ADAPTION_ARGUMENTS.json",
+    "bytes": 1149,
+    "sha256": "a647971d5c2476870fe26d162df183ea8eb3adc2c2da4c604b6f51a98dd0b7c9"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_LL_ADAPTION_JOBCOMMENTS.json",
+    "bytes": 1261,
+    "sha256": "f94a1abac078e098f60d287bd98db61f585c539608fe203d71afe1c797ac8bb4"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_LL_ADAPTION_RESULTS.json",
+    "bytes": 1967,
+    "sha256": "0db6e43b29f7dc8b7ba53d1d9661a5b8c4ac75b1ad69dc5de5399224a908c5a0"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_LMM_SPANNUNG_ARGUMENTS.json",
+    "bytes": 1150,
+    "sha256": "57b94401211ff63f4d68be7d335d7cdbd537a06ec0f6b3ae4bf7c25bbb4626f1"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_LMM_SPANNUNG_JOBCOMMENTS.json",
+    "bytes": 1266,
+    "sha256": "cb5a8245650b3f13afc6e0b1626638f75cfc06c5005b801f9fb853c5a311d72a"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_LMM_SPANNUNG_RESULTS.json",
+    "bytes": 1965,
+    "sha256": "a4f98843849ce32273b84aaa9213da7cabdc43c1de2f090c40b5f08dcb58c741"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_MOTORDREHZAHL_ARGUMENTS.json",
+    "bytes": 1151,
+    "sha256": "987c939d4495cd5dd49d59e460c5f2d7289267ed4556efdad1107a361f877a99"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_MOTORDREHZAHL_JOBCOMMENTS.json",
+    "bytes": 1266,
+    "sha256": "46afc7658a46d16c2858e4082820efb7482a73ce498a2123b55e4aaea9bea8aa"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_MOTORDREHZAHL_RESULTS.json",
+    "bytes": 2257,
+    "sha256": "7e8880296e722b1176714bbc45f2e95bdb22f81674b48ca6d3e34f44390d83a3"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_MOTORTEMPERATUR_ARGUMENTS.json",
+    "bytes": 1153,
+    "sha256": "faffe3c7590215b0fde70ba01d52f488f141513b0d63a0a7269efed169cbb32f"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_MOTORTEMPERATUR_JOBCOMMENTS.json",
+    "bytes": 1270,
+    "sha256": "fd203e93746ffb34b0ebf3838d3c99889e186c200dcc9f102f837cfd07820443"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_MOTORTEMPERATUR_RESULTS.json",
+    "bytes": 2271,
+    "sha256": "fd35a421c4318412187f29509eac06be0e1dbdf2dc01f45f81d7173f178303df"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_TE_ADAPTION_ARGUMENTS.json",
+    "bytes": 1149,
+    "sha256": "1813ac4fd8ab84e9b57e9ca2e88c8756c6ac0e73febfce10072cd3a47f35f7ee"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_TE_ADAPTION_JOBCOMMENTS.json",
+    "bytes": 1274,
+    "sha256": "4bd908e61df4a784a68aa3e1358e8163e95006d6d7de19b49880a1b77dd392d2"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_TE_ADAPTION_RESULTS.json",
+    "bytes": 1960,
+    "sha256": "be6600378bb0bec3ef2bc56bd393a8eccf241f4eed1a8a9648dd4962ec4576b9"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_UBATT_ARGUMENTS.json",
+    "bytes": 1143,
+    "sha256": "aa579bd92c3b9cc30cc3c5dd11fb3865d6c4bee8779592c93e90a661258ca824"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_UBATT_JOBCOMMENTS.json",
+    "bytes": 1261,
+    "sha256": "160e144b5f0dcff3b20bbaf4576ba87c063c5c20a60bd01173dd56d3a4ecee3e"
+  },
+  {
+    "file": "catalog/BMS46DS0/STATUS_UBATT_RESULTS.json",
+    "bytes": 2230,
+    "sha256": "1c33f73483d43340225694bb141fd29995f54a5049090848ebab798cc631c6be"
+  },
+  {
+    "file": "catalog/BMS46DS1/AIF_LESEN_ARGUMENTS.json",
+    "bytes": 1140,
+    "sha256": "ab70194cec3da8d6384bf5c0d9a16144e710c710a96b523592f5cf1e6816fca9"
+  },
+  {
+    "file": "catalog/BMS46DS1/AIF_LESEN_JOBCOMMENTS.json",
+    "bytes": 1266,
+    "sha256": "a2c291c23f01a056171e70162c92a103b9aab560f232539a1e71deeadc04ae0a"
+  },
+  {
+    "file": "catalog/BMS46DS1/AIF_LESEN_RESULTS.json",
+    "bytes": 4101,
+    "sha256": "f7c98675eb07b31d546ceb0509578d3917a8bf369cd101e65575a6c6118d573c"
+  },
+  {
+    "file": "catalog/BMS46DS1/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1139,
+    "sha256": "daed4a2bea000bb7bd2a3791547268e88820da651bef88cf0697c4c242d00d74"
+  },
+  {
+    "file": "catalog/BMS46DS1/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1260,
+    "sha256": "824733e4baf6cf8791388f508c272d3075227581ddf88c05cf9628ad1aefe22a"
+  },
+  {
+    "file": "catalog/BMS46DS1/FS_LESEN_RESULTS.json",
+    "bytes": 22561,
+    "sha256": "7a000fb47292dec57e429a2a807ba978cb341c562b1e2a85b47a8c3003b51bf2"
+  },
+  {
+    "file": "catalog/BMS46DS1/IDENT_ARGUMENTS.json",
+    "bytes": 1136,
+    "sha256": "9094888a79329bcdd3c5f3c0e47aaf17b4ef72cc475d51b55d8fa9e8ba1c0bf3"
+  },
+  {
+    "file": "catalog/BMS46DS1/IDENT_JOBCOMMENTS.json",
+    "bytes": 1249,
+    "sha256": "4e4f96a31edb05fd6713a8a24e3d0547a50d5909b268f360c597ca37e20ddda7"
+  },
+  {
+    "file": "catalog/BMS46DS1/IDENT_RESULTS.json",
+    "bytes": 6712,
+    "sha256": "ad6e122d820770e3a7bd5892b71c2de9a673610ac9a3f8126323722174edb919"
+  },
+  {
+    "file": "catalog/BMS46DS1/jobs.json",
+    "bytes": 11915,
+    "sha256": "8ffaf1f157b3403ad192b6fe54c89a3965b563bad96b94e90926cc163fab15b6"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_AN_LUFTTEMPERATUR_ARGUMENTS.json",
+    "bytes": 1155,
+    "sha256": "a50fda6ef5456de69fbceb911a590c38d0442235824c874f61f9cb8af4ac487f"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_AN_LUFTTEMPERATUR_JOBCOMMENTS.json",
+    "bytes": 1277,
+    "sha256": "93530f21c03404c3e5d8f6f492498f641a63870752a59e0ba422f54c78056ea9"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_AN_LUFTTEMPERATUR_RESULTS.json",
+    "bytes": 2280,
+    "sha256": "508e7d78676be8a5f070fef6d2750a6ac1027eed01d8226a13c50d76e717bf75"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DIGITAL_ARGUMENTS.json",
+    "bytes": 1145,
+    "sha256": "271d1ea1cd94ae279318fdfbd38b81c158cf327ecfe6844b542bd4a351506382"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DIGITAL_JOBCOMMENTS.json",
+    "bytes": 1260,
+    "sha256": "8ecd632ca8908869bf93d1d5f8892390fd9cb715d82fd454ae0a1cb854d42e75"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DIGITAL_RESULTS.json",
+    "bytes": 13646,
+    "sha256": "ee32820c50da44eeccb6f691cae6eed055c92031f1901189f4c2ce645142a835"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DK_ADAPTION_ARGUMENTS.json",
+    "bytes": 1149,
+    "sha256": "15b7b340837554294fb906a1b96183e3f87aae49e586b8c7b39b7ec07ed39108"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DK_ADAPTION_JOBCOMMENTS.json",
+    "bytes": 1286,
+    "sha256": "1b54c955edfe0c3e1f4ac53612debcada0fc885723aa0d197096b5ebe2512dd2"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DK_ADAPTION_RESULTS.json",
+    "bytes": 1962,
+    "sha256": "a507e6d4fb54f2f9595795a33002a4c3cd2dc1df11a6894e84d354d27fb25b6f"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DKP_SPANNUNG_ARGUMENTS.json",
+    "bytes": 1150,
+    "sha256": "9da79dca05e26b49ec0c060c8db617a4bfce4e1ccf27da17692e651f0653709f"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DKP_SPANNUNG_JOBCOMMENTS.json",
+    "bytes": 1274,
+    "sha256": "ee7e7b777786d75e616b8b64bdf62660e70d1e2996216dddf7b5a5915a467fe0"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DKP_SPANNUNG_RESULTS.json",
+    "bytes": 1974,
+    "sha256": "d45f588e5db2c5ef16a4a12e664ae2ab83f672ddcc33ef734a138cde62884f8e"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DKP_WINKEL_ARGUMENTS.json",
+    "bytes": 1148,
+    "sha256": "055521329a536b246a897731cbdb94c615978068f825dbca4fa240c8ea1e5f57"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DKP_WINKEL_JOBCOMMENTS.json",
+    "bytes": 1270,
+    "sha256": "b8668959e83e755baa014684396d63d620b74477aac95a564a838688b0003b05"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_DKP_WINKEL_RESULTS.json",
+    "bytes": 2484,
+    "sha256": "d3f87276668d5b8a09930fa20e20941793b241dcb07aaba46fde5a35910d3554"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_EINSPRITZZEIT_ARGUMENTS.json",
+    "bytes": 1151,
+    "sha256": "8c90cbbd3a38cbcc5ccddf59326d5601553b784fe6119f8f6a1d75d3a6d53e8c"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_EINSPRITZZEIT_JOBCOMMENTS.json",
+    "bytes": 1283,
+    "sha256": "db0ebcd20e006813314e665ca44c46d4a045360ef43947c2278819585d63eed8"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_EINSPRITZZEIT_RESULTS.json",
+    "bytes": 1970,
+    "sha256": "8f1b56f8b8b3bafe0f52daa3247ef2054da0230b830c091f8c81b8d1a484512c"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_KL15_SPANNUNG_ARGUMENTS.json",
+    "bytes": 1151,
+    "sha256": "d226351ff5b943ba23ee6ae985ad65b6eabc0af0f3b4670dae1e630c36ca968d"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_KL15_SPANNUNG_JOBCOMMENTS.json",
+    "bytes": 1267,
+    "sha256": "1fcae61f2a99a2203d32c9c4a54d75e5f0111d060d9a9c522103178bfbe4937d"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_KL15_SPANNUNG_RESULTS.json",
+    "bytes": 1968,
+    "sha256": "07ca7b81f96b04fc5b2ba87c90b3f2935fac7750013dfa97c7b382eecb8c4316"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LAMBDA_ADD_1_ARGUMENTS.json",
+    "bytes": 1150,
+    "sha256": "ec91ba1ec546e869871b5cbcb86dc22aceb07c3c73ef07fd5696218f3c6b5c95"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LAMBDA_ADD_1_JOBCOMMENTS.json",
+    "bytes": 1276,
+    "sha256": "6980b4c3e20686b3806cb443eb7a6b1ea21479f49c332c3dbaee85cd231c18c0"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LAMBDA_ADD_1_RESULTS.json",
+    "bytes": 1989,
+    "sha256": "e907b88f5322d8861fd78e7190595d2ebee3aac20bb54b03549d17b2b4d42f7d"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LAMBDA_INTEGRATOR_1_ARGUMENTS.json",
+    "bytes": 1157,
+    "sha256": "7fa5fe505d5d070a9e78f63bf1df84cc8ebe3dbe27d318ccd6f2b163db0b556b"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LAMBDA_INTEGRATOR_1_JOBCOMMENTS.json",
+    "bytes": 1276,
+    "sha256": "ff16998286a18f3c44bd9460d3b9ee89b046b451dc358ec628b1b3c1a679dc7e"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LAMBDA_INTEGRATOR_1_RESULTS.json",
+    "bytes": 1996,
+    "sha256": "6c5cad140acd5d2ea0e9ccb601090de9440af17893f31da7386556b44a414f4f"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LAMBDA_MUL_1_ARGUMENTS.json",
+    "bytes": 1150,
+    "sha256": "aaf5cdf9a1300faf7869f8897e85749ca376ca9ff51f3886b0715443eddb17d8"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LAMBDA_MUL_1_JOBCOMMENTS.json",
+    "bytes": 1282,
+    "sha256": "5014e694664633810fb79386ccc1f1e23a30bdf8c5eed310fdb3dc9f6caad020"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LAMBDA_MUL_1_RESULTS.json",
+    "bytes": 2001,
+    "sha256": "64837dabb2a4c9c5e36a74355e92343f5899334a2aa995b432af0eb4740be81a"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LL_ADAPTION_ARGUMENTS.json",
+    "bytes": 1149,
+    "sha256": "4880a8fb265129e0e027cd2c5857b6ada50d94392f0338a63f2af42c18a83dfb"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LL_ADAPTION_JOBCOMMENTS.json",
+    "bytes": 1260,
+    "sha256": "23736b597ce7170cf117a5be16107bad6297b7f2f27dbedab96312b590c8aa53"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LL_ADAPTION_RESULTS.json",
+    "bytes": 1967,
+    "sha256": "d5f63540da7d9e9cc84354e43fd64fc0b97c17153f2ed7d074c13899a576a859"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LMM_MASSE_ARGUMENTS.json",
+    "bytes": 1147,
+    "sha256": "c8a8882bbacff5f87b0ab760959600e9b9519ce94bcf53b18c5fe8a5d3408d1c"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LMM_MASSE_JOBCOMMENTS.json",
+    "bytes": 1255,
+    "sha256": "a54a8ae96327581881f300f8f3a698b6b7d0f7535dbabb7b17ccf07c8f66b3ba"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LMM_MASSE_RESULTS.json",
+    "bytes": 1952,
+    "sha256": "89f182bafb16e4a3bf73eaf91f946911c89caa4e6e21db8688a8f4d56235ed05"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LMM_SPANNUNG_ARGUMENTS.json",
+    "bytes": 1150,
+    "sha256": "d65e2ea32cca5d32054d77cdf727cfc4ed751866602ed1e066f83f3a92c56a95"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LMM_SPANNUNG_JOBCOMMENTS.json",
+    "bytes": 1266,
+    "sha256": "e827074482bd2d239a8f2089a7d1c7a9acf5cb759837dbf541559c955622f2dd"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LMM_SPANNUNG_RESULTS.json",
+    "bytes": 1965,
+    "sha256": "32a5fb03a11f4db80b70ada1649dd34fd72f6df6fa41e1b96f9d196464b7732f"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LS_NKAT_SIGNAL_1_ARGUMENTS.json",
+    "bytes": 1154,
+    "sha256": "20f9f0ee647c13660949bc95084ab278f52a8c05ab32f99f106b2c6376ee6967"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LS_NKAT_SIGNAL_1_JOBCOMMENTS.json",
+    "bytes": 1284,
+    "sha256": "3327c8fcf93c3cfa47fee732bdd3b22f960a9acf304f0bfe605e415c81fc1df9"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LS_NKAT_SIGNAL_1_RESULTS.json",
+    "bytes": 1945,
+    "sha256": "cbe684c48b2b021de9cc88d777c0455fa8914d7d014b977ea476d0d1980f967d"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LS_VKAT_SIGNAL_1_ARGUMENTS.json",
+    "bytes": 1154,
+    "sha256": "a856a956c2db9898f691c5f27dca2e942cbcbf8bc8f024f8aaebb2b091752117"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LS_VKAT_SIGNAL_1_JOBCOMMENTS.json",
+    "bytes": 1275,
+    "sha256": "536887e3aea06ed0dd8e530fed30b919e11ca73650ffdcf1c5d35ac7415c49dc"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_LS_VKAT_SIGNAL_1_RESULTS.json",
+    "bytes": 1944,
+    "sha256": "db00dbe0c17c149073c0a07e90ba47b602c9cd68cdc9d335754de731680685bd"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_MOTORDREHZAHL_ARGUMENTS.json",
+    "bytes": 1151,
+    "sha256": "d461d87710eb81c28c1ca0766831e6481a2f3df1cab8d463c6a01321c5854f20"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_MOTORDREHZAHL_JOBCOMMENTS.json",
+    "bytes": 1266,
+    "sha256": "84c6c07182b9f8d731f9af327f75ce7369f7f1d1cca0b86ace7c65c3adc403ac"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_MOTORDREHZAHL_RESULTS.json",
+    "bytes": 2257,
+    "sha256": "e8132ba59b8d54cd4e3f57f11d0a6284d190fec52e35839601c134e21cc97bda"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_MOTORTEMPERATUR_ARGUMENTS.json",
+    "bytes": 1153,
+    "sha256": "be82ca9c9ecaae3fb7c560272c9717eb19320b7fd975424bdeb517da084984e3"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_MOTORTEMPERATUR_JOBCOMMENTS.json",
+    "bytes": 1270,
+    "sha256": "cc98c8f16a8a038720f3f500292a977ae7eb9ed15c57ca3b8654462f25803668"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_MOTORTEMPERATUR_RESULTS.json",
+    "bytes": 2271,
+    "sha256": "cc42120a99e1a4b0f1ac98d2b0f27f61769cfd3abc34f97c35c345b456393d09"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_TE_ADAPTION_ARGUMENTS.json",
+    "bytes": 1148,
+    "sha256": "e892eb53d3334359dba77ada29d2ca12de16806745f54bc39280532ddaf7e38c"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_TE_ADAPTION_JOBCOMMENTS.json",
+    "bytes": 1275,
+    "sha256": "016bc56f9079e72f669f1d0fc3228ced1b980163b3f4a0c060f11ad30f4b10fb"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_TE_ADAPTION_RESULTS.json",
+    "bytes": 1960,
+    "sha256": "16d21368d597f4549534c44e1dfddc70509178a8fe6c24c8239f92fafcb5c77d"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_UBATT_ARGUMENTS.json",
+    "bytes": 1143,
+    "sha256": "0916f049049cf8fbce0cc8407d0b42cb914331a3dd0bd15052b1129ee67cbd4a"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_UBATT_JOBCOMMENTS.json",
+    "bytes": 1261,
+    "sha256": "9ffc3f6ed4e729d00a894321339b707d4bff87becfa24c3032941f6e9046b6b2"
+  },
+  {
+    "file": "catalog/BMS46DS1/STATUS_UBATT_RESULTS.json",
+    "bytes": 2230,
+    "sha256": "caa9c78b862f97fc56eb8ec783158834fefbbf62b8bc7f1a163bb329122929fa"
+  },
+  {
+    "file": "catalog/C_EWS3/C_C_LESEN_ARGUMENTS.json",
+    "bytes": 1391,
+    "sha256": "7bb84bd2df97c9bc4a67adfaf176be7c32fd23ff72762e92a2bf7a5ac3a6a672"
+  },
+  {
+    "file": "catalog/C_EWS3/C_C_LESEN_JOBCOMMENTS.json",
+    "bytes": 1244,
+    "sha256": "d79cb49c9ef8851cdbd0d1e1bf2397e06f38b8c68b1b901055cd271e87abefc3"
+  },
+  {
+    "file": "catalog/C_EWS3/C_C_LESEN_RESULTS.json",
+    "bytes": 1661,
+    "sha256": "a38b4cc403477e1e73b9a141259775bcaa72dcce6dd423675a399218efb07770"
+  },
+  {
+    "file": "catalog/C_EWS3/C_FG_LESEN_ARGUMENTS.json",
+    "bytes": 1135,
+    "sha256": "1f7270c0d6e36d92bcce2a74f5358f0d1a96b157f526205998a1954b2a0fee45"
+  },
+  {
+    "file": "catalog/C_EWS3/C_FG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1270,
+    "sha256": "02bcaf94f4477ece5421d69334a22c4401233dcb6fb670eb1fa8c41baa1936e2"
+  },
+  {
+    "file": "catalog/C_EWS3/C_FG_LESEN_RESULTS.json",
+    "bytes": 1915,
+    "sha256": "9cc5488b9589ea8f425c6c42e783ac9032e05a4720035972288d76fd43fdb741"
+  },
+  {
+    "file": "catalog/C_EWS3/IDENT_ARGUMENTS.json",
+    "bytes": 1130,
+    "sha256": "f7b9107dc0cfd730f24f33fa32d584867a844657031daf8b33df7480816a4d12"
+  },
+  {
+    "file": "catalog/C_EWS3/IDENT_JOBCOMMENTS.json",
+    "bytes": 1244,
+    "sha256": "de7473575361b1e52551496078cb63f3d7e15a335500d19f92dfab87bdb86b53"
+  },
+  {
+    "file": "catalog/C_EWS3/IDENT_RESULTS.json",
+    "bytes": 4521,
+    "sha256": "cf93c6c7e01c6d16f29b461b405f7b733e078dd625bfa27fd97508355e0154df"
+  },
+  {
+    "file": "catalog/C_EWS3/jobs.json",
+    "bytes": 2472,
+    "sha256": "1c697db68c70869b5eed0e87479f2f8ff69f63e1fb13d69766cfd20df0f1fd3b"
+  },
+  {
+    "file": "catalog/C_EWS3/STATUS_LESEN_ARGUMENTS.json",
+    "bytes": 1137,
+    "sha256": "a29a78826e22544b3351ab13ccc2ee09d2e9832c941162611bfc9d8342d04378"
+  },
+  {
+    "file": "catalog/C_EWS3/STATUS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1243,
+    "sha256": "4ef42eafe44757a66c6d338b0801f3250dfd406e7ec5f1217afc0d58539ae669"
+  },
+  {
+    "file": "catalog/C_EWS3/STATUS_LESEN_RESULTS.json",
+    "bytes": 10761,
+    "sha256": "843db092c7e0df0db964ab6bf01b863eac7d94714d46073e1753e9dbfa9213a4"
+  },
+  {
+    "file": "catalog/C_GM5/C_C_LESEN_ARGUMENTS.json",
+    "bytes": 1388,
+    "sha256": "b1b0c0220067043a9c70330a201ac50051ba28bb368f7d58774e206099a01f30"
+  },
+  {
+    "file": "catalog/C_GM5/C_C_LESEN_JOBCOMMENTS.json",
+    "bytes": 1241,
+    "sha256": "88a1be34139849f14f0704723ec45c52b3a51a798ad1d9acd5f1991c685f393e"
+  },
+  {
+    "file": "catalog/C_GM5/C_C_LESEN_RESULTS.json",
+    "bytes": 1658,
+    "sha256": "616f3d65a465530f06248295743f77c7ec90ee206cf12db7b85a90e3126ebff6"
+  },
+  {
+    "file": "catalog/C_GM5/C_FG_LESEN_ARGUMENTS.json",
+    "bytes": 1132,
+    "sha256": "568d3d1bc761de99a0330636f6c522cd05be1ab2d13c03ed44b660c03f96d88c"
+  },
+  {
+    "file": "catalog/C_GM5/C_FG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1284,
+    "sha256": "79483b0b6b63d14d3f5f67f64ec493093915586cbc2ada3e81d454a88341d2ca"
+  },
+  {
+    "file": "catalog/C_GM5/C_FG_LESEN_RESULTS.json",
+    "bytes": 1912,
+    "sha256": "d07fc8420714f6e5a4e85bd2edbb5137998e42f783a0e478a90d3ed810a1b740"
+  },
+  {
+    "file": "catalog/C_GM5/IDENT_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "d54af96a18da78934f3e11567b2d45c840d879e57a52fb432df1fddeee96b716"
+  },
+  {
+    "file": "catalog/C_GM5/IDENT_JOBCOMMENTS.json",
+    "bytes": 1241,
+    "sha256": "f9827b6ccac74c6b9c0713953e8438622605a510b122444373c4b33591fe71ed"
+  },
+  {
+    "file": "catalog/C_GM5/IDENT_RESULTS.json",
+    "bytes": 4518,
+    "sha256": "121e560baeb7dea0954bd4b9dba12f863a4440bea33ae905d370aa00be6e208b"
+  },
+  {
+    "file": "catalog/C_GM5/jobs.json",
+    "bytes": 2179,
+    "sha256": "c0cfbb8983cc15b1fecd58b3d93349c11cbd6f84e0e9fdac66fad8dae6151a18"
+  },
+  {
+    "file": "catalog/C_GM5/STATUS_DIGITAL_ARGUMENTS.json",
+    "bytes": 1136,
+    "sha256": "9b70a3f0db55e7c86d306d5148ad38a824dcd237ae099b4f480a943b042db62c"
+  },
+  {
+    "file": "catalog/C_GM5/STATUS_DIGITAL_JOBCOMMENTS.json",
+    "bytes": 1635,
+    "sha256": "102251b254a41fef6fd55a685d3fcb0c2d2a5326c9d12191ec9aadcebacc440a"
+  },
+  {
+    "file": "catalog/C_GM5/STATUS_DIGITAL_RESULTS.json",
+    "bytes": 46069,
+    "sha256": "18aaaee63315121fcdd67a87fb7bbb7f665b1479dad4d8be1c3bf34ec3399101"
+  },
+  {
+    "file": "catalog/C_GM5/STATUS_KEY_MEMORY_ARGUMENTS.json",
+    "bytes": 1139,
+    "sha256": "d053d5ce675473a0a4e852e197b57adac2ff994717fa3daec1127f3c71d60870"
+  },
+  {
+    "file": "catalog/C_GM5/STATUS_KEY_MEMORY_JOBCOMMENTS.json",
+    "bytes": 1379,
+    "sha256": "1ad553d9965fc08b1cc36d5808ae8624e41121eb24dc0f07f524fa7dc75a54c9"
+  },
+  {
+    "file": "catalog/C_GM5/STATUS_KEY_MEMORY_RESULTS.json",
+    "bytes": 2193,
+    "sha256": "aa59a1173f86d2c0c662405948ae3848a9dcbeebb380ebcb2872c5600e59d286"
+  },
+  {
+    "file": "catalog/C_IHK/C_C_LESEN_ARGUMENTS.json",
+    "bytes": 1388,
+    "sha256": "9876c039446fe031dd7258d2584fbcd8cc55e76f513175bdde63b234c434f535"
+  },
+  {
+    "file": "catalog/C_IHK/C_C_LESEN_JOBCOMMENTS.json",
+    "bytes": 1241,
+    "sha256": "15cf6c4d5ddf17316753bab58737d999acb19fc0d5fd0190637eb97ec253fe53"
+  },
+  {
+    "file": "catalog/C_IHK/C_C_LESEN_RESULTS.json",
+    "bytes": 1658,
+    "sha256": "87620e16e103478a5e3e3a130f85b24609306495ee00da3757368d3db98400d9"
+  },
+  {
+    "file": "catalog/C_IHK/C_FG_LESEN_ARGUMENTS.json",
+    "bytes": 1132,
+    "sha256": "97934c23305b0c59bcdfc7c02daca9a528fb0363ddf07c0de2005a15c30a0971"
+  },
+  {
+    "file": "catalog/C_IHK/C_FG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1284,
+    "sha256": "47ec7b81e78a4e2c3632c69c1274175eff4f228f179cb4e2641428644a0962f5"
+  },
+  {
+    "file": "catalog/C_IHK/C_FG_LESEN_RESULTS.json",
+    "bytes": 1912,
+    "sha256": "02947f62489d7068e0dfcd48fb8214562886c4475df7ef6e12f5664930138eb6"
+  },
+  {
+    "file": "catalog/C_IHK/IDENT_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "9894d3b55925df25ce20fc0aef30ebfc0ac19c6560796e976974df63ee349352"
+  },
+  {
+    "file": "catalog/C_IHK/IDENT_JOBCOMMENTS.json",
+    "bytes": 1234,
+    "sha256": "b3e34a0efb442f3d39e019b2ce07ef790e517e5b81bc490171044a36720f159c"
+  },
+  {
+    "file": "catalog/C_IHK/IDENT_RESULTS.json",
+    "bytes": 4320,
+    "sha256": "ce03bdff361dd39802c4ac25686bc9358b521258d710c67204d77d7fbf4552e5"
+  },
+  {
+    "file": "catalog/C_IHK/jobs.json",
+    "bytes": 2170,
+    "sha256": "e07360007e09d17a6b1e1de9959a97794fc40a681be7c2dd7753e1af282ed42c"
+  },
+  {
+    "file": "catalog/C_KMB46/C_FG_LESEN_ARGUMENTS.json",
+    "bytes": 1138,
+    "sha256": "63aeeb109a22c3c0e1663b8c561389dce6f95afae10b112e801de5315d6aa7f5"
+  },
+  {
+    "file": "catalog/C_KMB46/C_FG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1261,
+    "sha256": "6bcc61cca1d98e64a4d1c1c9ff8461cb9f2def8be59123a6f6c2b4aeff8e443a"
+  },
+  {
+    "file": "catalog/C_KMB46/C_FG_LESEN_RESULTS.json",
+    "bytes": 1928,
+    "sha256": "9f484c2d7dc21f6273fce1b3587d71c67c2309b4b8109151e3efbd7c338f5e16"
+  },
+  {
+    "file": "catalog/C_KMB46/IDENT_ARGUMENTS.json",
+    "bytes": 1133,
+    "sha256": "a2f39bc12b3a72a080d465df7d19ca46da469bcbe03df775b4a95b2eb5f19869"
+  },
+  {
+    "file": "catalog/C_KMB46/IDENT_JOBCOMMENTS.json",
+    "bytes": 1243,
+    "sha256": "376c08597660b5d7d3ea7e2642f4afc5528288912e10611fc83d50034bf16465"
+  },
+  {
+    "file": "catalog/C_KMB46/IDENT_RESULTS.json",
+    "bytes": 4565,
+    "sha256": "069fb1a697440e8e3413cd09ddfa0dee8643872dd7f4e87f8035cc0148a5312b"
+  },
+  {
+    "file": "catalog/C_KMB46/jobs.json",
+    "bytes": 3294,
+    "sha256": "d17870f080687fff4b62f5b5446a0ea82fb4496982ea0cfce038ddbbed3bf7cb"
+  },
+  {
+    "file": "catalog/C_LSZ/C_C_LESEN_ARGUMENTS.json",
+    "bytes": 1388,
+    "sha256": "c3caefcd5054c49f6fb46021ef03db6d4bf2830ecbf364d284fb2aafcfc2a723"
+  },
+  {
+    "file": "catalog/C_LSZ/C_C_LESEN_JOBCOMMENTS.json",
+    "bytes": 1241,
+    "sha256": "082a5dcbbcad918cc64f630672ec66ee330eb76cc6257651e1c4f8fc6debf274"
+  },
+  {
+    "file": "catalog/C_LSZ/C_C_LESEN_RESULTS.json",
+    "bytes": 1658,
+    "sha256": "0b21956c2b049f955d54410c630b4b4e17dbe68c7542caa465d71c75993c8a45"
+  },
+  {
+    "file": "catalog/C_LSZ/C_FG_LESEN_ARGUMENTS.json",
+    "bytes": 1132,
+    "sha256": "bbe13509da47751d62f5ce687e3afd6e47cbe9fec107f99e9ca6171c03eb93d4"
+  },
+  {
+    "file": "catalog/C_LSZ/C_FG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1247,
+    "sha256": "604caeaddcf89a769b0183fdce599e3d241b18243739ce775bc12b0d007ea16b"
+  },
+  {
+    "file": "catalog/C_LSZ/C_FG_LESEN_RESULTS.json",
+    "bytes": 1658,
+    "sha256": "82fd8e052242f70a6aa8619c8f4f8cee960d4b1d31b7fae2b81f9106d31b6246"
+  },
+  {
+    "file": "catalog/C_LSZ/IDENT_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "3de65a42febbe6435c29dbff12709e1ce06979c3091d134dc6f408974a2f2e51"
+  },
+  {
+    "file": "catalog/C_LSZ/IDENT_JOBCOMMENTS.json",
+    "bytes": 1237,
+    "sha256": "4a6e05df717c1c184d2e624422a233e1a34d86a5092e712523ef2ba0c953917a"
+  },
+  {
+    "file": "catalog/C_LSZ/IDENT_RESULTS.json",
+    "bytes": 4021,
+    "sha256": "aa32824fd597049ecce3c1065e550a3796846014ea777ddf0673510bff76770b"
+  },
+  {
+    "file": "catalog/C_LSZ/jobs.json",
+    "bytes": 1965,
+    "sha256": "77ee4d994e08b4a21c149b17c33622fa30ea7a096d77636f40288dfffaa8fa20"
+  },
+  {
+    "file": "catalog/C_MRS3/C_C_LESEN_ARGUMENTS.json",
+    "bytes": 1391,
+    "sha256": "3595a09a9555f9126fc109ab7a9ce0772f71e0ca88a3271f6cdfd96899a6c0e7"
+  },
+  {
+    "file": "catalog/C_MRS3/C_C_LESEN_JOBCOMMENTS.json",
+    "bytes": 1244,
+    "sha256": "b834b9b8b0eb001ef4632ab965e03931ec241a124f74b10da02944b639ef9437"
+  },
+  {
+    "file": "catalog/C_MRS3/C_C_LESEN_RESULTS.json",
+    "bytes": 1661,
+    "sha256": "c35543c2fe1a5622d70cfd8c0ac9e2c2c3c278c68ec21354558cfda7d6dfd82f"
+  },
+  {
+    "file": "catalog/C_MRS3/IDENT_ARGUMENTS.json",
+    "bytes": 1130,
+    "sha256": "e49ada63b14c2cb897413e24646d364a88054fcbc332ad5dcc0123b9cd132083"
+  },
+  {
+    "file": "catalog/C_MRS3/IDENT_JOBCOMMENTS.json",
+    "bytes": 1252,
+    "sha256": "52bcbb3230bbe2fd2a8d42419aa85ad660612ff81f92448f766683fc2b1b3c6a"
+  },
+  {
+    "file": "catalog/C_MRS3/IDENT_RESULTS.json",
+    "bytes": 4061,
+    "sha256": "64d60cab2779abfad3150e21efb02fe4f7e0a8bf1d9b7fd7ca265549c6cbef01"
+  },
+  {
+    "file": "catalog/C_MRS3/jobs.json",
+    "bytes": 2390,
+    "sha256": "c3ee5a9d24268ad14229f2fbbbd5c6ea1f49c383a67cf29fd2998edc19eae82f"
+  },
+  {
+    "file": "catalog/C_SHD/C_C_LESEN_ARGUMENTS.json",
+    "bytes": 1388,
+    "sha256": "60ed7227a1c97547bc064c5d3778bc648b2a5265cc414cd59cf5b5e988b641cd"
+  },
+  {
+    "file": "catalog/C_SHD/C_C_LESEN_JOBCOMMENTS.json",
+    "bytes": 1241,
+    "sha256": "96e3ab43c23aa08cdb5c29850a61126cfff56dcee5214bb84047ed156032f029"
+  },
+  {
+    "file": "catalog/C_SHD/C_C_LESEN_RESULTS.json",
+    "bytes": 1658,
+    "sha256": "362c428f5d68be052b3759c017c0e84507be60e0a34e1eda8a42b1cab5e26e26"
+  },
+  {
+    "file": "catalog/C_SHD/C_FG_LESEN_ARGUMENTS.json",
+    "bytes": 1132,
+    "sha256": "a24ab9dd857ee71d64d7313b8dff99718d91ed893bd9ad87cce9c832f48be37e"
+  },
+  {
+    "file": "catalog/C_SHD/C_FG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1284,
+    "sha256": "962882754612efd23dce7229e490b4a908aa179d78c96fbc61ff2744e89bcb1d"
+  },
+  {
+    "file": "catalog/C_SHD/C_FG_LESEN_RESULTS.json",
+    "bytes": 1912,
+    "sha256": "fd0bfc1fbbf481e6100121e6f5b86f507df0640d3debe928d6475eca10261478"
+  },
+  {
+    "file": "catalog/C_SHD/IDENT_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "9ad9c90316ab44d0a72fcd336e8bf9d98ab1fb9642ccf756140701d03353892d"
+  },
+  {
+    "file": "catalog/C_SHD/IDENT_JOBCOMMENTS.json",
+    "bytes": 1244,
+    "sha256": "a4a239ca60c6ccb1806510c826d690efbf363c284e1c14d9eb04f5fff83dfb6e"
+  },
+  {
+    "file": "catalog/C_SHD/IDENT_RESULTS.json",
+    "bytes": 4518,
+    "sha256": "162efade9f004b9b59df1d8b84ede80ef506364d08d64bfb0d8eace900458bf3"
+  },
+  {
+    "file": "catalog/C_SHD/jobs.json",
+    "bytes": 1970,
+    "sha256": "55564088c9e4e6719ed14fcf0dfa1629c53009d69858521e0ab8ed9ea6b88969"
+  },
+  {
+    "file": "catalog/EWS3/C_C_LESEN_ARGUMENTS.json",
+    "bytes": 1385,
+    "sha256": "dad5266fbd4419603b92bbce30507c9b1f830d9569609cafd156d3e726acf539"
+  },
+  {
+    "file": "catalog/EWS3/C_C_LESEN_JOBCOMMENTS.json",
+    "bytes": 1238,
+    "sha256": "eab10d1ca39f9d9697b82e9ab06a63424b5a9fbeb7fe925a1212cb11cdd49063"
+  },
+  {
+    "file": "catalog/EWS3/C_C_LESEN_RESULTS.json",
+    "bytes": 1655,
+    "sha256": "c4a0c2b671266e024acd6e08628b03dfd15c50dd2aeb6a179d8674f824853cbf"
+  },
+  {
+    "file": "catalog/EWS3/C_FG_LESEN_ARGUMENTS.json",
+    "bytes": 1129,
+    "sha256": "d2d67b328978aef433c429d86270063f81d20e1a41282378f50ef04bec489006"
+  },
+  {
+    "file": "catalog/EWS3/C_FG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1264,
+    "sha256": "94a897e009bfb441d1c743f970e4c226843ff87e8b96729b7bff5df7242bed91"
+  },
+  {
+    "file": "catalog/EWS3/C_FG_LESEN_RESULTS.json",
+    "bytes": 1909,
+    "sha256": "4caf5ecb8a821ca15d2922ef51727b1918e39e897dd0ef958881d5ee1f8ba22a"
+  },
+  {
+    "file": "catalog/EWS3/COD_LESEN_ARGUMENTS.json",
+    "bytes": 1128,
+    "sha256": "5747d9f6ec8a039494a2915262becb55ab5398b8270bb044299576a5ce363b03"
+  },
+  {
+    "file": "catalog/EWS3/COD_LESEN_JOBCOMMENTS.json",
+    "bytes": 1254,
+    "sha256": "e9b33798b2c97a093537cecf10511acfe40f707a0c5f0d0be2219b35ce7b0e58"
+  },
+  {
+    "file": "catalog/EWS3/COD_LESEN_RESULTS.json",
+    "bytes": 3904,
+    "sha256": "a60ae107d43c3028ccbf2ccb22ca23eb4bc8f0f006e0221464ac56cf6165c588"
+  },
+  {
+    "file": "catalog/EWS3/FGNR_LESEN_ARGUMENTS.json",
+    "bytes": 1129,
+    "sha256": "ce9dced99c23e29d0fd01f9b835baab15dd68ab7a63187c20aced822b1c9cb74"
+  },
+  {
+    "file": "catalog/EWS3/FGNR_LESEN_JOBCOMMENTS.json",
+    "bytes": 1264,
+    "sha256": "79ccd46ee2973afb8f6577d2512d613e9d1cad002df295f66f9c2b3be56cbf13"
+  },
+  {
+    "file": "catalog/EWS3/FGNR_LESEN_RESULTS.json",
+    "bytes": 2223,
+    "sha256": "38c2aec0ba43682528d64e345625ac8d02f741fed7d26e85b36fd6c19519f2a7"
+  },
+  {
+    "file": "catalog/EWS3/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "d6ce8c8c993278ed575931b57373d3523269bf8fc7fc0fced01cd6450145c53c"
+  },
+  {
+    "file": "catalog/EWS3/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1361,
+    "sha256": "66d3f1b220d5b71611f1bf0807a18a55a2806d959bdc6f75b1f7722e83066b9d"
+  },
+  {
+    "file": "catalog/EWS3/FS_LESEN_RESULTS.json",
+    "bytes": 4251,
+    "sha256": "860aa82dc82eaca6dcb69d621f54c722e5afe9dd4f0e1147bf4f3206bb8d1458"
+  },
+  {
+    "file": "catalog/EWS3/HERSTELLDATEN_LESEN_ARGUMENTS.json",
+    "bytes": 1138,
+    "sha256": "8a93619528267e845a6e034be0239f559fd7f9d2a454de3c632a34196527dbb4"
+  },
+  {
+    "file": "catalog/EWS3/HERSTELLDATEN_LESEN_JOBCOMMENTS.json",
+    "bytes": 1266,
+    "sha256": "d240f3f415339aeba520b64f2a0915a343108f8c8f95a65a7a2f215e4b9890d4"
+  },
+  {
+    "file": "catalog/EWS3/HERSTELLDATEN_LESEN_RESULTS.json",
+    "bytes": 2750,
+    "sha256": "312e1f4192b5e24764f9d66df0556250c6926b58f97279f3db700d6006301ac7"
+  },
+  {
+    "file": "catalog/EWS3/IDENT_ARGUMENTS.json",
+    "bytes": 1124,
+    "sha256": "f255f42012767e18eea76014e43e9317f25ae27c28e8725514dea031620d2d05"
+  },
+  {
+    "file": "catalog/EWS3/IDENT_JOBCOMMENTS.json",
+    "bytes": 1227,
+    "sha256": "30bb52ec67eb99ddb32e0fa19a64103e851cea539ff374f4204ae0a7e2316eb0"
+  },
+  {
+    "file": "catalog/EWS3/IDENT_RESULTS.json",
+    "bytes": 4317,
+    "sha256": "50183f5fbd01d14d8d8243fddcb783078c6b2990cf7c343cef50eb1dc0508782"
+  },
+  {
+    "file": "catalog/EWS3/jobs.json",
+    "bytes": 5793,
+    "sha256": "83b8cd0814a153949398e29ae99654965350d6cadff79ed84c4780f7fe81aa7a"
+  },
+  {
+    "file": "catalog/EWS3/STATUS_LESEN_ARGUMENTS.json",
+    "bytes": 1131,
+    "sha256": "eb6e32e8f3b4c661cfa9665f35d93f854158e2f43d9bc6c972826c73b5517d29"
+  },
+  {
+    "file": "catalog/EWS3/STATUS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1237,
+    "sha256": "78aea12c1063018e5576b2cbda5a46d0ae6e539a9285b3ea6ae48c2b44330cf6"
+  },
+  {
+    "file": "catalog/EWS3/STATUS_LESEN_RESULTS.json",
+    "bytes": 10743,
+    "sha256": "9bab0bb71582bb3813a6591411898b7a04080eae10d5211cd4b967a845ccbac9"
+  },
+  {
+    "file": "catalog/EWS3/ZCS_LESEN_ARGUMENTS.json",
+    "bytes": 1128,
+    "sha256": "dcc4d2e64228f76caacd61c5096b734791c9d9e40a68d9075e9daf42ee5aba18"
+  },
+  {
+    "file": "catalog/EWS3/ZCS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1274,
+    "sha256": "3707e570511940013fb79f91ecfc992e69d2423e77341045707c8285a269ce4c"
+  },
+  {
+    "file": "catalog/EWS3/ZCS_LESEN_RESULTS.json",
+    "bytes": 2999,
+    "sha256": "e08a50b1141f6a7b1dc6196a63896dcf29deb5d83d8a33b6a80925899c16e760"
+  },
+  {
+    "file": "catalog/IHKA46/CODIERUNG_LESEN_ARGUMENTS.json",
+    "bytes": 1140,
+    "sha256": "4eba61d385108e314249f8d5ca72ebca63b16f72cfbe782a7dd4e57348d919cf"
+  },
+  {
+    "file": "catalog/IHKA46/CODIERUNG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1257,
+    "sha256": "fdf7e191b28989b6bfea552f6352a29937abf4b03a1504c150376023456448b4"
+  },
+  {
+    "file": "catalog/IHKA46/CODIERUNG_LESEN_RESULTS.json",
+    "bytes": 6850,
+    "sha256": "bd602357a6506cd8c76644b9d10ba3709e0049c594d07ed63356e626597906c0"
+  },
+  {
+    "file": "catalog/IHKA46/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1133,
+    "sha256": "4aaac5c856c05c4d746932698a42cdb835797bc028da93b8104118741ea52677"
+  },
+  {
+    "file": "catalog/IHKA46/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1246,
+    "sha256": "ddfc356dee757ac64d8188e0625eac5328d69b96df7df747c37f56dc4f032e00"
+  },
+  {
+    "file": "catalog/IHKA46/FS_LESEN_RESULTS.json",
+    "bytes": 6310,
+    "sha256": "117fd8d0660e1b119ab45a11bad4090dee16aa582a6e45cb080f956baf522e93"
+  },
+  {
+    "file": "catalog/IHKA46/IDENT_ARGUMENTS.json",
+    "bytes": 1130,
+    "sha256": "b145895f5a7283e1f721450359b5366011b733e52c84e9b7cd44a81e871142fe"
+  },
+  {
+    "file": "catalog/IHKA46/IDENT_JOBCOMMENTS.json",
+    "bytes": 1247,
+    "sha256": "9df09b810327c75fe48c7301915023ee3b9ec759d51095b349103748a15cc4ea"
+  },
+  {
+    "file": "catalog/IHKA46/IDENT_RESULTS.json",
+    "bytes": 4323,
+    "sha256": "69ff0080ed7979bf5354777ccd839a9dfbc80f87da285dea6c51fc077939d74b"
+  },
+  {
+    "file": "catalog/IHKA46/jobs.json",
+    "bytes": 4803,
+    "sha256": "8cfbdf7abf11e8335aeb9b21ad9f5826f3dd0fb9223cad9c9ae7a744441df573"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_ANALOGEINGAENGE_ARGUMENTS.json",
+    "bytes": 1147,
+    "sha256": "71481c0b8e96ce2ee815159d6f6edaccd0651f520bdc6bea2fdba15180e51ddf"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_ANALOGEINGAENGE_JOBCOMMENTS.json",
+    "bytes": 1252,
+    "sha256": "027099bae3e4173963681dd79e51daa992e9f8f414cdde8bcf3feac85a361df4"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_ANALOGEINGAENGE_RESULTS.json",
+    "bytes": 9354,
+    "sha256": "b3da84ab87070fcec15e380cadc2b115557f3492614cbec667356a29db5eb1eb"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_IO_ARGUMENTS.json",
+    "bytes": 1134,
+    "sha256": "36356d07a6660d3e1eefae3a55d0d39a4468b1f165917d8ce56503e751a39cce"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_IO_JOBCOMMENTS.json",
+    "bytes": 1239,
+    "sha256": "4d62d61fa7a8e81df0ece769d66bfda9a51800d1c74059aa9bc7ad0966394c74"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_IO_RESULTS.json",
+    "bytes": 2785,
+    "sha256": "89c6cfbacfe6960168a0898f9eef107db94d6ea77f6c9ac4952d0b62fc09fa57"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_MOTOR_KLAPPENPOSITION_ARGUMENTS.json",
+    "bytes": 1153,
+    "sha256": "0b313535c44d32d377bd66a86b6f8743d4c17a50f0bdeb5883a48a682f94e7cf"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_MOTOR_KLAPPENPOSITION_JOBCOMMENTS.json",
+    "bytes": 1258,
+    "sha256": "43e32927cdfcb3251722af50a8a37a840dac2cfdbe05052c68520c65dd0bfd76"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_MOTOR_KLAPPENPOSITION_RESULTS.json",
+    "bytes": 3356,
+    "sha256": "f6a9631effd300eca2159381a0ec24b4ae85c04208d8678b907e3d2716139f26"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_REGLERGROESSEN_ARGUMENTS.json",
+    "bytes": 1146,
+    "sha256": "20d2833fd29551f2b3a4c8690a8b8caf18340242d7c38c28528070a37ae22fa2"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_REGLERGROESSEN_JOBCOMMENTS.json",
+    "bytes": 1251,
+    "sha256": "2179936327c8385bbb658ff95fd7ff5168841c827a393546157479fcfddb7a8d"
+  },
+  {
+    "file": "catalog/IHKA46/STATUS_REGLERGROESSEN_RESULTS.json",
+    "bytes": 9316,
+    "sha256": "e0586059517fd23a4d6a400f4e3de9d45890e98b7bf9a8c1bd37f42cdf323c82"
+  },
+  {
+    "file": "catalog/IHKR46/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1133,
+    "sha256": "0527a685e91dbac552884f9ace9b5b0746ff33fd3eabefbd8e7f8af396eb9b51"
+  },
+  {
+    "file": "catalog/IHKR46/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1246,
+    "sha256": "83cd60a4971415ab03e0e81b99a8365bc23878f2ee82ad28e869cc8ff7a2f8c8"
+  },
+  {
+    "file": "catalog/IHKR46/FS_LESEN_RESULTS.json",
+    "bytes": 6310,
+    "sha256": "3ee905b988c6a81b52c3453eba17bb4b88938fc3511e997ee29b6aaa367861e6"
+  },
+  {
+    "file": "catalog/IHKR46/IDENT_ARGUMENTS.json",
+    "bytes": 1130,
+    "sha256": "eb10c032824f9c77414215a07ed3299fdf53bae57d7d795e7f097ac61585b03b"
+  },
+  {
+    "file": "catalog/IHKR46/IDENT_JOBCOMMENTS.json",
+    "bytes": 1233,
+    "sha256": "b5a9105a9b39e4860ce8a4b371fa506822f85b48b023f593fa091b6054ee4b28"
+  },
+  {
+    "file": "catalog/IHKR46/IDENT_RESULTS.json",
+    "bytes": 4323,
+    "sha256": "d793b354df71fefee3395200ee94ee2a0f853d96dd4500153b0abc4e2fa76197"
+  },
+  {
+    "file": "catalog/IHKR46/jobs.json",
+    "bytes": 3967,
+    "sha256": "cd0a72a01b5194e915c7d9d37b9ce5ac978c567ca5ac9b259aed8235e0176dfb"
+  },
+  {
+    "file": "catalog/IHKR46/STATUS_ANALOGEINGAENGE_ARGUMENTS.json",
+    "bytes": 1147,
+    "sha256": "190308a2d69178914aad381e3d38fcaf24d3cf7bced455cf0dc990019741c998"
+  },
+  {
+    "file": "catalog/IHKR46/STATUS_ANALOGEINGAENGE_JOBCOMMENTS.json",
+    "bytes": 1252,
+    "sha256": "265f61ea069b74ea69d02314ecbb325842de888678ec2ff3279390468a5b576a"
+  },
+  {
+    "file": "catalog/IHKR46/STATUS_ANALOGEINGAENGE_RESULTS.json",
+    "bytes": 6385,
+    "sha256": "41062c5af5c1534ae4120e71aaf7b14860b6b38f0b04fba2af3af2ae5879db69"
+  },
+  {
+    "file": "catalog/IHKR46/STATUS_MOTOR_KLAPPENPOSITION_ARGUMENTS.json",
+    "bytes": 1153,
+    "sha256": "116b5a4abd9b7c15dd648b44f279e1acd3855eecdcb12cc1455e8e272341e5fe"
+  },
+  {
+    "file": "catalog/IHKR46/STATUS_MOTOR_KLAPPENPOSITION_JOBCOMMENTS.json",
+    "bytes": 1258,
+    "sha256": "1860c397a3cc516695528b1d4e779216a3cb0269d48d9596f876f6c75599114f"
+  },
+  {
+    "file": "catalog/IHKR46/STATUS_MOTOR_KLAPPENPOSITION_RESULTS.json",
+    "bytes": 3728,
+    "sha256": "f2560f60f519bd6d7e6093f7d95ec299a599e627c7f56a32e0ec95cb0d4e1d43"
+  },
+  {
+    "file": "catalog/KOMBI46/AIF_FG_NR_LESEN_ARGUMENTS.json",
+    "bytes": 1143,
+    "sha256": "59a5a86fea515806c752f1e8170845f53a01d760ef10f993a31e508328606e75"
+  },
+  {
+    "file": "catalog/KOMBI46/AIF_FG_NR_LESEN_JOBCOMMENTS.json",
+    "bytes": 1266,
+    "sha256": "5365978dcae8adb49c630a71471babc0a5cb932a41acc5b06e9edf160e34ed93"
+  },
+  {
+    "file": "catalog/KOMBI46/AIF_FG_NR_LESEN_RESULTS.json",
+    "bytes": 1957,
+    "sha256": "f1dd53347303b5b5930b0f45d077e96c84f651df825614d544fa9d7b4c90083a"
+  },
+  {
+    "file": "catalog/KOMBI46/AIF_GWSZ_LESEN_ARGUMENTS.json",
+    "bytes": 1142,
+    "sha256": "ae1454aca4b8c62130d6e3ba2b53797a05c1ca2e6b0d23fefd5e85134a8eb4f4"
+  },
+  {
+    "file": "catalog/KOMBI46/AIF_GWSZ_LESEN_JOBCOMMENTS.json",
+    "bytes": 1289,
+    "sha256": "ae33f44567ebf36644f6c6843a8045d224cda432fc1872a45366a03e8fe1b482"
+  },
+  {
+    "file": "catalog/KOMBI46/AIF_GWSZ_LESEN_RESULTS.json",
+    "bytes": 2243,
+    "sha256": "eb37b3dad40b0f7df67944dfd486088584deb068edab4fad19d17d79f39b3b4f"
+  },
+  {
+    "file": "catalog/KOMBI46/AIF_SIA_DATEN_LESEN_ARGUMENTS.json",
+    "bytes": 1147,
+    "sha256": "a5ace28b38ccde9b9cdd0e63242362647c163253dafa1b6168663f93d678ed99"
+  },
+  {
+    "file": "catalog/KOMBI46/AIF_SIA_DATEN_LESEN_JOBCOMMENTS.json",
+    "bytes": 1273,
+    "sha256": "3adfe7786671f6476d0377d77f9e66000e85f6e7288856d077c08bcad2287cdd"
+  },
+  {
+    "file": "catalog/KOMBI46/AIF_SIA_DATEN_LESEN_RESULTS.json",
+    "bytes": 6388,
+    "sha256": "75f2cf65d7c10a554ffa3818dc0b2110f85e16aaec40ecc416bb9007faebb1cf"
+  },
+  {
+    "file": "catalog/KOMBI46/CODIERDATEN_LESEN_ARGUMENTS.json",
+    "bytes": 1145,
+    "sha256": "44fec8c596034c42219671de6964762e54b1a0ae5ef85022ac8048bf29fedbd2"
+  },
+  {
+    "file": "catalog/KOMBI46/CODIERDATEN_LESEN_JOBCOMMENTS.json",
+    "bytes": 1258,
+    "sha256": "fd8cf1e0cd96f27d8023bdbd55646bd3089c96027dcd515044579cd48899731a"
+  },
+  {
+    "file": "catalog/KOMBI46/CODIERDATEN_LESEN_RESULTS.json",
+    "bytes": 3818,
+    "sha256": "47c16b59b1912b94a83fe43116941135f16358a01b853f009773702d8d84fd56"
+  },
+  {
+    "file": "catalog/KOMBI46/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1136,
+    "sha256": "90a7329da6a4caee3800e7cbd7fb4bc5d7bc526899e379e64dd2a20772a1bb5e"
+  },
+  {
+    "file": "catalog/KOMBI46/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1262,
+    "sha256": "42e3128c93eee708b93169e293c738c02f7ffc723291c7bfdc61c87c7de0b676"
+  },
+  {
+    "file": "catalog/KOMBI46/FS_LESEN_RESULTS.json",
+    "bytes": 6694,
+    "sha256": "e1022b2e31d4b4ef8a13eaeb6c864ade14000024743fb18ae4105995426e541c"
+  },
+  {
+    "file": "catalog/KOMBI46/IDENT_ARGUMENTS.json",
+    "bytes": 1133,
+    "sha256": "4d704051edba9f16c7d5fc5e80bce75e965c9bd288595fcc28ef4df50e94eba9"
+  },
+  {
+    "file": "catalog/KOMBI46/IDENT_JOBCOMMENTS.json",
+    "bytes": 1243,
+    "sha256": "7568703b53bed9a06be6fbc6828fbfaf9720e821daa470f8d0b41f4ec7d7ecfe"
+  },
+  {
+    "file": "catalog/KOMBI46/IDENT_RESULTS.json",
+    "bytes": 4588,
+    "sha256": "304e848f4e3c1f3c4bd7b6ec6d4e759b50bdc51f80d27d7732dc32f39b700511"
+  },
+  {
+    "file": "catalog/KOMBI46/jobs.json",
+    "bytes": 6537,
+    "sha256": "d6270d0da23302d913d3bd9597d021e3eab47e4b0a739db98cef6cdc878f7080"
+  },
+  {
+    "file": "catalog/KOMBI46/KALIBRIERFAKTOR_VERBRAUCH_LESEN_ARGUMENTS.json",
+    "bytes": 1159,
+    "sha256": "1bb3c7359a40603c8024e3c0b398751c7e2ef6bc3dab5f61821be879db9741e8"
+  },
+  {
+    "file": "catalog/KOMBI46/KALIBRIERFAKTOR_VERBRAUCH_LESEN_JOBCOMMENTS.json",
+    "bytes": 1304,
+    "sha256": "8e5a41003eac76084505cf138cd54bc846653406a4fd636bbb821b62be70994a"
+  },
+  {
+    "file": "catalog/KOMBI46/KALIBRIERFAKTOR_VERBRAUCH_LESEN_RESULTS.json",
+    "bytes": 1989,
+    "sha256": "6cc72927778916c8400617973f20669bf77e0c035227c1caf2f79b68c26034b0"
+  },
+  {
+    "file": "catalog/KOMBI46/STATUS_ANALOG_LESEN_ARGUMENTS.json",
+    "bytes": 1146,
+    "sha256": "e15315ac8e0b1483f22f8dd240a3662ed78193629e8fa89450001cfe7cd8b196"
+  },
+  {
+    "file": "catalog/KOMBI46/STATUS_ANALOG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1273,
+    "sha256": "a56f3cf8d12cdba77e3aac50642a498cb707c36940f3d95206548d2cae304d14"
+  },
+  {
+    "file": "catalog/KOMBI46/STATUS_ANALOG_LESEN_RESULTS.json",
+    "bytes": 5752,
+    "sha256": "475b47de69b0f4e5319332d22e3d93fc60aac80e0fab972bbaf8dfdbc8b1e9b9"
+  },
+  {
+    "file": "catalog/KOMBI46/STATUS_CAN_MOTORDREHZAHL_LESEN_ARGUMENTS.json",
+    "bytes": 1158,
+    "sha256": "e53ec80a4766856f62414f0c61242e2716eebc55e53a83bcedcd7df5f69b8ea7"
+  },
+  {
+    "file": "catalog/KOMBI46/STATUS_CAN_MOTORDREHZAHL_LESEN_JOBCOMMENTS.json",
+    "bytes": 1283,
+    "sha256": "7c6ef6f3f16213e540f6951358cf6b3a7066954d28e6cff0a81dfa9ee1459be6"
+  },
+  {
+    "file": "catalog/KOMBI46/STATUS_CAN_MOTORDREHZAHL_LESEN_RESULTS.json",
+    "bytes": 2283,
+    "sha256": "dd82572950a8309494981d87050307c2e9422a77051a5369fb2f5b6187c561bf"
+  },
+  {
+    "file": "catalog/KOMBI46/ZCS_LESEN_ARGUMENTS.json",
+    "bytes": 1137,
+    "sha256": "a5169cf1c69abb4a72d43196de4572ed6d096176b9643393fc1abb6a20f883ba"
+  },
+  {
+    "file": "catalog/KOMBI46/ZCS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1270,
+    "sha256": "6e563191a8783b8ded71639ca391554e8b01b465bc613eaba76079fa2d89ca17"
+  },
+  {
+    "file": "catalog/KOMBI46/ZCS_LESEN_RESULTS.json",
+    "bytes": 2499,
+    "sha256": "f187260ded701da7a8fed208bc74f785798894ff92e98e3008ef5f063683de6d"
+  },
+  {
+    "file": "catalog/LSZ/CODIERUNG_LESEN_ALLES_ARGUMENTS.json",
+    "bytes": 1402,
+    "sha256": "7c8c1572e8cc21f90b923ae84c568213ab084a6ecd5c30bdbecbff5ff16ce115"
+  },
+  {
+    "file": "catalog/LSZ/CODIERUNG_LESEN_ALLES_JOBCOMMENTS.json",
+    "bytes": 1263,
+    "sha256": "d6f9c99e4802c9e3f32683bc8e166f70630f7893595037259556aee0c21164e8"
+  },
+  {
+    "file": "catalog/LSZ/CODIERUNG_LESEN_ALLES_RESULTS.json",
+    "bytes": 1934,
+    "sha256": "4e0151b717687086ebed769182f90315cde2bd901d686cafb0e66ca31828fdb0"
+  },
+  {
+    "file": "catalog/LSZ/FG_NR_LESEN_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "f008f361e89a8d43d0267809ec8756f45cf13143e2d72490e2bbc0484f21a9d9"
+  },
+  {
+    "file": "catalog/LSZ/FG_NR_LESEN_JOBCOMMENTS.json",
+    "bytes": 1243,
+    "sha256": "178024b6fb67129b2d1d3546e82253ba31cf1bdb13274e3cdd45de4952317199"
+  },
+  {
+    "file": "catalog/LSZ/FG_NR_LESEN_RESULTS.json",
+    "bytes": 1649,
+    "sha256": "029235c87db9967376e00c9239dc3ded75f062f51095ccba4fb000b3b0a33b04"
+  },
+  {
+    "file": "catalog/LSZ/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1367,
+    "sha256": "26159313202a7cd9374f0a7aed12b5977e600a5690ee2adbd42dff9cefd69971"
+  },
+  {
+    "file": "catalog/LSZ/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1229,
+    "sha256": "e8ee3294ac0c07d9772173840704451500b62de066efc548b4670264712493fc"
+  },
+  {
+    "file": "catalog/LSZ/FS_LESEN_RESULTS.json",
+    "bytes": 6033,
+    "sha256": "800d6e0436d05d24c75ae3dd5d55e41a33ff98af6f532c48a3d5e2a5afe08eeb"
+  },
+  {
+    "file": "catalog/LSZ/IDENT_ARGUMENTS.json",
+    "bytes": 1121,
+    "sha256": "a4805a63f4a2a29eb7525f92f88b4e9396fd8a2db6bd6b1acc5ca8fb3d517ca4"
+  },
+  {
+    "file": "catalog/LSZ/IDENT_JOBCOMMENTS.json",
+    "bytes": 1224,
+    "sha256": "a2a4aab62f74b91292fb6414fde92aeba10319aa86a767fb85e0efde3f1c1cbe"
+  },
+  {
+    "file": "catalog/LSZ/IDENT_RESULTS.json",
+    "bytes": 4314,
+    "sha256": "7f3e81b2fbad09b835521edc604e1645cdea107a9ee9e42790d79ca6f7150d6a"
+  },
+  {
+    "file": "catalog/LSZ/jobs.json",
+    "bytes": 4141,
+    "sha256": "61a18da36f71e1c258b5647bd5b56e0e99c8700f4257f0ec9207871ae8934aaa"
+  },
+  {
+    "file": "catalog/LSZ/SIA_LESEN_ARGUMENTS.json",
+    "bytes": 1124,
+    "sha256": "de61c69ca9449699b055b3e8bc71ff1f2f2e779c110e9c84ee1436aab3b8a6da"
+  },
+  {
+    "file": "catalog/LSZ/SIA_LESEN_JOBCOMMENTS.json",
+    "bytes": 1239,
+    "sha256": "290295cd118ba63847543d9a98238eccfb6ee6abcf69e7ea1540e86c96ca0040"
+  },
+  {
+    "file": "catalog/LSZ/SIA_LESEN_RESULTS.json",
+    "bytes": 4705,
+    "sha256": "43c744ac796beafc817bc482cccb40c48589092103ae1eb87fbc284f07503ec5"
+  },
+  {
+    "file": "catalog/LSZ/STATUS_LESEN_ARGUMENTS.json",
+    "bytes": 1128,
+    "sha256": "3a3c6993507cbd1839404d563fec548a395bfc9a7c5150229897f51332a1e42c"
+  },
+  {
+    "file": "catalog/LSZ/STATUS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1237,
+    "sha256": "25f219e16fe7f37b8012ca99511c0b2395bd1325be5daf06c631ae507a16f6ae"
+  },
+  {
+    "file": "catalog/LSZ/STATUS_LESEN_RESULTS.json",
+    "bytes": 30352,
+    "sha256": "7e9a944e6b9d4d9eb83b26a5900f5c99df94ec04d9ff6ed9cf3b8cf525962f6b"
+  },
+  {
+    "file": "catalog/MRS2/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "27028a61de1bd191b5e101476303099535b06e59b290ff226f2a1944a4d361e0"
+  },
+  {
+    "file": "catalog/MRS2/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1240,
+    "sha256": "56111a531adb71e62c9d6c3d825f45c0a2de17f84e5e7f5e8297241f88a1d05b"
+  },
+  {
+    "file": "catalog/MRS2/FS_LESEN_RESULTS.json",
+    "bytes": 7395,
+    "sha256": "ccc36ee658c6c948f7d1bca7f288496958da8c1b8956608b80fe220f3a34dab4"
+  },
+  {
+    "file": "catalog/MRS2/IDENT_ARGUMENTS.json",
+    "bytes": 1124,
+    "sha256": "95e4d95ddd065e8bcca3bfd28ca15ed1bcc6a70f17ae062278475a20b6ca9ad9"
+  },
+  {
+    "file": "catalog/MRS2/IDENT_JOBCOMMENTS.json",
+    "bytes": 1247,
+    "sha256": "56ece3f7b3826d02a4a2d99c83c5468bbe3f0f1073a5d8cba2e4e7fd1ebb8117"
+  },
+  {
+    "file": "catalog/MRS2/IDENT_RESULTS.json",
+    "bytes": 4055,
+    "sha256": "a5cc4894ea09215901f862f8c5744c90d867fb15605aedc7ceaf451b410c109a"
+  },
+  {
+    "file": "catalog/MRS2/jobs.json",
+    "bytes": 2884,
+    "sha256": "8910a548633c4319f62c637c5fb6bb6b64f25b5fef966906d744ea26d11bd503"
+  },
+  {
+    "file": "catalog/MRS2/STATUS_LESEN_ARGUMENTS.json",
+    "bytes": 1131,
+    "sha256": "3e37ccf3f91abd72d6bbaf85bf6c3b32e9e69401a11b8ec5e56deba514d78bba"
+  },
+  {
+    "file": "catalog/MRS2/STATUS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1250,
+    "sha256": "cf492e3f38c4d7cd1bffe30b45e9c1e0d3ebb0251ef7182d83894877f7a8baa4"
+  },
+  {
+    "file": "catalog/MRS2/STATUS_LESEN_RESULTS.json",
+    "bytes": 25369,
+    "sha256": "ee7a02f6d2822c61c08abb7f7f926fdb9084769998e484b64219e186a9a83e43"
+  },
+  {
+    "file": "catalog/MRS3/AUSSTATTUNG_LESEN_ARGUMENTS.json",
+    "bytes": 1136,
+    "sha256": "a7b419c0f5274095b01858b1298b8dcf90452e61e92278365a4581e0b2772b35"
+  },
+  {
+    "file": "catalog/MRS3/AUSSTATTUNG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1246,
+    "sha256": "d4e03f7f3d4a1582796907fadefb947c991cc3b410f3312aa81e94642a6fc810"
+  },
+  {
+    "file": "catalog/MRS3/AUSSTATTUNG_LESEN_RESULTS.json",
+    "bytes": 13844,
+    "sha256": "6085e9bc1e87e38d010b3af43c4ede4f51a322006c88b7ccd2cf4684fc062057"
+  },
+  {
+    "file": "catalog/MRS3/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "2646f8767c31f587cab51c04e21a10d62f4e4b7d930ba6c17e4fe8550311e9da"
+  },
+  {
+    "file": "catalog/MRS3/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1240,
+    "sha256": "49d98e4be4cdbcd8d2ff94a011d629d87b2b029dc7862223b65eea84a92fe6a6"
+  },
+  {
+    "file": "catalog/MRS3/FS_LESEN_RESULTS.json",
+    "bytes": 10044,
+    "sha256": "5d653249d3468e0df36d1074d3c79704e9caeec36050eab648f2b3a018be711e"
+  },
+  {
+    "file": "catalog/MRS3/HERSTELLERDATEN_LESEN_ARGUMENTS.json",
+    "bytes": 1140,
+    "sha256": "f63a23ab44cf2046c722b2294d7a8711f8ce762309cef901b33ab6959cd60c64"
+  },
+  {
+    "file": "catalog/MRS3/HERSTELLERDATEN_LESEN_JOBCOMMENTS.json",
+    "bytes": 1267,
+    "sha256": "e80d272bef61efe2af4bb91264c848fe0617eef93a7bc890702f8821cfc3a72b"
+  },
+  {
+    "file": "catalog/MRS3/HERSTELLERDATEN_LESEN_RESULTS.json",
+    "bytes": 3330,
+    "sha256": "b006c02eefb8eddb2e16d02b51daa8a8a17b93f22f814d0bd1e02da99afd9fdf"
+  },
+  {
+    "file": "catalog/MRS3/IDENT_ARGUMENTS.json",
+    "bytes": 1124,
+    "sha256": "fad7b316891d72d8e69bc27a9562814dea852656a20dc2553a6d6d3c04b40712"
+  },
+  {
+    "file": "catalog/MRS3/IDENT_JOBCOMMENTS.json",
+    "bytes": 1245,
+    "sha256": "25ba1dfbeaac5c794f5dfade653e072b3bd350e5ddbdb3c283f8aa8e838b4b49"
+  },
+  {
+    "file": "catalog/MRS3/IDENT_RESULTS.json",
+    "bytes": 4044,
+    "sha256": "324d6b9e2d9045614b383edb853ff44bcafa53a772c0e3239f6d1fbc094e37a2"
+  },
+  {
+    "file": "catalog/MRS3/jobs.json",
+    "bytes": 3192,
+    "sha256": "0c70db363799c1ef189481f68c6738a0bc3e86b0156bbc07a5f78e3785336554"
+  },
+  {
+    "file": "catalog/MRS3/STATUS_LESEN_ARGUMENTS.json",
+    "bytes": 1131,
+    "sha256": "15ce16b5337b10de59ed1809b8118cf915ca8a2ebb2e5b9689e13ecb8bbb7b45"
+  },
+  {
+    "file": "catalog/MRS3/STATUS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1245,
+    "sha256": "0441de9e7c4e2871e974716ff8033e0c346dfcb43bb8c7976952533abb69cc1c"
+  },
+  {
+    "file": "catalog/MRS3/STATUS_LESEN_RESULTS.json",
+    "bytes": 12201,
+    "sha256": "2398ca811abfa3fd8b321a5c8698aa624e97d254e2049b21c5bbe57ad69df9d1"
+  },
+  {
+    "file": "catalog/MRS3/TYP_LESEN_ARGUMENTS.json",
+    "bytes": 1128,
+    "sha256": "1b058ce1ef77ced4bb3645ec6476fc4c073c3cb1813f94246d1df852dc9f52f6"
+  },
+  {
+    "file": "catalog/MRS3/TYP_LESEN_JOBCOMMENTS.json",
+    "bytes": 1254,
+    "sha256": "cefd67a4564af6c8c19436d807c2380c93dfd078953d3410c3f85a128f4b9429"
+  },
+  {
+    "file": "catalog/MRS3/TYP_LESEN_RESULTS.json",
+    "bytes": 1672,
+    "sha256": "6bedb2664387ba572f77d147de41b2fd4015e8eb6df3ec41739ba54bca7d5ff2"
+  },
+  {
+    "file": "catalog/MRS3/VERRIEGELUNG_LESEN_ARGUMENTS.json",
+    "bytes": 1137,
+    "sha256": "70bf3a11461e0fb90b979e64bb3993671fd46507ea359f23087f36080ae33e6a"
+  },
+  {
+    "file": "catalog/MRS3/VERRIEGELUNG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1272,
+    "sha256": "18f63ec8a5d981c1729cf80cf05950886fc9705389a8aeb07e36a2ce308ad96e"
+  },
+  {
+    "file": "catalog/MRS3/VERRIEGELUNG_LESEN_RESULTS.json",
+    "bytes": 2162,
+    "sha256": "b8d5148a130d07acb3d3488379317e41c34c1cf970441a348dd8baccf47fde6a"
+  },
+  {
+    "file": "catalog/SHD46/COD_LESEN_ARGUMENTS.json",
+    "bytes": 1131,
+    "sha256": "ac87da480a7e12c75c609a14de864102f8808b305daf6ef4163c7adb09156951"
+  },
+  {
+    "file": "catalog/SHD46/COD_LESEN_JOBCOMMENTS.json",
+    "bytes": 1260,
+    "sha256": "11745fb2d496d23fffbf922b88443865aa8ddf6054eeaf1e59ab359f12c2fd08"
+  },
+  {
+    "file": "catalog/SHD46/COD_LESEN_RESULTS.json",
+    "bytes": 2065,
+    "sha256": "5701ec6057b2c343162cbb27c8d16b63b314529271b0af524a1ce9f117048a9d"
+  },
+  {
+    "file": "catalog/SHD46/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1130,
+    "sha256": "0d877355b52babc55c9b784b672ad160766deafedf4fe8e2091c64b07d2c2526"
+  },
+  {
+    "file": "catalog/SHD46/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1494,
+    "sha256": "962d249ec5a1406c4379659c4c3c6437bd5b09404a5f78d78b0f77182bd48d20"
+  },
+  {
+    "file": "catalog/SHD46/FS_LESEN_RESULTS.json",
+    "bytes": 4641,
+    "sha256": "9023ad268744a835e23df5d51d5442ac26c9cf2dc395ce416cdc469694d96c44"
+  },
+  {
+    "file": "catalog/SHD46/HERSTELLDATEN_LESEN_ARGUMENTS.json",
+    "bytes": 1141,
+    "sha256": "667559560914c694eee9d78215d788bdad9a48c3755f95ebbf8f0763600f08b0"
+  },
+  {
+    "file": "catalog/SHD46/HERSTELLDATEN_LESEN_JOBCOMMENTS.json",
+    "bytes": 1260,
+    "sha256": "cf8fa50da6ac923e6b0e4b10aeaaba27110073152e6992dc9e81be55cc1345fd"
+  },
+  {
+    "file": "catalog/SHD46/HERSTELLDATEN_LESEN_RESULTS.json",
+    "bytes": 2879,
+    "sha256": "799ebdc370e132d44b79b5f6c053a1d530086ed22517aa8fceaa862c72a0702f"
+  },
+  {
+    "file": "catalog/SHD46/IDENT_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "d6fed22827056059eabea27e1cad940d0bfff7573cb40b01f1e56392dfe82360"
+  },
+  {
+    "file": "catalog/SHD46/IDENT_JOBCOMMENTS.json",
+    "bytes": 1244,
+    "sha256": "a19c8424917dc72e237afb8711c8a41905767fd3b500fb4e395e5703f900e728"
+  },
+  {
+    "file": "catalog/SHD46/IDENT_RESULTS.json",
+    "bytes": 4533,
+    "sha256": "896e4c5ab39526d761577f374c9132dad2b7e0c16ccbf6112fb1ae0ddde166f9"
+  },
+  {
+    "file": "catalog/SHD46/jobs.json",
+    "bytes": 2678,
+    "sha256": "66a2f7320424d8ede7c5207ad92a4291592f996b289d0494282ac61b1fe4f88f"
+  },
+  {
+    "file": "catalog/SHD46/STATUS_ANALOG_ARGUMENTS.json",
+    "bytes": 1135,
+    "sha256": "feaac11642dd4fdd7689d8247c8cb253aef481090521aaeaaef6f2cba6b9c73e"
+  },
+  {
+    "file": "catalog/SHD46/STATUS_ANALOG_JOBCOMMENTS.json",
+    "bytes": 1253,
+    "sha256": "9705d8829614b34c8ecb4d762fd4fd5bca551f5f624be61a3105eb5acd21661d"
+  },
+  {
+    "file": "catalog/SHD46/STATUS_ANALOG_RESULTS.json",
+    "bytes": 2481,
+    "sha256": "7a57a26cd00ac22980e737a8a8887867bb4baa80f2212b44912c733311ba2eb5"
+  },
+  {
+    "file": "catalog/SHD46/STATUS_DIGITAL_ARGUMENTS.json",
+    "bytes": 1136,
+    "sha256": "31a57b439d43b7d2ced02d38d8b264b8cba6283351dbadf51e15726d289066c3"
+  },
+  {
+    "file": "catalog/SHD46/STATUS_DIGITAL_JOBCOMMENTS.json",
+    "bytes": 1481,
+    "sha256": "a989779a7e3f7c4a1cf3db5eeba1dc81b8a6fb9e1f876a44c0449b16248389a0"
+  },
+  {
+    "file": "catalog/SHD46/STATUS_DIGITAL_RESULTS.json",
+    "bytes": 11800,
+    "sha256": "066c8ca7763b60fb9951b9c1c4ed4ae248f25a007883153cca535d87f1819528"
+  },
+  {
+    "file": "catalog/SZM46/CODIERUNG_LESEN_ARGUMENTS.json",
+    "bytes": 1137,
+    "sha256": "324fbfd5a2b38d2d05f5805d9be143776196e70e6584ec2ace6378d1f7a039d8"
+  },
+  {
+    "file": "catalog/SZM46/CODIERUNG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1254,
+    "sha256": "07b35a2a6e0985569878605a0d5fb08df19eaed79f04e50bbde849859cd91323"
+  },
+  {
+    "file": "catalog/SZM46/CODIERUNG_LESEN_RESULTS.json",
+    "bytes": 1940,
+    "sha256": "6ea2450c6b56e48747de15512f3db408840e79cf4421130e2bec5bd26ee475c8"
+  },
+  {
+    "file": "catalog/SZM46/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1130,
+    "sha256": "4beb334797817a953c78566ecdf952f3d6c97d4a548bc86b3cf23c2d5e1d153a"
+  },
+  {
+    "file": "catalog/SZM46/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1364,
+    "sha256": "f5121ef8e3aeb33635fd9e919ac7f43b46011923d22730e9e14f2061bbaa09b2"
+  },
+  {
+    "file": "catalog/SZM46/FS_LESEN_RESULTS.json",
+    "bytes": 3822,
+    "sha256": "5e2765dede055453e9d938071f13a1153180f4b1610dcd05a97166f0a852c332"
+  },
+  {
+    "file": "catalog/SZM46/IDENT_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "a1c6d39764ec7741fae3cceb69ee3c21ea6aa127ee2ed93144bcd1eb8bbdb05d"
+  },
+  {
+    "file": "catalog/SZM46/IDENT_JOBCOMMENTS.json",
+    "bytes": 1230,
+    "sha256": "4e8b73dc90cbcbc7129235ae070306aa362256477dc07f5eaf68db850517238f"
+  },
+  {
+    "file": "catalog/SZM46/IDENT_RESULTS.json",
+    "bytes": 4320,
+    "sha256": "a9de7ef226b12d5454b35227d761c4224e2e5ecb89590dad7fd84a16b8c8dde6"
+  },
+  {
+    "file": "catalog/SZM46/jobs.json",
+    "bytes": 2161,
+    "sha256": "1baf9ab5580532e9c73378afdcc18f2f7fae30afa250cff716c050a37a39d51e"
+  },
+  {
+    "file": "catalog/SZM46/STATUS_IO_ARGUMENTS.json",
+    "bytes": 1131,
+    "sha256": "4ec8e4377efa21cf448f3bf6db0ffd9cdcd628e6ad9ee63f5206f723e585ae58"
+  },
+  {
+    "file": "catalog/SZM46/STATUS_IO_JOBCOMMENTS.json",
+    "bytes": 1236,
+    "sha256": "4cdb8b74485003059b771623f5f7cfcca20db50629af47494f50accc6faf4a30"
+  },
+  {
+    "file": "catalog/SZM46/STATUS_IO_RESULTS.json",
+    "bytes": 8821,
+    "sha256": "efc056408258527a3828a529e190163f51bbdf012c65a88f2553079553c6f756"
+  },
+  {
+    "file": "catalog/ZKE5/C_C_LESEN_ARGUMENTS.json",
+    "bytes": 1385,
+    "sha256": "4cc448702afe75a83c162517b93bf5385460bbf15fcaf489e4abffaa532bbcf9"
+  },
+  {
+    "file": "catalog/ZKE5/C_C_LESEN_JOBCOMMENTS.json",
+    "bytes": 1238,
+    "sha256": "216fc054e26a9e75f7455659b109ee33eb2cdd9c7b944e4b44eb8e590d6d821c"
+  },
+  {
+    "file": "catalog/ZKE5/C_C_LESEN_RESULTS.json",
+    "bytes": 1655,
+    "sha256": "ecb25cdc4b24d9223d0014005f8ed0a0b0ef1afd963ff14157d0c04af1946a76"
+  },
+  {
+    "file": "catalog/ZKE5/C_CI_LESEN_ARGUMENTS.json",
+    "bytes": 1129,
+    "sha256": "08d649dc7794cc0654035fac2fe3bdaa8df7a5eca73f48bd5a501f0a4c18481c"
+  },
+  {
+    "file": "catalog/ZKE5/C_CI_LESEN_JOBCOMMENTS.json",
+    "bytes": 1332,
+    "sha256": "9be6126887c3930c0497390ab0468bef01e4ab284310fea33ad9a8f91a16559e"
+  },
+  {
+    "file": "catalog/ZKE5/C_CI_LESEN_RESULTS.json",
+    "bytes": 2034,
+    "sha256": "4f2c3cf82876a078f600642ee7208d0b367f1696ff334afb9eab164581e1cf93"
+  },
+  {
+    "file": "catalog/ZKE5/C_FG_LESEN_ARGUMENTS.json",
+    "bytes": 1129,
+    "sha256": "0f70a20d049655b3af4666b701024eed488eddfec2c3e35511286dec4c5e3379"
+  },
+  {
+    "file": "catalog/ZKE5/C_FG_LESEN_JOBCOMMENTS.json",
+    "bytes": 1338,
+    "sha256": "f5ab5ca2616c66aa9e96f3bd2b0e43f8634d099c551bee3397ea7d9f75479b83"
+  },
+  {
+    "file": "catalog/ZKE5/C_FG_LESEN_RESULTS.json",
+    "bytes": 2064,
+    "sha256": "1aae872ecb5e27505cea549b6a2ef28c88bc284371b67bd23e8adbab50439c76"
+  },
+  {
+    "file": "catalog/ZKE5/COD_LESEN_ARGUMENTS.json",
+    "bytes": 1382,
+    "sha256": "82491a3826172a250ca1caae3b9b962512c3a51e87df8956b7524236da4f2fe7"
+  },
+  {
+    "file": "catalog/ZKE5/COD_LESEN_JOBCOMMENTS.json",
+    "bytes": 1366,
+    "sha256": "5e186bd9ef93b4a34d0588b26ce0dc611b2bfb1fec99eee8dec9403175d9c296"
+  },
+  {
+    "file": "catalog/ZKE5/COD_LESEN_RESULTS.json",
+    "bytes": 14002,
+    "sha256": "3bf841cf0e6b9ffe3c0e0e843d91bbe205c1c5e1fc548b62d7dec86cf6186851"
+  },
+  {
+    "file": "catalog/ZKE5/FS_LESEN_ARGUMENTS.json",
+    "bytes": 1127,
+    "sha256": "e32f73e46df7ac14f467ad7017b5aab48571bf09f99cee609674e4c9ac40fc0e"
+  },
+  {
+    "file": "catalog/ZKE5/FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1482,
+    "sha256": "01e537cf75605baf7eb68994005efdde5d70c9edbda19e366d1fd97f0bec9b08"
+  },
+  {
+    "file": "catalog/ZKE5/FS_LESEN_RESULTS.json",
+    "bytes": 5504,
+    "sha256": "3c4ae4aa4a51bdb2279b0b028dc2e987494a614b4a34bd7887560f3f8eb0c1ee"
+  },
+  {
+    "file": "catalog/ZKE5/HERSTELLDATEN_LESEN_ARGUMENTS.json",
+    "bytes": 1138,
+    "sha256": "70f82f4ec4e1fa184e46cf36abbfba99a39bf3860f62a5bbf00889ef57601055"
+  },
+  {
+    "file": "catalog/ZKE5/HERSTELLDATEN_LESEN_JOBCOMMENTS.json",
+    "bytes": 1257,
+    "sha256": "7286ce07c04a22b7f3fd92d88293b4b038e6f6166c03c839bc4facaa858d78d1"
+  },
+  {
+    "file": "catalog/ZKE5/HERSTELLDATEN_LESEN_RESULTS.json",
+    "bytes": 4515,
+    "sha256": "0419897b05106b061289d11c214c2d0b376825c0c01870d4504f4c932478538c"
+  },
+  {
+    "file": "catalog/ZKE5/IDENT_ARGUMENTS.json",
+    "bytes": 1124,
+    "sha256": "46590d24b211bcb0de810afaf07f66a73641f9c60db3e727fdded226a144bd8a"
+  },
+  {
+    "file": "catalog/ZKE5/IDENT_JOBCOMMENTS.json",
+    "bytes": 1246,
+    "sha256": "3aedd6e4bad5f143dda6e8cf9da97e560aa274a4b926fb3678cd7f7b46c93ae1"
+  },
+  {
+    "file": "catalog/ZKE5/IDENT_RESULTS.json",
+    "bytes": 4863,
+    "sha256": "a89e6c2e1ee3feaf77bae052fe1c573de242e1fe730d1494f8d5777ee5e681a1"
+  },
+  {
+    "file": "catalog/ZKE5/jobs.json",
+    "bytes": 4042,
+    "sha256": "144d2a14da7a4113f78e4c63161ca0d0379eac45967d20e75338869d484220f0"
+  },
+  {
+    "file": "catalog/ZKE5/STATUS_ANALOG_ARGUMENTS.json",
+    "bytes": 1132,
+    "sha256": "d3b807aa12f4f5a154407447486a49d99ef9740c74d3ea0e454705ad5a03d970"
+  },
+  {
+    "file": "catalog/ZKE5/STATUS_ANALOG_JOBCOMMENTS.json",
+    "bytes": 1258,
+    "sha256": "b357d188e75ffceac143eaf9527f8aa89fb48750f9a838d1148315f3d3d17024"
+  },
+  {
+    "file": "catalog/ZKE5/STATUS_ANALOG_RESULTS.json",
+    "bytes": 12396,
+    "sha256": "12a98b3be06c84f4dde0543f552eb5649601f17f59fc87654b0fd7038dcd9089"
+  },
+  {
+    "file": "catalog/ZKE5/STATUS_DIGITAL_ARGUMENTS.json",
+    "bytes": 1133,
+    "sha256": "a79c24db1a0d235a76fc7edcaf8ba04bd26b8a0fc67af502a1ebcb5223f6c986"
+  },
+  {
+    "file": "catalog/ZKE5/STATUS_DIGITAL_JOBCOMMENTS.json",
+    "bytes": 1631,
+    "sha256": "521e3df93057c516c04577591df9bb7eabc0e0f59b06b7837aabf27ebd5abc6e"
+  },
+  {
+    "file": "catalog/ZKE5/STATUS_DIGITAL_RESULTS.json",
+    "bytes": 48092,
+    "sha256": "7771adc820c5673fe62d513d296e184a47d9fc4390e90d7ff2767407f4d7b9e7"
+  },
+  {
+    "file": "catalog/ZKE5/STATUS_KEY_MEMORY_ARGUMENTS.json",
+    "bytes": 1135,
+    "sha256": "058e2c514a45dff484d460b06c6e177259c479a7014dbfcc0bb82b0a07e2aeff"
+  },
+  {
+    "file": "catalog/ZKE5/STATUS_KEY_MEMORY_JOBCOMMENTS.json",
+    "bytes": 1375,
+    "sha256": "975517ad011771823694d4b28d3b697141527e9bdf41c90dd435934197cb69cb"
+  },
+  {
+    "file": "catalog/ZKE5/STATUS_KEY_MEMORY_RESULTS.json",
+    "bytes": 2190,
+    "sha256": "03cca6ebf120c5d3cb2baca7e6686888cd23f9400fe43fd0f6ae4ea93d1c5d15"
+  },
+  {
+    "file": "catalog.py",
+    "bytes": 1081,
+    "sha256": "fbe748d48d48a34e5000f44fbd3a670c6ed1a41175b0a34751bb0dc3c752ae9d"
+  },
+  {
+    "file": "collect.py",
+    "bytes": 6547,
+    "sha256": "b48d09baff583eeddc84f48963839390bcf23b302e935c7b44a28f5c06d21cf7"
+  },
+  {
+    "file": "identify.py",
+    "bytes": 468,
+    "sha256": "ea4442d0dac0c12d1c5b63f5d8b23cbbff2ec6d57ae8b7ac8d2c8b85f74fd201"
+  },
+  {
+    "file": "live/161332_261359_ZKE5_IDENT.json",
+    "bytes": 2184,
+    "sha256": "9dbbda242d71a872afb87d9916961166abeb6f26cb06d893bbb71f4e3a5f81ae"
+  },
+  {
+    "file": "live/161432_175159_BMS46DS1_IDENT.json",
+    "bytes": 2692,
+    "sha256": "42cf3862e15c2cc097bcdb96dafee46030f706d03f2f2e2dde912e7580330c2e"
+  },
+  {
+    "file": "live/161432_864834_BMS46DS1_STATUS_UBATT.json",
+    "bytes": 1477,
+    "sha256": "0bafa5cb4d4f71f9dae4228d23a2b2677e948ff469b7e1e61d6b1db73414b929"
+  },
+  {
+    "file": "live/161448_146439_ZKE5_IDENT.json",
+    "bytes": 2184,
+    "sha256": "ac012ceaa313e55cd3ccc8a4f4a5819529988e5eaac98f0fb1e0e5e48deab66a"
+  },
+  {
+    "file": "live/161448_287961_BMS46DS1_IDENT.json",
+    "bytes": 2692,
+    "sha256": "a858a89d9d71e9a7cecc9e45b336007128ec1646b7c1318377888e81af2c10a8"
+  },
+  {
+    "file": "live/161448_437012_KOMBI46_IDENT.json",
+    "bytes": 2148,
+    "sha256": "d2d2f2870a7a4911ef3219d5fd2c1acc5938b18144631eea0e427688d0ca8a18"
+  },
+  {
+    "file": "live/161448_555529_LSZ_IDENT.json",
+    "bytes": 2084,
+    "sha256": "e6310a2c8829a1423ff3626fb65fecd0f8408dfc5d578b1ecb70050c55cc26a9"
+  },
+  {
+    "file": "live/161448_649055_EWS3_IDENT.json",
+    "bytes": 2076,
+    "sha256": "aa6a4fda0afa3625a5ac9732cc22a844f30a5ffaaec217a80cc39015e78dd6df"
+  },
+  {
+    "file": "live/161448_835107_MRS3_IDENT.json",
+    "bytes": 1972,
+    "sha256": "55e743a943a0e4faa0271e8b60bd39329238a6655aef6f02550be3cb77316da2"
+  },
+  {
+    "file": "live/161448_964628_IHKA46_IDENT.json",
+    "bytes": 2084,
+    "sha256": "c4162ae6db045c526906ad10cdb6101afe2d296ef8e168f95be87222662d4f7c"
+  },
+  {
+    "file": "live/161449_093148_ASCMK20_IDENT.json",
+    "bytes": 2250,
+    "sha256": "6f998d897e40459b4b7ca977befda38d6c274edf2ce13ca88115b1f818aeace2"
+  },
+  {
+    "file": "live/161449_218207_SHD46_IDENT.json",
+    "bytes": 2087,
+    "sha256": "a170f746dc707a45cf6055bfa4e13ea90d2f96786594751626055744c321fc80"
+  },
+  {
+    "file": "live/161449_341726_SZM46_IDENT.json",
+    "bytes": 2082,
+    "sha256": "c3e676dfeede275c7b4a4808839904167dbdf7ecc32cc2f2ac8f2ed98cb8fde9"
+  },
+  {
+    "file": "live/161555_352930_d_motor_IDENT.json",
+    "bytes": 458,
+    "sha256": "1f1c0ff7db1665e9116c515ad23f2d0e889ce5ca5de1a8acbd2245e85065ec45"
+  },
+  {
+    "file": "live/161614_842363_ZKE5_FS_LESEN.json",
+    "bytes": 2221,
+    "sha256": "a339564984d95d3521202d6fe9d664896c9fc7240518d0a6f7f73cba9cfd4bd4"
+  },
+  {
+    "file": "live/161615_119947_ZKE5_COD_LESEN.json",
+    "bytes": 4715,
+    "sha256": "8039c63fc9bde30c8350d05388d584b5243b27a92b67cb67b1e96cab090e1869"
+  },
+  {
+    "file": "live/161615_281006_ZKE5_COD_LESEN.json",
+    "bytes": 1309,
+    "sha256": "aa9b4a9acebf5352e34f4079806254fc8241dfca48fefc272894ccd5d2b4068e"
+  },
+  {
+    "file": "live/161615_350535_ZKE5_C_FG_LESEN.json",
+    "bytes": 1372,
+    "sha256": "1d490ac069f286dff1a4bbfdf6d3699658a32f6d307eb0abb5fca0c35078d8d1"
+  },
+  {
+    "file": "live/161615_509063_ZKE5_STATUS_ANALOG.json",
+    "bytes": 3779,
+    "sha256": "59f24c2f6932597507b075a1a31fe917019135b3ee6c3bd40e37e0bf3e1a4293"
+  },
+  {
+    "file": "live/161615_857182_ZKE5_STATUS_DIGITAL.json",
+    "bytes": 12964,
+    "sha256": "4a20ac60b51518d08eca7f93825754373273eabd34ca4edaed8027124ffe437b"
+  },
+  {
+    "file": "live/161615_968701_ZKE5_STATUS_KEY_MEMORY.json",
+    "bytes": 1424,
+    "sha256": "8a4fc84f497af29c36a150d80f8ef797d1b76d6052503d815c71e4f74301a0a0"
+  },
+  {
+    "file": "live/161616_197742_BMS46DS1_FS_LESEN.json",
+    "bytes": 1292,
+    "sha256": "058fc75dcb009c0c002db2169ea5e9234d75d870b5bb03e3950a74cd1d7cfc4d"
+  },
+  {
+    "file": "live/161617_075431_BMS46DS1_AIF_LESEN.json",
+    "bytes": 2037,
+    "sha256": "bec0b1350774ffc89d5d30a42a1551d5b061bc93e11a3a01374306d5ee407104"
+  },
+  {
+    "file": "live/161617_287469_BMS46DS1_STATUS_UBATT.json",
+    "bytes": 1595,
+    "sha256": "7dda4c570ee4cd150934fcc7780c73e8378a3a676cf3dc9bd75435f9bee8bae7"
+  },
+  {
+    "file": "live/161617_531509_BMS46DS1_STATUS_KL15_SPANNUNG.json",
+    "bytes": 1563,
+    "sha256": "7a8a9af06d24bd339bcbea3e99946834ad26904f6365e45cc29a5478fc8e4afe"
+  },
+  {
+    "file": "live/161617_778081_BMS46DS1_STATUS_MOTORDREHZAHL.json",
+    "bytes": 1626,
+    "sha256": "87fae2f65819c905ff79dee3586e8bbb3bf7c23d6a4bd9ce87008adc132a6157"
+  },
+  {
+    "file": "live/161618_022127_BMS46DS1_STATUS_MOTORTEMPERATUR.json",
+    "bytes": 1679,
+    "sha256": "f87d54328eed4ed3a9186012dccc1de007169ae87a05c496607c67a583d5b13c"
+  },
+  {
+    "file": "live/161618_268695_BMS46DS1_STATUS_AN_LUFTTEMPERATUR.json",
+    "bytes": 1668,
+    "sha256": "c195582e570cb6cda49500779585bd6287b8028d780b99e2669344f0d50aefb6"
+  },
+  {
+    "file": "live/161618_493740_BMS46DS1_STATUS_LS_VKAT_SIGNAL_1.json",
+    "bytes": 1557,
+    "sha256": "9075d1aa99d989ef4413f8afb2e3fb77d49501045bc52eb126e18cc6f6e657e5"
+  },
+  {
+    "file": "live/161618_721782_BMS46DS1_STATUS_LS_NKAT_SIGNAL_1.json",
+    "bytes": 1559,
+    "sha256": "f9953af420b8a89a013d449da07a45d34fe8e4283c09f0b628c8e623650ab3a0"
+  },
+  {
+    "file": "live/161618_986345_BMS46DS1_STATUS_LAMBDA_INTEGRATOR_1.json",
+    "bytes": 1570,
+    "sha256": "5dd7c4da67d560e886e3d685d6a97b16432392d76ddf1df5184ed5275cfc7a16"
+  },
+  {
+    "file": "live/161619_230393_BMS46DS1_STATUS_LAMBDA_MUL_1.json",
+    "bytes": 1545,
+    "sha256": "ffce2b2ed56ab432a66063de835b433902b51146e6c3ea36dfb84b816383a53b"
+  },
+  {
+    "file": "live/161619_476947_BMS46DS1_STATUS_LAMBDA_ADD_1.json",
+    "bytes": 1539,
+    "sha256": "22a98705f6296bdbab442cd8d02b7368746b99ae4480e16bf115dd4aef4fa8fc"
+  },
+  {
+    "file": "live/161619_724986_BMS46DS1_STATUS_LMM_MASSE.json",
+    "bytes": 1519,
+    "sha256": "9a24aa4b201aa9e133d9549cf3b489e7af73cc85eb009b9649ff156dab2a6dda"
+  },
+  {
+    "file": "live/161619_948036_BMS46DS1_STATUS_EINSPRITZZEIT.json",
+    "bytes": 1534,
+    "sha256": "e7b7576bfa452557487cbe3dd1819bb61756ede3a0e88abb091f7fb19b57f529"
+  },
+  {
+    "file": "live/161620_177601_BMS46DS1_STATUS_DKP_WINKEL.json",
+    "bytes": 1677,
+    "sha256": "b7aa63e3af283341ef2066920ec4dd887bce6ef39874cb06949bef195cc79639"
+  },
+  {
+    "file": "live/161620_397640_BMS46DS1_STATUS_LL_ADAPTION.json",
+    "bytes": 1528,
+    "sha256": "1bf30f6e693a160cdd8dbf6c9313cbd94378b198fd4f1e0b53de9d4391a6541d"
+  },
+  {
+    "file": "live/161620_642685_BMS46DS1_STATUS_DK_ADAPTION.json",
+    "bytes": 1535,
+    "sha256": "5223c341cf6df5dbe2b82a13d381931cc90b4364d443162b11ca70c3b6f915dc"
+  },
+  {
+    "file": "live/161620_889254_BMS46DS1_STATUS_TE_ADAPTION.json",
+    "bytes": 1541,
+    "sha256": "edf81e6af52e17d2c654a3fbcadc3d9807b0abb5714fd96fc6cc617789cbb44b"
+  },
+  {
+    "file": "live/161621_121302_BMS46DS1_STATUS_DIGITAL.json",
+    "bytes": 4757,
+    "sha256": "b9da0f4dcf244973054f09eaaf370ea9553532b781c44f140a103d3f8a6a29f4"
+  },
+  {
+    "file": "live/161621_234824_KOMBI46_FS_LESEN.json",
+    "bytes": 1216,
+    "sha256": "2dd9a913ac9c31665cb695b1e5b7a9ac95fd2e0b50203566dd12cb8b53a2704c"
+  },
+  {
+    "file": "live/161621_356343_KOMBI46_CODIERDATEN_LESEN.json",
+    "bytes": 1984,
+    "sha256": "594ee2fa3ac90738d29b1565a0e124ffa11317a5f480a293784121f04ed16b8f"
+  },
+  {
+    "file": "live/161621_475875_KOMBI46_ZCS_LESEN.json",
+    "bytes": 1577,
+    "sha256": "908780f85ed3068fa33345fcfe22ab050a9aa29a0661dd37606f6f9f2d64475d"
+  },
+  {
+    "file": "live/161621_552394_KOMBI46_AIF_FG_NR_LESEN.json",
+    "bytes": 1401,
+    "sha256": "8324fd35afcf41c5245be5d2f01982fd03e79ed65261690469251cbfac358573"
+  },
+  {
+    "file": "live/161621_628917_KOMBI46_AIF_GWSZ_LESEN.json",
+    "bytes": 1479,
+    "sha256": "ab0201b0a1d05397e0248d08328416a1c6a1d5cd1f73f4b8b0521c3016beefbc"
+  },
+  {
+    "file": "live/161621_730439_KOMBI46_AIF_SIA_DATEN_LESEN.json",
+    "bytes": 2782,
+    "sha256": "b97f401fbba89c5e860eac6db7c99f33649705cc612f72fe803a04a040cf0f9f"
+  },
+  {
+    "file": "live/161621_835961_KOMBI46_KALIBRIERFAKTOR_VERBRAUCH_LESEN.json",
+    "bytes": 1432,
+    "sha256": "e278fe117548a2488c874bc46dcbd5b1c966f5ed76305b984f049f36b0155665"
+  },
+  {
+    "file": "live/161621_928481_KOMBI46_STATUS_ANALOG_LESEN.json",
+    "bytes": 2590,
+    "sha256": "0830e18f55a16e95b99775315d91027862d4794cf556090e8b5e5bb9404ae862"
+  },
+  {
+    "file": "live/161621_996003_LSZ_FS_LESEN.json",
+    "bytes": 1275,
+    "sha256": "9f6fedc3b4df59891232ef3c2c229050dbf160f532b2e5d324eab204460084fc"
+  },
+  {
+    "file": "live/161622_146527_LSZ_CODIERUNG_LESEN_ALLES.json",
+    "bytes": 1438,
+    "sha256": "a1b3c9834a68096490da3e1a62fcd09d398bcb79052288eba6e6f3a642d641a0"
+  },
+  {
+    "file": "live/161622_221049_LSZ_FG_NR_LESEN.json",
+    "bytes": 1286,
+    "sha256": "04215dd425ac51190c6d4879b6130a65fecf59ecb7eb26293de965f4ae51e58c"
+  },
+  {
+    "file": "live/161622_338576_LSZ_SIA_LESEN.json",
+    "bytes": 2324,
+    "sha256": "b4888093500ffdd71ed81804a91f07ae075bb0b244b1b57bf66fb7e5c5c9c4a1"
+  },
+  {
+    "file": "live/161622_632141_LSZ_STATUS_LESEN.json",
+    "bytes": 11076,
+    "sha256": "a98e1ce6706a14a1f13e95fb5bab6301700de3ee2375e2a3943af44f43591039"
+  },
+  {
+    "file": "live/161622_703664_EWS3_FS_LESEN.json",
+    "bytes": 1294,
+    "sha256": "1b948f6389a3ee02df38e08196f8a1f11c88e7ff09190cbe1f50fb6a62241024"
+  },
+  {
+    "file": "live/161622_818185_EWS3_FGNR_LESEN.json",
+    "bytes": 1485,
+    "sha256": "08249364086002abc285764186488f47cc2ef5eb45286724110da5ec735fb3ed"
+  },
+  {
+    "file": "live/161623_026225_EWS3_ZCS_LESEN.json",
+    "bytes": 1768,
+    "sha256": "3a61dfad1aa9d091a7b427ca3bedc55e3e9cd12553c90aa8046935560abf8b1a"
+  },
+  {
+    "file": "live/161623_141750_EWS3_COD_LESEN.json",
+    "bytes": 2027,
+    "sha256": "c3292cef2a3d96126435de9aac4f9f42da56f79bcbbde2fe6d1c85157314009a"
+  },
+  {
+    "file": "live/161623_580843_MRS3_FS_LESEN.json",
+    "bytes": 6208,
+    "sha256": "fef7d5d85082d2aa5e53f9634704f0fe1d6828786af17b9ddc3de7f3a1781f75"
+  },
+  {
+    "file": "live/161623_804405_MRS3_AUSSTATTUNG_LESEN.json",
+    "bytes": 4590,
+    "sha256": "d064425b00001fda8a9180ced99a6b4f26eeceffa04de028f22067d9c80f0979"
+  },
+  {
+    "file": "live/161624_068447_MRS3_HERSTELLERDATEN_LESEN.json",
+    "bytes": 1829,
+    "sha256": "545a41a0734b8637ac35a85dda302173987869ab5c9e12886bd1534c32e7c430"
+  },
+  {
+    "file": "live/161624_266496_MRS3_TYP_LESEN.json",
+    "bytes": 1279,
+    "sha256": "e4eee108b2c08c39b4fafaa43d1e31bffabecc2a25a7bc9cf43f9b57942aa1f3"
+  },
+  {
+    "file": "live/161624_463060_MRS3_STATUS_LESEN.json",
+    "bytes": 3814,
+    "sha256": "76056ea0733d19504960b3e3ce6f4a0dd522badce0e6f644acc9da905fdb1e96"
+  },
+  {
+    "file": "live/161624_605105_MRS3_VERRIEGELUNG_LESEN.json",
+    "bytes": 1436,
+    "sha256": "fde3b5ae5fed1ac8b4de59b3d857bdc98cb6d23c493b3438f2362fb99ad2151c"
+  },
+  {
+    "file": "live/161624_670104_IHKA46_FS_LESEN.json",
+    "bytes": 1213,
+    "sha256": "140e7de8256c08bbd02f01757ea77e35ec9171187cb5b9082c849e744bc28097"
+  },
+  {
+    "file": "live/161624_809147_IHKA46_CODIERUNG_LESEN.json",
+    "bytes": 2470,
+    "sha256": "2a93cada4f12f0126c3ee6cf3fd55ba6740f9202a5f76962d5f5366cb373d6b6"
+  },
+  {
+    "file": "live/161624_956669_IHKA46_STATUS_ANALOGEINGAENGE.json",
+    "bytes": 3955,
+    "sha256": "8e5ff2d5482e9a2d2fb34cb329085e42151c09fcac5dbe5e7a720b79267d0fdf"
+  },
+  {
+    "file": "live/161625_114719_IHKA46_STATUS_REGLERGROESSEN.json",
+    "bytes": 3793,
+    "sha256": "ac9cece8d366ee1d54d17947d7d1824e0548aac44a5dd5b46709070c53b1199e"
+  },
+  {
+    "file": "live/161625_201238_IHKA46_STATUS_IO.json",
+    "bytes": 1663,
+    "sha256": "13fe135e7946d2a052d36b54f4025fd252ab66f03fe5545dbf24236bc2808ba4"
+  },
+  {
+    "file": "live/161625_428279_ASCMK20_FS_LESEN.json",
+    "bytes": 1315,
+    "sha256": "60fda2dab99158945dafb31820d72b949ab1e4c7a3a4da82c1f2506c518afe77"
+  },
+  {
+    "file": "live/161625_708364_ASCMK20_COD_LESEN.json",
+    "bytes": 3087,
+    "sha256": "da05686c576f453b09a76ea07fe663e8c1deb55f0ccb6b28cb2690c63f10a0de"
+  },
+  {
+    "file": "live/161625_944447_ASCMK20_STATUS_IO_LESEN.json",
+    "bytes": 2029,
+    "sha256": "552ad0e8b3c6ade8fbaebace71d2c3d4393603942c4ec39880f617e0c3c8e73e"
+  },
+  {
+    "file": "live/161626_199499_ASCMK20_STATUS_SPANNUNGSWERTE_LESEN.json",
+    "bytes": 2181,
+    "sha256": "a3bd0e05b5d519115a586ca74d6d609912a993090bf08ecc3c5c886e249d23b5"
+  },
+  {
+    "file": "live/161626_303538_SHD46_FS_LESEN.json",
+    "bytes": 1316,
+    "sha256": "04f20e233bfe2ad3e06b6f22a1eea67273bb3cf97c7f0f4cab1d61ac186d1a27"
+  },
+  {
+    "file": "live/161626_377540_SHD46_COD_LESEN.json",
+    "bytes": 1377,
+    "sha256": "7eaddabcc6d7a9de17332a9843432960d3e2e1277ef19af72ca17ec926f8c644"
+  },
+  {
+    "file": "live/161626_494069_SHD46_STATUS_ANALOG.json",
+    "bytes": 1507,
+    "sha256": "7dc6df782c024dd1d5291ff102e017fb7777b821ed6ddb85dbdb348369b7321b"
+  },
+  {
+    "file": "live/161626_617109_SHD46_STATUS_DIGITAL.json",
+    "bytes": 3866,
+    "sha256": "61f1c7b5a0aa2b17934cef06cb6448c40725c33f29f029dde4506b797be2f158"
+  },
+  {
+    "file": "live/161626_683108_SZM46_FS_LESEN.json",
+    "bytes": 1210,
+    "sha256": "1400676ef4779f2264240cc5904c89720c39d334221dc21226fdfb018e69feb6"
+  },
+  {
+    "file": "live/161626_792640_SZM46_CODIERUNG_LESEN.json",
+    "bytes": 1456,
+    "sha256": "da216c9b288480a9bcd9d54da45cff3eba7ceac6510e116427fa52fae0f38509"
+  },
+  {
+    "file": "live/161626_941674_SZM46_STATUS_IO.json",
+    "bytes": 3692,
+    "sha256": "47e1efb7e20d1e949655a97986823cc096d6a50804ff372b7753e83c29727254"
+  },
+  {
+    "file": "metadata/161323_649577_ZKE5__JOBS.json",
+    "bytes": 4042,
+    "sha256": "1ce45f36b8a3375c2701c153eb01dc170e265ec665326000dd41b7bd741fa49f"
+  },
+  {
+    "file": "ncs/ABG/ABLAUF.TRC",
+    "bytes": 24,
+    "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+  },
+  {
+    "file": "ncs/ABG/ASW.TRC",
+    "bytes": 233,
+    "sha256": "321d4a6ba86d86e0d64746068ffc1e3235265ffc208eb4fc87caed9273e01932"
+  },
+  {
+    "file": "ncs/ABG/ASW1.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "ncs/ABG/ASW2.TRC",
+    "bytes": 233,
+    "sha256": "321d4a6ba86d86e0d64746068ffc1e3235265ffc208eb4fc87caed9273e01932"
+  },
+  {
+    "file": "ncs/ABG/FSW_PSW.TRC",
+    "bytes": 2442,
+    "sha256": "44a1a09c46b1dab7b665a3acf54673d98e77df7317392e56a5768f00b42b90a5"
+  },
+  {
+    "file": "ncs/ABG/manifest.json",
+    "bytes": 1632,
+    "sha256": "45f7d234f8d29205a626d7cba7e4fc8efdeef82dc4fb1814fc0b4560c8820060"
+  },
+  {
+    "file": "ncs/ABG/NETTODAT.TRC",
+    "bytes": 856,
+    "sha256": "129ec18f12c2509d86c70c8a1ae0201f70fd25758459f840306826f861d07064"
+  },
+  {
+    "file": "ncs/ABG/SYSDATEN.TRC",
+    "bytes": 431,
+    "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+  },
+  {
+    "file": "ncs/ASC/ABLAUF.TRC",
+    "bytes": 24,
+    "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+  },
+  {
+    "file": "ncs/ASC/ASW.TRC",
+    "bytes": 233,
+    "sha256": "321d4a6ba86d86e0d64746068ffc1e3235265ffc208eb4fc87caed9273e01932"
+  },
+  {
+    "file": "ncs/ASC/ASW1.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "ncs/ASC/ASW2.TRC",
+    "bytes": 233,
+    "sha256": "321d4a6ba86d86e0d64746068ffc1e3235265ffc208eb4fc87caed9273e01932"
+  },
+  {
+    "file": "ncs/ASC/FSW_PSW.TRC",
+    "bytes": 388,
+    "sha256": "a0653bd15a8d40a420f6be65dfd5368adec14d87335c2f042bce40eb97e4db3d"
+  },
+  {
+    "file": "ncs/ASC/manifest.json",
+    "bytes": 1633,
+    "sha256": "f0dc4600dbe960e8391c0a45c1d314096770f6cb1e7bef9267d5d7a2280968ad"
+  },
+  {
+    "file": "ncs/ASC/NETTODAT.TRC",
+    "bytes": 53,
+    "sha256": "4b383084c561e8ffc05bcb2ea074d1d2db3a17c3a9bbcaecc81d182cdcc4ecea"
+  },
+  {
+    "file": "ncs/ASC/SYSDATEN.TRC",
+    "bytes": 431,
+    "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+  },
+  {
+    "file": "ncs/EWS/ABLAUF.TRC",
+    "bytes": 24,
+    "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+  },
+  {
+    "file": "ncs/EWS/ASW.TRC",
+    "bytes": 222,
+    "sha256": "b6d35738fca23776439714419152260f8b56e632b65b56135a8914d44b540eb7"
+  },
+  {
+    "file": "ncs/EWS/ASW1.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "ncs/EWS/ASW2.TRC",
+    "bytes": 222,
+    "sha256": "b6d35738fca23776439714419152260f8b56e632b65b56135a8914d44b540eb7"
+  },
+  {
+    "file": "ncs/EWS/FSW_PSW.TRC",
+    "bytes": 466,
+    "sha256": "1f06e23e1937ae1ba13dc8a3f380f55377b330bb4a71589587a6c33ae972f2b5"
+  },
+  {
+    "file": "ncs/EWS/manifest.json",
+    "bytes": 1629,
+    "sha256": "273af3871f3a1e227d983746fe0b830267d49a3ba73c2026039f5291a9613a24"
+  },
+  {
+    "file": "ncs/EWS/NETTODAT.TRC",
+    "bytes": 32,
+    "sha256": "29239c4a39f59c233afc776442a5be81e9dac6c4bb66e6679c9d8b50ae9064f3"
+  },
+  {
+    "file": "ncs/EWS/SYSDATEN.TRC",
+    "bytes": 431,
+    "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+  },
+  {
+    "file": "ncs/GM5/ABLAUF.TRC",
+    "bytes": 24,
+    "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+  },
+  {
+    "file": "ncs/GM5/ASW.TRC",
+    "bytes": 233,
+    "sha256": "321d4a6ba86d86e0d64746068ffc1e3235265ffc208eb4fc87caed9273e01932"
+  },
+  {
+    "file": "ncs/GM5/ASW1.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "ncs/GM5/ASW2.TRC",
+    "bytes": 233,
+    "sha256": "321d4a6ba86d86e0d64746068ffc1e3235265ffc208eb4fc87caed9273e01932"
+  },
+  {
+    "file": "ncs/GM5/FSW_PSW.TRC",
+    "bytes": 3118,
+    "sha256": "1ef40a8f1c348504161f29bf4b31e14dfb70937314fa127935674f71d7308227"
+  },
+  {
+    "file": "ncs/GM5/manifest.json",
+    "bytes": 1630,
+    "sha256": "8854bcbfdc6d915828943cd1f1e1a032d1620450bb0b42051589ec60cda54b75"
+  },
+  {
+    "file": "ncs/GM5/NETTODAT.TRC",
+    "bytes": 94,
+    "sha256": "39aa8d8279131b2147ac4a1892a76d84e854ec060f2968a95d5bb8d9549deab2"
+  },
+  {
+    "file": "ncs/GM5/SYSDATEN.TRC",
+    "bytes": 431,
+    "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+  },
+  {
+    "file": "ncs/IHK/ABLAUF.TRC",
+    "bytes": 24,
+    "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+  },
+  {
+    "file": "ncs/IHK/ASW.TRC",
+    "bytes": 222,
+    "sha256": "b6d35738fca23776439714419152260f8b56e632b65b56135a8914d44b540eb7"
+  },
+  {
+    "file": "ncs/IHK/ASW1.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "ncs/IHK/ASW2.TRC",
+    "bytes": 222,
+    "sha256": "b6d35738fca23776439714419152260f8b56e632b65b56135a8914d44b540eb7"
+  },
+  {
+    "file": "ncs/IHK/FSW_PSW.TRC",
+    "bytes": 3005,
+    "sha256": "123dc0f75afba18b8e577c469a310ad0997d179ce222eac335c06bbe99752cd7"
+  },
+  {
+    "file": "ncs/IHK/manifest.json",
+    "bytes": 1635,
+    "sha256": "b62d0cf79a74e713ef5c5ecb138b44fed4bbbd06f565e88f02795cba74c6c2a6"
+  },
+  {
+    "file": "ncs/IHK/NETTODAT.TRC",
+    "bytes": 113,
+    "sha256": "373d21025b42abaffd81436fe9386dfefcd52765c5089f6fa0c7a0d52e02e2f9"
+  },
+  {
+    "file": "ncs/IHK/SYSDATEN.TRC",
+    "bytes": 431,
+    "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+  },
+  {
+    "file": "ncs/KMB/ABLAUF.TRC",
+    "bytes": 24,
+    "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+  },
+  {
+    "file": "ncs/KMB/ASW.TRC",
+    "bytes": 210,
+    "sha256": "d644c998e92be5c00a88c1227f40c35a6670d90212d46a477c1297a08a469a0b"
+  },
+  {
+    "file": "ncs/KMB/ASW1.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "ncs/KMB/ASW2.TRC",
+    "bytes": 210,
+    "sha256": "d644c998e92be5c00a88c1227f40c35a6670d90212d46a477c1297a08a469a0b"
+  },
+  {
+    "file": "ncs/KMB/FSW_PSW.TRC",
+    "bytes": 3942,
+    "sha256": "84a5c2ed57aeffaf7da6a8dd00b5f40bb4681bb861c859d408f7458231f847ef"
+  },
+  {
+    "file": "ncs/KMB/manifest.json",
+    "bytes": 1635,
+    "sha256": "f2a46c94bebf454a269f4ecfb18f57ddc20ca6bd64358e559a95f0e6e6e18b50"
+  },
+  {
+    "file": "ncs/KMB/NETTODAT.TRC",
+    "bytes": 895,
+    "sha256": "76bc6007dd26ad2dedfdeae52f3003909ab6c049366cf46e39df900fb259b676"
+  },
+  {
+    "file": "ncs/KMB/SYSDATEN.TRC",
+    "bytes": 431,
+    "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+  },
+  {
+    "file": "ncs/LSZ/ABLAUF.TRC",
+    "bytes": 24,
+    "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+  },
+  {
+    "file": "ncs/LSZ/ASW.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "ncs/LSZ/ASW1.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "ncs/LSZ/ASW2.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "ncs/LSZ/FSW_PSW.TRC",
+    "bytes": 3635,
+    "sha256": "418da483bc8ce98e2dd24804983535050937db310ad7626404214d3f018ad091"
+  },
+  {
+    "file": "ncs/LSZ/manifest.json",
+    "bytes": 1632,
+    "sha256": "b69b9e9ef3714d601604027075329d02ad7e8a2050e05ca9da870474c6c58c4d"
+  },
+  {
+    "file": "ncs/LSZ/NETTODAT.TRC",
+    "bytes": 2159,
+    "sha256": "ae417ca5cf268d939e1ebbd8991edb4134f1e86c41a7495763b0dc608d13730e"
+  },
+  {
+    "file": "ncs/LSZ/SYSDATEN.TRC",
+    "bytes": 431,
+    "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+  },
+  {
+    "file": "ncs/SHD/ABLAUF.TRC",
+    "bytes": 24,
+    "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+  },
+  {
+    "file": "ncs/SHD/ASW.TRC",
+    "bytes": 222,
+    "sha256": "b6d35738fca23776439714419152260f8b56e632b65b56135a8914d44b540eb7"
+  },
+  {
+    "file": "ncs/SHD/ASW1.TRC",
+    "bytes": 198,
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "file": "ncs/SHD/ASW2.TRC",
+    "bytes": 222,
+    "sha256": "b6d35738fca23776439714419152260f8b56e632b65b56135a8914d44b540eb7"
+  },
+  {
+    "file": "ncs/SHD/FSW_PSW.TRC",
+    "bytes": 345,
+    "sha256": "2f4d0a681a97c831faf1eb0fb0425659b4a5d406754bdd5291d6268202209cca"
+  },
+  {
+    "file": "ncs/SHD/manifest.json",
+    "bytes": 1629,
+    "sha256": "7e9aae537183fd386307664818ccb47b60fe9b163c6f73499b13334bfbd53101"
+  },
+  {
+    "file": "ncs/SHD/NETTODAT.TRC",
+    "bytes": 23,
+    "sha256": "dec903abb92d3c1ed229c3c41d503abef0344122c18e85fb3b5088f16ebfd54d"
+  },
+  {
+    "file": "ncs/SHD/SYSDATEN.TRC",
+    "bytes": 431,
+    "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+  },
+  {
+    "file": "offline/coding_parameters.json",
+    "bytes": 64433,
+    "sha256": "6eda323b15b7c4c66665148fe53a6aae3f1d144b4695d54b11e1bc5e42563477"
+  },
+  {
+    "file": "offline/faults.json",
+    "bytes": 3997,
+    "sha256": "203c6d78dcc2ab523651459107e14eadf3cf5ae038786d6bf43473f96d5acf00"
+  },
+  {
+    "file": "offline/inventory.csv",
+    "bytes": 799,
+    "sha256": "25abb4973f372bb4c1ac47dbeea7e348d2a1f7e032787a59fcfa2d3211622fbb"
+  },
+  {
+    "file": "offline/inventory.json",
+    "bytes": 6463,
+    "sha256": "9346bc536bf0505b079a7a9ea144b5b829241034de42ff19c45156411bc38af9"
+  },
+  {
+    "file": "offline/references.json",
+    "bytes": 3735,
+    "sha256": "863ca2384606ca881a97f1cf91d328f18ea2178bc381ace83cbdca8dbd3cc336"
+  },
+  {
+    "file": "offline/validation.json",
+    "bytes": 1018,
+    "sha256": "4b3cf93d321c6894361bb54f8aabb1643cbf30bba7f38045f116d756a1db9c4a"
+  },
+  {
+    "file": "offline/vehicle_fixture.json",
+    "bytes": 297969,
+    "sha256": "1f62207f4b8299a3e037843555650c7c1edc88e72e1a12e5025b0804210e1744"
+  },
+  {
+    "file": "package_capture.py",
+    "bytes": 11287,
+    "sha256": "ba432c24defaee8aab91735e9e595b754f574df9e9883fc0844b42a5f938d509"
+  },
+  {
+    "file": "plan.py",
+    "bytes": 2001,
+    "sha256": "aded2d42cf8f7ff2bfc7077a390f281352bc4d2ec9704a335f91c5d5173c6ac1"
+  },
+  {
+    "file": "RAPORT.txt",
+    "bytes": 2379,
+    "sha256": "edc4d4fa4ff1f4f38b1b6ebc90a028ccdcdfe564dc2aca71d1dc98e5032b7ce5"
+  },
+  {
+    "file": "references/api_headers/Api.h",
+    "bytes": 17826,
+    "sha256": "c62eae99ab913f11c78be02c4ae62ef31fa9ae92e7c8865c49b3df83126a4dcb"
+  },
+  {
+    "file": "references/api_headers/Apidll.h",
+    "bytes": 5238,
+    "sha256": "7f644d8ab3d631cf85990d9838c25c0ad2a684614519aac4fa0519577a2b1e47"
+  },
+  {
+    "file": "references/daten/E46/EWS.C81",
+    "bytes": 1655,
+    "sha256": "fad284688f55f8866ee3fac5b0b477dce77b90c776744eb0a299ab06b35d50ec"
+  },
+  {
+    "file": "references/daten/E46/GM5.C01",
+    "bytes": 4966,
+    "sha256": "970d59da2ca9d5fdb5f52ec0cfe8a323c82836144fe8e75b1954a6cc5d0a8b8c"
+  },
+  {
+    "file": "references/daten/E46/IHK_E46.C03",
+    "bytes": 4788,
+    "sha256": "15c5e4877685bcaefdca133ea75719b8be8bad50e906a39b033c6479247f8e00"
+  },
+  {
+    "file": "references/daten/E46/KMB_E46.C04",
+    "bytes": 16029,
+    "sha256": "efc4cdff5bb2f95b484bc2c27c626847c303d2f572ba48c33e44d76ba8f2d40d"
+  },
+  {
+    "file": "references/daten/E46/LSZ.C28",
+    "bytes": 7617,
+    "sha256": "7ee10e034198e5672f437084c3fea8d12ddbae1dca44285e9df47e3fe190b7a6"
+  },
+  {
+    "file": "references/daten/E46/MK20E_I.C04",
+    "bytes": 2012,
+    "sha256": "b4b8ef10b33b0e78d66597ab9ffdcc86c76224c04f439009e3d28775079b4169"
+  },
+  {
+    "file": "references/daten/E46/MRS3.C31",
+    "bytes": 6368,
+    "sha256": "c0617222e674003031d9095efb720425d78215c16b2550af07defd8a739dbec1"
+  },
+  {
+    "file": "references/daten/E46/SHD.C01",
+    "bytes": 1758,
+    "sha256": "1b9aa8677850a3ca94c798f7a17f173ee4d1fb59d24f1398bbbfce8c9900aaff"
+  },
+  {
+    "file": "references/ecu/ASCMK20.PRG",
+    "bytes": 139891,
+    "sha256": "456abc1cb1a1726ff584375b70318a9ab5dae6925ccba00d85663b35c8c439c7"
+  },
+  {
+    "file": "references/ecu/BMS46DS1.PRG",
+    "bytes": 388611,
+    "sha256": "fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990"
+  },
+  {
+    "file": "references/ecu/EWS3.PRG",
+    "bytes": 237388,
+    "sha256": "177b880f5967b74aa3393ab83c33b9716eff096e9d4fd610dad32d472615ab26"
+  },
+  {
+    "file": "references/ecu/IHKA46.PRG",
+    "bytes": 155639,
+    "sha256": "48d9be03388cb9541aa7c09133d21364a85c78012a624686d913723b31b7271f"
+  },
+  {
+    "file": "references/ecu/KOMBI46.PRG",
+    "bytes": 230206,
+    "sha256": "72c3e4743cb3b3eda9ab24d4a9cca79a4ff175a5b317438e49137eb0b923e5bf"
+  },
+  {
+    "file": "references/ecu/LSZ.PRG",
+    "bytes": 156025,
+    "sha256": "19ba5af03303276ba29d2ccc41b1424875a5821d75c2348aff03eea0b2623ce5"
+  },
+  {
+    "file": "references/ecu/MRS3.PRG",
+    "bytes": 109923,
+    "sha256": "8f378caa58a60d17d48a54fe1b6465cd8204029285dd0643ee89e27a9d7aec43"
+  },
+  {
+    "file": "references/ecu/SHD46.PRG",
+    "bytes": 61683,
+    "sha256": "2342ff1475a22e26b687ca7b411aa2b962219bbb23075bdcd17f5a1c785b98e4"
+  },
+  {
+    "file": "references/ecu/SZM46.PRG",
+    "bytes": 44855,
+    "sha256": "f6ecd46674ea4e8e63b871b5f22b33ca0fb21d4d99857b18c06af350ce950bc0"
+  },
+  {
+    "file": "references/ecu/ZKE5.PRG",
+    "bytes": 220903,
+    "sha256": "6572a20805d2dd1c07d8b367fedff62109cdfbe438f2c98610cd572701118e94"
+  },
+  {
+    "file": "save_ncs.py",
+    "bytes": 1011,
+    "sha256": "9aa9d519e1c2a3220e12f1e92faa2288fb323285498e771c45c4f81773a7b984"
+  },
+  {
+    "file": "traces/api.trc",
+    "bytes": 5300519,
+    "sha256": "68b33d7fbe452cfbc90ab3c086b44f12d0f48e9ff5cfb4fe7f06dfd8507b710f"
+  },
+  {
+    "file": "traces/apiold.trc",
+    "bytes": 8388506,
+    "sha256": "eedd93cc09a74013ca02258f3d4d99608d057fef1d12b564656b38212a82b307"
+  },
+  {
+    "file": "traces/ifh.trc",
+    "bytes": 157654,
+    "sha256": "1f90df088fdc279527e2eb0b159ba98d79662976c87f5a6a7cf1c15533a93e63"
+  }
+]

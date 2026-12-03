@@ -1,0 +1,35 @@
+PROIECT GHIDRA CURENT — Q28G — 20.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_sap_ramp_reachability_20261120/project/Q28G_SAP_Ramp_Reachability.gpr
+Păstrează alături directorul Q28G_SAP_Ramp_Reachability.rep.
+Program intern: Q28G_SAP_input_links_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_SAP_ramp_reachability_annotated.gzf
+SHA-256 arhivă: d6a6833dc4f6c9381fd603265c96aac3b04cf88775eb0f7d3a64f70550c23558
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-ramp-reachability.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-ramp-reachability-project-verification.json
+Situația SAP: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-coverage-and-open-items.md
+
+65.536 de verificări aritmetice ale temperaturii; 1.025 inițializări originale eșantionate.
+18 cazuri de contor și 16 scenarii: 12 cu contor progresiv, două controale cu contor blocat,
+două secvențe sintetice cu contor blocat și oprire/repornire. 166.445 apeluri originale PASS.
+Șapte comentarii noi; toate cele 758 funcții, 45.168 instrucțiuni și 4.738
+comentarii precedente păstrate. Export și reimport separat verificate.
+Validare repository: 460 fișiere sursă / 380 materiale PASS; git diff --check PASS.
+ROM neschimbat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Confirmări:
+- Cu inițializarea stock coerentă și un apel rampă per increment al contorului,
+  plafonarea este imposibilă în modelul delimitat: maxim32.000 < prag33.792,
+  respectiv maxim15.000 < prag36.352.
+- Oprirea normală la limita intrării832C resetează factorul la128, dar păstrează acumulatorul.
+- Cu contorul blocat prin84A2 și intrare832C sintetică170/0, codul original ajunge
+  la plafonare după1.056 sau2.424 cicluri, fără introducerea artificială a acumulatorului.
+- Ramura setează factorul la țintă și apoi acumulatorul la zero.
+- Blocarea contorului singură nu atinge ramura în cele două controale.
+
+Limite: contorul rulează numai secvența108DA..108EA; schedulerul și callbackurile
+complete nu sunt executate. Intrările sunt sintetice; fezabilitatea lor pe motor nu este dovedită.
+Confirmarea TPU este modelată la185C4; portulFE60EF este memorie pasivă.
+Fără acces ECU, modificare firmware sau publicare.
+Urmează toate sursele84A2 și resetările8254, apoi reconcilierea cu producătorii intrărilor și callbackurile complete.

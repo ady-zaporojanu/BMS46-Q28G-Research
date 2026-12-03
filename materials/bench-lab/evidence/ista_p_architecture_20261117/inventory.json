@@ -1,0 +1,5795 @@
+{
+  "root": "C:\\ProgramData\\BMW\\ISPI\\data\\TRIC\\ISTA-P",
+  "scope": "Static inventory; selected metadata only; no decompilation of method bodies, runtime calls, ECU access or installation changes.",
+  "files": 46045,
+  "bytes": 45206288040,
+  "extension_counts": {
+    ".0da": 12089,
+    ".prg": 6796,
+    ".grp": 4978,
+    ".0pa": 3331,
+    ".ipo": 2710,
+    ".0ba": 1480,
+    ".dat": 1337,
+    ".his": 1038,
+    ".hwh": 1028,
+    ".ats": 979,
+    ".xml": 924,
+    "(none)": 858,
+    ".dll": 530,
+    ".txt": 492,
+    ".000": 471,
+    ".0ab": 450,
+    ".c01": 364,
+    ".c02": 282,
+    ".c03": 278,
+    ".c04": 276,
+    ".c05": 249,
+    ".c06": 203,
+    ".gif": 199,
+    ".c07": 170,
+    ".sho": 147,
+    ".png": 146,
+    ".dir": 116,
+    ".c08": 111,
+    ".xsd": 103,
+    ".c10": 96,
+    ".m00": 95,
+    ".c09": 92,
+    ".sg": 91,
+    ".jar": 78,
+    ".jpg": 76,
+    ".005_006_005": 75,
+    ".fix": 72,
+    ".exe": 68,
+    ".zus": 68,
+    ".001": 67,
+    ".ini": 65,
+    ".c11": 64,
+    ".ger": 63,
+    ".odx-d": 60,
+    ".c0a": 59,
+    ".asc": 56,
+    ".c12": 54,
+    ".log": 54,
+    ".da2": 50,
+    ".p00": 49,
+    ".002": 47,
+    ".p01": 46,
+    ".c25": 44,
+    ".eng": 42,
+    ".c13": 42,
+    ".c0b": 42,
+    ".008_038_008": 42,
+    ".p02": 41,
+    ".as2": 40,
+    ".k00": 40,
+    ".c0c": 38,
+    ".bap": 37,
+    ".0pb": 37,
+    ".c0d": 36,
+    ".p03": 35,
+    ".c15": 34,
+    ".p04": 34,
+    ".003": 34,
+    ".c14": 32,
+    ".p05": 31,
+    ".c21": 29,
+    ".p06": 28,
+    ".c00": 27,
+    ".p07": 26,
+    ".c16": 25,
+    ".p08": 25,
+    ".tmpl": 24,
+    ".c22": 24,
+    ".004": 24,
+    ".p09": 24,
+    ".properties": 23,
+    ".c18": 23,
+    ".c20": 23,
+    ".p0a": 23,
+    ".rdlc": 22,
+    ".csv": 21,
+    ".bsu": 21,
+    ".fil": 21,
+    ".c0e": 21,
+    ".008_015_021": 21,
+    ".003_004_031": 21,
+    ".p0b": 20,
+    ".p0c": 18,
+    ".html": 17,
+    ".c27": 17,
+    ".h00": 17,
+    ".c31": 17,
+    ".bat": 17,
+    ".p0d": 17,
+    ".p0e": 17,
+    ".resx": 16,
+    ".c17": 16,
+    ".c23": 16,
+    ".c32": 16,
+    ".p0f": 16,
+    ".pdf": 15,
+    ".c24": 15,
+    ".c19": 15,
+    ".p10": 15,
+    ".c81": 14,
+    ".005": 14,
+    ".p11": 14,
+    ".p12": 14,
+    ".p13": 14,
+    ".p14": 13,
+    ".p15": 13,
+    ".p16": 13,
+    ".c0f": 12,
+    ".p17": 12,
+    ".p18": 12,
+    ".vm": 11,
+    ".006": 11,
+    ".p19": 11,
+    ".config": 10,
+    ".c33": 10,
+    ".c1a": 10,
+    ".p1a": 10,
+    ".c34": 9,
+    ".008_050_002": 9,
+    ".006_007_007": 9,
+    ".003_004_005": 9,
+    ".p1b": 9,
+    ".p1c": 9,
+    ".p1d": 9,
+    ".ttf": 8,
+    ".c35": 8,
+    ".p1e": 8,
+    ".trc": 7,
+    ".c26": 7,
+    ".007": 7,
+    ".p1f": 7,
+    ".p20": 7,
+    ".zip": 6,
+    ".004_004_000": 6,
+    ".000_005_001": 6,
+    ".005_000_018": 6,
+    ".006_007_009": 6,
+    ".005_000_021": 6,
+    ".006_008_000": 6,
+    ".002_005_000": 6,
+    ".004_003_009": 6,
+    ".p21": 6,
+    ".p22": 6,
+    ".p23": 6,
+    ".p24": 6,
+    ".p25": 6,
+    ".p26": 6,
+    ".dtd": 5,
+    ".pf": 5,
+    ".js": 5,
+    ".c28": 5,
+    ".c29": 5,
+    ".c36": 5,
+    ".006_000_069": 5,
+    ".008": 5,
+    ".009": 5,
+    ".p27": 5,
+    ".p28": 5,
+    ".p29": 5,
+    ".di2": 5,
+    ".c50": 4,
+    ".c37": 4,
+    ".c30": 4,
+    ".c42": 4,
+    ".xsl": 4,
+    ".p2a": 4,
+    ".p2b": 4,
+    ".p2c": 4,
+    ".p2d": 4,
+    ".p2e": 4,
+    ".p2f": 4,
+    ".p30": 4,
+    ".p31": 4,
+    ".p32": 4,
+    ".p33": 4,
+    ".p34": 4,
+    ".p35": 4,
+    ".c82": 3,
+    ".c51": 3,
+    ".c52": 3,
+    ".000_000_010": 3,
+    ".006_007_006": 3,
+    ".008_025_012": 3,
+    ".004_004_002": 3,
+    ".004_004_001": 3,
+    ".003_001_100": 3,
+    ".004_004_031": 3,
+    ".003_002_003": 3,
+    ".002_004_001": 3,
+    ".001_000_000": 3,
+    ".000_003_001": 3,
+    ".014_000_000": 3,
+    ".001_000_017": 3,
+    ".005_000_025": 3,
+    ".005_000_027": 3,
+    ".005_000_019": 3,
+    ".005_000_020": 3,
+    ".004_000_003": 3,
+    ".005_006_007": 3,
+    ".000_000_026": 3,
+    ".005_000_017": 3,
+    ".006_007_008": 3,
+    ".005_000_028": 3,
+    ".005_000_029": 3,
+    ".006_007_001": 3,
+    ".008_038_010": 3,
+    ".005_000_016": 3,
+    ".006_006_108": 3,
+    ".008_027_002": 3,
+    ".006_004_001": 3,
+    ".005_001_001": 3,
+    ".003_001_120": 3,
+    ".003_003_000": 3,
+    ".003_005_000": 3,
+    ".003_006_000": 3,
+    ".003_001_010": 3,
+    ".002_001_002": 3,
+    ".000_009_004": 3,
+    ".000_010_005": 3,
+    ".001_001_000": 3,
+    ".001_001_001": 3,
+    ".001_004_000": 3,
+    ".014_000_002": 3,
+    ".006_000_011": 3,
+    ".004_002_000": 3,
+    ".ps": 3,
+    ".00a": 3,
+    ".00b": 3,
+    ".00c": 3,
+    ".00d": 3,
+    ".p36": 3,
+    ".p37": 3,
+    ".p38": 3,
+    ".010": 3,
+    ".011": 3,
+    ".rtf": 2,
+    ".bfc": 2,
+    ".src": 2,
+    ".template": 2,
+    ".policy": 2,
+    ".isbx": 2,
+    ".c53": 2,
+    ".c40": 2,
+    ".c46": 2,
+    ".c47": 2,
+    ".003_074_000": 2,
+    ".odx-c": 2,
+    ".odx-f": 2,
+    ".c70": 2,
+    ".c71": 2,
+    ".c43": 2,
+    ".net": 2,
+    ".00e": 2,
+    ".00f": 2,
+    ".p39": 2,
+    ".p3a": 2,
+    ".p3b": 2,
+    ".p3c": 2,
+    ".p3d": 2,
+    ".p3e": 2,
+    ".012": 2,
+    ".013": 2,
+    ".014": 2,
+    ".015": 2,
+    ".isprot": 2,
+    ".bin": 1,
+    ".cs": 1,
+    ".ico": 1,
+    ".sfv": 1,
+    ".tab": 1,
+    ".jsa": 1,
+    ".ja": 1,
+    ".gm": 1,
+    ".conf": 1,
+    ".manifest": 1,
+    ".rdf": 1,
+    ".xul": 1,
+    ".cfg": 1,
+    ".access": 1,
+    ".security": 1,
+    ".libraries": 1,
+    ".paf": 1,
+    ".c60": 1,
+    ".c44": 1,
+    ".001_014_000": 1,
+    ".005_009_005": 1,
+    ".data": 1,
+    ".script": 1,
+    ".002_000_054": 1,
+    ".rsa": 1,
+    ".sf": 1,
+    ".mf": 1,
+    ".006_000_002": 1,
+    ".006_000_006": 1,
+    ".001_000_021": 1,
+    ".000_000_004": 1,
+    ".004_003_000": 1,
+    ".001_000_001": 1,
+    ".001_000_062": 1,
+    ".005_038_000": 1,
+    ".odx-m": 1,
+    ".odx-v": 1,
+    ".001_002_165": 1,
+    ".001_001_110": 1,
+    ".001_000_226": 1,
+    ".001_001_005": 1,
+    ".pem": 1,
+    ".lic": 1,
+    ".002_003_007": 1,
+    ".005_000_011": 1,
+    ".007_003_009": 1,
+    ".007_003_012": 1,
+    ".007_005_003": 1,
+    ".007_007_007": 1,
+    ".007_007_008": 1,
+    ".007_001_006": 1,
+    ".007_001_007": 1,
+    ".007_001_009": 1,
+    ".007_001_013": 1,
+    ".007_001_014": 1,
+    ".002_002_001": 1,
+    ".013_006_006": 1,
+    ".003_007_000": 1,
+    ".003_008_000": 1,
+    ".004_002_010": 1,
+    ".004_002_017": 1,
+    ".004_001_003": 1,
+    ".004_001_004": 1,
+    ".001_006_003": 1,
+    ".001_006_006": 1,
+    ".004_000_005": 1,
+    ".003_001_111": 1,
+    ".003_002_001": 1,
+    ".002_000_008": 1,
+    ".002_000_009": 1,
+    ".002_000_014": 1,
+    ".100_000_001": 1,
+    ".001_000_007": 1,
+    ".001_000_015": 1,
+    ".001_000_041": 1,
+    ".pdx": 1,
+    ".c45": 1,
+    ".sh": 1,
+    ".p3f": 1,
+    ".p40": 1,
+    ".p41": 1,
+    ".p42": 1,
+    ".p43": 1,
+    ".p44": 1,
+    ".p45": 1,
+    ".p46": 1,
+    ".p47": 1,
+    ".p48": 1,
+    ".p49": 1,
+    ".p4a": 1,
+    ".p4b": 1,
+    ".016": 1,
+    ".017": 1,
+    ".h": 1
+  },
+  "bytes_by_extension": {
+    ".0ba": 16112618079,
+    ".0pa": 8379983953,
+    ".0da": 7469751777,
+    ".0pb": 6389907936,
+    ".prg": 3031894559,
+    ".008_038_008": 902336834,
+    ".xml": 797916222,
+    ".008_015_021": 348670592,
+    ".exe": 239209152,
+    ".log": 165800601,
+    ".008_038_010": 137306291,
+    ".bin": 128227332,
+    ".008_027_002": 112465254,
+    ".jar": 109510087,
+    ".008_050_002": 103693549,
+    ".dat": 92190524,
+    ".dll": 75532005,
+    ".005_006_005": 72059495,
+    ".isbx": 68116412,
+    ".ipo": 62751274,
+    ".grp": 43098966,
+    ".txt": 35725324,
+    ".zip": 24506091,
+    ".003_004_031": 24277206,
+    ".000": 19930007,
+    ".006_000_011": 14908507,
+    ".da2": 14007660,
+    ".jsa": 13369344,
+    ".ats": 9866497,
+    ".008_025_012": 9213212,
+    ".0ab": 8377069,
+    "(none)": 7797039,
+    ".002_005_000": 6035980,
+    ".png": 5991605,
+    ".006_007_009": 5155724,
+    ".bsu": 5114820,
+    ".006_006_108": 4799942,
+    ".004_004_031": 4768515,
+    ".odx-d": 4654887,
+    ".data": 4194304,
+    ".001": 3719386,
+    ".his": 3606287,
+    ".005_000_018": 3431306,
+    ".003_001_010": 3270996,
+    ".000_005_001": 3152269,
+    ".p00": 3091745,
+    ".rdlc": 3067486,
+    ".csv": 2907259,
+    ".p01": 2843076,
+    ".ger": 2811814,
+    ".002": 2602162,
+    ".p02": 2442260,
+    ".p03": 2231624,
+    ".ttf": 2068932,
+    ".p04": 2025090,
+    ".004_003_009": 2010397,
+    ".as2": 1973643,
+    ".003": 1931795,
+    ".p05": 1894846,
+    ".001_000_017": 1832355,
+    ".p06": 1758874,
+    ".pdf": 1753025,
+    ".p07": 1667498,
+    ".000_003_001": 1576130,
+    ".000_009_004": 1576114,
+    ".p08": 1559308,
+    ".p09": 1496600,
+    ".c04": 1490149,
+    ".c05": 1469582,
+    ".005_000_021": 1462730,
+    ".c06": 1457966,
+    ".c03": 1437565,
+    ".c07": 1398981,
+    ".p0a": 1372810,
+    ".005_001_001": 1321900,
+    ".p0b": 1234538,
+    ".p0c": 1151504,
+    ".004": 1151357,
+    ".c02": 1140400,
+    ".paf": 1137486,
+    ".p0d": 1102764,
+    ".c01": 1066793,
+    ".006_008_000": 1054920,
+    ".p0e": 1038282,
+    ".m00": 1035274,
+    ".p0f": 977062,
+    ".zus": 971798,
+    ".p10": 913148,
+    ".p12": 908182,
+    ".p11": 907752,
+    ".c09": 856135,
+    ".p13": 852286,
+    ".p14": 843496,
+    ".p15": 843420,
+    ".xsd": 834390,
+    ".p16": 816086,
+    ".002_004_001": 790101,
+    ".p17": 778360,
+    ".c08": 778073,
+    ".005": 777918,
+    ".p18": 726128,
+    ".006_007_001": 716230,
+    ".p19": 658248,
+    ".k00": 646450,
+    ".resx": 640660,
+    ".005_000_028": 630213,
+    ".005_000_029": 630213,
+    ".p1a": 629756,
+    ".c19": 617038,
+    ".c10": 593008,
+    ".eng": 587757,
+    ".p1c": 583668,
+    ".006": 581446,
+    ".p1b": 565176,
+    ".p1d": 559112,
+    ".c21": 516644,
+    ".014_000_002": 510003,
+    ".p1e": 499128,
+    ".c12": 497119,
+    ".gm": 493589,
+    ".003_004_005": 468102,
+    ".c0a": 463185,
+    ".p1f": 453952,
+    ".c0d": 451548,
+    ".c11": 447687,
+    ".p20": 428540,
+    ".006_004_001": 427397,
+    ".hwh": 422774,
+    ".c0b": 421337,
+    ".c13": 415581,
+    ".c0c": 412559,
+    ".c20": 398428,
+    ".p24": 389324,
+    ".p22": 389280,
+    ".p21": 389272,
+    ".p25": 389184,
+    ".p23": 389032,
+    ".c32": 372189,
+    ".c22": 370738,
+    ".007": 368976,
+    ".p26": 368632,
+    ".bat": 348524,
+    ".006_007_006": 330927,
+    ".pf": 330530,
+    ".p28": 324416,
+    ".c16": 323944,
+    ".009": 323217,
+    ".008": 320594,
+    ".c33": 318437,
+    ".p27": 314660,
+    ".c24": 283253,
+    ".c31": 282795,
+    ".odx-c": 276769,
+    ".c23": 274473,
+    ".005_000_027": 271396,
+    ".005_000_025": 267929,
+    ".c18": 265358,
+    ".p29": 264164,
+    ".c1a": 260252,
+    ".p2a": 259552,
+    ".p2f": 259552,
+    ".p2d": 259532,
+    ".p2c": 259456,
+    ".p33": 259456,
+    ".p34": 259456,
+    ".p2e": 259396,
+    ".p30": 259392,
+    ".p32": 259392,
+    ".p31": 259388,
+    ".p2b": 259296,
+    ".c15": 252725,
+    ".c35": 244585,
+    ".c34": 241442,
+    ".c0e": 232399,
+    ".c25": 230999,
+    ".p35": 212592,
+    ".odx-m": 211242,
+    ".c14": 209610,
+    ".005_000_019": 203298,
+    ".005_000_020": 203218,
+    ".c0f": 200535,
+    ".gif": 198543,
+    ".00c": 194860,
+    ".00b": 194684,
+    ".p37": 194592,
+    ".00a": 194544,
+    ".p36": 194532,
+    ".010": 191644,
+    ".ini": 180476,
+    ".p38": 179176,
+    ".odx-v": 172249,
+    ".sho": 172184,
+    ".001_001_001": 171106,
+    ".00d": 167356,
+    ".005_006_007": 164361,
+    ".001_001_000": 159704,
+    ".001_004_000": 145349,
+    ".011": 138852,
+    ".000_010_005": 134260,
+    ".00e": 129896,
+    ".p3a": 129728,
+    ".p3b": 129728,
+    ".p3c": 129728,
+    ".p3d": 129728,
+    ".p39": 129664,
+    ".014": 129550,
+    ".jpg": 129278,
+    ".012": 128944,
+    ".013": 128266,
+    ".dir": 123872,
+    ".004_004_002": 118665,
+    ".c27": 118090,
+    ".p3e": 118068,
+    ".c17": 117991,
+    ".sg": 117962,
+    ".015": 109724,
+    ".00f": 108716,
+    ".c36": 106362,
+    ".006_007_007": 96215,
+    ".xsl": 92053,
+    ".properties": 89478,
+    ".c37": 88840,
+    ".006_007_008": 88354,
+    ".002_001_002": 86173,
+    ".c26": 81965,
+    ".004_004_000": 80326,
+    ".004_000_003": 79726,
+    ".014_000_000": 79556,
+    ".004_004_001": 77474,
+    ".007_007_007": 73497,
+    ".007_007_008": 73477,
+    ".007_005_003": 72903,
+    ".003_002_003": 72297,
+    ".003_003_000": 71789,
+    ".003_001_120": 71762,
+    ".007_003_009": 69363,
+    ".007_003_012": 69339,
+    ".c30": 65415,
+    ".p40": 64960,
+    ".016": 64960,
+    ".p3f": 64940,
+    ".p41": 64864,
+    ".p43": 64864,
+    ".p44": 64864,
+    ".p45": 64864,
+    ".p46": 64864,
+    ".p47": 64864,
+    ".p49": 64864,
+    ".p4a": 64864,
+    ".p48": 64804,
+    ".p42": 64800,
+    ".000_000_026": 62258,
+    ".003_006_000": 60497,
+    ".003_005_000": 59182,
+    ".013_006_006": 57789,
+    ".c00": 52776,
+    ".html": 52706,
+    ".001_000_000": 51725,
+    ".c29": 45456,
+    ".c47": 45401,
+    ".c46": 45320,
+    ".bap": 42430,
+    ".conf": 41208,
+    ".fix": 41026,
+    ".000_000_010": 39581,
+    ".c28": 38882,
+    ".tmpl": 36993,
+    ".asc": 36595,
+    ".odx-f": 35984,
+    ".c50": 35182,
+    ".c51": 34560,
+    ".c40": 32454,
+    ".003_001_100": 31410,
+    ".007_001_014": 31257,
+    ".007_001_013": 31237,
+    ".007_001_009": 31083,
+    ".007_001_007": 31039,
+    ".007_001_006": 31017,
+    ".js": 27435,
+    ".script": 27215,
+    ".config": 26849,
+    ".p4b": 25424,
+    ".c52": 23526,
+    ".c42": 23462,
+    ".ico": 23396,
+    ".isprot": 23330,
+    ".c81": 23170,
+    ".c71": 22580,
+    ".c70": 22564,
+    ".h": 18009,
+    ".src": 17859,
+    ".c45": 17731,
+    ".017": 16240,
+    ".libraries": 14189,
+    ".ps": 13728,
+    ".004_002_017": 13417,
+    ".004_002_010": 13041,
+    ".c53": 12809,
+    ".vm": 12568,
+    ".c60": 12079,
+    ".cs": 11343,
+    ".security": 11113,
+    ".lic": 10307,
+    ".pem": 10150,
+    ".dtd": 8866,
+    ".c43": 8446,
+    ".c44": 7596,
+    ".001_000_041": 6985,
+    ".bfc": 6304,
+    ".template": 6232,
+    ".004_001_004": 6157,
+    ".004_001_003": 6045,
+    ".002_000_014": 5913,
+    ".004_000_005": 5893,
+    ".002_000_009": 5517,
+    ".002_000_008": 5497,
+    ".001_000_015": 5475,
+    ".003_001_111": 4749,
+    ".003_002_001": 4749,
+    ".c82": 4665,
+    ".005_000_011": 4639,
+    ".004_002_000": 4587,
+    ".001_006_006": 4461,
+    ".001_000_007": 4461,
+    ".001_006_003": 4287,
+    ".access": 3998,
+    ".003_008_000": 3781,
+    ".002_003_007": 3759,
+    ".003_007_000": 3735,
+    ".005_000_016": 3627,
+    ".005_000_017": 3626,
+    ".002_002_001": 3319,
+    ".100_000_001": 3231,
+    ".ja": 3040,
+    ".policy": 2362,
+    ".rtf": 1976,
+    ".net": 1668,
+    ".rsa": 980,
+    ".h00": 935,
+    ".sfv": 742,
+    ".rdf": 678,
+    ".cfg": 669,
+    ".trc": 541,
+    ".di2": 480,
+    ".sf": 309,
+    ".mf": 300,
+    ".sh": 265,
+    ".tab": 256,
+    ".xul": 173,
+    ".manifest": 108,
+    ".fil": 0,
+    ".001_014_000": 0,
+    ".005_009_005": 0,
+    ".002_000_054": 0,
+    ".003_074_000": 0,
+    ".006_000_002": 0,
+    ".006_000_006": 0,
+    ".001_000_021": 0,
+    ".000_000_004": 0,
+    ".004_003_000": 0,
+    ".001_000_001": 0,
+    ".001_000_062": 0,
+    ".005_038_000": 0,
+    ".001_002_165": 0,
+    ".001_001_110": 0,
+    ".001_000_226": 0,
+    ".001_001_005": 0,
+    ".006_000_069": 0,
+    ".pdx": 0
+  },
+  "binary_counts": {
+    "native_pe": 137,
+    "managed_or_mixed_dotnet": 461
+  },
+  "binaries": [
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\7z.dll",
+      "bytes": 1244672,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BITSHELPER.dll",
+      "bytes": 10240,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW ISTA-P Loader 6.1F.exe",
+      "bytes": 129122304,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW ISTA-P Loader V6.6L.exe",
+      "bytes": 92739584,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.ArchiveHandler.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.ILeanCommonServiceFacade.dll",
+      "bytes": 79360,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.IpcSharedModels.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.IsprotSender.dll",
+      "bytes": 142848,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.IstapControlAdapter.dll",
+      "bytes": 21504,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.IvdController.dll",
+      "bytes": 17408,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.Maintenance.dll",
+      "bytes": 55296,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.ResourceManager.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.SharedHelpers.dll",
+      "bytes": 146432,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.TaurusAdministration.dll",
+      "bytes": 72192,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.TrayApplication.exe",
+      "bytes": 1808384,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.ISPI.TRIC.ISTAP.Update.dll",
+      "bytes": 54784,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.Taurus.IAP2DealerDataBackendAgent.Implementation.dll",
+      "bytes": 27648,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.Taurus.IAP2DealerDataBackendAgent.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.Taurus.IAP2IvmNativeBackendAgent.Implementation.dll",
+      "bytes": 110080,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.Taurus.IAP2IvmSvmBackendAgent.Interface.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\BMW.Taurus.IspiAgentService.Interface.dll",
+      "bytes": 176128,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\CheckFileConsistency.dll",
+      "bytes": 35840,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\CommonServices.dll",
+      "bytes": 328192,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\HermesInterface.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\ICSharpCode.SharpZipLib.dll",
+      "bytes": 204800,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Common.Collections.dll",
+      "bytes": 40960,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Common.Communication.dll",
+      "bytes": 180224,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Common.Configuration.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Common.Data.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Common.Logger.InternalInterface.dll",
+      "bytes": 86016,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Taurus.DataSourceService.Interface.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Taurus.DataStorage.Interface.dll",
+      "bytes": 8704,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Taurus.DealerInfo.Interface.dll",
+      "bytes": 9216,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Taurus.DirectoryService.Interface.dll",
+      "bytes": 7680,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Taurus.SecureConnectionInfo.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Taurus.SystemInfo.Interface.dll",
+      "bytes": 12288,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Taurus.TaurusPlatform.Interface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Taurus.VehicleAccess.Interface.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Taurus.VehicleAccessManagement.Interface.dll",
+      "bytes": 8704,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IFS.Virgo.VirgoInterface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\InstallDiskSpaceChecker.dll",
+      "bytes": 14848,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\Ionic.Zip.dll",
+      "bytes": 462336,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\IsomInterface.dll",
+      "bytes": 172032,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\log4net.dll",
+      "bytes": 270336,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\Microsoft.Bcl.AsyncInterfaces.dll",
+      "bytes": 26752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\Microsoft.Extensions.Configuration.Abstractions.dll",
+      "bytes": 25200,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\Microsoft.Extensions.Configuration.dll",
+      "bytes": 36464,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\Microsoft.Extensions.Configuration.FileExtensions.dll",
+      "bytes": 26224,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\Microsoft.Extensions.Configuration.Json.dll",
+      "bytes": 25728,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\Microsoft.Extensions.FileProviders.Abstractions.dll",
+      "bytes": 21120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\Microsoft.Extensions.FileProviders.Physical.dll",
+      "bytes": 42608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\Microsoft.Extensions.FileSystemGlobbing.dll",
+      "bytes": 44160,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\Microsoft.Extensions.Primitives.dll",
+      "bytes": 43120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\ServicesManagerInterface.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\SessionControllerInterfaces.dll",
+      "bytes": 81920,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\SevenZipSharp.dll",
+      "bytes": 185344,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\SharpBITS.Base.dll",
+      "bytes": 45568,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\StarterBase.dll",
+      "bytes": 118784,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\System.Buffers.dll",
+      "bytes": 20856,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\System.Data.SQLite.dll",
+      "bytes": 393520,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\System.Memory.dll",
+      "bytes": 142240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\System.Numerics.Vectors.dll",
+      "bytes": 115856,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\System.Runtime.CompilerServices.Unsafe.dll",
+      "bytes": 18024,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\System.Text.Encodings.Web.dll",
+      "bytes": 78976,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\System.Text.Json.dll",
+      "bytes": 582288,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\System.Threading.Tasks.Extensions.dll",
+      "bytes": 25984,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\System.ValueTuple.dll",
+      "bytes": 25232,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\TaurusAdministration.exe",
+      "bytes": 442368,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\TDSClientInterface.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\TDSServerInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\vcruntime140.dll",
+      "bytes": 76152,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\files\\EntityFramework.dll",
+      "bytes": 4991352,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\files\\EntityFramework.SqlServer.dll",
+      "bytes": 591752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\files\\System.Data.SQLite.EF6.dll",
+      "bytes": 201528,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\files\\System.Data.SQLite.Linq.dll",
+      "bytes": 201520,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Administration\\TaurusAdministration\\x86\\SQLite.Interop.dll",
+      "bytes": 1374512,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Client\\fb\\OperationPoolStandaloneClient.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Client\\fb\\PresentationBMW.dll",
+      "bytes": 102400,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Common\\EmulationCreator.dll",
+      "bytes": 3043328,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\DataProcurement\\fb\\BMW.Taurus.HddLogisticsProvider.Implementation.dll",
+      "bytes": 65536,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\DataProcurement\\fb\\BMW.Taurus.IspiAgentService.Interface.dll",
+      "bytes": 176128,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\DataProcurement\\fb\\BMW.Taurus.WsmProvider.Implementation.dll",
+      "bytes": 106496,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\DataTransfer\\BMW.Taurus.BDRProxy.Implementation.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\DataTransfer\\BMW.Taurus.BdrProxy.Interface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\DataTransfer\\BMW.Taurus.DataTransfer.Extension.Interface.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\DataTransfer\\BMW.Taurus.DataTransfer.Implementation.dll",
+      "bytes": 58368,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\api32.dll",
+      "bytes": 61440,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\apiNET32.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\apital32.exe",
+      "bytes": 65536,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\apitst32.exe",
+      "bytes": 94208,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\apivbNET32.dll",
+      "bytes": 16384,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\ebas32.dll",
+      "bytes": 606208,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\ebascc32.dll",
+      "bytes": 86016,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\ebasmt32.dll",
+      "bytes": 618496,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\ebasmt32.exe",
+      "bytes": 585728,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\ifhsrv32.exe",
+      "bytes": 167936,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\netpro32.dll",
+      "bytes": 69632,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\nettcp32.dll",
+      "bytes": 86016,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\NMSIFH32.dll",
+      "bytes": 81920,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\TCPMonitor.dll",
+      "bytes": 20480,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\TCPMonitorApp.exe",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\TELE.dll",
+      "bytes": 122880,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\TELESRV.exe",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\tracex32.dll",
+      "bytes": 98304,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\twfile32.dll",
+      "bytes": 57344,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\VMC32.DLL",
+      "bytes": 57344,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\XEnet32.dll",
+      "bytes": 208896,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\XRemot32.dll",
+      "bytes": 90112,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\XStd32.dll",
+      "bytes": 163840,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\XTele32.dll",
+      "bytes": 69632,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\IAP2Provider\\BMW.Taurus.IAP2DealerDataBackendAgent.Implementation.dll",
+      "bytes": 27648,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Environment\\IAP2Provider\\BMW.Taurus.IAP2IvmNativeBackendAgent.Implementation.dll",
+      "bytes": 110080,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Environment\\IAP2Provider\\BMW.Taurus.IAP2SystemInfoBackendAgent.Implementation.dll",
+      "bytes": 20480,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\awt.dll",
+      "bytes": 1216512,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\axbridge.dll",
+      "bytes": 118784,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\cmm.dll",
+      "bytes": 192512,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\dcpr.dll",
+      "bytes": 143360,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\deploy.dll",
+      "bytes": 77824,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\deployJava1.dll",
+      "bytes": 472808,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\dt_shmem.dll",
+      "bytes": 16896,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\dt_socket.dll",
+      "bytes": 13312,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\eula.dll",
+      "bytes": 94208,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\fontmanager.dll",
+      "bytes": 323584,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\hpi.dll",
+      "bytes": 16896,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\hprof.dll",
+      "bytes": 139264,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\instrument.dll",
+      "bytes": 98304,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\ioser12.dll",
+      "bytes": 12800,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\j2pcsc.dll",
+      "bytes": 7680,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\j2pkcs11.dll",
+      "bytes": 41984,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jaas_nt.dll",
+      "bytes": 10240,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\java-rmi.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\java.dll",
+      "bytes": 126976,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\java.exe",
+      "bytes": 145184,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\javacpl.exe",
+      "bytes": 59168,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\javaw.exe",
+      "bytes": 145184,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\javaws.exe",
+      "bytes": 157472,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\java_crw_demo.dll",
+      "bytes": 14336,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jawt.dll",
+      "bytes": 5120,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jbroker.exe",
+      "bytes": 83744,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\JdbcOdbc.dll",
+      "bytes": 36352,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jdwp.dll",
+      "bytes": 167936,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jkernel.dll",
+      "bytes": 217088,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jli.dll",
+      "bytes": 77824,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jp2iexp.dll",
+      "bytes": 108320,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jp2launcher.exe",
+      "bytes": 23328,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jp2native.dll",
+      "bytes": 8192,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jp2ssv.dll",
+      "bytes": 42272,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jpeg.dll",
+      "bytes": 151552,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jpicom.dll",
+      "bytes": 98304,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jpiexp.dll",
+      "bytes": 118784,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jpinscp.dll",
+      "bytes": 98304,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jpioji.dll",
+      "bytes": 65536,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jpishare.dll",
+      "bytes": 126976,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jqs.exe",
+      "bytes": 153376,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jqsnotify.exe",
+      "bytes": 55072,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jsound.dll",
+      "bytes": 151552,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\jsoundds.dll",
+      "bytes": 18432,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\keytool.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\kinit.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\klist.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\ktab.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\management.dll",
+      "bytes": 18944,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\mlib_image.dll",
+      "bytes": 602112,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\msvcr71.dll",
+      "bytes": 348160,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\msvcrt.dll",
+      "bytes": 266293,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\net.dll",
+      "bytes": 77824,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\nio.dll",
+      "bytes": 19968,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\npdeployJava1.dll",
+      "bytes": 476904,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\npjpi160_27.dll",
+      "bytes": 141088,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\npoji610.dll",
+      "bytes": 131072,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\npt.dll",
+      "bytes": 8192,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\orbd.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\pack200.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\policytool.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\regutils.dll",
+      "bytes": 278528,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\rmi.dll",
+      "bytes": 5120,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\rmid.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\rmiregistry.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\servertool.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\splashscreen.dll",
+      "bytes": 131072,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\ssv.dll",
+      "bytes": 325408,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\ssvagent.exe",
+      "bytes": 30496,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\sunmscapi.dll",
+      "bytes": 16384,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\tnameserv.exe",
+      "bytes": 33568,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\unicows.dll",
+      "bytes": 245400,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\unpack.dll",
+      "bytes": 61440,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\unpack200.exe",
+      "bytes": 132896,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\verify.dll",
+      "bytes": 31744,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\w2k_lsa_auth.dll",
+      "bytes": 10240,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\wsdetect.dll",
+      "bytes": 112416,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\zip.dll",
+      "bytes": 46592,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\client\\jvm.dll",
+      "bytes": 2732032,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\new_plugin\\msvcr71.dll",
+      "bytes": 348160,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\new_plugin\\npdeployJava1.dll",
+      "bytes": 476904,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\bin\\new_plugin\\npjp2.dll",
+      "bytes": 69632,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\lib\\deploy\\lzma.dll",
+      "bytes": 152576,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\JavaVM\\lib\\deploy\\jqs\\ie\\jqs_plugin.dll",
+      "bytes": 79648,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\PSdZ\\prodias\\IfhDllWrapper.dll",
+      "bytes": 260608,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\PSdZ\\prodias\\VectorDllWrapperDebug.dll",
+      "bytes": 700416,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\PSdZ\\prodias\\VectorDllWrapperRelease.dll",
+      "bytes": 184320,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\PSdZ\\prodias\\vxlapi.dll",
+      "bytes": 178688,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\PSdZ\\psdz\\FUNKTreiberJNIBridge.dll",
+      "bytes": 65536,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Environment\\WebServices\\BMW.Taurus.WebServiceProvider.Backend.dll",
+      "bytes": 14848,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Environment\\Wsm\\BMW.Taurus.WsmProvider.AgentBackend.dll",
+      "bytes": 45056,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.ClassesImplementation.dll",
+      "bytes": 26624,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.Extension.Contract.dll",
+      "bytes": 7680,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.Extension.ConvertXMLUnix.dll",
+      "bytes": 4608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.Extension.Dealer.dll",
+      "bytes": 6144,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.Extension.Emulation.dll",
+      "bytes": 31232,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.Extension.Environment.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.Extension.FlexILevel.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.Extension.SystemInfo.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.Extension.VinBlacklist.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.ISPI.TRIC.ISTAP.IpcSharedModels.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.ServicesAdapter.dll",
+      "bytes": 7680,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.ServicesImplementation.dll",
+      "bytes": 665600,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\BMW.Taurus.IspiAgentService.Interface.dll",
+      "bytes": 176128,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\EmulationCreatorInterface.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\IFS.Common.Compression.Interface.dll",
+      "bytes": 11776,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\IFS.Common.Compression.Zip.dll",
+      "bytes": 12288,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\IFS.Taurus.TaurusPlatform.Interface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\IFS.Taurus.VehicleAccess.Interface.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\NetworkLogger.dll",
+      "bytes": 9728,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\SaveNopProvisioningData.dll",
+      "bytes": 23552,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\SoapAccess.dll",
+      "bytes": 9216,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\System.Data.SQLite.dll",
+      "bytes": 364544,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\System.Data.SQLite.Linq.dll",
+      "bytes": 196608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\ISOM\\bin\\x86\\SQLite.Interop.dll",
+      "bytes": 1094144,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Server\\fb\\AmphionInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Server\\fb\\CentralStorageDriver.dll",
+      "bytes": 43520,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Server\\fb\\OperationPoolDataTransfer.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Server\\fb\\OperationPoolSgc.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\AmphionInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\Amphion_p0Adapter.dll",
+      "bytes": 11264,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\Amphion_p2Adapter.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\Amphion_p3Adapter.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\Amphion_p8Adapter.dll",
+      "bytes": 11264,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\CastorAdapter.dll",
+      "bytes": 35840,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\CastorInterface.dll",
+      "bytes": 46080,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\CastorProxy.dll",
+      "bytes": 81408,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\CipBLibLogger.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\DServerLogger.dll",
+      "bytes": 8704,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\Hessiancsharp.dll",
+      "bytes": 61440,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\IdasAdapter.dll",
+      "bytes": 12800,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\IdasInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\IdmonAdapter.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\KmmLogger.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\LynkeusAdapter.dll",
+      "bytes": 24576,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\LynkeusInterface.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\PolluxAdapter.dll",
+      "bytes": 24576,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\PolluxInterface.dll",
+      "bytes": 45056,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\ServicesManagerInterface.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\ServicesManagerInternalInterface.dll",
+      "bytes": 24576,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\VehicleServicesAdapter.dll",
+      "bytes": 9728,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\fb\\VehicleServicesAdapterInterface.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\iBacNF\\iBacNF.dll",
+      "bytes": 40960,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\iBacNF\\IBacVrf1.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\iBacNF\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\iBacNF\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\iBacNF\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\iBacNF\\SecurityProviderInterface.dll",
+      "bytes": 4608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtOnline\\BMW.Taurus.IspiAgentService.Interface.dll",
+      "bytes": 176128,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtOnline\\HermesInterface.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtOnline\\IFS.Common.Communication.dll",
+      "bytes": 180224,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtOnline\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtOnline\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtOnline\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtOnline\\IFS.Taurus.DataStorage.Interface.dll",
+      "bytes": 8704,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtOnline\\IFS.Taurus.TaurusPlatform.Interface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtOnline\\SecurityProviderInterface.dll",
+      "bytes": 4608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtOnline\\SwtOnline.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtTrust\\SecurityProviderInterface.dll",
+      "bytes": 4608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\securityprovider\\SwtTrust\\SwtTrust.dll",
+      "bytes": 20992,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p0\\Amphion.exe",
+      "bytes": 405504,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p0\\AmphionInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p0\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p0\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p0\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p0\\IFS.Common.System.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p0\\ServerBase.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p0\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p0\\sgc_p0.dll",
+      "bytes": 1368064,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\Amphion.exe",
+      "bytes": 405504,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\AmphionInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\ewscod.exe",
+      "bytes": 155648,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\IFS.Common.System.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\ServerBase.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\sgc_p2.dll",
+      "bytes": 1626112,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\vmgen.exe",
+      "bytes": 409600,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p2\\vmipr.exe",
+      "bytes": 229376,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p3\\Amphion.exe",
+      "bytes": 405504,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p3\\AmphionInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p3\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p3\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p3\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p3\\IFS.Common.System.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p3\\ServerBase.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p3\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p3\\sgc_p3.dll",
+      "bytes": 1298432,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p8\\Amphion.exe",
+      "bytes": 405504,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p8\\AmphionInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p8\\ewsabg.exe",
+      "bytes": 155648,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p8\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p8\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p8\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p8\\IFS.Common.System.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p8\\ServerBase.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p8\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\AmphionTemplate\\p8\\sgc_p8.dll",
+      "bytes": 1994752,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\ciplib.dll",
+      "bytes": 2633728,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\ewscod.exe",
+      "bytes": 106496,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\Idas.exe",
+      "bytes": 405504,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\IdasInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\IFS.Common.Data.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\IFS.Common.System.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\libeay32.dll",
+      "bytes": 856064,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\ServerBase.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\sgclibdll.dll",
+      "bytes": 1298432,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\sgclibdll.sim.dll",
+      "bytes": 49152,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\vmgen.exe",
+      "bytes": 397312,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\vmipr.exe",
+      "bytes": 217088,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\win\\ewscod.exe",
+      "bytes": 106496,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\win\\vmgen.exe",
+      "bytes": 393216,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\win\\vmipr.exe",
+      "bytes": 217088,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\win\\bin\\ewscod.exe",
+      "bytes": 106496,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\win\\bin\\vmgen.exe",
+      "bytes": 393216,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdasTemplate\\win\\bin\\vmipr.exe",
+      "bytes": 217088,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdmonTemplate\\Idmon.exe",
+      "bytes": 411648,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdmonTemplate\\IdmonInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdmonTemplate\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdmonTemplate\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdmonTemplate\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdmonTemplate\\IFS.Common.System.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdmonTemplate\\ServerBase.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\IdmonTemplate\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\LynkeusTemplate\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\LynkeusTemplate\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\LynkeusTemplate\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\LynkeusTemplate\\IFS.Common.System.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\LynkeusTemplate\\kmmlib.dll",
+      "bytes": 798720,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\LynkeusTemplate\\Lynkeus.exe",
+      "bytes": 421888,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\LynkeusTemplate\\LynkeusInterface.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\LynkeusTemplate\\ServerBase.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\LynkeusTemplate\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\ciplib.dll",
+      "bytes": 2633728,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\ciplibsim.dll",
+      "bytes": 2580480,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\EdiabasLogger.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\IFS.Common.Communication.dll",
+      "bytes": 180224,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\IFS.Common.System.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\libeay32.dll",
+      "bytes": 856064,
+      "kind": "native_pe"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\Pollux.exe",
+      "bytes": 585728,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\PolluxInterface.dll",
+      "bytes": 45056,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\ServerBase.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BMW\\Services\\templates\\PolluxTemplate\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BrokerIspiNext\\BrokerIspiNext.exe",
+      "bytes": 26112,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BrokerIspiNext\\CommonServices.dll",
+      "bytes": 328192,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BrokerIspiNext\\ErrorHandlingBehaviorLibrary.dll",
+      "bytes": 11264,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BrokerIspiNext\\ICSharpCode.SharpZipLib.dll",
+      "bytes": 204800,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BrokerIspiNext\\log4net.dll",
+      "bytes": 270336,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "BrokerIspiNext\\OnlineConnector.dll",
+      "bytes": 141824,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Operation\\Work\\idmon.free.1\\Idmon.exe",
+      "bytes": 411648,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Operation\\Work\\idmon.free.1\\IdmonInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Operation\\Work\\idmon.free.1\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Operation\\Work\\idmon.free.1\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Operation\\Work\\idmon.free.1\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Operation\\Work\\idmon.free.1\\IFS.Common.System.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Operation\\Work\\idmon.free.1\\ServerBase.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Operation\\Work\\idmon.free.1\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\IFS.Argo.Application.Interface.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\TaurusClient.exe",
+      "bytes": 397312,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\AurigaInterfaces.dll",
+      "bytes": 49152,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\BOAMChecker.dll",
+      "bytes": 13312,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\ClientController.dll",
+      "bytes": 217088,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\ClientControllerInterfaces.dll",
+      "bytes": 90112,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\HermesInterface.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Heron.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.ControllerData.Interface.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.Gui.DataModel.dll",
+      "bytes": 303104,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.Gui.Debugger.dll",
+      "bytes": 4096,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.Gui.Elements.dll",
+      "bytes": 937984,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.Gui.Interface.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.Gui.Runtime.dll",
+      "bytes": 1306624,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.Installer.Utility.dll",
+      "bytes": 45056,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.OperationPool.Interface.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.Reporting.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.Reporting.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.RuleChecker.Interface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.ServiceData.Management.Implementation.dll",
+      "bytes": 7680,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.ServiceData.Management.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IFS.Taurus.Validation.Interface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\Interop.Shell32.dll",
+      "bytes": 53248,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\IsomInterface.dll",
+      "bytes": 172032,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\LoggerMonitorServer.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\Microsoft.ReportViewer.Common.dll",
+      "bytes": 3612672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\Microsoft.ReportViewer.ProcessingObjectModel.dll",
+      "bytes": 49152,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\Microsoft.ReportViewer.WinForms.dll",
+      "bytes": 331776,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\OperationPoolClient.dll",
+      "bytes": 124928,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\OperationPoolDataAdministration.dll",
+      "bytes": 118784,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\OperationPoolHelp.dll",
+      "bytes": 40960,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\OperationPoolKronos.dll",
+      "bytes": 282624,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\OperationPoolLogExporter.dll",
+      "bytes": 40960,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\OperationPoolLogger.dll",
+      "bytes": 53248,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\OperationPoolMediaAccess.dll",
+      "bytes": 13824,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\OperationPoolSidekick.dll",
+      "bytes": 118784,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\OperationPoolSystem.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\OperationPoolVehicle.dll",
+      "bytes": 57344,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\ServicesManagerInternalInterface.dll",
+      "bytes": 24576,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\SessionControllerInterfaces.dll",
+      "bytes": 81920,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\TAMConverter.exe",
+      "bytes": 425984,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\UnattendedClientInterface.dll",
+      "bytes": 4608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Client\\fb\\XPathMapping.dll",
+      "bytes": 53248,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\ICSharpCode.SharpZipLib.dll",
+      "bytes": 180224,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Argo.Application.Implementation.dll",
+      "bytes": 114688,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Argo.Application.Interface.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.AsyncFileOp.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.Collections.dll",
+      "bytes": 40960,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.Communication.dll",
+      "bytes": 180224,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.Configuration.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.Data.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.HttpServer.dll",
+      "bytes": 49152,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.IOOperations.dll",
+      "bytes": 19456,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.Logger.InternalInterface.dll",
+      "bytes": 86016,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.Logger.Local.dll",
+      "bytes": 118784,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.System.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Common.Zipper.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Taurus.DataProcurementCache.Interface.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Taurus.DataStorage.Interface.dll",
+      "bytes": 8704,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Taurus.DataTransfer.Interface.dll",
+      "bytes": 14848,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Taurus.DealerInfo.Interface.dll",
+      "bytes": 9216,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Taurus.DirectoryService.Interface.dll",
+      "bytes": 7680,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Taurus.SecureConnectionInfo.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Taurus.SystemInfo.Interface.dll",
+      "bytes": 12288,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Taurus.TaurusPlatform.Interface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Taurus.TLV.dll",
+      "bytes": 12288,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Taurus.VehicleAccess.Interface.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\IFS.Taurus.VehicleAccessManagement.Interface.dll",
+      "bytes": 8704,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\TDSClient.dll",
+      "bytes": 11264,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\TDSClientInterface.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Common\\TDSServerInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\DataProcurement.exe",
+      "bytes": 389120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\IFS.Argo.Application.Interface.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Aeneas.VehicleCommunicationInterface.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.DataProcurement.DataEmulator.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.DataProcurement.Implementation.dll",
+      "bytes": 69632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.DataProcurement.Support.dll",
+      "bytes": 24576,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.DataProcurementProvider.Interface.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.DataProvider.Implementation.dll",
+      "bytes": 69632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.DataSourceService.Interface.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.DataSourceServiceProvider.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.DataStorageProvider.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.DealerInfoProvider.Implementation.dll",
+      "bytes": 24576,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.DealerInfoProvider.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.DirectoryServiceProvider.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.EPlanetVciProvider.Implementation.dll",
+      "bytes": 13824,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.NativeProvider.Implementation.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.PassThruDeviceProvider.Implementation.dll",
+      "bytes": 61440,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.PythiaProvider.Implementation.dll",
+      "bytes": 12800,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.SecureConnectionInfoProvider.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.SimulationProvider.Implementation.dll",
+      "bytes": 11776,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.SystemInfoProvider.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.VciProvider.VciProvider.dll",
+      "bytes": 8192,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.VehicleAccessProvider.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.WebServiceBackend.Interface.dll",
+      "bytes": 9216,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataProcurement\\fb\\IFS.Taurus.WebServiceProvider.Implementation.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataTransfer\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataTransfer\\IFS.Taurus.DataTransfer.Server.exe",
+      "bytes": 391680,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\DataTransfer\\IFS.Taurus.DataTransfer.Support.dll",
+      "bytes": 49664,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\CommonServicesAdapter.dll",
+      "bytes": 45056,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\CommonServicesAdapterInterface.dll",
+      "bytes": 69632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\ExceptionHandling.dll",
+      "bytes": 40960,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\FasttrackInterface.dll",
+      "bytes": 7680,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\HermesInterface.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Common.Collections.dll",
+      "bytes": 40960,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Common.Communication.dll",
+      "bytes": 180224,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Common.Configuration.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Common.Data.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.ServicesAdapter.dll",
+      "bytes": 7168,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.ServicesImplementation.dll",
+      "bytes": 77824,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Taurus.Activity.Interface.dll",
+      "bytes": 4608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Taurus.DataSourceService.Interface.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Taurus.DataStorage.Interface.dll",
+      "bytes": 8704,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Taurus.DealerInfo.Interface.dll",
+      "bytes": 9216,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Taurus.DirectoryService.Interface.dll",
+      "bytes": 7680,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Taurus.RuleChecker.Interface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Taurus.SecureConnectionInfo.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Taurus.SystemInfo.Interface.dll",
+      "bytes": 12288,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Taurus.TaurusPlatform.Interface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Taurus.VehicleAccess.Interface.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\Isom.Ibs.Shared.dll",
+      "bytes": 91136,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\Isom.Ibs.Vehicle.dll",
+      "bytes": 876032,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\Isom.Isoml.Types.dll",
+      "bytes": 57856,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomAuthoringTools.dll",
+      "bytes": 45056,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomCommon.dll",
+      "bytes": 159744,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomContextConfig.exe",
+      "bytes": 491520,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomContextConfigInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomInstance.exe",
+      "bytes": 806912,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomInterface.dll",
+      "bytes": 172032,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomLanguage.dll",
+      "bytes": 151552,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomPreprocessor.exe",
+      "bytes": 417792,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomRuntime.dll",
+      "bytes": 348160,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomServicesImplementationBase.dll",
+      "bytes": 49152,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomServicesInterface.dll",
+      "bytes": 45056,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomUtilitiesInterface.dll",
+      "bytes": 7168,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\ServicesManagerInterface.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\TDSClientInterface.dll",
+      "bytes": 11264,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Pythia\\IFS.Common.Collections.dll",
+      "bytes": 40960,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Pythia\\IFS.Common.Communication.dll",
+      "bytes": 180224,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Pythia\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Pythia\\IFS.Common.Data.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Pythia\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Pythia\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Pythia\\TDSClientInterface.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Pythia\\TDSServer.exe",
+      "bytes": 398848,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Pythia\\TDSServerInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\IFS.Argo.Application.Interface.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\TaurusServer.exe",
+      "bytes": 382464,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\AurigaInterfaces.dll",
+      "bytes": 49152,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\CentralLogger.dll",
+      "bytes": 44544,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\ClientController.dll",
+      "bytes": 195584,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\ClientControllerInterfaces.dll",
+      "bytes": 90112,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\HermesImplementation.dll",
+      "bytes": 132096,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\HermesInterface.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Common.Compression.Interface.dll",
+      "bytes": 11776,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Common.Compression.Zip.dll",
+      "bytes": 12288,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Common.Configuration.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Heron.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Taurus.Activity.Interface.dll",
+      "bytes": 4608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Taurus.ControllerData.Interface.dll",
+      "bytes": 10752,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Taurus.DataTransfer.Argo.Support.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Taurus.Gui.Interface.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Taurus.OperationPool.Interface.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Taurus.ServiceData.Management.Implementation.dll",
+      "bytes": 7168,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Taurus.ServiceData.Management.Interface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IFS.Taurus.Validation.Interface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\IsomInterface.dll",
+      "bytes": 172032,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\LoggerMonitorServer.dll",
+      "bytes": 4608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\OperationPoolDataAdministration.dll",
+      "bytes": 102912,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\OperationPoolIsom.dll",
+      "bytes": 245760,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\OperationPoolSession.dll",
+      "bytes": 57344,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\OperationPoolSessionObserver.dll",
+      "bytes": 15872,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\OperationPoolSupport.dll",
+      "bytes": 27648,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\Sampler.exe",
+      "bytes": 423424,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\ServicesManagerInterface.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\SessionController.dll",
+      "bytes": 114688,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\SessionControllerInterfaces.dll",
+      "bytes": 81920,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\StorageDriver.dll",
+      "bytes": 46080,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\TAMConverter.exe",
+      "bytes": 415744,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\UnattendedClient.dll",
+      "bytes": 7168,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Server\\fb\\UnattendedClientInterface.dll",
+      "bytes": 4608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\IFS.Argo.Application.Interface.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\TaurusServices.exe",
+      "bytes": 393216,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\fb\\LoggerMonitorServer.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\fb\\PalaimonAdapter.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\fb\\PalaimonInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\fb\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\fb\\ServicesManager.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\fb\\ServicesManagerInterface.dll",
+      "bytes": 10240,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\fb\\ServicesManagerInternalInterface.dll",
+      "bytes": 24576,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\fb\\Splitter.dll",
+      "bytes": 11776,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\fb\\VehicleServicesAdapter.dll",
+      "bytes": 9728,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\fb\\VehicleServicesAdapterInterface.dll",
+      "bytes": 5632,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\templates\\PalaimonTemplate\\IFS.Common.Core.dll",
+      "bytes": 94208,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\templates\\PalaimonTemplate\\IFS.Common.Logger.Interface.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\templates\\PalaimonTemplate\\IFS.Common.Logger.Support.dll",
+      "bytes": 36864,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\templates\\PalaimonTemplate\\IFS.Common.System.dll",
+      "bytes": 32768,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\templates\\PalaimonTemplate\\Palaimon.exe",
+      "bytes": 409600,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\templates\\PalaimonTemplate\\PalaimonInterface.dll",
+      "bytes": 5120,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\templates\\PalaimonTemplate\\SecurityProviderInterface.dll",
+      "bytes": 4608,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\templates\\PalaimonTemplate\\ServerBase.dll",
+      "bytes": 28672,
+      "kind": "managed_or_mixed_dotnet"
+    },
+    {
+      "path": "Taurus\\Services\\templates\\PalaimonTemplate\\ServerBaseInterface.dll",
+      "bytes": 6656,
+      "kind": "managed_or_mixed_dotnet"
+    }
+  ],
+  "source_file_paths": [
+    "BMW\\Administration\\TaurusAdministration\\SevenZipArchiveHandler.cs"
+  ],
+  "configured_interfaces": [
+    {
+      "path": "BMW/Client/cfg/ApplicationConfig.xml",
+      "plugins": [
+        {
+          "assemblyName": "ClientController",
+          "pluginType": "IFS.Taurus.ClientController.Implementation.ClientController",
+          "uri": "ClientController"
+        },
+        {
+          "assemblyName": "IFS.Taurus.Gui.Runtime",
+          "pluginType": "IFS.Taurus.Gui.Runtime.GuiRuntime",
+          "uri": "GuiRuntime"
+        },
+        {
+          "assemblyName": "LoggerMonitorServer",
+          "pluginType": "IFS.Taurus.LoggerMonitorServer.LoggerMonitorServer",
+          "uri": "LoggerMonitorServer.TaurusClient"
+        },
+        {
+          "assemblyName": "IFS.Taurus.ServiceData.Management.Implementation",
+          "pluginType": "IFS.Taurus.ServiceData.Management.Implementation.ServiceDataManagement",
+          "uri": "ServiceDataManagement.TaurusClient"
+        },
+        {
+          "assemblyName": "IFS.Aeneas.VehicleCommunication",
+          "pluginType": "IFS.Aeneas.Vehicle.Communication.VehicleCommunication",
+          "uri": "Aeneas.VehicleCommunication"
+        }
+      ],
+      "channels": [
+        {
+          "name": "tcp-binary",
+          "transport": "tcp",
+          "port": "5412",
+          "formatter": "binary",
+          "channelDirection": "",
+          "monitor": "5"
+        },
+        {
+          "name": "ipc-binary",
+          "transport": "ipc",
+          "port": "17101",
+          "formatter": "binary",
+          "channelDirection": "",
+          "monitor": "5"
+        },
+        {
+          "name": "http-webservice",
+          "transport": "http",
+          "port": "5402",
+          "formatter": "webservice",
+          "channelDirection": ""
+        }
+      ],
+      "partners": [
+        {
+          "name": "TaurusServer",
+          "type": "IFS.Common.Container.IDispatcherExternal",
+          "formatter": "binary",
+          "uri": "ipc://taurusserver/TaurusServer"
+        },
+        {
+          "name": "CentralManager",
+          "type": "IFS.Taurus.Services.Manager.Interface.IServicesManager",
+          "formatter": "binary",
+          "uri": "ipc://zfvRemoting/zfv"
+        }
+      ]
+    },
+    {
+      "path": "BMW/Server/cfg/ApplicationConfig.xml",
+      "plugins": [
+        {
+          "assemblyName": "IFS.Taurus.DataTransfer.Argo.Support",
+          "pluginType": "IFS.Taurus.DataTransfer.Argo.Support.Control",
+          "uri": ""
+        },
+        {
+          "assemblyName": "SessionController",
+          "pluginType": "IFS.Taurus.SessionController.Implementation.SessionController",
+          "uri": "SessionController"
+        },
+        {
+          "assemblyName": "CentralLogger",
+          "pluginType": "IFS.Taurus.CentralLogger.Implementation.CentralLogger",
+          "uri": "CentralLogger.rem"
+        },
+        {
+          "assemblyName": "HermesImplementation",
+          "pluginType": "IFS.Hermes.Implementation.DataManagementProxy",
+          "uri": "Hermes"
+        },
+        {
+          "assemblyName": "Sampler",
+          "pluginType": "IFS.Diagnostics.SamplerPlugin",
+          "uri": ""
+        },
+        {
+          "assemblyName": "LoggerMonitorServer",
+          "pluginType": "IFS.Taurus.LoggerMonitorServer.LoggerMonitorServer",
+          "uri": "LoggerMonitorServer.TaurusServer"
+        },
+        {
+          "assemblyName": "UnattendedClient",
+          "pluginType": "IFS.Taurus.UnattendedClient.Implementation.UnattendedClient",
+          "uri": "UnattendedClient"
+        },
+        {
+          "assemblyName": "IFS.Taurus.ServiceData.Management.Implementation",
+          "pluginType": "IFS.Taurus.ServiceData.Management.Implementation.ServiceDataManagement",
+          "uri": "ServiceDataManagement.TaurusServer"
+        }
+      ],
+      "channels": [
+        {
+          "name": "tcp-binary",
+          "transport": "tcp",
+          "port": "5411",
+          "formatter": "binary",
+          "channelDirection": "",
+          "monitor": "5"
+        },
+        {
+          "name": "ipc-binary",
+          "transport": "ipc",
+          "port": "TaurusServer",
+          "formatter": "binary",
+          "channelDirection": "",
+          "monitor": "5"
+        },
+        {
+          "name": "http-hessian",
+          "transport": "http",
+          "port": "5421",
+          "formatter": "hessian",
+          "channelDirection": ""
+        },
+        {
+          "name": "http-webservice",
+          "transport": "http",
+          "port": "5401",
+          "formatter": "webservice",
+          "channelDirection": ""
+        },
+        {
+          "name": "http-wddx",
+          "transport": "http",
+          "port": "5431",
+          "formatter": "wddx",
+          "channelDirection": ""
+        }
+      ],
+      "partners": [
+        {
+          "name": "WsmDataStorage",
+          "type": "BMW.Taurus.Wsm.IWsmAgentDataStorage",
+          "formatter": "webservice_ms",
+          "uri": "http://localhost:23006/xservices/AgentIstapInterface"
+        },
+        {
+          "name": "CentralManager",
+          "type": "IFS.Taurus.Services.Manager.Interface.IServicesManager",
+          "formatter": "binary",
+          "uri": "ipc://zfvRemoting/zfv"
+        },
+        {
+          "name": "TaurusServices",
+          "type": "IFS.Common.Container.IDispatcherExternal",
+          "formatter": "binary",
+          "uri": "ipc://zfvRemoting/TaurusServices"
+        },
+        {
+          "name": "SgEmulation",
+          "type": "ISgEmulation",
+          "formatter": "wddx",
+          "uri": "http://localhost:6900/SGEmu"
+        }
+      ]
+    },
+    {
+      "path": "BMW/Services/cfg/ApplicationConfig.xml",
+      "plugins": [
+        {
+          "assemblyName": "Splitter",
+          "pluginType": "IFS.Taurus.Services.Splitter.Implementation.Splitter",
+          "uri": "zfv"
+        },
+        {
+          "assemblyName": "ServicesManager",
+          "pluginType": "IFS.Taurus.Services.Manager.Implementation.ServicesManager",
+          "uri": ""
+        },
+        {
+          "assemblyName": "LoggerMonitorServer",
+          "pluginType": "IFS.Taurus.LoggerMonitorServer.LoggerMonitorServer",
+          "uri": "LoggerMonitorServer.TaurusServices"
+        }
+      ],
+      "channels": [
+        {
+          "name": "tcp-binary",
+          "transport": "tcp",
+          "port": "5413",
+          "formatter": "binary",
+          "channelDirection": ""
+        },
+        {
+          "name": "http-webservice",
+          "transport": "http",
+          "port": "5403",
+          "formatter": "webservice_ms",
+          "channelDirection": ""
+        },
+        {
+          "name": "ipc-binary",
+          "transport": "ipc",
+          "port": "zfvRemoting",
+          "formatter": "binary",
+          "channelDirection": ""
+        }
+      ],
+      "partners": [
+        {
+          "name": "TaurusServer",
+          "type": "IFS.Common.Container.IDispatcherExternal",
+          "formatter": "binary",
+          "uri": "ipc://taurusserver/TaurusServer"
+        },
+        {
+          "name": "DataProcurement",
+          "type": "IFS.Taurus.Interfaces.TaurusPlatform.Interface.ITaurusPlatform",
+          "formatter": "binary",
+          "uri": "ipc://DataProcurement/DataProcurement.rem"
+        }
+      ]
+    },
+    {
+      "path": "BMW/DataProcurement/cfg/ApplicationConfig.xml",
+      "plugins": [
+        {
+          "assemblyName": "IFS.Taurus.DataProcurement.Implementation",
+          "pluginType": "IFS.Taurus.DataProcurement.Implementation.Procurement",
+          "uri": "DataProcurement.rem"
+        },
+        {
+          "assemblyName": "IFS.Taurus.DataProcurement.DataEmulator",
+          "pluginType": "IFS.Taurus.DataProcurement.DataEmulator.Emulator",
+          "uri": "Emulator.rem"
+        },
+        {
+          "assemblyName": "IFS.Taurus.NativeProvider.Implementation",
+          "pluginType": "IFS.Taurus.NativeProvider.Implementation.Provider",
+          "uri": ""
+        },
+        {
+          "assemblyName": "IFS.Taurus.PythiaProvider.Implementation",
+          "pluginType": "IFS.Taurus.PythiaProvider.Implementation.Provider",
+          "uri": ""
+        },
+        {
+          "assemblyName": "IFS.Taurus.WebServiceProvider.Implementation",
+          "pluginType": "IFS.Taurus.WebServiceProvider.Implementation.Provider",
+          "uri": ""
+        },
+        {
+          "assemblyName": "IFS.Taurus.VciProvider.VciProvider",
+          "pluginType": "IFS.Taurus.VciProvider.Implementation.Provider",
+          "uri": ""
+        },
+        {
+          "assemblyName": "BMW.Taurus.WsmProvider.Implementation",
+          "pluginType": "BMW.Taurus.WsmProvider.Implementation.Provider",
+          "uri": ""
+        },
+        {
+          "assemblyName": "BMW.Taurus.HddLogisticsProvider.Implementation",
+          "pluginType": "BMW.Taurus.HddLogisticsProvider.Implementation.Provider",
+          "uri": ""
+        },
+        {
+          "assemblyName": "IFS.Taurus.DataProvider.Implementation",
+          "pluginType": "IFS.Taurus.DataProvider.Implementation.Provider",
+          "uri": ""
+        }
+      ],
+      "channels": [
+        {
+          "name": "ipc-binary",
+          "transport": "ipc",
+          "port": "DataProcurement",
+          "formatter": "binary",
+          "channelDirection": "",
+          "monitor": "5"
+        },
+        {
+          "name": "tcp-binary",
+          "transport": "tcp",
+          "port": "5410",
+          "formatter": "binary",
+          "channelDirection": "",
+          "monitor": "5"
+        }
+      ],
+      "partners": []
+    }
+  ],
+  "selected_assembly_metadata": [
+    {
+      "path": "Taurus\\Client\\TaurusClient.exe",
+      "sha256": "2e7acc874e72eb2ed7e54a7636e1f91b2fd7e3be52fcf63fd705bf642b3aee7a",
+      "references": [
+        "mscorlib",
+        "IFS.Argo.Application.Interface",
+        "IFS.Taurus.Gui.Elements",
+        "System.Windows.Forms",
+        "IFS.Common.Core",
+        "IFS.Common.Logger.Support",
+        "IFS.Common.Logger.Interface"
+      ],
+      "types": [
+        {
+          "name": "BMW.Taurus.ClientContainer.Implementation.Program",
+          "methods": [
+            "Main",
+            "RunMain",
+            "EvaluateCommandLineParameters",
+            "CurrentDomain_UnhandledException",
+            "CurrentDomain_ResolveEventHandler",
+            "getCompleteMessage",
+            ".cctor"
+          ]
+        },
+        {
+          "name": "BMW.Taurus.ClientContainer.Implementation.StartupProgressCallback",
+          "methods": [
+            ".ctor",
+            "IFS.Argo.Application.IStartupProgressCallback.NotifyProgressSection",
+            "IFS.Argo.Application.IStartupProgressCallback.get_Progress",
+            "IFS.Argo.Application.IStartupProgressCallback.set_Progress",
+            "IFS.Argo.Application.IStartupProgressCallback.get_ProgressSpeed",
+            "IFS.Argo.Application.IStartupProgressCallback.set_ProgressSpeed",
+            "IFS.Argo.Application.IStartupProgressCallback.get_ProgressText",
+            "IFS.Argo.Application.IStartupProgressCallback.set_ProgressText",
+            "IFS.Argo.Application.IStartupProgressCallback.SetNrOfProgressSections",
+            "IFS.Argo.Application.IStartupProgressCallback.SetProgressSpeedToRemainingTime"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Taurus\\Server\\fb\\SessionControllerInterfaces.dll",
+      "sha256": "9ff2b18d228a294d6c6fdf12417bf61c42b7c4cdf871aa2b2b564554bc07c4da",
+      "references": [
+        "mscorlib",
+        "IFS.Common.Configuration",
+        "System.Xml",
+        "IFS.Common.Core",
+        "IFS.Argo.Application.Interface",
+        "IsomInterface",
+        "IFS.Common.Data",
+        "IFS.Taurus.VehicleAccess.Interface",
+        "IFS.Common.Logger.Support",
+        "IFS.Common.Logger.Interface",
+        "System"
+      ],
+      "types": [
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ConfigurationChecker",
+          "methods": [
+            "CreateObject",
+            ".ctor",
+            "IFS.Common.Configuration.IConfiguration.GetSchemaDefinitions",
+            "IFS.Common.Configuration.IConfiguration.IsValidConfigurationFile",
+            "IFS.Common.Configuration.IConfiguration.IsValidConfigurationFile",
+            "IFS.Common.Configuration.IConfiguration.IsValidConfigurationText",
+            "GetSchemaContents",
+            "CreateXmlSchema",
+            "SchemaValidate",
+            "SchemaErrorHandler",
+            "DoDedicatedTest"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScConfiguration",
+          "methods": [
+            "get_Sessions",
+            "set_Sessions",
+            "get_ClientController",
+            "set_ClientController",
+            "get_Vci",
+            "set_Vci",
+            "get_Isom",
+            "set_Isom",
+            "get_SupportServer",
+            "set_SupportServer",
+            ".ctor",
+            ".ctor",
+            "Equals",
+            "GetHashCode"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScConfigurationClientController",
+          "methods": [
+            "get_AssemblyName",
+            "set_AssemblyName",
+            "get_ClassName",
+            "set_ClassName",
+            ".ctor",
+            ".ctor",
+            "Equals",
+            "GetHashCode"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScConfigurationIsom",
+          "methods": [
+            "get_PortRange",
+            "set_PortRange",
+            "get_OperationModes",
+            "set_OperationModes",
+            ".ctor",
+            ".ctor",
+            "Equals",
+            "GetHashCode"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScConfigurationIsomOperationMode",
+          "methods": [
+            "get_Name",
+            "set_Name",
+            "get_IsDefault",
+            "set_IsDefault",
+            "get_StartParameters",
+            "set_StartParameters",
+            ".ctor",
+            ".ctor",
+            "Equals",
+            "GetHashCode"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScConfigurationParameter",
+          "methods": [
+            "get_Name",
+            "set_Name",
+            "get_Content",
+            "set_Content",
+            "get_Type",
+            "set_Type",
+            ".ctor",
+            ".ctor",
+            "Equals",
+            "GetHashCode"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScConfigurationRange",
+          "methods": [
+            "get_Min",
+            "set_Min",
+            "get_Max",
+            "set_Max",
+            ".ctor",
+            ".ctor",
+            "Equals",
+            "GetHashCode"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScConfigurationSessions",
+          "methods": [
+            "get_SessionNameCheck",
+            "set_SessionNameCheck",
+            "get_SessionCommentCheck",
+            "set_SessionCommentCheck",
+            ".ctor",
+            ".ctor",
+            "Equals",
+            "GetHashCode"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScConfigurationSupport",
+          "methods": [
+            "get_Uri",
+            "set_Uri",
+            ".ctor",
+            ".ctor",
+            "Equals",
+            "GetHashCode"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScConfigurationSupportUri",
+          "methods": [
+            "get_Address",
+            "set_Address",
+            ".ctor",
+            ".ctor",
+            "Equals",
+            "GetHashCode"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScConfigurationVci",
+          "methods": [
+            "get_RefreshTime",
+            "set_RefreshTime",
+            "get_RefreshVehicleSessionMode",
+            "set_RefreshVehicleSessionMode",
+            ".ctor",
+            ".ctor",
+            "Equals",
+            "GetHashCode"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.IntNTuplePermuter",
+          "methods": [
+            "Visit",
+            "VisitAll",
+            "get_Tuples",
+            ".ctor"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScRestrictions",
+          "methods": [
+            "CheckValidity",
+            "CreatePermutations",
+            "IsCurrentlyValidInternal",
+            "LoadXml",
+            "IsCurrentlyValid",
+            "IsValid",
+            "GetModelSeriesList",
+            "GetModelSeriesLookup",
+            "GetRestrictionAttributes",
+            "GetPossibleHardwarePlatforms",
+            ".ctor"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ScRestrictionsDO",
+          "methods": [
+            "get_Categories",
+            "set_Categories",
+            "get_RestrictionSets",
+            "set_RestrictionSets",
+            ".ctor"
+          ]
+        },
+        {
+          "name": ".RestrictionType",
+          "methods": []
+        },
+        {
+          "name": ".RestrictionSet",
+          "methods": [
+            "get_Platforms",
+            "set_Platforms",
+            "get_Restrictions",
+            "set_Restrictions",
+            ".ctor"
+          ]
+        },
+        {
+          "name": ".Category",
+          "methods": [
+            "get_Name",
+            "set_Name",
+            "get_ModelSeriesList",
+            "set_ModelSeriesList",
+            ".ctor"
+          ]
+        },
+        {
+          "name": ".ModelSeries",
+          "methods": [
+            "get_Name",
+            "set_Name",
+            ".ctor"
+          ]
+        },
+        {
+          "name": ".Platform",
+          "methods": [
+            "get_Name",
+            "set_Name",
+            ".ctor"
+          ]
+        },
+        {
+          "name": ".Restriction",
+          "methods": [
+            "get_Sessions",
+            "set_Sessions",
+            "get_TextId",
+            "set_TextId",
+            "get_Type",
+            "set_Type",
+            "Equals",
+            "Equals",
+            "GetHashCode",
+            "GetHashCode",
+            "CompareTo",
+            "Level",
+            ".ctor"
+          ]
+        },
+        {
+          "name": ".Session",
+          "methods": [
+            "get_Type",
+            "set_Type",
+            "get_Count",
+            "set_Count",
+            "Equals",
+            "Equals",
+            "GetHashCode",
+            "GetHashCode",
+            ".ctor"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.IClientSession",
+          "methods": [
+            "CloseSession",
+            "ProvideTransportData",
+            "SetSessionName",
+            "SetVin",
+            "SetActivityState",
+            "SetProcessState",
+            "SetRemainingTime",
+            "SetSessionMode",
+            "SetModelSeries",
+            "ValidateModelSeriesGroup",
+            "ClientConnectionLost",
+            "QueryVciList",
+            "ReserveVci",
+            "ReleaseVci",
+            "GetCurrentVciInfo",
+            "GetSessionId",
+            "GetControllingInstance",
+            "QuerySessionState",
+            "SetSessionNote",
+            "GetControllingVIN",
+            "SetNotificationAlert",
+            "CreateIsomSession",
+            "CloseIsomSession",
+            "AbortIsomSession",
+            "SetSetting",
+            "SaveSettings",
+            "RestoreSettings",
+            "GetSupportServer"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.IClientSessionListener",
+          "methods": [
+            "Initialize",
+            "OnClientSessionClosing",
+            "OnClientSessionClosed",
+            "ConnectClient",
+            "DisconnectClient",
+            "OnOwningClientLost",
+            "OnIsomSessionConnect",
+            "QueryDiagnosticState",
+            "QueryControllingClient",
+            "QueryClientObservers"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ISessionController",
+          "methods": [
+            "QuerySessionControllerState",
+            "QuerySessionList",
+            "CreateClientSession",
+            "CloseClientSession",
+            "ConnectClient",
+            "DisconnectClient",
+            "RegisterObserver",
+            "DeregisterObserver",
+            "ForbidNewSessions",
+            "AllowNewSessions",
+            "IsNewSessionAllowed",
+            "IsSessionAbortable",
+            "ReloadConfiguration",
+            "RegisterClientForNotification",
+            "NotifyOtherClients",
+            "QueryClientSession"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ISessionControllerListener",
+          "methods": [
+            "OnSessionListChanged",
+            "NotificationPresent"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.IsomDataDO",
+          "methods": [
+            "get_Port",
+            "set_Port",
+            "get_CurrentOperationMode",
+            "set_CurrentOperationMode",
+            "get_OperationModeEditing",
+            "set_OperationModeEditing",
+            "get_OperationModes",
+            "set_OperationModes",
+            "get_IsRunning",
+            "set_IsRunning",
+            ".ctor",
+            ".ctor",
+            ".ctor",
+            "ToString",
+            "GetProp_Isom",
+            "GetProp_OperationModeEditing",
+            "GetProp_OperationModes",
+            "GetProp_OperationMode",
+            "GetProp_Port",
+            "GetProp_CurrentOperationMode",
+            "GetProp_IsRunning"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.Prop_OperationMode",
+          "methods": [
+            ".ctor",
+            "GetProp_Id",
+            "GetProp_State",
+            "GetProp_TextId"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.HostDataDO",
+          "methods": [
+            "get_Properties",
+            "set_Properties",
+            "get_PropertyDictionary",
+            ".ctor",
+            ".ctor",
+            ".ctor",
+            "ToString",
+            "ProvideTransportData",
+            "GetProp_Host",
+            "GetProp_Properties",
+            "GetProp_Property"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ClientDataDO",
+          "methods": [
+            "get_Id",
+            "set_Id",
+            "get_ConnectionType",
+            "set_ConnectionType",
+            ".ctor",
+            ".ctor",
+            ".ctor",
+            "ToString",
+            "ProvideTransportData",
+            "GetProp_Client",
+            "GetProp_Id",
+            "GetProp_ConnectionType"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.Prop_Property",
+          "methods": [
+            ".ctor",
+            "GetProp_Key",
+            "GetProp_TextId",
+            "GetProp_Value"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.LimitDO",
+          "methods": [
+            "get_Current",
+            "set_Current",
+            "get_TextId",
+            "set_TextId",
+            "get_SessionRestrictionState",
+            "set_SessionRestrictionState",
+            ".ctor",
+            ".ctor",
+            "ToString"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.Resource",
+          "methods": [
+            ".ctor",
+            "get_ResourceManager",
+            "get_Culture",
+            "set_Culture",
+            "get_SessionControllerConfig",
+            "get_SessionRestrictions"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.SessionState",
+          "methods": []
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ClientConnectionType",
+          "methods": []
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.ClientDisconnectReason",
+          "methods": []
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.SessionControllerDisplayStateType",
+          "methods": []
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.SessionDiagnosticState",
+          "methods": []
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.SessionCloseReason",
+          "methods": []
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.NotificationEvent",
+          "methods": []
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.SessionControllerErrorCode",
+          "methods": [
+            ".cctor",
+            "CreateErrorCode",
+            ".ctor"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.SessionControllerStateDO",
+          "methods": [
+            "get_CurrentSessionCount",
+            "set_CurrentSessionCount",
+            "get_Diagnostic",
+            "set_Diagnostic",
+            "get_State",
+            "set_State",
+            "get_Host",
+            "set_Host",
+            "get_SessionControllerId",
+            "set_SessionControllerId",
+            "get_Limitations",
+            "set_Limitations",
+            "get_Properties",
+            "set_Properties",
+            "get_DisplayState",
+            "get_LimitationText",
+            ".ctor",
+            "ToString",
+            "ProvideTransportData",
+            "GetProp_SessionControllerState",
+            "GetProp_Host",
+            "GetProp_SessionControllerId",
+            "GetProp_CurrentSessionCount",
+            "GetProp_Diagnostic",
+            "GetProp_State",
+            "GetProp_DisplayState",
+            "GetProp_LimitationText",
+            "GetProp_Properties"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.SessionInfoDO",
+          "methods": [
+            "get_Properties",
+            "set_Properties",
+            "get_Parameters",
+            "set_Parameters",
+            "get_CurrentVci",
+            "set_CurrentVci",
+            "get_Server",
+            "set_Server",
+            "get_ControllingClient",
+            "set_ControllingClient",
+            "get_ClientObservers",
+            "set_ClientObservers",
+            "get_SessionObservers",
+            "set_SessionObservers",
+            "get_IsomData",
+            "set_IsomData",
+            "get_DiagnosticState",
+            "set_DiagnosticState",
+            "get_Oem",
+            "set_Oem",
+            ".ctor",
+            ".ctor",
+            "ProvideTransportData",
+            "GetProp_Session",
+            "GetProp_ControllingClient",
+            "GetProp_DiagnosticState",
+            "GetProp_DisplayState",
+            "ProvideHostTransportData",
+            "ProvideClientListTransportData",
+            "ProvideIsomTransportData"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.SessionPropertiesDO",
+          "methods": [
+            "get_Host",
+            "set_Host",
+            "get_SessionId",
+            "set_SessionId",
+            "get_SessionName",
+            "set_SessionName",
+            "get_State",
+            "set_State",
+            "get_SessionMode",
+            "set_SessionMode",
+            "get_Vin",
+            "set_Vin",
+            "get_ModelSeries",
+            "set_ModelSeries",
+            "get_ModelSeriesGroup",
+            "set_ModelSeriesGroup",
+            "get_RemainingTime",
+            "set_RemainingTime",
+            "get_TimeSessionStart",
+            "set_TimeSessionStart",
+            "get_ActivityState",
+            "set_ActivityState",
+            "get_ProcessState",
+            "set_ProcessState",
+            "get_SessionRemark",
+            "set_SessionRemark",
+            "get_NotificationAlert",
+            "set_NotificationAlert",
+            "get_NotificationAlertMessage",
+            "set_NotificationAlertMessage",
+            ".ctor",
+            ".ctor",
+            "ToString",
+            "ProvideTransportData",
+            "GetProp_Properties",
+            "GetProp_Host",
+            "GetProp_SessionId",
+            "GetProp_SessionName",
+            "GetProp_State",
+            "GetProp_SessionMode",
+            "GetProp_Vin",
+            "GetProp_ModelSeries",
+            "GetProp_ModelSeriesGroup",
+            "GetProp_RemainingTime",
+            "GetProp_TimeSessionStart",
+            "GetProp_ActivityState",
+            "GetProp_ProcessState",
+            "GetProp_SessionRemark",
+            "GetProp_NotificationAlert",
+            ".cctor"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.VciDataDO",
+          "methods": [
+            "get_Handle",
+            "set_Handle",
+            "get_Vehicle",
+            "set_Vehicle",
+            "get_IsReserved",
+            "set_IsReserved",
+            ".ctor",
+            ".ctor",
+            "ToString",
+            "ProvideTransportData",
+            "GetProp_Vci",
+            "GetProp_VciColorRGB",
+            "GetProp_Handle",
+            "GetProp_IsReserved",
+            "GetProp_VciColor"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.SessionController.Interface.VciInfoDO",
+          "methods": [
+            ".ctor",
+            ".ctor",
+            "get_Id",
+            "set_Id",
+            "get_Name",
+            "set_Name",
+            "get_Type",
+            "set_Type",
+            "get_Serial",
+            "set_Serial",
+            "get_State",
+            "set_State",
+            "get_VisualId",
+            "set_VisualId",
+            "get_Firmware",
+            "set_Firmware",
+            "get_Vin",
+            "set_Vin",
+            "get_Handle",
+            "set_Handle",
+            "get_Connection",
+            "set_Connection",
+            "get_Session",
+            "set_Session"
+          ]
+        },
+        {
+          "name": ".VciInfoConnectionDO",
+          "methods": [
+            "get_IPAddress",
+            "set_IPAddress",
+            "get_MACAddress",
+            "set_MACAddress",
+            "get_Type",
+            "set_Type",
+            "get_NetworkMask",
+            "set_NetworkMask",
+            "get_Gateway",
+            "set_Gateway",
+            ".ctor"
+          ]
+        },
+        {
+          "name": ".VciInfoSessionDO",
+          "methods": [
+            "get_Id",
+            "set_Id",
+            "get_Name",
+            "set_Name",
+            "get_Owner",
+            "set_Owner",
+            ".ctor"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IsomServicesInterface.dll",
+      "sha256": "8f1a31ffcc27ba07efd026829f33815994ef30313adb5608295fc147c86eed7d",
+      "references": [
+        "mscorlib",
+        "CommonServicesAdapterInterface",
+        "IFS.Taurus.Activity.Interface",
+        "IsomInterface",
+        "System",
+        "IsomCommon",
+        "IFS.Common.Data",
+        "IsomContextConfigInterface",
+        "IFS.Common.Logger.Support",
+        "IFS.Common.Core",
+        "IFS.Common.Logger.Interface"
+      ],
+      "types": [
+        {
+          "name": "Isom.Services.Interface.AddressingMode",
+          "methods": []
+        },
+        {
+          "name": "Isom.Services.Common.Implementation.CustomersManager",
+          "methods": [
+            "GetInstance",
+            "LoadCustomerAssembly",
+            "GetRegisteredCustomers",
+            "GetFactory",
+            "SetActiveCustomer",
+            "GetServiceFactory",
+            "RegisterCustomer",
+            ".ctor",
+            ".cctor"
+          ]
+        },
+        {
+          "name": ".CustomerDescriptor",
+          "methods": [
+            ".ctor",
+            "get_Name",
+            "set_Name",
+            "get_AssemblyPath",
+            "set_AssemblyPath",
+            "get_AssemblyInfoObj",
+            "set_AssemblyInfoObj",
+            "ToString"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.ExportVehicleTherapyDataModeType",
+          "methods": []
+        },
+        {
+          "name": "Isom.Services.Interface.FlashModeType",
+          "methods": []
+        },
+        {
+          "name": "Isom.Services.Interface.IAccessProxy",
+          "methods": [
+            "GetVoltage",
+            "GetChannels",
+            "GetVciInfo",
+            "EnableForceUpdate",
+            "GetVin17"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.AccessProxyUpdateDisabler",
+          "methods": [
+            ".ctor",
+            "Dispose"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.ModelSeriesGroupDO",
+          "methods": [
+            ".ctor",
+            "get_ModelSeriesGroup",
+            "get_ModelSeries",
+            "get_Description",
+            "get_TypeKey"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.OemVersionQueryResultDO",
+          "methods": [
+            ".ctor",
+            "get_OldestApplicationVersion",
+            "get_NewestApplicationVersion",
+            "get_NumberOfMatches"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.ILogisticsProxy",
+          "methods": [
+            "GetExpectedEcus",
+            "QueryLogistics",
+            "CalculatePlan",
+            "RegardIsomChanges",
+            "DeterminePossibleGoalLevels",
+            "DetermineGoalLevel",
+            "ReInit",
+            "FindModelSeriesGroupByVin",
+            "IsLogisticsRelevant",
+            "GetPreviousOemVersion",
+            "GetSupportsPartialPlans",
+            "UpdateContext",
+            "TryStopService"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.ISecurityProxy",
+          "methods": [
+            "Authenticate",
+            "GenerateKey",
+            "RequestKeyStore",
+            "CheckKeyStore",
+            "ProvideKeyStoreData",
+            "ReleaseKeyStore"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.IsomChannelDescriptorDO",
+          "methods": [
+            ".ctor",
+            "get_State",
+            "set_State",
+            "get_Type",
+            "set_Type",
+            "get_Name",
+            "set_Name"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.IsomChannelStateType",
+          "methods": []
+        },
+        {
+          "name": "Isom.Services.Interface.IsomChannelTypeType",
+          "methods": [
+            ".ctor",
+            "op_Implicit",
+            "op_Implicit",
+            "ToString",
+            "Equals",
+            "GetHashCode",
+            "op_Equality",
+            "op_Inequality",
+            ".cctor"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.IsomEcuFunctionParameter",
+          "methods": [
+            ".ctor",
+            ".ctor",
+            "get_Value",
+            "set_Value",
+            "get_IsComplex",
+            "set_IsComplex",
+            "Parse",
+            "GetLogString",
+            "ToString",
+            "ProcessSeparator",
+            "BuildLogString",
+            ".cctor"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.IsomEcuFunctionParameters",
+          "methods": [
+            "SingleValue",
+            "Parse",
+            "ToString",
+            "GetLogString",
+            "BuildLogString",
+            "ProcessSeparator",
+            ".ctor"
+          ]
+        },
+        {
+          "name": "Isom.DataModel.IsomIntegrationLevelDO",
+          "methods": [
+            "get_BuildVersion",
+            "set_BuildVersion",
+            "get_HistoricalVersion",
+            "set_HistoricalVersion",
+            "get_CurrentVersion",
+            "set_CurrentVersion",
+            ".ctor"
+          ]
+        },
+        {
+          "name": "Isom.DataModel.IsomOdometerDO",
+          "methods": [
+            "get_OdometerValue",
+            "set_OdometerValue",
+            "get_OdometerUnit",
+            "set_OdometerUnit",
+            ".ctor"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.IsomServiceFactoryActivator",
+          "methods": [
+            "GetInstance",
+            "GetInstance",
+            "Clear",
+            "CheckAssemblyAndClassNameLength",
+            "AssemblyUri2FileInfo",
+            "LoadAssemblyByFullName",
+            "GetFactoryType",
+            "GetFactoryConstructor",
+            "InvokeFactoryConstructor",
+            "<GetInstance>b__0",
+            ".cctor"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.IsomVciChannelInfo",
+          "methods": [
+            ".ctor",
+            "get_Name",
+            "set_Name",
+            "get_IP",
+            "set_IP",
+            "get_Port",
+            "set_Port",
+            "get_State",
+            "set_State",
+            "get_ChannelType",
+            "set_ChannelType",
+            "Clone"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.IsomVciInfo",
+          "methods": [
+            ".ctor",
+            "get_IP",
+            "set_IP",
+            "get_MAC",
+            "set_MAC",
+            "get_CurrentFirmwareVersion",
+            "set_CurrentFirmwareVersion",
+            "get_LatestFirmwareVersion",
+            "set_LatestFirmwareVersion",
+            "get_VciType",
+            "set_VciType",
+            "get_State",
+            "set_State",
+            "get_InternalState",
+            "set_InternalState",
+            "get_Name",
+            "set_Name",
+            "get_Netmask",
+            "set_Netmask",
+            "get_Gateway",
+            "set_Gateway",
+            "get_ConnectionType",
+            "set_ConnectionType",
+            "get_ConenctionQuality",
+            "set_ConenctionQuality",
+            "get_Channels",
+            "set_Channels",
+            "Clone"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.AsyncPlanHaltedCallback",
+          "methods": [
+            ".ctor",
+            "Invoke",
+            "BeginInvoke",
+            "EndInvoke"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.IVehicleProxy",
+          "methods": [
+            "IdentifySingleEcu",
+            "IdentifyEcuList",
+            "ReadOdometer",
+            "ReadSoftwareVersion",
+            "ReadSoftwareVersion",
+            "ReadVehicleConfiguration",
+            "ReadExtendedVehicleConfiguration",
+            "VerifyVehicleConfiguration",
+            "ReadVin",
+            "DeployFlashImage",
+            "EraseFlashImage",
+            "DeployCoding",
+            "WriteVehicleConfiguration",
+            "WriteSoftwareVersion",
+            "WriteSoftwareVersion",
+            "ClearDtc",
+            "ReadDtc",
+            "ReadUserProfile",
+            "WriteUserProfile",
+            "PerformEcuFunction",
+            "GetAdditionalInfo",
+            "EvaluateSWUAvailability",
+            "StoreActivationCode",
+            "EnableActivationCode",
+            "StoreAndEnableActivationCode",
+            "DisableActivationCode",
+            "ExportVehicleTherapyData",
+            "SetConfigurationPath",
+            "CompleteEcuInfo",
+            "RunProcess",
+            "ReevaluateContext",
+            "TryGetProgress",
+            "RegisterListener",
+            "RegisterListener",
+            "DeregisterListener",
+            "DeregisterListener",
+            "get_ExecutionSystem",
+            "get_ExecutionController"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.IExecution",
+          "methods": [
+            "CanExecuteAction",
+            "MustExecAsync",
+            "ExecutePlanAsync",
+            "Serialize",
+            "Deserialize"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.IAbortableExecution",
+          "methods": [
+            "AbortExecution",
+            "PauseExecution",
+            "ResumeExecution"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.IExecutionTimeEstimation",
+          "methods": []
+        },
+        {
+          "name": "Isom.Services.Interface.ProcessTargetType",
+          "methods": []
+        },
+        {
+          "name": "Isom.Services.Interface.ReadExtendedVehicleConfigurationMode",
+          "methods": []
+        },
+        {
+          "name": "Isom.Services.Interface.ReevaluateContextActionMode",
+          "methods": []
+        },
+        {
+          "name": "Isom.Services.Interface.ReevaluateContextActions",
+          "methods": [
+            ".ctor",
+            ".ctor",
+            "ToString"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.DispatchModeAttribute",
+          "methods": [
+            ".ctor",
+            "get_DispatchMode"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.PotentialVehicleAccessAttribute",
+          "methods": [
+            ".ctor",
+            "get_PotentialVehicleAccess"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.DispatchModeType",
+          "methods": []
+        },
+        {
+          "name": "Isom.Services.Interface.ImplementsAllAttribute",
+          "methods": [
+            ".ctor",
+            "get_ImplementsAll"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.MethodImplementedAttribute",
+          "methods": [
+            ".ctor",
+            "get_IsImplemented"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.MethodRequiresInitialisedServiceAttribute",
+          "methods": [
+            ".ctor",
+            "get_MustInitService"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.ServiceCategoryAttribute",
+          "methods": [
+            ".ctor",
+            "get_Category"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.ServiceNameAttribute",
+          "methods": [
+            ".ctor",
+            "get_Name",
+            "ToString"
+          ]
+        },
+        {
+          "name": "Isom.Services.Interface.UpdateContextActionMode",
+          "methods": []
+        },
+        {
+          "name": "Isom.Services.Interface.UpdateContextActions",
+          "methods": [
+            ".ctor",
+            ".ctor",
+            "ToString"
+          ]
+        },
+        {
+          "name": ".<>c__DisplayClass2",
+          "methods": [
+            ".ctor",
+            "<LoadCustomerAssembly>b__0"
+          ]
+        },
+        {
+          "name": ".<PrivateImplementationDetails>{87BD83AE-F12F-4D36-BF08-23DAB1CC2F8C}",
+          "methods": []
+        },
+        {
+          "name": ".<>c__DisplayClass1",
+          "methods": [
+            ".ctor",
+            "<Clone>b__0"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Taurus\\ISOM\\bin\\IFS.Taurus.VehicleAccess.Interface.dll",
+      "sha256": "be241778ce3a3871615cd78635f04f7ef7f7cca6511021148f6bbbf1cfbaec74",
+      "references": [
+        "mscorlib",
+        "IFS.Common.Core"
+      ],
+      "types": [
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.IVehicleAccessChannelInfo",
+          "methods": [
+            "get_Name",
+            "get_Type",
+            "get_IPAddress",
+            "get_Port",
+            "get_State"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.VehicleAccessChannelInfoDO",
+          "methods": [
+            "get_Name",
+            "set_Name",
+            "get_Type",
+            "set_Type",
+            "get_IPAddress",
+            "set_IPAddress",
+            "get_Port",
+            "set_Port",
+            "get_State",
+            "set_State",
+            ".ctor",
+            ".ctor",
+            "ToString"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.IVehicleAccessConnectionInfo",
+          "methods": [
+            "get_Type",
+            "get_IPAddress",
+            "get_MACAddress",
+            "get_NetworkMask",
+            "get_Gateway"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.VehicleAccessConnectionInfoDO",
+          "methods": [
+            "get_Type",
+            "set_Type",
+            "get_IPAddress",
+            "set_IPAddress",
+            "get_MACAddress",
+            "set_MACAddress",
+            "get_NetworkMask",
+            "set_NetworkMask",
+            "get_Gateway",
+            "set_Gateway",
+            ".ctor",
+            "ToString"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.VehicleAccessErrorCode",
+          "methods": [
+            ".cctor",
+            "CreateErrorCode",
+            ".ctor"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.IVehicleAccessSessionInfo",
+          "methods": [
+            "get_Id",
+            "get_Name",
+            "get_Owner"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.VehicleAccessSessionInfoDO",
+          "methods": [
+            "get_Id",
+            "set_Id",
+            "get_Name",
+            "set_Name",
+            "get_Owner",
+            "set_Owner",
+            ".ctor"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.VehicleAccessState",
+          "methods": []
+        },
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.VehicleAccessChannelState",
+          "methods": []
+        },
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.VehicleAccessConnectionType",
+          "methods": []
+        },
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.IVehicleAccess",
+          "methods": [
+            "get_Id",
+            "get_Handle",
+            "get_Name",
+            "get_Type",
+            "get_Serial",
+            "get_Vin",
+            "get_Firmware",
+            "get_IgnitionVoltage",
+            "get_BatteryVoltage",
+            "get_VisualId",
+            "get_State",
+            "get_Channels",
+            "get_Connection",
+            "get_Session",
+            "Allocate",
+            "Release",
+            "Refresh",
+            "Query"
+          ]
+        },
+        {
+          "name": "IFS.Taurus.VehicleAccess.Interface.IVehicleAccessWebServiceCapable",
+          "methods": [
+            "get_Id",
+            "get_Handle",
+            "get_Name",
+            "get_Type",
+            "get_Serial",
+            "get_Vin",
+            "get_Firmware",
+            "get_IgnitionVoltage",
+            "get_BatteryVoltage",
+            "get_VisualId",
+            "get_State",
+            "Allocate",
+            "Release",
+            "Refresh",
+            "Query",
+            "get_ChannelDataObjects",
+            "get_ConnectionDataObject",
+            "get_SessionDataObject"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "BMW\\Environment\\EDIABAS\\BIN\\api32.dll",
+      "sha256": "06ff41ce71a78767d27eb0c4cb2ff8aa35169b4faea92eccd09f6ee838fdc5fd",
+      "exports": [
+        "___apiBreak@4",
+        "___apiCheckVersion@8",
+        "___apiEnd@4",
+        "___apiErrorCode@4",
+        "___apiErrorText@12",
+        "___apiGetConfig@12",
+        "___apiInit@4",
+        "___apiInitExt@20",
+        "___apiJob@20",
+        "___apiJobData@24",
+        "___apiJobExt@36",
+        "___apiJobInfo@8",
+        "___apiResultBinary@20",
+        "___apiResultBinaryExt@24",
+        "___apiResultByte@16",
+        "___apiResultChar@16",
+        "___apiResultDWord@16",
+        "___apiResultFormat@16",
+        "___apiResultInt@16",
+        "___apiResultLong@16",
+        "___apiResultName@16",
+        "___apiResultNumber@12",
+        "___apiResultReal@16",
+        "___apiResultSets@8",
+        "___apiResultText@20",
+        "___apiResultVar@8",
+        "___apiResultWord@16",
+        "___apiResultsDelete@8",
+        "___apiResultsNew@4",
+        "___apiResultsScope@8",
+        "___apiSetConfig@12",
+        "___apiState@4",
+        "___apiStateExt@8",
+        "___apiSwitchDevice@12",
+        "___apiTrace@8",
+        "___apiXSysSetConfig@8",
+        "__apiBreak",
+        "__apiCheckVersion",
+        "__apiEnd",
+        "__apiErrorCode",
+        "__apiErrorText",
+        "__apiGetConfig",
+        "__apiInit",
+        "__apiInitExt",
+        "__apiJob",
+        "__apiJobData",
+        "__apiJobExt",
+        "__apiJobInfo",
+        "__apiResultBinary",
+        "__apiResultBinaryExt",
+        "__apiResultByte",
+        "__apiResultChar",
+        "__apiResultDWord",
+        "__apiResultFormat",
+        "__apiResultInt",
+        "__apiResultLong",
+        "__apiResultName",
+        "__apiResultNumber",
+        "__apiResultReal",
+        "__apiResultSets",
+        "__apiResultText",
+        "__apiResultVar",
+        "__apiResultWord",
+        "__apiResultsDelete",
+        "__apiResultsNew",
+        "__apiResultsScope",
+        "__apiSetConfig",
+        "__apiState",
+        "__apiStateExt",
+        "__apiSwitchDevice",
+        "__apiTrace",
+        "_closeServer@0",
+        "_enableMultiThreading@4",
+        "_enableServer@4"
+      ]
+    }
+  ],
+  "psdz_api_classes": [
+    "com/bmw/psdz/api/Configuration.class",
+    "com/bmw/psdz/api/Connection.class",
+    "com/bmw/psdz/api/ConnectionFactory.class",
+    "com/bmw/psdz/api/Connections$Builder.class",
+    "com/bmw/psdz/api/Connections$FunkBuilder.class",
+    "com/bmw/psdz/api/Connections$IComBuilder.class",
+    "com/bmw/psdz/api/Connections.class",
+    "com/bmw/psdz/api/data/BlupBCI.class",
+    "com/bmw/psdz/api/data/caf/EcuNcdData.class",
+    "com/bmw/psdz/api/data/caf/Interpretation.class",
+    "com/bmw/psdz/api/data/caf/SubCVN.class",
+    "com/bmw/psdz/api/data/caf/UnitSize.class",
+    "com/bmw/psdz/api/data/CodingType.class",
+    "com/bmw/psdz/api/data/dspar/FlashTimingParameters.class",
+    "com/bmw/psdz/api/data/dspar/MSMError.class",
+    "com/bmw/psdz/api/data/dspar/MSMErrorCode.class",
+    "com/bmw/psdz/api/data/ecu/BusName.class",
+    "com/bmw/psdz/api/data/ecu/ECU$1.class",
+    "com/bmw/psdz/api/data/ecu/ECU$BusTypeList.class",
+    "com/bmw/psdz/api/data/ecu/ECU$DiagAdressList.class",
+    "com/bmw/psdz/api/data/ecu/ECU.class",
+    "com/bmw/psdz/api/data/ecu/ECUContextInfo.class",
+    "com/bmw/psdz/api/data/ecu/ECUContextItem.class",
+    "com/bmw/psdz/api/data/ecu/ECUDetailInfo.class",
+    "com/bmw/psdz/api/data/ecu/ECUStatistics.class",
+    "com/bmw/psdz/api/data/ecu/ECUStatusInfo.class",
+    "com/bmw/psdz/api/data/FA.class",
+    "com/bmw/psdz/api/data/fa2fp/FA2FP$1.class",
+    "com/bmw/psdz/api/data/fa2fp/FA2FP$ElementMap.class",
+    "com/bmw/psdz/api/data/fa2fp/FA2FP.class",
+    "com/bmw/psdz/api/data/fa2fp/FAElement.class",
+    "com/bmw/psdz/api/data/fa2fp/FPElement.class",
+    "com/bmw/psdz/api/data/fa2fp/XmlCryptoApi.class",
+    "com/bmw/psdz/api/data/FP.class",
+    "com/bmw/psdz/api/data/GWSZ.class",
+    "com/bmw/psdz/api/data/InterfaceChannelConfig$1.class",
+    "com/bmw/psdz/api/data/InterfaceChannelConfig$MaxChannelMap.class",
+    "com/bmw/psdz/api/data/InterfaceChannelConfig$TAChannelCategory.class",
+    "com/bmw/psdz/api/data/InterfaceChannelConfig.class",
+    "com/bmw/psdz/api/data/IStufenTriple.class",
+    "com/bmw/psdz/api/data/IStufeType.class",
+    "com/bmw/psdz/api/data/KISVersion.class",
+    "com/bmw/psdz/api/data/KISWBVersion.class",
+    "com/bmw/psdz/api/data/msm/F25SignalKeyVerificationResult.class",
+    "com/bmw/psdz/api/data/msm/F50SignalKeyDeployResult.class",
+    "com/bmw/psdz/api/data/msm/FsCSMPropertyStatus.class",
+    "com/bmw/psdz/api/data/msm/FsCSMTslData.class",
+    "com/bmw/psdz/api/data/msm/FsCSMVersion.class",
+    "com/bmw/psdz/api/data/msm/IntegrityCheckFunction.class",
+    "com/bmw/psdz/api/data/msm/MSMF310Result.class",
+    "com/bmw/psdz/api/data/msm/MsmFunctionResult.class",
+    "com/bmw/psdz/api/data/msm/MSMResultF11.class",
+    "com/bmw/psdz/api/data/msm/MSMResultF40.class",
+    "com/bmw/psdz/api/data/msm/MSMVersion.class",
+    "com/bmw/psdz/api/data/msm/SecurityFunction.class",
+    "com/bmw/psdz/api/data/msm/SecurityFunctionState.class",
+    "com/bmw/psdz/api/data/msm/TSLState.class",
+    "com/bmw/psdz/api/data/MSMResult.class",
+    "com/bmw/psdz/api/data/mvb/HWRef.class",
+    "com/bmw/psdz/api/data/mvb/PrgRef.class",
+    "com/bmw/psdz/api/data/mvb/SNR.class",
+    "com/bmw/psdz/api/data/NetworkType.class",
+    "com/bmw/psdz/api/data/obd/CalId.class",
+    "com/bmw/psdz/api/data/obd/ObdData$ResponseStatusFromEcu.class",
+    "com/bmw/psdz/api/data/obd/ObdData.class",
+    "com/bmw/psdz/api/data/obd/ObdTripleValue.class",
+    "com/bmw/psdz/api/data/Protocol.class",
+    "com/bmw/psdz/api/data/SerialNumber.class",
+    "com/bmw/psdz/api/data/StandardFA$1.class",
+    "com/bmw/psdz/api/data/StandardFA$EWordList.class",
+    "com/bmw/psdz/api/data/StandardFA$HOWordList.class",
+    "com/bmw/psdz/api/data/StandardFA$SALAPAList.class",
+    "com/bmw/psdz/api/data/StandardFA.class",
+    "com/bmw/psdz/api/data/StandardFP$Criterion.class",
+    "com/bmw/psdz/api/data/StandardFP.class",
+    "com/bmw/psdz/api/data/StandardSVK$1.class",
+    "com/bmw/psdz/api/data/StandardSVK$SGBMIDList.class",
+    "com/bmw/psdz/api/data/StandardSVK.class",
+    "com/bmw/psdz/api/data/StandardSVT$1.class",
+    "com/bmw/psdz/api/data/StandardSVT$ECUList.class",
+    "com/bmw/psdz/api/data/StandardSVT.class",
+    "com/bmw/psdz/api/data/svb/Bestelliste.class",
+    "com/bmw/psdz/api/data/svb/BestellTeil.class",
+    "com/bmw/psdz/api/data/svb/ConfigError.class",
+    "com/bmw/psdz/api/data/svb/ECUVariantInstance.class",
+    "com/bmw/psdz/api/data/svb/FSC.class",
+    "com/bmw/psdz/api/data/svb/FSCBestellInfo.class",
+    "com/bmw/psdz/api/data/svb/FSCECU.class",
+    "com/bmw/psdz/api/data/svb/FSCTable.class",
+    "com/bmw/psdz/api/data/svb/LogistischesTeil.class",
+    "com/bmw/psdz/api/data/svb/ReplacementPart.class",
+    "com/bmw/psdz/api/data/svb/Sollverbauung.class",
+    "com/bmw/psdz/api/data/svb/SollverbauungGenerateConfig.class",
+    "com/bmw/psdz/api/data/svb/Successor.class",
+    "com/bmw/psdz/api/data/SVKVersion.class",
+    "com/bmw/psdz/api/data/SVT.class",
+    "com/bmw/psdz/api/data/SVTXMLHelper.class",
+    "com/bmw/psdz/api/data/swt/FSCSCertStatus.class",
+    "com/bmw/psdz/api/data/swt/FSCSStatus.class",
+    "com/bmw/psdz/api/data/swt/LHNumber.class",
+    "com/bmw/psdz/api/data/swt/RootCertStatus.class",
+    "com/bmw/psdz/api/data/swt/StatusLesenResult.class",
+    "com/bmw/psdz/api/data/swt/SWIDStatus.class",
+    "com/bmw/psdz/api/data/swt/SWSigStatus.class",
+    "com/bmw/psdz/api/data/swt/SWTAction.class",
+    "com/bmw/psdz/api/data/swt/SWTActionType.class",
+    "com/bmw/psdz/api/data/swt/SWTApplication.class",
+    "com/bmw/psdz/api/data/swt/SWTApplicationID.class",
+    "com/bmw/psdz/api/data/swt/SWTDiagServiceParams.class",
+    "com/bmw/psdz/api/data/swt/SWTDiagServiceResult.class",
+    "com/bmw/psdz/api/data/swt/SWTDiagServices.class",
+    "com/bmw/psdz/api/data/swt/SWTECU.class",
+    "com/bmw/psdz/api/data/swt/SWTLibVersion.class",
+    "com/bmw/psdz/api/data/swt/SWTType.class",
+    "com/bmw/psdz/api/data/swt/SWTVersion.class",
+    "com/bmw/psdz/api/data/tal/AIFContents.class",
+    "com/bmw/psdz/api/data/tal/BLFlash.class",
+    "com/bmw/psdz/api/data/tal/BLFlashTA.class",
+    "com/bmw/psdz/api/data/tal/CDDeploy.class",
+    "com/bmw/psdz/api/data/tal/CDDeployTA.class",
+    "com/bmw/psdz/api/data/tal/Context.class",
+    "com/bmw/psdz/api/data/tal/ExecutionStatus.class",
+    "com/bmw/psdz/api/data/tal/ExecutionTimeType.class",
+    "com/bmw/psdz/api/data/tal/FlashEraseRoutineInfo.class",
+    "com/bmw/psdz/api/data/tal/FSCBackup.class",
+    "com/bmw/psdz/api/data/tal/FSCBackupTA.class",
+    "com/bmw/psdz/api/data/tal/FSCDeploy.class",
+    "com/bmw/psdz/api/data/tal/FSCDeployTA.class",
+    "com/bmw/psdz/api/data/tal/GatewayTableDeploy.class",
+    "com/bmw/psdz/api/data/tal/GatewayTableDeployTA.class",
+    "com/bmw/psdz/api/data/tal/HDDDownloadStatus.class",
+    "com/bmw/psdz/api/data/tal/HDDUpdate.class",
+    "com/bmw/psdz/api/data/tal/HDDUpdateTA.class",
+    "com/bmw/psdz/api/data/tal/HWDeinstall.class",
+    "com/bmw/psdz/api/data/tal/HWDeinstallTA.class",
+    "com/bmw/psdz/api/data/tal/HWInstall.class",
+    "com/bmw/psdz/api/data/tal/HWInstallTA.class",
+    "com/bmw/psdz/api/data/tal/IBADeploy.class",
+    "com/bmw/psdz/api/data/tal/IBADeployTA.class",
+    "com/bmw/psdz/api/data/tal/IDBackup.class",
+    "com/bmw/psdz/api/data/tal/IDBackupLightTA.class",
+    "com/bmw/psdz/api/data/tal/IDBackupRestoreLightTA.class",
+    "com/bmw/psdz/api/data/tal/IDBackupTA.class",
+    "com/bmw/psdz/api/data/tal/IDDelete.class",
+    "com/bmw/psdz/api/data/tal/IDDeleteTA.class",
+    "com/bmw/psdz/api/data/tal/IDRestore.class",
+    "com/bmw/psdz/api/data/tal/IDRestoreLightTA.class",
+    "com/bmw/psdz/api/data/tal/IDRestoreTA.class",
+    "com/bmw/psdz/api/data/tal/Postprocessor.class",
+    "com/bmw/psdz/api/data/tal/Preprocessor.class",
+    "com/bmw/psdz/api/data/tal/Prerequisite.class",
+    "com/bmw/psdz/api/data/tal/PreviousRun.class",
+    "com/bmw/psdz/api/data/tal/SWDelete.class",
+    "com/bmw/psdz/api/data/tal/SWDeleteTA.class",
+    "com/bmw/psdz/api/data/tal/SWDeploy.class",
+    "com/bmw/psdz/api/data/tal/SWDeployTA.class",
+    "com/bmw/psdz/api/data/tal/TA.class",
+    "com/bmw/psdz/api/data/tal/TACategory.class",
+    "com/bmw/psdz/api/data/tal/TAL$1.class",
+    "com/bmw/psdz/api/data/tal/TAL$TALLineList.class",
+    "com/bmw/psdz/api/data/tal/TAL.class",
+    "com/bmw/psdz/api/data/tal/TALElement.class",
+    "com/bmw/psdz/api/data/tal/TALExecutionConfig.class",
+    "com/bmw/psdz/api/data/tal/TALExecutionStatus.class",
+    "com/bmw/psdz/api/data/tal/talfilter/ActionValues.class",
+    "com/bmw/psdz/api/data/tal/talfilter/ECUFilter$1.class",
+    "com/bmw/psdz/api/data/tal/talfilter/ECUFilter.class",
+    "com/bmw/psdz/api/data/tal/talfilter/FilterOptionForTA.class",
+    "com/bmw/psdz/api/data/tal/talfilter/FilterOptionsForTACategories.class",
+    "com/bmw/psdz/api/data/tal/talfilter/FilterParameterChecker.class",
+    "com/bmw/psdz/api/data/tal/talfilter/ProcessClassValues.class",
+    "com/bmw/psdz/api/data/tal/talfilter/TAFilter.class",
+    "com/bmw/psdz/api/data/tal/talfilter/TALFilter$1.class",
+    "com/bmw/psdz/api/data/tal/talfilter/TALFilter.class",
+    "com/bmw/psdz/api/data/tal/TALGenerationConfig.class",
+    "com/bmw/psdz/api/data/tal/TALGenerationConfigParams.class",
+    "com/bmw/psdz/api/data/tal/TALGenerationMode.class",
+    "com/bmw/psdz/api/data/tal/TalGenerationReport.class",
+    "com/bmw/psdz/api/data/tal/TALLine.class",
+    "com/bmw/psdz/api/data/tal/TALParser.class",
+    "com/bmw/psdz/api/data/tal/TALSerializer.class",
+    "com/bmw/psdz/api/data/tal/talstatus/Authentication.class",
+    "com/bmw/psdz/api/data/tal/talstatus/FailureCause.class",
+    "com/bmw/psdz/api/data/tal/talstatus/Finalization.class",
+    "com/bmw/psdz/api/data/tal/talstatus/Preparation.class",
+    "com/bmw/psdz/api/data/tal/talstatus/PSdZTALEvent.class",
+    "com/bmw/psdz/api/data/tal/talstatus/PSdZTALThrowable.class",
+    "com/bmw/psdz/api/data/tal/TaskExtension.class",
+    "com/bmw/psdz/api/data/tal/TechnicalActionStartTimeComparator.class",
+    "com/bmw/psdz/api/data/tal/TechnicalTALExecutionAction.class",
+    "com/bmw/psdz/api/data/VersionInfo.class",
+    "com/bmw/psdz/api/data/versions/SVTVersion.class",
+    "com/bmw/psdz/api/data/VIN.class",
+    "com/bmw/psdz/api/data/VINSyncStatus.class",
+    "com/bmw/psdz/api/data/xml/OrderXML$1.class",
+    "com/bmw/psdz/api/data/xml/OrderXML$2.class",
+    "com/bmw/psdz/api/data/xml/OrderXML.class",
+    "com/bmw/psdz/api/ECU.class",
+    "com/bmw/psdz/api/ecustatus/ECUStatus.class",
+    "com/bmw/psdz/api/ecustatus/ECUStatusTracker.class",
+    "com/bmw/psdz/api/ecustatus/states/State.class",
+    "com/bmw/psdz/api/ecustatus/states/StateApplicationActive.class",
+    "com/bmw/psdz/api/ecustatus/states/StateApplicationOff.class",
+    "com/bmw/psdz/api/ecustatus/states/StateBLUpdateError.class",
+    "com/bmw/psdz/api/ecustatus/states/StateBLUpdateRepeating.class",
+    "com/bmw/psdz/api/ecustatus/states/StateBLUpdateRunning.class",
+    "com/bmw/psdz/api/ecustatus/states/StateCDDeployError.class",
+    "com/bmw/psdz/api/ecustatus/states/StateCDDeployRepeating.class",
+    "com/bmw/psdz/api/ecustatus/states/StateCDDeployRunning.class",
+    "com/bmw/psdz/api/ecustatus/states/StateEnd.class",
+    "com/bmw/psdz/api/ecustatus/states/StateFinalizationError.class",
+    "com/bmw/psdz/api/ecustatus/states/StateFSCBackupError.class",
+    "com/bmw/psdz/api/ecustatus/states/StateFSCBackupRepeating.class",
+    "com/bmw/psdz/api/ecustatus/states/StateFSCBackupRunning.class",
+    "com/bmw/psdz/api/ecustatus/states/StateFSCDeployError.class",
+    "com/bmw/psdz/api/ecustatus/states/StateFSCDeployRepeating.class",
+    "com/bmw/psdz/api/ecustatus/states/StateFSCDeployRunning.class",
+    "com/bmw/psdz/api/ecustatus/states/StateHDDUpdateError.class",
+    "com/bmw/psdz/api/ecustatus/states/StateHDDUpdateRepeating.class",
+    "com/bmw/psdz/api/ecustatus/states/StateHDDUpdateRunning.class",
+    "com/bmw/psdz/api/ecustatus/states/StateIDBackupRestoreError.class",
+    "com/bmw/psdz/api/ecustatus/states/StateIDBackupRestoreRepeating.class",
+    "com/bmw/psdz/api/ecustatus/states/StateIDBackupRestoreRunning.class",
+    "com/bmw/psdz/api/ecustatus/states/StatePreparationError.class",
+    "com/bmw/psdz/api/ecustatus/states/States.class",
+    "com/bmw/psdz/api/ecustatus/states/StateStart.class",
+    "com/bmw/psdz/api/ecustatus/states/StateSWDeployError.class",
+    "com/bmw/psdz/api/ecustatus/states/StateSWDeployRepeating.class",
+    "com/bmw/psdz/api/ecustatus/states/StateSWDeployRunning.class",
+    "com/bmw/psdz/api/EventManager.class",
+    "com/bmw/psdz/api/events/AEPEventType.class",
+    "com/bmw/psdz/api/events/ProgressInfo.class",
+    "com/bmw/psdz/api/events/PSdZAEPEvent.class",
+    "com/bmw/psdz/api/events/PSdZMCDDiagServiceEvent$ResponseType.class",
+    "com/bmw/psdz/api/events/PSdZMCDDiagServiceEvent.class",
+    "com/bmw/psdz/api/events/PSdZPDXImportProgressEvent.class",
+    "com/bmw/psdz/api/events/PSdZPDXImportProgressEventType.class",
+    "com/bmw/psdz/api/events/PSdZProgressEvent.class",
+    "com/bmw/psdz/api/events/PSdZTALExecutionFinishedEvent.class",
+    "com/bmw/psdz/api/events/PSdZTalGenerationWarnEvent.class",
+    "com/bmw/psdz/api/events/PSdZTransactionEvent.class",
+    "com/bmw/psdz/api/events/PSdZTransactionProgressEvent.class",
+    "com/bmw/psdz/api/events/PSdZWarnEvent.class",
+    "com/bmw/psdz/api/events/TransactionInfo.class",
+    "com/bmw/psdz/api/exceptions/ExceptionHandler$1.class",
+    "com/bmw/psdz/api/exceptions/ExceptionHandler.class",
+    "com/bmw/psdz/api/exceptions/PSdZKisException.class",
+    "com/bmw/psdz/api/exceptions/PSdZVehicleException.class",
+    "com/bmw/psdz/api/FDL.class",
+    "com/bmw/psdz/api/HttpConfiguration.class",
+    "com/bmw/psdz/api/iconf/AbstractDefaultInterfaceConfigurator.class",
+    "com/bmw/psdz/api/iconf/AbstractStdInterfaceConfigurator.class",
+    "com/bmw/psdz/api/iconf/EthernetInterfaceConfigurator.class",
+    "com/bmw/psdz/api/iconf/FlexrayInterfaceConfigurator.class",
+    "com/bmw/psdz/api/iconf/ICOMInterfaceConfigurator.class",
+    "com/bmw/psdz/api/iconf/OmitecInterfaceConfigurator.class",
+    "com/bmw/psdz/api/iconf/StdFunkInterfaceConfigurator$StatusCode.class",
+    "com/bmw/psdz/api/iconf/StdFunkInterfaceConfigurator.class",
+    "com/bmw/psdz/api/iconf/StdPttdInterfaceConfigurator.class",
+    "com/bmw/psdz/api/iconf/VectorInterfaceConfigurator.class",
+    "com/bmw/psdz/api/ik/ConfigurationIk.class",
+    "com/bmw/psdz/api/ik/data/VariantIdentifier.class",
+    "com/bmw/psdz/api/ik/LogicIk.class",
+    "com/bmw/psdz/api/ik/ProgrammingIk.class",
+    "com/bmw/psdz/api/ik/VcmIk.class",
+    "com/bmw/psdz/api/Log.class",
+    "com/bmw/psdz/api/Logic.class",
+    "com/bmw/psdz/api/macros/Macros.class",
+    "com/bmw/psdz/api/macros/PostProcessingEvent.class",
+    "com/bmw/psdz/api/macros/PrePostProcessingEvent$Type.class",
+    "com/bmw/psdz/api/macros/PrePostProcessingEvent.class",
+    "com/bmw/psdz/api/macros/PreProcessingEvent.class",
+    "com/bmw/psdz/api/macros/ReadSVTIstFrom.class",
+    "com/bmw/psdz/api/macros/SollverbauungTAL.class",
+    "com/bmw/psdz/api/macros/VerificationTypes.class",
+    "com/bmw/psdz/api/Programming.class",
+    "com/bmw/psdz/api/ServiceLocator.class",
+    "com/bmw/psdz/api/VCM.class",
+    "com/bmw/psdz/api/VehicleId.class",
+    "com/bmw/psdz/api/VehicleSessionId.class",
+    "com/bmw/psdz/api/Version.class",
+    "com/bmw/psdz/api/data/caf/MemoryLayout.class",
+    "com/bmw/psdz/api/data/caf/NCD.class",
+    "com/bmw/psdz/api/data/caf/NCDEntry.class",
+    "com/bmw/psdz/api/data/ecu/DiagAddress.class",
+    "com/bmw/psdz/api/data/ecu/ECUIdentifier.class",
+    "com/bmw/psdz/api/data/ProcessClass$PCFilter.class",
+    "com/bmw/psdz/api/data/ProcessClass.class",
+    "com/bmw/psdz/api/data/ReturnCode.class",
+    "com/bmw/psdz/api/data/ReturnValue.class",
+    "com/bmw/psdz/api/data/SGBMID.class",
+    "com/bmw/psdz/api/data/tal/TACategories.class",
+    "com/bmw/psdz/api/events/PSdZEvent.class",
+    "com/bmw/psdz/api/events/PSdZEventType.class",
+    "com/bmw/psdz/api/events/PSdZProgrammingStatus.class",
+    "com/bmw/psdz/api/exceptions/context/ContextCategory.class",
+    "com/bmw/psdz/api/exceptions/context/DATAContext.class",
+    "com/bmw/psdz/api/exceptions/context/ExecutionContext.class",
+    "com/bmw/psdz/api/exceptions/context/TALContext.class",
+    "com/bmw/psdz/api/exceptions/ErrorCategory.class",
+    "com/bmw/psdz/api/exceptions/LanguageMapper.class",
+    "com/bmw/psdz/api/exceptions/PSdZArgumentException.class",
+    "com/bmw/psdz/api/exceptions/PSdZCommunicationException.class",
+    "com/bmw/psdz/api/exceptions/PSdZInterfaceException.class",
+    "com/bmw/psdz/api/exceptions/PSdZJNAWindowsAPIException.class",
+    "com/bmw/psdz/api/exceptions/PSdZMCDErrorException.class",
+    "com/bmw/psdz/api/exceptions/PSdZProgrammingPreconditionException.class",
+    "com/bmw/psdz/api/exceptions/PSdZResourceException.class",
+    "com/bmw/psdz/api/exceptions/PSdZRuntimeException.class",
+    "com/bmw/psdz/api/exceptions/PSdZSecurityException.class",
+    "com/bmw/psdz/api/exceptions/PSdZStateException.class",
+    "com/bmw/psdz/api/exceptions/PSdZTalGenerationException.class",
+    "com/bmw/psdz/api/exceptions/PSdZVehicleResponseWrongException.class",
+    "com/bmw/psdz/api/iconf/InterfaceConfigurator.class",
+    "com/bmw/psdz/api/localization/LocalizableMessage.class",
+    "com/bmw/psdz/api/PSdZEventListener.class",
+    "com/bmw/psdz/api/PSdZExceptionListener.class",
+    "com/bmw/psdz/api/Service.class",
+    "com/bmw/psdz/api/data/Baureihe.class",
+    "com/bmw/psdz/api/data/Baureihenverbund.class",
+    "com/bmw/psdz/api/data/IStufe.class",
+    "com/bmw/psdz/api/data/Serieneinsatztermin.class",
+    "com/bmw/psdz/api/data/TargetSelector.class"
+  ],
+  "errors": []
+}

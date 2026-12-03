@@ -1,0 +1,56 @@
+2026-11-20 00:21:26 INFO  (LoggingInitialization) Using log config file: jar:file:/D:/BMS46/ghidra_12.1.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-20 00:21:26 INFO  (LoggingInitialization) Using log file: D:\BMW Lab\evidence\ghidra_sap_input_links_20261120\apply.log  
+2026-11-20 00:21:26 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-20 00:21:26 INFO  (Preferences) Loading user preferences: C:\Users\REDACTED\AppData\Roaming\ghidra\ghidra_12.1.2_PUBLIC\preferences  
+2026-11-20 00:21:26 INFO  (ClassSearcher) Searching for classes...  
+2026-11-20 00:21:28 INFO  (ClassSearcher) Class search complete (1999 ms)  
+2026-11-20 00:21:28 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-20 00:21:28 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-20 00:21:28 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-20 00:21:28 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-20 00:21:29 INFO  (AnalyzeHeadless) Headless startup complete (4813 ms)  
+2026-11-20 00:21:29 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-20 00:21:29 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\BMS46\ghidra_12.1.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts  
+2026-11-20 00:21:29 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-20 00:21:29 INFO  (HeadlessAnalyzer) Creating project: D:\BMW Lab\evidence\ghidra_sap_input_links_20261120\project\Q28G_SAP_Input_Links  
+2026-11-20 00:21:30 INFO  (DefaultProject) Creating project: D:\BMW Lab\evidence\ghidra_sap_input_links_20261120\project\Q28G_SAP_Input_Links  
+2026-11-20 00:21:30 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-20 00:21:30 INFO  (HeadlessAnalyzer)      project: D:\BMW Lab\evidence\ghidra_sap_input_links_20261120\project\Q28G_SAP_Input_Links  
+2026-11-20 00:21:30 INFO  (HeadlessAnalyzer) IMPORTING: file:///D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_SAP_controller_sessions_annotated.gzf  
+2026-11-20 00:21:31 INFO  (ProgramLoader) Using Loader: GZF Input Format  
+2026-11-20 00:21:31 INFO  (ProgramLoader) Using Language/Compiler: null  
+2026-11-20 00:21:31 INFO  (ProgramLoader) Using Library Search Path: [., C:\Windows\SysWOW64, C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin, C:\Windows\Sun\Java\bin, C:\Windows\system32, C:\Windows, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\powershell, C:\Users\REDACTED\.codex\tmp\arg0-windows\codex-arg0nCAxbQ, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\libheif\libheif\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\jxrlib\jxrlib\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\poppler\Library\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\tectonic, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\bin\override, C:\Program Files (x86)\Common Files\Oracle\Java\java8path, C:\Program Files (x86)\Common Files\Oracle\Java\javapath, C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin, C:\Program Files\PlasticSCM5\server, C:\Program Files\PlasticSCM5\client, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\ProgramData\chocolatey\bin, C:\Program Files\CMake\bin, C:\Program Files\dotnet\, C:\Program Files\Docker\Docker\resources\bin, C:\Program Files\Git\cmd, C:\ProgramData\nvm, C:\nvm4w\nodejs, C:\Program Files\Microsoft VS Code\bin, C:\Program Files (x86)\Yarn\bin\, C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR, C:\Program Files\nodejs\, C:\tools\php84, C:\ProgramData\ComposerSetup\bin, C:\ediabas\bin, C:\Users\REDACTED\AppData\Local\Programs\Python\Python310\, C:\Program Files\Microsoft VS Code\bin\copilot-shim, C:\Program Files\PowerShell\7\, C:\Users\REDACTED\.cargo\bin, C:\Users\REDACTED\AppData\Local\Programs\Python\Python310\Scripts\, C:\Users\REDACTED\AppData\Local\Microsoft\WindowsApps, C:\Program Files\Oracle\VirtualBox, C:\Users\REDACTED\.pyenv\pyenv-win\bin, C:\Users\REDACTED\.pyenv\pyenv-win\shims, C:\Users\REDACTED\AppData\Local\Yarn\bin, C:\Users\REDACTED\AppData\Local\Microsoft\WinGet\Packages\pnpm.pnpm_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\REDACTED\AppData\Local\Microsoft\WinGet\Packages\SQLite.SQLite_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\REDACTED\AppData\Roaming\npm, C:\Users\REDACTED\AppData\Roaming\Composer\vendor\bin, C:\Users\REDACTED\.lmstudio\bin, C:\Users\REDACTED\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.1.2-full_build\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\bin\fallback, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\node\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64__3k8sg7r9htsxt\dependencies\native\git\cmd, C:\Program Files\WindowsApps\OpenAI.Codex_26.1111.2228.0_x64__2p2nqsd0c76g0\app\resources]  
+2026-11-20 00:21:31 DEBUG (PackedDatabase) Unpacking database D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_SAP_controller_sessions_annotated.gzf -> C:\Users\REDACTED\AppData\Local\Temp\ghidra\~tmp2750235B.pdb.db\db.1.gbf  
+2026-11-20 00:21:32 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-20 00:21:33 INFO  (HeadlessAnalyzer) REPORT: Execute script: ApplySapInputLinkFindings.java   
+2026-11-20 00:21:36 INFO  (HeadlessAnalyzer) SCRIPT: D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts\ApplySapInputLinkFindings.java  
+2026-11-20 00:21:36 INFO  (GhidraScript) ApplySapInputLinkFindings.java> BMS46_SAP_INPUT_LINKS_APPLIED notes=9 ROM_UNCHANGED=d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d  
+2026-11-20 00:21:36 INFO  (HeadlessAnalyzer) REPORT: Execute script: ApplySapInputLinkFindings.java 'verify'   
+2026-11-20 00:21:36 INFO  (HeadlessAnalyzer) SCRIPT: D:\BMW Lab\github\BMS46-Q28G-Research-upload\ghidra_scripts\ApplySapInputLinkFindings.java  
+2026-11-20 00:21:36 INFO  (GhidraScript) ApplySapInputLinkFindings.java> BMS46_SAP_INPUT_LINKS_VERIFIED notes=9 ROM_UNCHANGED=d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d  
+2026-11-20 00:21:36 INFO  (LocalFileSystem) /Q28G_SAP_controller_sessions_annotated: file created (DELL)  
+2026-11-20 00:21:36 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /Q28G_SAP_controller_sessions_annotated (Q28G_SAP_Input_Links:/Q28G_SAP_controller_sessions_annotated)  
+2026-11-20 00:21:36 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

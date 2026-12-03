@@ -1,0 +1,13 @@
+{
+  "status": "QUICKFLASH_E1_BEFORE_MEMORY_READ",
+  "commands": {
+    "12 04 00 16": 2,
+    "12 04 0d 1b": 2,
+    "12 09 06 00 03 fd 60 0d 8e": 2,
+    "12 09 07 0f 00 00 00 00 13": 117
+  },
+  "guard_blocked": false,
+  "memory_transfer_started": false,
+  "ui": "Identify succeeded; Read Tune displayed E1 at 0 percent; closed through Close button",
+  "note": "Instrumented copy on Galletto. No auth 90 request occurred; zero-length 07/0F probes received A2. No BIN saved. This does not establish the cause of historical missing/corrupted bytes."
+}

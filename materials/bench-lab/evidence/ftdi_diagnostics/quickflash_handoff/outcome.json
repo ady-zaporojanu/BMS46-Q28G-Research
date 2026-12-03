@@ -1,0 +1,13 @@
+{
+  "status": "QUICKFLASH_E1_BEFORE_MEMORY_READ",
+  "commands": {
+    "12 04 00 16": 1,
+    "12 04 0d 1b": 1,
+    "12 09 06 00 03 fd 60 0d 8e": 1,
+    "12 09 07 0f 00 00 00 00 13": 156
+  },
+  "guard_blocked": false,
+  "memory_transfer_started": false,
+  "ui": "E1; 0 percent; closed through Close button",
+  "note": "Read Tune clicked without an explicit Identify button operation in this instance. Instrumented copy; no BIN saved."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "REAL_FLASH_TUNE_ATTEMPT_STOPPED_AT_E1",
+  "ui_observed": "Preparing ECU... E1 Error preparing ECU; progress 0%; Time 00:00",
+  "settings": {
+    "fast_write": true,
+    "patch_ews": false
+  },
+  "capture_records": 28,
+  "sequence_contiguous": true,
+  "identification_commands": 3,
+  "flash_preparation_commands": 3,
+  "flash_attempt_commands": [
+    "12 04 00 16",
+    "12 04 0D 1B",
+    "12 09 06 00 03 FD 60 0D 8E"
+  ],
+  "flash_attempt_start_utc": "2026-12-02T20:31:22.462Z",
+  "positive_reply_frames": 6,
+  "replies_identical_to_initial_identification": true,
+  "erase_or_program_commands_observed": false,
+  "substring_argument_exception_during_preparation": true,
+  "partial_sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "partial_matches_same_day_backup": true,
+  "physical_driver_sha256": "52260f7751fbc545573ca29e4c27bfe005a97a98e9a7e5c28b77735568d6c5d5",
+  "capture_sha256": "6bae6539e6856da24d498124058c92a1180253e3fbc75543ec537b339979e9cf",
+  "limitation": "No successful write captured. No post-write readback was required or performed: no erase/program command was transmitted. Capture proxy adds logging overhead."
+}

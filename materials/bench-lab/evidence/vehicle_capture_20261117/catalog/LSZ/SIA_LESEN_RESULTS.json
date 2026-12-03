@@ -1,0 +1,239 @@
+{
+  "time": "2026-11-17T16:15:28.889709",
+  "ecu": "LSZ",
+  "job": "_RESULTS",
+  "arguments": "SIA_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.171,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "lsz"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "13"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "LSZ"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "FG_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fahrgestellnummer 7-stellig"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "GESAMTWEGSTRECKE_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Zaehlerstand Gesamtwegstrecke (nur 100er Einheiten!)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "GESAMTWEGSTRECKE_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "100 km"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SI_WEGZAEHLER_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "SI-km"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SI_WEGZAEHLER_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SI_LITERZAEHLER_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SI_LETZTER_SERVICE_WAR_OELSERVICE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SI_LETZTER_SERVICE_WAR_INSPEKTION"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SI_WEGSTRECKE_LETZTER_OELSERVICE_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "SI-Wegstrecke beim letzten Oelservice"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SI_WEGSTRECKE_LETZTER_OELSERVICE_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "SI-km"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SI_ZEITINSPEKTIONSZAEHLER_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SI_ZEITINSPEKTIONSZAEHLER_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Tage"
+      }
+    }
+  ]
+}

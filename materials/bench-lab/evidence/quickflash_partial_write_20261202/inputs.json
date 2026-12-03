@@ -1,0 +1,18 @@
+{
+  "reads\\WBA00000000000001_BMS46_20261202_192807_514_29a15b9e_full_logical.bin": {
+    "bytes": 262144,
+    "sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5"
+  },
+  "reads\\WBA00000000000001_BMS46_20261202_191756_844_ee61c5a8_partial.bin": {
+    "bytes": 32768,
+    "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a"
+  },
+  "evidence\\quickflash_partial_write_20261202\\run01\\BMS46 Quickflash.exe": {
+    "bytes": 7899128,
+    "sha256": "a675257fa47712f3eab191da13f061c44fe9d709dfbbe65a6934482ab5c0ede9"
+  },
+  "evidence\\quickflash_partial_write_20261202\\run01\\Quickflash.Runtime.dll": {
+    "bytes": 181760,
+    "sha256": "bf0aabbb1a6f67a7d96826a39df0b007c37712c5399836f76b4966ce7ee60975"
+  }
+}

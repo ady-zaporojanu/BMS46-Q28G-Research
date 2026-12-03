@@ -1,0 +1,563 @@
+[
+  {
+    "start": "00375A",
+    "end_exclusive": "003D00",
+    "bytes": 1446,
+    "pattern": "FF",
+    "region": "boot",
+    "stock_identical": true,
+    "ghidra_reference_annotations_into_range": [
+      "; XREF OUT: DATA to 00ffff0a | DATA to 00003c18",
+      "; XREF OUT: DATA to 00ffff0a | DATA to 00003c18",
+      "; XREF OUT: WRITE to 00ffff3a | DATA to 00003c18",
+      "; XREF OUT: DATA to 00ffff0a | DATA to 00003c18"
+    ],
+    "status": "CANDIDATE_ONLY_NOT_APPROVED",
+    "limits": "Ghidra annotations may include scalar constants mistaken for pointers. Absence is not proof of no references. Indirect/table accesses, erase sectors, writer behavior and runtime reachability not resolved.",
+    "decision": "EXCLUDED_BOOT",
+    "reason": "Boot recovery area; no first-stage patch allocation.",
+    "reference_review": [
+      {
+        "source": "018AF6",
+        "source_line": 31434,
+        "function": "00018ac2 UNKNOWN_FUN_018AC2",
+        "kind": "DATA",
+        "target": "003C18",
+        "instruction": "move.w #0x3c18,(0xffff0a,A0)"
+      },
+      {
+        "source": "018D2C",
+        "source_line": 31752,
+        "function": "00018ce4 send_value",
+        "kind": "DATA",
+        "target": "003C18",
+        "instruction": "move.w #0x3c18,(0xa,A2)"
+      },
+      {
+        "source": "01957C",
+        "source_line": 32749,
+        "function": "000194cc UNKNOWN_FUN_0194CC",
+        "kind": "DATA",
+        "target": "003C18",
+        "instruction": "move.w #0x3c18,(0xa,A2)"
+      },
+      {
+        "source": "01BDC2",
+        "source_line": 38036,
+        "function": "0001bd98 UNKNOWN_FUN_01BD98",
+        "kind": "DATA",
+        "target": "003C18",
+        "instruction": "move.w #0x3c18,(0xa,A0)"
+      }
+    ],
+    "resolved_access_or_control_annotations": [],
+    "approved_bytes": 0
+  },
+  {
+    "start": "00B840",
+    "end_exclusive": "00FFF6",
+    "bytes": 18358,
+    "pattern": "FF",
+    "region": "calibration",
+    "stock_identical": true,
+    "ghidra_reference_annotations_into_range": [
+      "; XREF OUT: DATA to 0000c0c1",
+      "; XREF OUT: DATA to 0000c0c1",
+      "; XREF OUT: DATA to 0000ff00 | DATA to Stack[-0x34]",
+      "; XREF OUT: WRITE to 00ff845a | DATA to 0000dd00",
+      "; XREF OUT: WRITE to 00ff97fa | DATA to 0000dd00",
+      "; XREF OUT: WRITE to 00ff97f8 | DATA to 0000dd00",
+      "; XREF OUT: DATA to 0000cf00",
+      "; XREF OUT: WRITE to 00ff830a | DATA to 0000cf00",
+      "; XREF OUT: WRITE to 00ff8496 | DATA to 0000ff00",
+      "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xe]",
+      "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xc]",
+      "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xa]",
+      "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xe]",
+      "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xc]",
+      "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xa]",
+      "; XREF OUT: READ to 00003f64 | DATA to 0000d7a8",
+      "; XREF OUT: READ to 00003f66 | DATA to 0000c7b4",
+      "; XREF OUT: READ to 00003f68 | DATA to 0000ffbc",
+      "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0xa]",
+      "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0x8]",
+      "; XREF OUT: DATA to 0000daa3 | WRITE to Stack[-0x6]",
+      "; XREF OUT: READ to 00003f64 | DATA to 0000d7a8",
+      "; XREF OUT: READ to 00003f66 | DATA to 0000c7b4",
+      "; XREF OUT: READ to 00003f68 | DATA to 0000ffbc",
+      "; XREF OUT: DATA to 0000daa3",
+      "; XREF OUT: DATA to 0000daa3",
+      "; XREF OUT: DATA to 0000daa3",
+      "; XREF OUT: READ to 00003f64 | DATA to 0000d7a8",
+      "; XREF OUT: READ to 00003f66 | DATA to 0000c7b4",
+      "; XREF OUT: READ to 00003f68 | DATA to 0000ffbc",
+      "; XREF OUT: DATA to 0000daa3",
+      "; XREF OUT: DATA to 0000daa3",
+      "; XREF OUT: DATA to 0000daa3",
+      "; XREF OUT: WRITE to 00ff982e | DATA to 0000f9d0 | WRITE to 00ff9830",
+      "; XREF OUT: DATA to 0000fefe | DATA to Stack[-0x14]",
+      "; XREF OUT: WRITE to 00ff983e | DATA to 0000f800",
+      "; XREF OUT: WRITE to 00ff891c | DATA to 0000ff00",
+      "; XREF OUT: WRITE to 00ff95fc | DATA to 0000daa3",
+      "; XREF OUT: WRITE to 00ff9600 | DATA to 0000daa3",
+      "; XREF OUT: WRITE to 00ff9604 | DATA to 0000daa3",
+      "; XREF OUT: DATA to 0000d7a8 | WRITE to Stack[-0x10]",
+      "; XREF OUT: DATA to 0000c7b4 | WRITE to Stack[-0xc]",
+      "; XREF OUT: DATA to 0000ffbc | WRITE to Stack[-0x8]",
+      "; XREF OUT: DATA to 0000daa3",
+      "; XREF OUT: DATA to 0000daa3",
+      "; XREF OUT: DATA to 0000daa3",
+      "; XREF OUT: DATA to 0000daa3 | READ to Stack[-0x10]",
+      "; XREF OUT: DATA to 0000daa3 | READ to Stack[-0x10]",
+      "; XREF OUT: DATA to 0000daa3 | READ to Stack[-0xc]"
+    ],
+    "status": "CANDIDATE_ONLY_NOT_APPROVED",
+    "limits": "Ghidra annotations may include scalar constants mistaken for pointers. Absence is not proof of no references. Indirect/table accesses, erase sectors, writer behavior and runtime reachability not resolved.",
+    "decision": "CANDIDATE_CALIBRATION",
+    "reason": "Largest visible candidate. Partial updates may replace it. Needs complete access and erase/write analysis; keep separate from code until resolved.",
+    "reference_review": [
+      {
+        "source": "003D20",
+        "source_line": 7052,
+        "function": "",
+        "kind": "DATA",
+        "target": "00C0C1",
+        "instruction": "dc.b $00,$00,$C0,$C1,$C1,$81,$01,$40,$C3,$01,$03,$C0,$02,$80,$C2,$41"
+      },
+      {
+        "source": "014250",
+        "source_line": 22364,
+        "function": "",
+        "kind": "DATA",
+        "target": "00C0C1",
+        "instruction": "dc.b $00,$00,$C0,$C1,$C1,$81,$01,$40,$C3,$01,$03,$C0,$02,$80,$C2,$41"
+      },
+      {
+        "source": "0168BC",
+        "source_line": 26596,
+        "function": "00016452 PROVISIONAL_CAL_CONSUMER_016452",
+        "kind": "DATA",
+        "target": "00FF00",
+        "instruction": "move.l D2,-(SP)"
+      },
+      {
+        "source": "016D4A",
+        "source_line": 27249,
+        "function": "00016452 PROVISIONAL_CAL_CONSUMER_016452",
+        "kind": "DATA",
+        "target": "00DD00",
+        "instruction": "move.w D2w,(A4)"
+      },
+      {
+        "source": "017286",
+        "source_line": 27933,
+        "function": "00017188 handler_Throttle_Position",
+        "kind": "DATA",
+        "target": "00DD00",
+        "instruction": "move.w D2w,(A3)"
+      },
+      {
+        "source": "0172D0",
+        "source_line": 27981,
+        "function": "00017188 handler_Throttle_Position",
+        "kind": "DATA",
+        "target": "00DD00",
+        "instruction": "move.w D2w,(A2)"
+      },
+      {
+        "source": "017972",
+        "source_line": 28872,
+        "function": "0001786e handler_Engine_Coolant_Temp",
+        "kind": "DATA",
+        "target": "00CF00",
+        "instruction": "lsl.w #0x8,D0w"
+      },
+      {
+        "source": "017974",
+        "source_line": 28874,
+        "function": "0001786e handler_Engine_Coolant_Temp",
+        "kind": "DATA",
+        "target": "00CF00",
+        "instruction": "move.w D0w,(A3)"
+      },
+      {
+        "source": "01838E",
+        "source_line": 30336,
+        "function": "000182c8 get_Engine_Throttle_Pedal",
+        "kind": "DATA",
+        "target": "00FF00",
+        "instruction": "move.w D0w,(A4)"
+      },
+      {
+        "source": "0292B4",
+        "source_line": 65676,
+        "function": "00028e08 decode_rolling_code",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.w D0w,(-0xa,A6)"
+      },
+      {
+        "source": "0292C2",
+        "source_line": 65682,
+        "function": "00028e08 decode_rolling_code",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.w D0w,(-0x8,A6)"
+      },
+      {
+        "source": "0292D0",
+        "source_line": 65688,
+        "function": "00028e08 decode_rolling_code",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.w D0w,(-0x6,A6)"
+      },
+      {
+        "source": "0294CC",
+        "source_line": 65893,
+        "function": "00028e08 decode_rolling_code",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.w D0w,(-0xa,A6)"
+      },
+      {
+        "source": "0294DA",
+        "source_line": 65899,
+        "function": "00028e08 decode_rolling_code",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.w D0w,(-0x8,A6)"
+      },
+      {
+        "source": "0294E8",
+        "source_line": 65905,
+        "function": "00028e08 decode_rolling_code",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.w D0w,(-0x6,A6)"
+      },
+      {
+        "source": "029706",
+        "source_line": 66128,
+        "function": "000296b2 set_mode",
+        "kind": "DATA",
+        "target": "00D7A8",
+        "instruction": "move.w (A2),(-0xc,A6)"
+      },
+      {
+        "source": "02970A",
+        "source_line": 66130,
+        "function": "000296b2 set_mode",
+        "kind": "DATA",
+        "target": "00C7B4",
+        "instruction": "move.w (0x2,A2),(0x2,A1)"
+      },
+      {
+        "source": "029710",
+        "source_line": 66132,
+        "function": "000296b2 set_mode",
+        "kind": "DATA",
+        "target": "00FFBC",
+        "instruction": "move.w (0x4,A2),(0x4,A1)"
+      },
+      {
+        "source": "029720",
+        "source_line": 66138,
+        "function": "000296b2 set_mode",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.w D0w,(-0x6,A6)"
+      },
+      {
+        "source": "02972E",
+        "source_line": 66144,
+        "function": "000296b2 set_mode",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.w D0w,(0x2,A0)"
+      },
+      {
+        "source": "02973C",
+        "source_line": 66150,
+        "function": "000296b2 set_mode",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.w D0w,(0x4,A0)"
+      },
+      {
+        "source": "029B74",
+        "source_line": 66718,
+        "function": "000298a8 handler_EWS",
+        "kind": "DATA",
+        "target": "00D7A8",
+        "instruction": "move.w (A2),(-0x6,A6)"
+      },
+      {
+        "source": "029B78",
+        "source_line": 66720,
+        "function": "000298a8 handler_EWS",
+        "kind": "DATA",
+        "target": "00C7B4",
+        "instruction": "move.w (0x2,A2),(0x2,A4)"
+      },
+      {
+        "source": "029B7E",
+        "source_line": 66722,
+        "function": "000298a8 handler_EWS",
+        "kind": "DATA",
+        "target": "00FFBC",
+        "instruction": "move.w (0x4,A2),(0x4,A4)"
+      },
+      {
+        "source": "029B88",
+        "source_line": 66725,
+        "function": "000298a8 handler_EWS",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "eor.w D0w,(-0x6,A6)"
+      },
+      {
+        "source": "029B90",
+        "source_line": 66728,
+        "function": "000298a8 handler_EWS",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "eor.w D0w,(0x2,A4)"
+      },
+      {
+        "source": "029B98",
+        "source_line": 66731,
+        "function": "000298a8 handler_EWS",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "eor.w D0w,(0x4,A4)"
+      },
+      {
+        "source": "029DC0",
+        "source_line": 66962,
+        "function": "00029d8a save_encoded_ISN",
+        "kind": "DATA",
+        "target": "00D7A8",
+        "instruction": "move.w (A2),(-0x6,A6)"
+      },
+      {
+        "source": "029DC4",
+        "source_line": 66964,
+        "function": "00029d8a save_encoded_ISN",
+        "kind": "DATA",
+        "target": "00C7B4",
+        "instruction": "move.w (0x2,A2),(0x2,A3)"
+      },
+      {
+        "source": "029DCA",
+        "source_line": 66966,
+        "function": "00029d8a save_encoded_ISN",
+        "kind": "DATA",
+        "target": "00FFBC",
+        "instruction": "move.w (0x4,A2),(0x4,A3)"
+      },
+      {
+        "source": "029DD4",
+        "source_line": 66969,
+        "function": "00029d8a save_encoded_ISN",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "eor.w D0w,(-0x6,A6)"
+      },
+      {
+        "source": "029DDC",
+        "source_line": 66972,
+        "function": "00029d8a save_encoded_ISN",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "eor.w D0w,(0x2,A3)"
+      },
+      {
+        "source": "029DE4",
+        "source_line": 66975,
+        "function": "00029d8a save_encoded_ISN",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "eor.w D0w,(0x4,A3)"
+      },
+      {
+        "source": "02ACD6",
+        "source_line": 69082,
+        "function": "0002aca2 PROVISIONAL_CAL_CONSUMER_02ACA2",
+        "kind": "DATA",
+        "target": "00F9D0",
+        "instruction": "move.w D0w,(A2)+"
+      },
+      {
+        "source": "02B27A",
+        "source_line": 69877,
+        "function": "0002b212 PROVISIONAL_CAL_CONSUMER_02B212",
+        "kind": "DATA",
+        "target": "00FEFE",
+        "instruction": "move.l #0xfefe,-(SP)"
+      },
+      {
+        "source": "02B8E8",
+        "source_line": 70737,
+        "function": "0002b45a PROVISIONAL_CAL_CONSUMER_02B45A",
+        "kind": "DATA",
+        "target": "00F800",
+        "instruction": "move.w #-0x800,(0x0,A0,D0w*0x2)"
+      },
+      {
+        "source": "02C3E6",
+        "source_line": 72235,
+        "function": "0002c336 PROVISIONAL_CAL_CONSUMER_02C336",
+        "kind": "DATA",
+        "target": "00FF00",
+        "instruction": "move.w #-0x100,(A2)"
+      },
+      {
+        "source": "02D9EA",
+        "source_line": 75073,
+        "function": "0002d990 PROVISIONAL_CAL_CONSUMER_02D990",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.l D0,(A1)"
+      },
+      {
+        "source": "02D9FA",
+        "source_line": 75080,
+        "function": "0002d990 PROVISIONAL_CAL_CONSUMER_02D990",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.l D0,(0x4,A3)"
+      },
+      {
+        "source": "02DA0C",
+        "source_line": 75087,
+        "function": "0002d990 PROVISIONAL_CAL_CONSUMER_02D990",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.l D0,(0x8,A3)"
+      },
+      {
+        "source": "02DAE4",
+        "source_line": 75188,
+        "function": "0002da24 PROVISIONAL_CAL_CONSUMER_02DA24",
+        "kind": "DATA",
+        "target": "00D7A8",
+        "instruction": "move.l D0,(-0xc,A6)"
+      },
+      {
+        "source": "02DAEE",
+        "source_line": 75193,
+        "function": "0002da24 PROVISIONAL_CAL_CONSUMER_02DA24",
+        "kind": "DATA",
+        "target": "00C7B4",
+        "instruction": "move.l D0,(0x4,A0)"
+      },
+      {
+        "source": "02DAF8",
+        "source_line": 75198,
+        "function": "0002da24 PROVISIONAL_CAL_CONSUMER_02DA24",
+        "kind": "DATA",
+        "target": "00FFBC",
+        "instruction": "move.l D0,(0x8,A0)"
+      },
+      {
+        "source": "02DB02",
+        "source_line": 75201,
+        "function": "0002da24 PROVISIONAL_CAL_CONSUMER_02DA24",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "eor.l D0,(-0xc,A6)"
+      },
+      {
+        "source": "02DB0C",
+        "source_line": 75204,
+        "function": "0002da24 PROVISIONAL_CAL_CONSUMER_02DA24",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "eor.l D0,(0x4,A0)"
+      },
+      {
+        "source": "02DB16",
+        "source_line": 75207,
+        "function": "0002da24 PROVISIONAL_CAL_CONSUMER_02DA24",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "eor.l D0,(0x8,A0)"
+      },
+      {
+        "source": "02DC90",
+        "source_line": 75368,
+        "function": "0002da24 PROVISIONAL_CAL_CONSUMER_02DA24",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.l (-0xc,A6),(0x8,A0)"
+      },
+      {
+        "source": "02DCAC",
+        "source_line": 75383,
+        "function": "0002da24 PROVISIONAL_CAL_CONSUMER_02DA24",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.l (-0xc,A6),(0x4,A0)"
+      },
+      {
+        "source": "02DCC8",
+        "source_line": 75398,
+        "function": "0002da24 PROVISIONAL_CAL_CONSUMER_02DA24",
+        "kind": "DATA",
+        "target": "00DAA3",
+        "instruction": "move.l (0x4,A0),(-0xc,A6)"
+      }
+    ],
+    "resolved_access_or_control_annotations": [],
+    "approved_bytes": 0
+  },
+  {
+    "start": "014160",
+    "end_exclusive": "014200",
+    "bytes": 160,
+    "pattern": "FF",
+    "region": "application",
+    "stock_identical": true,
+    "ghidra_reference_annotations_into_range": [],
+    "status": "CANDIDATE_ONLY_NOT_APPROVED",
+    "limits": "Ghidra annotations may include scalar constants mistaken for pointers. Absence is not proof of no references. Indirect/table accesses, erase sectors, writer behavior and runtime reachability not resolved.",
+    "decision": "CANDIDATE_APPLICATION",
+    "reason": "160 bytes following identification strings and preceding checksum metadata. In program CRC; first small Flash candidate to investigate.",
+    "reference_review": [],
+    "resolved_access_or_control_annotations": [],
+    "approved_bytes": 0
+  },
+  {
+    "start": "03F000",
+    "end_exclusive": "03FCB0",
+    "bytes": 3248,
+    "pattern": "FF",
+    "region": "upper_flash_unclassified",
+    "stock_identical": true,
+    "ghidra_reference_annotations_into_range": [],
+    "status": "CANDIDATE_ONLY_NOT_APPROVED",
+    "limits": "Ghidra annotations may include scalar constants mistaken for pointers. Absence is not proof of no references. Indirect/table accesses, erase sectors, writer behavior and runtime reachability not resolved.",
+    "decision": "RESERVED_UPPER_FLASH",
+    "reason": "Same upper area as identification/configuration and end-marker references. Erase granularity unresolved.",
+    "reference_review": [],
+    "resolved_access_or_control_annotations": [],
+    "approved_bytes": 0
+  },
+  {
+    "start": "03FD8E",
+    "end_exclusive": "03FFFC",
+    "bytes": 622,
+    "pattern": "FF",
+    "region": "upper_flash_unclassified",
+    "stock_identical": true,
+    "ghidra_reference_annotations_into_range": [],
+    "status": "CANDIDATE_ONLY_NOT_APPROVED",
+    "limits": "Ghidra annotations may include scalar constants mistaken for pointers. Absence is not proof of no references. Indirect/table accesses, erase sectors, writer behavior and runtime reachability not resolved.",
+    "decision": "RESERVED_UPPER_FLASH",
+    "reason": "Immediately before end marker at 03FFFC. Do not allocate based on FF appearance.",
+    "reference_review": [],
+    "resolved_access_or_control_annotations": [],
+    "approved_bytes": 0
+  }
+]

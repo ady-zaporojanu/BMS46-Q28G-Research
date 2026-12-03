@@ -1,0 +1,20 @@
+{
+  "time": "2026-11-17T16:15:55.352930",
+  "ecu": "d_motor",
+  "job": "IDENT",
+  "arguments": "",
+  "state": 3,
+  "error": "19: IFH-0009: NO RESPONSE FROM CONTROLUNIT",
+  "duration_s": 2.953,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {}
+  ]
+}

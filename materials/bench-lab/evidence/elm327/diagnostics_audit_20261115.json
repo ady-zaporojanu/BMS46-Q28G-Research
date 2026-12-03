@@ -1,0 +1,81 @@
+{
+  "logs": [
+    "diagnostics_20261115_143641_2e67eedf",
+    "diagnostics_20261115_143722_1ae4d416",
+    "diagnostics_20261115_143741_35cd3899"
+  ],
+  "valid_pid_payloads": {
+    "0100": [
+      "be1ff810"
+    ],
+    "0101": [
+      "83076921"
+    ],
+    "0103": [
+      "0100"
+    ],
+    "0104": [
+      "00"
+    ],
+    "0105": [
+      "00"
+    ],
+    "0106": [
+      "80"
+    ],
+    "0107": [
+      "9a"
+    ],
+    "010C": [
+      "0000"
+    ],
+    "010D": [
+      "00"
+    ],
+    "010E": [
+      "53"
+    ],
+    "010F": [
+      "00"
+    ],
+    "0110": [
+      "0000"
+    ],
+    "0112": [
+      "04"
+    ],
+    "0113": [
+      "03"
+    ],
+    "0114": [
+      "5d80"
+    ],
+    "011C": [
+      "06"
+    ]
+  },
+  "rejected": [
+    {
+      "request": "0111",
+      "raw_hex": "303131310d3438203642200d3132203431200d3131200d3136200d0d3e",
+      "reason": "Incomplete frame or unexpected length"
+    },
+    {
+      "request": "0115",
+      "raw_hex": "303131350d3438203642200d3132200d3431200d3135200d3544200d3737200d0d3e",
+      "reason": "Incomplete frame or unexpected length"
+    }
+  ],
+  "dtc_frames": {
+    "03": [
+      "017001700130"
+    ],
+    "07": [
+      "013501200111"
+    ]
+  },
+  "vehicle_info_support": "NO DATA",
+  "no_write_commands": true,
+  "all_ports_closed": true,
+  "bmw_lab_exe_sha256": "5b9ea8f990462b12f3c3c3d1c9936c654341fe92121beab3ae8209445769a786"
+}

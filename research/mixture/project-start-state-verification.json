@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4682,
+  "new_notes": 14,
+  "renamed_functions": [
+    {
+      "address": "0001be92",
+      "old": "PROVISIONAL_CAL_CONSUMER_01BE92",
+      "new": "EngineStart_UpdateStateAndMappedWord",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001be88",
+      "old": "enable_Engine_Starter",
+      "new": "EngineStart_SetInitialStateBit",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001c6a8",
+      "old": "get_Ignition_Switch",
+      "new": "Shutdown_EvaluateInputAndSpeedGate",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "438d589855cab29bc7e0b28f6d9966520a524a83cf3faac311a7841496e2cf8c",
+  "fresh_import_verified": true,
+  "native_cases": 42328,
+  "firmware_modified": false,
+  "ecu_access": false
+}

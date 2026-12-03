@@ -1,0 +1,99 @@
+{
+  "time": "2026-11-17T16:16:23.141750",
+  "ecu": "EWS3",
+  "job": "COD_LESEN",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.109,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ews3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "COD_LESEN"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "EWS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "COD_DATEN": {
+        "type": 6,
+        "value": "FC0A010A0A"
+      },
+      "COD_DME_SS": {
+        "type": 2,
+        "value": "3"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "_TEL_ANTWORT": {
+        "type": 7,
+        "value": "4409a0fc0a010a0a1a"
+      },
+      "COD_GETRIEBE": {
+        "type": 6,
+        "value": "Handschaltung"
+      },
+      "COD_START_K_BUS": {
+        "type": 6,
+        "value": "Freischaltung ueber K-BUS nicht moeglich"
+      },
+      "COD_ABSCHALTZEIT": {
+        "type": 2,
+        "value": "2"
+      },
+      "COD_ABSCHALTDREHZAHL": {
+        "type": 8,
+        "value": 33.333333333333336
+      },
+      "COD_ZEIT_WS_SCHAERFEN": {
+        "type": 2,
+        "value": "10"
+      },
+      "COD_WEITERSCHALTSCHWELLE": {
+        "type": 6,
+        "value": "10"
+      }
+    }
+  ]
+}

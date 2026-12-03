@@ -1,0 +1,28 @@
+PROIECT GHIDRA CURENT — Q28G — 19.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_output_flags_20261119/project/Q28G_Output_Flags.gpr
+Păstrează alături directorul Q28G_Output_Flags.rep.
+Program intern: Q28G_output_phase_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_output_flags_annotated.gzf
+SHA-256 arhivă: 379e60a0c71014ba9f37eb10852a0c969d3575b072ac29f8dccd94319f8b8181
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/output-flags-and-reference.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/project-output-flags-verification.json
+
+Etapă: cele trei funcții de setare/ștergere a măștilor pe canale,
+secvențe de scriere a reperului FFFF1A și lanțul original fără apeluri înlocuite.
+265.256 cazuri native/model PASS; 36 instrucțiuni ale funcțiilor și
+24 instrucțiuni din secvențele de scriere atinse.
+1.000 scenarii execută fiecare 1C052 -> 1C346 -> 1C052, cu verificare după fiecare apel.
+10 note noi; trei funcții redenumite cu aliasurile vechi păstrate.
+758 funcții, 45.168 instrucțiuni și 4.718 comentarii anterioare păstrate.
+Export și reimport separat verificate.
+Validare repository: 392 fișiere sursă / 373 materiale PASS; git diff --check PASS.
+ROM nemodificat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Limite: registrele periferice sunt simulate în memorie; microcodul TPU nu este emulat.
+Scrierile reperului sunt verificate ca secvențe, nu ca funcții părinte complete.
+Sincronizarea, ciclul biților superiori de blocare și unitățile fizice rămân de analizat.
+Fără acces ECU, scriere firmware sau publicare în acest pas.
+Următorul pas: sincronizare/recuperare completă, sursa D2 pentru scrierea octetului
+inferior în FFFF1A și producătorii biților4000/8000.

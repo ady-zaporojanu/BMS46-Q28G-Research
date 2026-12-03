@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4722,
+  "new_notes": 9,
+  "renamed_functions": [
+    {
+      "address": "000187ae",
+      "old": "start_action",
+      "new": "Output_HoldChannelWithRequest3",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001990c",
+      "old": "UNKNOWN_FUN_01990C",
+      "new": "Output_RebuildChannelFunction14",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "de19e0f61fa736a2e3616f82b099bfc12086228a8bbc41eb28105eeabb55d01e",
+  "fresh_import_verified": true,
+  "native_cases": 12544,
+  "firmware_modified": false,
+  "ecu_access": false
+}

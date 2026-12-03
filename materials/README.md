@@ -19,6 +19,16 @@ and comparison ECU material are retained with provenance, not recommended for fl
 
 ## Open the actual annotated Ghidra program
 
+The latest cumulative research snapshot is
+[Q28G_SAP_channel_events_annotated.gzf](ghidra/Q28G_SAP_channel_events_annotated.gzf).
+It retains the canonical firmware, all 758 functions and preceding research.
+Seven comments document channel-event recovery and SAP reset, verified in
+3,826 cases with original callees. Physical IRQ timing remains open.
+See the [report](../research/secondary-air/q28g-channel-events.md),
+[remaining questions](../research/secondary-air/q28g-coverage-and-open-items.md) and
+[fresh-import verification](../research/secondary-air/q28g-channel-events-project-verification.json).
+The instructions below identify the unchanged published baseline separately.
+
 1. Install Ghidra **12.1.2** and the **CPU32_STATUS_V2** language using the
    [quick-start instructions](../docs/QUICKSTART.md).
 2. Create a new Ghidra project and use **File -> Import File** to import

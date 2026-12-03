@@ -1,0 +1,6 @@
+PRELOADED D:\BMW Lab\evidence\quickflash106\offline\FTD2XX.dll
+FORM name=Registration text=QuickFlashCaptureHarness type=?.???
+CONTROL type=Button name=button3 text=Register enabled=True visible=True
+CONTROL type=Button name=button4 text=Register by email enabled=True visible=False
+CONTROL type=Button name=button2 text=Copy enabled=True visible=False
+CONTROL type=Button name=button1 text=Activate enabled=True visible=False

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4613,
+  "new_notes": 10,
+  "renamed_function": {
+    "address": "0001E05A",
+    "old": "handler_Lambda_Regulation",
+    "new": "Mixture_DTC8D_TrackContextAndRequestClear",
+    "old_alias_preserved": true
+  },
+  "gzf_sha256": "7abbb09e25267c60da9697ca4159ce757d185c09a29ad85059b1fefa664d990f",
+  "fresh_import_verified": true,
+  "firmware_modified": false,
+  "ecu_access": false
+}

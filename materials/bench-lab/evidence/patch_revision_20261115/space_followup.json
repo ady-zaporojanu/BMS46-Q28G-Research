@@ -1,0 +1,370 @@
+{
+  "source_sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5",
+  "memory_range_table": [
+    {
+      "offset": "01452C",
+      "raw": "00000000000000ffffff",
+      "type": 0,
+      "start": "00000000",
+      "end_inclusive": "00FFFFFF"
+    },
+    {
+      "offset": "014536",
+      "raw": "01000000000100000000",
+      "type": 1,
+      "start": "00000001",
+      "end_inclusive": "00000000"
+    },
+    {
+      "offset": "014540",
+      "raw": "0200000000000003ffff",
+      "type": 2,
+      "start": "00000000",
+      "end_inclusive": "0003FFFF"
+    },
+    {
+      "offset": "01454A",
+      "raw": "03000000000100000000",
+      "type": 3,
+      "start": "00000001",
+      "end_inclusive": "00000000"
+    },
+    {
+      "offset": "014554",
+      "raw": "040000ff800000ff9dff",
+      "type": 4,
+      "start": "00FF8000",
+      "end_inclusive": "00FF9DFF"
+    },
+    {
+      "offset": "01455E",
+      "raw": "05000000000100000000",
+      "type": 5,
+      "start": "00000001",
+      "end_inclusive": "00000000"
+    },
+    {
+      "offset": "014568",
+      "raw": "0600000000000003ffff",
+      "type": 6,
+      "start": "00000000",
+      "end_inclusive": "0003FFFF"
+    },
+    {
+      "offset": "014572",
+      "raw": "0e000042415000424151",
+      "type": 14,
+      "start": "00424150",
+      "end_inclusive": "00424151"
+    },
+    {
+      "offset": "01457C",
+      "raw": "0f000000000000ffffff",
+      "type": 15,
+      "start": "00000000",
+      "end_inclusive": "00FFFFFF"
+    },
+    {
+      "offset": "014586",
+      "raw": "10000000000000ffffff",
+      "type": 16,
+      "start": "00000000",
+      "end_inclusive": "00FFFFFF"
+    },
+    {
+      "offset": "014590",
+      "raw": "11000000000000ffffff",
+      "type": 17,
+      "start": "00000000",
+      "end_inclusive": "00FFFFFF"
+    }
+  ],
+  "candidates": [
+    {
+      "start": "014160",
+      "end_exclusive": "014200",
+      "bytes": 160,
+      "kind": "program",
+      "all_ff_and_stock_identical": true,
+      "raw_even_aligned_long_matches": [],
+      "approved_for_new_code": false,
+      "warning": "Raw matches are not proof of pointers; absence does not exclude computed/relative/unaligned addressing."
+    },
+    {
+      "start": "00B840",
+      "end_exclusive": "00FFF6",
+      "bytes": 18358,
+      "kind": "calibration",
+      "all_ff_and_stock_identical": true,
+      "raw_even_aligned_long_matches": [
+        {
+          "at": "002AA8",
+          "value": "00D1C0"
+        },
+        {
+          "at": "003D20",
+          "value": "00C0C1"
+        },
+        {
+          "at": "003F28",
+          "value": "00C350"
+        },
+        {
+          "at": "00822C",
+          "value": "00FC18"
+        },
+        {
+          "at": "008234",
+          "value": "00FF38"
+        },
+        {
+          "at": "008278",
+          "value": "00FD4B"
+        },
+        {
+          "at": "008ABE",
+          "value": "00F8FF"
+        },
+        {
+          "at": "014250",
+          "value": "00C0C1"
+        },
+        {
+          "at": "014BC0",
+          "value": "00FE8E"
+        },
+        {
+          "at": "01577A",
+          "value": "00D080"
+        },
+        {
+          "at": "0157AA",
+          "value": "00D080"
+        },
+        {
+          "at": "015B22",
+          "value": "00D083"
+        },
+        {
+          "at": "015C24",
+          "value": "00D9C0"
+        },
+        {
+          "at": "01766A",
+          "value": "00E080"
+        },
+        {
+          "at": "01A13C",
+          "value": "00E088"
+        },
+        {
+          "at": "01B32E",
+          "value": "00FF00"
+        },
+        {
+          "at": "01B40E",
+          "value": "00FF00"
+        },
+        {
+          "at": "01C364",
+          "value": "00EE88"
+        },
+        {
+          "at": "01C37C",
+          "value": "00EE88"
+        },
+        {
+          "at": "01C38C",
+          "value": "00E088"
+        },
+        {
+          "at": "01C3A6",
+          "value": "00E088"
+        },
+        {
+          "at": "01C3CA",
+          "value": "00EE88"
+        },
+        {
+          "at": "01C3E4",
+          "value": "00E088"
+        },
+        {
+          "at": "01C432",
+          "value": "00E088"
+        },
+        {
+          "at": "01C4D6",
+          "value": "00EE88"
+        },
+        {
+          "at": "01C512",
+          "value": "00EC88"
+        },
+        {
+          "at": "01C5D4",
+          "value": "00EE88"
+        },
+        {
+          "at": "01F71C",
+          "value": "00D005"
+        },
+        {
+          "at": "0203E2",
+          "value": "00EC88"
+        },
+        {
+          "at": "0207E0",
+          "value": "00E080"
+        },
+        {
+          "at": "020810",
+          "value": "00E080"
+        },
+        {
+          "at": "02101A",
+          "value": "00E080"
+        },
+        {
+          "at": "024E68",
+          "value": "00FF00"
+        },
+        {
+          "at": "029514",
+          "value": "00BBAB"
+        },
+        {
+          "at": "029534",
+          "value": "00BBAB"
+        },
+        {
+          "at": "029552",
+          "value": "00BBAB"
+        },
+        {
+          "at": "029BA4",
+          "value": "00BBAB"
+        },
+        {
+          "at": "029BCE",
+          "value": "00BBAB"
+        },
+        {
+          "at": "029BF4",
+          "value": "00BBAB"
+        },
+        {
+          "at": "029D26",
+          "value": "00BBAB"
+        },
+        {
+          "at": "029DEC",
+          "value": "00BBAB"
+        },
+        {
+          "at": "029E0C",
+          "value": "00BBAB"
+        },
+        {
+          "at": "029E2C",
+          "value": "00BBAB"
+        },
+        {
+          "at": "02B27C",
+          "value": "00FEFE"
+        },
+        {
+          "at": "02C3CC",
+          "value": "00FF00"
+        },
+        {
+          "at": "02CA1C",
+          "value": "00EE80"
+        },
+        {
+          "at": "0314AE",
+          "value": "00FF00"
+        },
+        {
+          "at": "0314F8",
+          "value": "00FF00"
+        },
+        {
+          "at": "033EC6",
+          "value": "00FF00"
+        },
+        {
+          "at": "033EDA",
+          "value": "00FF00"
+        },
+        {
+          "at": "033F7A",
+          "value": "00FF00"
+        },
+        {
+          "at": "036406",
+          "value": "00FF00"
+        },
+        {
+          "at": "0369FA",
+          "value": "00FF00"
+        },
+        {
+          "at": "036A12",
+          "value": "00FF00"
+        },
+        {
+          "at": "036A4A",
+          "value": "00FF00"
+        },
+        {
+          "at": "036A62",
+          "value": "00FF00"
+        },
+        {
+          "at": "03753C",
+          "value": "00FF4F"
+        }
+      ],
+      "approved_for_new_code": false,
+      "warning": "Raw matches are not proof of pointers; absence does not exclude computed/relative/unaligned addressing."
+    }
+  ],
+  "new_flash_bytes_certified": 0,
+  "new_ram_bytes_certified": 0,
+  "erase_observation": {
+    "dispatcher": "031E0E",
+    "erase_route": "0320CE",
+    "driver_dispatch": "0325A0",
+    "loader": "032740",
+    "erase_blob_exclusive": "03285A-032930",
+    "ram_copy_exclusive": "FF8010-FF80E6",
+    "sequence": "word AA@AAAA,55@5554,80@AAAA,AA@AAAA,55@5554,30@(A2)",
+    "inference": "Consistent with AMD-compatible NOR sector erase; does not identify actual chip or its sector geometry.",
+    "calibration_route": "8010 <= A2 < 10000 passes target address into mode9 driver.",
+    "program_route": "A2 >= 10000 routes mode9 to address10000; boot route also uses10000, so do not infer physical geometry from virtual address alone.",
+    "command_sent": false
+  },
+  "ram_exclusions": [
+    {
+      "range_exclusive": "FF8010-FF80E6",
+      "reason": "Programming/erase code copied here by032740; confirmed from native bytes."
+    },
+    {
+      "range_exclusive": "FF83D8-FF83DC",
+      "reason": "Already reserved by old patch; reused by R1, not extra RAM."
+    },
+    {
+      "range_exclusive": "FF84FC-FF8500",
+      "reason": "Stock indexed word writes; not free."
+    },
+    {
+      "range_exclusive": "FF98FF-FF9E00",
+      "reason": "Application stack fill; not free."
+    }
+  ],
+  "writer_status": "Local desktop Full/Partial are read paths. No validated actual Full/Partial erase/write capture or physical flash ID in this evidence.",
+  "partial_implication": "Do not place persistent code in the calibration candidate until sector geometry, complete image composition, checksums and preservation during Partial are verified.",
+  "program_implication": "Small program candidate is not approved until all relevant references, mapping and erase/write preservation are resolved.",
+  "manufacturer_comparison_only": "https://www.mouser.com/datasheet/2/196/spansion_inc_am29f200b_eol_21526d7-3004260.pdf"
+}

@@ -1,0 +1,22 @@
+{
+  "audit": "PASS",
+  "binary": "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261202_192807_514_29a15b9e_full_logical.bin",
+  "log": "D:\\BMW Lab\\logs\\identify_20261202_191951_130_3d4036.log",
+  "read_only": true,
+  "full_requests": 2202,
+  "retries": 0,
+  "passes": 1,
+  "read_seconds": 496.35410179999997,
+  "sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5",
+  "calibration_sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "coverage_bytes": 211136,
+  "filled_bytes": 51008,
+  "crcs": {
+    "Boot": "3B15",
+    "Program": "8294",
+    "Calibrare": "E868"
+  },
+  "partial_native_segments": 0,
+  "sampled_uart_errors": 0,
+  "reference_different_bytes": 0
+}

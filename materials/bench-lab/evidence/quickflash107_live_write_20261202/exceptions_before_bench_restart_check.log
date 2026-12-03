@@ -1,0 +1,19 @@
+2026-12-02T22:26:25.3605175+02:00 OBSERVER_READY
+2026-12-02T22:26:29.7758864+02:00 TID=9 System.Xml.XmlException: Name cannot begin with the '​' character, hexadecimal value 0x200B.
+   at System.Xml.XmlConvert.VerifyNCName(String name, ExceptionType exceptionType)
+---
+2026-12-02T22:26:29.8180409+02:00 TID=9 System.Xml.XmlException: Name cannot begin with the '​' character, hexadecimal value 0x200B.
+   at System.Xml.XmlConvert.VerifyNCName(String name, ExceptionType exceptionType)
+---
+2026-12-02T22:26:51.5516467+02:00 TID=1 System.ArgumentOutOfRangeException: Index and length must refer to a location within the string.
+Parameter name: length
+   at System.String.Substring(Int32 startIndex, Int32 length)
+---
+2026-12-02T22:31:22.6205491+02:00 TID=1 System.ArgumentOutOfRangeException: Index and length must refer to a location within the string.
+Parameter name: length
+   at System.String.Substring(Int32 startIndex, Int32 length)
+---
+2026-12-02T22:31:23.0613524+02:00 TID=16 System.Threading.ThreadAbortException: Thread was being aborted.
+   at System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   at  .᠎.<>c__DisplayClass51_0.<Klokke>b__0()
+---

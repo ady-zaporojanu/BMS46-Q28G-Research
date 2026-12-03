@@ -1,0 +1,667 @@
+{
+  "time": "2026-11-17T16:15:31.026706",
+  "ecu": "MRS3",
+  "job": "_RESULTS",
+  "arguments": "AUSSTATTUNG_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.266,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "mrs3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "43"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "MRS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, FEHLER"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hex-Antwort von SG"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE_1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Byte 1 der 4/5 Ausstattungsbytes"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE_2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Byte 2 der 4/5 Ausstattungsbytes"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE_3"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Byte 3 der 4/5 Ausstattungsbytes"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE_4"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Byte 4 der 4/5 Ausstattungsbytes"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "BYTE_5"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Byte 5 der 4/5 Ausstattungsbytes"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "-1 wenn Byte 5 nicht existent"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_F_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Fahrer verbaut (ZK0) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "GS_F_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Gurtstrammer Fahrer verbaut (ZK1) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "GS_BF_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Gurtstrammer Beifahrer verbaut (ZK2) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_BF_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Beifahrer verbaut (ZK3) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_SEITE_VORNE_LINKS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Seite vorne links verbaut (ZK4) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_SEITE_VORNE_RECHTS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Seite vorne rechts verbaut (ZK5) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_SEITE_HINTEN_LINKS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Seite hinten links verbaut (ZK6) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_SEITE_HINTEN_RECHTS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Seite hinten rechts verbaut (ZK7) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_KOPF_VORNE_LINKS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Kopf vorne links verbaut (ZK8) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_KOPF_VORNE_RECHTS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Kopf vorne rechts verbaut (ZK9) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_BATTERIE_1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Batterie-Plus-Abtrennung-1 verbaut (ZK10) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_BF2_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Beifahrer Stufe 2 verbaut (ZK11) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_F2_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Fahrer Stufe 2 verbaut (ZK12) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_KOPF_HINTEN_LINKS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Kopf hinten links verbaut (ZK13) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_KOPF_HINTEN_RECHTS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Airbag Kopf hinten rechts verbaut (ZK14) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AB_BATTERIE_2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Batterie-Plus-Abtrennung-2 verbaut (ZK15) --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SCHLOSS_F_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Gurtschloss Fahrer verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SCHLOSS_BF_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Gurtschloss Beifahrer verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SCHLOSS_STROM_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Gurtschloesser Stromschnittstelle verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SCHLOSS_SPANNUNG_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Gurtschloesser Spannungsschnittstelle verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "FM_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fond-Modul verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SBE_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Sitzbelegungserkennung verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SBE2_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Sitzbelegungserkennung 2 verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SITZ_ERKENNUNG_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Veroderung der Results SBE_VERBAUT und SBE2_VERBAUT"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Notwendig ausschliesslich fuer ELDI-Job E3_SIV!!!"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "UERS_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ueberrollsensor verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SAT_VORNE_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Frontsatelliten verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "SAT_HINTEN_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fondsatelliten verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "KBUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "K-BUS-Anbindung --> 1 / D-Bus-Anbindung --> 0"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "HWL"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hinweisleuchte brennt bei KSE --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ZAE2_EMULATION"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "ZAE2-Emulation aktiv --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "MRS1_EMULATION"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "MRS1-Emulation aktiv --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "TRIGGERSCHALTER_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Triggerschalter verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "US_VERSION"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "USA-Version --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "LEHNE_F_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Sitzlehnenverriegelung Fahrer verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "LEHNE_BF_VERBAUT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Sitzlehnenverriegelung Beifahrer verbaut --> 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "LINKSLENKER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Rechtslenker --> 0, Linkslenker --> 1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+start,end_exclusive,bytes,status,evidence
+FF8000,FF98FD,6397,APPLICATION_ZERO_INIT,Writes at 010554..010578; initialization is not a free-space test.
+FF98FD,FF98FF,2,RESERVED_BOUNDARY,Two bytes between observed clear and stack fill; no allocation.
+FF98FF,FF9E00,1281,APPLICATION_STACK,Filled AA at 010580..010594; initial SP=FF9DFE at 010598/01059E.
+FF8236,FF8C00,2506,BOOT_ZERO_INIT,Boot-path initialization; not a complete application memory map.
+FF8C00,FF9000,1024,BOOT_STACK,Boot AA fill and SP=FF8FFE; overlaps application address space in a different operating mode.
+FF83D8,FF83DC,4,EXISTING_PATCH,Four bytes used by matched v1.34F code. Must not be reassigned.
+FF84FC,FF8500,4,STOCK_DATA_COLLISION,Word writes at 01D49A/01D49E and 01DB80 etc. Withdrawn v1.35 free-space claim invalid.

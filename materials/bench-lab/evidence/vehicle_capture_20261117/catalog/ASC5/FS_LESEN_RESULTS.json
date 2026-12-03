@@ -1,0 +1,337 @@
+{
+  "time": "2026-11-17T16:14:14.052564",
+  "ecu": "ASC5",
+  "job": "_RESULTS",
+  "arguments": "FS_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.14,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "asc5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "20"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ASC5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "normalerweise OKAY"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ORT_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "momentan identisch Fehlerbytemaske"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ORT_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerort als Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_HFK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerhaeufigkeit des jeweiligen Fehlers"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART_ANZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehlerarten bei ABS/ASC5 = 4"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW_ANZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Umweltbedingungen bei ABS/ASC = 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART1_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerartenbyte"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART1_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart als Text, Kombination aus mehreren Texten"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART2_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerartenbyte"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART2_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart als Text, Kombination aus mehreren Texten"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART3_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerartenbyte"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART3_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart als Text, Kombination aus mehreren Texten"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART4_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerartenbyte"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART4_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerart als Text, Kombination aus mehreren Texten"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index der 1. Umweltbedingung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Text der 1. Umweltbedingung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Wert der 1. Umweltbedingung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit = km/h"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_AUFTRAG1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anforderungstelegramm"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_ANTWORT1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    }
+  ]
+}

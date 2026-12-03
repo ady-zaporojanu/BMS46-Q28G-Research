@@ -1,0 +1,12 @@
+{
+  "archive": "BMWLab_20261115_184734_52c5bbed.zip",
+  "app_version_reported": "0.2.0",
+  "source": "User confirmation in this chat",
+  "user_answer": "Pe mașină, motor pornit",
+  "live_speed_kmh_min_max": [
+    0,
+    0
+  ],
+  "screen_off": "not established for this session",
+  "note": "session.txt profile label includes bench as a configuration description, not a measurement of physical context. 81 km/h and 93 C are freeze-frame values, not live."
+}

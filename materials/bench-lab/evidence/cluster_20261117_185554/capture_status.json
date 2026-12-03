@@ -1,0 +1,52 @@
+{
+  "status": "completed diagnostic configuration capture",
+  "checks": [
+    {
+      "job": "AIF_FG_NR_LESEN",
+      "time": "2026-11-17T18:55:56.318551",
+      "status": "OKAY"
+    },
+    {
+      "job": "AIF_SIA_DATEN_LESEN",
+      "time": "2026-11-17T18:55:56.459552",
+      "status": "OKAY"
+    },
+    {
+      "job": "CODIERDATEN_LESEN",
+      "time": "2026-11-17T18:55:56.130550",
+      "status": "OKAY"
+    },
+    {
+      "job": "DIAGNOSE_ENDE",
+      "time": "2026-11-17T18:55:56.671550",
+      "status": "OKAY"
+    },
+    {
+      "job": "FS_LESEN",
+      "time": "2026-11-17T18:49:55.787053",
+      "status": "OKAY"
+    },
+    {
+      "job": "IDENT",
+      "time": "2026-11-17T18:55:56.008550",
+      "status": "OKAY"
+    },
+    {
+      "job": "KALIBRIERFAKTOR_VERBRAUCH_LESEN",
+      "time": "2026-11-17T18:55:56.528550",
+      "status": "OKAY"
+    },
+    {
+      "job": "TACHO_ENDWERT_LESEN",
+      "time": "2026-11-17T18:55:56.604551",
+      "status": "OKAY"
+    },
+    {
+      "job": "ZCS_LESEN",
+      "time": "2026-11-17T18:55:56.248549",
+      "status": "OKAY"
+    }
+  ],
+  "full_eeprom_backup": false,
+  "note": "CODIERDATEN_LESEN returns a diagnostic coding response and selected decoded fields, not a verified complete restorable NCS coding/EEPROM backup. Fault read retained from preceding session; no faults cleared. No coding writes performed."
+}

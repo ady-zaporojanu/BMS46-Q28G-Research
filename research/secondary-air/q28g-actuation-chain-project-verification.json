@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4725,
+  "new_notes": 8,
+  "renamed_functions": [
+    {
+      "address": "00018c22",
+      "old": "UNKNOWN_FUN_018C22",
+      "new": "Output_SetChannelComplementParameter",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "5f84ec8ad13736ebc390d1ed9d6e56c4f9efbaa541a925f80af6306d62f706b5",
+  "fresh_import_verified": true,
+  "native_cases": 26632,
+  "firmware_modified": false,
+  "ecu_access": false
+}

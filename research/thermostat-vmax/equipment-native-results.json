@@ -1,0 +1,1230 @@
+{
+  "schema": "bms46-thermostat-equipment-native-v1",
+  "status": "PASS",
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": {
+    "icl615_byte0_bit7_to_latched_equipment_to_target": 2048,
+    "equipment_reset_request_bit0": 1024,
+    "equipment_to_status_digital_response7_bit7": 512,
+    "native_periodic_registration": 2,
+    "native_scheduler_tick": 3000,
+    "periodic_enqueue_timeline": 2
+  },
+  "total": 6588,
+  "scheduler_enqueues": [
+    {
+      "tick": 15,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 25,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 35,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 45,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 55,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 65,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 75,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 85,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 95,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 105,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 115,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 125,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 135,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 145,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 155,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 165,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 175,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 185,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 195,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 205,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 215,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 225,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 235,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 245,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 255,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 265,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 275,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 285,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 295,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 305,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 315,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 325,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 335,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 345,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 355,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 365,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 375,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 385,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 395,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 405,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 415,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 425,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 435,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 445,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 455,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 465,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 475,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 485,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 495,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 505,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 515,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 525,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 535,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 545,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 555,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 565,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 575,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 585,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 595,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 605,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 615,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 625,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 635,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 645,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 655,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 665,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 675,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 685,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 695,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 705,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 715,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 725,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 735,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 745,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 755,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 765,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 775,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 785,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 795,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 805,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 815,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 825,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 835,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 845,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 855,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 865,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 875,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 885,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 895,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 905,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 915,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 925,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 935,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 945,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 955,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 965,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 975,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 985,
+      "descriptor": "0x10600"
+    },
+    {
+      "tick": 985,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 995,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1005,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1015,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1025,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1035,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1045,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1055,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1065,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1075,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1085,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1095,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1105,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1115,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1125,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1135,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1145,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1155,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1165,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1175,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1185,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1195,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1205,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1215,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1225,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1235,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1245,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1255,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1265,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1275,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1285,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1295,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1305,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1315,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1325,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1335,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1345,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1355,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1365,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1375,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1385,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1395,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1405,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1415,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1425,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1435,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1445,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1455,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1465,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1475,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1485,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1495,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1505,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1515,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1525,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1535,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1545,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1555,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1565,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1575,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1585,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1595,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1605,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1615,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1625,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1635,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1645,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1655,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1665,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1675,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1685,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1695,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1705,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1715,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1725,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1735,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1745,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1755,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1765,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1775,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1785,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1795,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1805,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1815,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1825,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1835,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1845,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1855,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1865,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1875,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1885,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1895,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1905,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1915,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1925,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1935,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1945,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1955,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1962,
+      "descriptor": "0x10600"
+    },
+    {
+      "tick": 1965,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1975,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1985,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 1995,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2005,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2015,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2025,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2035,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2045,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2055,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2065,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2075,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2085,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2095,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2105,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2115,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2125,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2135,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2145,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2155,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2165,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2175,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2185,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2195,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2205,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2215,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2225,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2235,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2245,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2255,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2265,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2275,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2285,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2295,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2305,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2315,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2325,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2335,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2345,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2355,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2365,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2375,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2385,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2395,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2405,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2415,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2425,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2435,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2445,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2455,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2465,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2475,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2485,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2495,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2505,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2515,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2525,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2535,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2545,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2555,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2565,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2575,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2585,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2595,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2605,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2615,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2625,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2635,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2645,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2655,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2665,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2675,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2685,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2695,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2705,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2715,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2725,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2735,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2745,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2755,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2765,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2775,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2785,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2795,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2805,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2815,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2825,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2835,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2845,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2855,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2865,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2875,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2885,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2895,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2905,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2915,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2925,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2935,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2939,
+      "descriptor": "0x10600"
+    },
+    {
+      "tick": 2945,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2955,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2965,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2975,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2985,
+      "descriptor": "0x105d8"
+    },
+    {
+      "tick": 2995,
+      "descriptor": "0x105d8"
+    }
+  ],
+  "limits": [
+    "Bounded unchanged M68020 instruction execution, not full CPU32 emulation.",
+    "Scheduler queue enqueue and interrupt-mask helper substituted, explicitly.",
+    "No callbacks dispatched by scheduler test; no physical clock or latency measured.",
+    "No ECU communication, firmware write or calibration modification."
+  ]
+}

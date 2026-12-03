@@ -1,0 +1,4 @@
+{
+    "ProcessId":  6164,
+    "CommandLine":  "\"C:\\Program Files\\USBPcap\\USBPcapCMD.exe\" -d \\\\.\\USBPcap3 --devices 2 --inject-descriptors -s 1048576 -b 16777216 -o \"D:\\BMW Lab\\evidence\\usb_capture_tools_20261202\\read_probe_2320.pcap\""
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "bmwlab-tpu-fan-v1",
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "language": "68000:BE:32:CPU32_STATUS_V2",
+  "marker": "[BMWLAB_TPU_FAN_20261117]",
+  "annotations": [
+    {
+      "address": "00018f06",
+      "text": "[BMWLAB_TPU_FAN_20261117]\nChannel 12 initialization, verified by complete native execution with original callees: priority=0; parameters +0/+2=0; +4/+6=1136; CFSR function=0xB; HSQR=0; HSR request=2; priority=3; channel interrupt disabled. CFSR0 low nibble B, HSQR0 bits9:8=0, HSRR0 bits9:8=2, CPR0 bits9:8=3, CIER bit12=0. HSR requested while priority=0; helper does not wait. Hardware can consume pending HSR after enabling priority. 64 initial-register patterns preserve unrelated channel fields. Sources: native_evidence.asm, test_results.json, MC68336 manual Table 11-3 and D.8. Firmware d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side evidence only; custom MCU mask identity and TPU microcode unconfirmed."
+    },
+    {
+      "address": "00018f36",
+      "text": "[BMWLAB_TPU_FAN_20261117]\nCalls set function(12,0xB). Standard MC68336 mask A assigns B=PMA/PMM and PWM=9; mask G assigns B=UART. Do NOT apply the standard PWM parameter layout to channel12 solely from the fan-related caller name. A custom function assignment is a hypothesis, not an identified ROM mask. Sources: native_evidence.asm, test_results.json, MC68336 manual Table 11-3 and D.8. Firmware d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side evidence only; custom MCU mask identity and TPU microcode unconfirmed."
+    },
+    {
+      "address": "00ffffc0",
+      "text": "[BMWLAB_TPU_FAN_20261117]\nChannel12 parameter slot: initializer writes word0=0, word1=0, word2=1136, word3=1136. Hardware meanings remain unresolved because selected function B is not standard mask-A PWM9. Sources: native_evidence.asm, test_results.json, MC68336 manual Table 11-3 and D.8. Firmware d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side evidence only; custom MCU mask identity and TPU microcode unconfirmed."
+    },
+    {
+      "address": "00ffffc4",
+      "text": "[BMWLAB_TPU_FAN_20261117]\nCPU-side fan-related parameter +4. For staged byte c=0 or inactive FF8A40.bit0, value=1136. Otherwise value=floor(1136*(255-c)/256). 2048 native gate/suppression/override cases tested. This is not the DS1 diagnostic percentage: DS1 reports c*0.39062. No confirmed high-time, period, polarity or physical duty label. Sources: native_evidence.asm, test_results.json, MC68336 manual Table 11-3 and D.8. Firmware d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side evidence only; custom MCU mask identity and TPU microcode unconfirmed."
+    },
+    {
+      "address": "00ffffc6",
+      "text": "[BMWLAB_TPU_FAN_20261117]\nChannel12 parameter +6 initialized to1136 at18F26. run_EFAN23EF2 does not modify it in the scoped native tests. Separate routine2FC20 clears both +4 and +6; therefore1136 is not a global invariant. Physical period interpretation unproven. Sources: native_evidence.asm, test_results.json, MC68336 manual Table 11-3 and D.8. Firmware d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side evidence only; custom MCU mask identity and TPU microcode unconfirmed."
+    },
+    {
+      "address": "00023ef2",
+      "text": "[BMWLAB_TPU_FAN_20261117]\nComplete native CPU-side test: 2048 combinations of all input bytes, FF8A40.bit0 gate, FF84A2 suppression and FF885A.bit1 override. Another768 cases confirm that canonical ROM85D4.bit3=1 bypasses both countdown decrements; they do NOT validate execution of the alternate countdown branch. If gate clear, staged command=0 and parameter+4=1136. If gate set, diagnostic override FF8817 takes precedence over suppressed/normal demand; without override FF8817 is cleared. FF880F.bit0 is set only when gate active and staged command>20. D2,A2,A3 and untouched channel parameter bytes preserved in scoped tests. No millisecond countdown claim. Sources: native_evidence.asm, test_results.json, MC68336 manual Table 11-3 and D.8. Firmware d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side evidence only; custom MCU mask identity and TPU microcode unconfirmed."
+    },
+    {
+      "address": "00023fba",
+      "text": "[BMWLAB_TPU_FAN_20261117]\nNative shift/add/sub sequence computes exact unsigned floor(1136*(255-c)/256), c in1..255. Zero follows a separate1136 path. DS1 display scale c*0.39062 is a different layer. Boundary examples: c1->1127, c29->1002, c228->119, c255->0. Sources: native_evidence.asm, test_results.json, MC68336 manual Table 11-3 and D.8. Firmware d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side evidence only; custom MCU mask identity and TPU microcode unconfirmed."
+    },
+    {
+      "address": "00010924",
+      "text": "[BMWLAB_TPU_FAN_20261117]\nDirect call from task108C2 to23EF2, which updates the channel12 parameter and transition counters. This call site alone does not establish task period, timer tick units or PWM frequency. Sources: native_evidence.asm, test_results.json, MC68336 manual Table 11-3 and D.8. Firmware d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side evidence only; custom MCU mask identity and TPU microcode unconfirmed."
+    },
+    {
+      "address": "00014ab0",
+      "text": "[BMWLAB_TPU_FAN_20261117]\nTPUMCR initializer4A05 under documented MC68336 layout: STOP0, TCR1P2, TCR2P1, EMU0, T2CG1, PSCK0, IARB5. TCR1 divisor=32*4=128 relative to system clock. EMU0 selects normal ROM operation for this write, not TPU emulation RAM. No absolute time/frequency without actual clock configuration and channel microcode/timebase. Sources: native_evidence.asm, test_results.json, MC68336 manual Table 11-3 and D.8. Firmware d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side evidence only; custom MCU mask identity and TPU microcode unconfirmed."
+    },
+    {
+      "address": "000193c4",
+      "text": "[BMWLAB_TPU_FAN_20261117]\nCopies ROM14AB0 onward to TPU register block. TPUMCR4A05 gives conditional TCR1=fsys/128 under MC68336 layout; this is initialization evidence, not a readback or proof of fan timebase. Sources: native_evidence.asm, test_results.json, MC68336 manual Table 11-3 and D.8. Firmware d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side evidence only; custom MCU mask identity and TPU microcode unconfirmed."
+    },
+    {
+      "address": "0002fc9e",
+      "text": "[BMWLAB_TPU_FAN_20261117]\nAlternate routine2FC20 clears channel12 parameter+4 here and +6 at2FCA4. Both values are not invariant across operating paths. The surrounding routine changes priorities/host sequences and requests service; no physical interpretation assigned. Sources: native_evidence.asm, test_results.json, MC68336 manual Table 11-3 and D.8. Firmware d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d. Offline CPU-side evidence only; custom MCU mask identity and TPU microcode unconfirmed."
+    }
+  ],
+  "fields": []
+}

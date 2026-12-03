@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "original_functions_preserved": 756,
+  "new_functions": [
+    "0001f0ca"
+  ],
+  "original_function_fields_unchanged": [
+    "end",
+    "body_ranges",
+    "size",
+    "variables",
+    "signature_source",
+    "is_thunk",
+    "no_return",
+    "instruction_bytes"
+  ],
+  "original_instructions_preserved": 45151,
+  "new_instructions": [
+    "0001f0ca",
+    "0001f0cc",
+    "0001f0d0",
+    "0001f0d6",
+    "0001f0d8",
+    "0001f0da",
+    "0001f0dc",
+    "0001f0de",
+    "0001f0e0",
+    "0001f0e8",
+    "0001f0ee",
+    "0001f0f6",
+    "0001f0f8"
+  ],
+  "original_comments_retained_or_appended": 4523,
+  "datatypes_unchanged": true,
+  "memory_blocks_unchanged": true,
+  "rom_bytes_unchanged": true,
+  "packed_program_sha256": "9d79b60bca74b1a21b730c216aba879a974c62109b14fa2856d3fc7c536f34d0"
+}

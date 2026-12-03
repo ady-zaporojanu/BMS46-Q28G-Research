@@ -1,0 +1,18 @@
+[
+  {
+    "Path": "D:\\BMW Lab\\evidence\\quickflash106\\offline\\BMS46 Quickflash.exe",
+    "Hash": "A675257FA47712F3EAB191DA13F061C44FE9D709DFBBE65A6934482AB5C0EDE9"
+  },
+  {
+    "Path": "D:\\BMW Lab\\evidence\\quickflash106\\offline\\FTD2XX.dll",
+    "Hash": "AB00BBB5B616BF66277851C3D99666ECFC584376F09FD52223D32907BF5EE1A7"
+  },
+  {
+    "Path": "D:\\BMW Lab\\evidence\\quickflash106\\offline\\quickflash_fake_rom.bin",
+    "Hash": "D3C3ABB5236240906A9D8851B31802E0751C233EBE0BBA58D2C51F66E137679D"
+  },
+  {
+    "Path": "D:\\BMW Lab\\evidence\\quickflash106\\offline\\Quickflash.Runtime.dll",
+    "Hash": "BF0AABBB1A6F67A7D96826A39DF0B007C37712C5399836F76B4966CE7EE60975"
+  }
+]

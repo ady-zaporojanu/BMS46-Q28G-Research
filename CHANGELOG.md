@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3.0 — 2026-12-03
+
+- Published accumulated mixture, SAP and thermostat/VMAX findings: 50 topic reports,
+  native test harnesses, recorded results and cumulative Ghidra checkpoints.
+- Added corrected multi-format XDF definitions and a current-research entry point.
+- Added C# logical readers and guarded partial-writer source, offline fixtures and tests.
+- Added privacy-transformed acquisition, diagnostics and bench evidence, including
+  failed trials, normal/fast partial validation and four operator full-write captures.
+- Preserved original-versus-distributed hashes and explicit publication exclusions.
+- Kept full-write readback, recovery qualification and physical firmware behavior
+  distinct from protocol observations; no qualified native full writer claimed.
+
 ## 0.2.0 — 2026-11-18
 
 - Added a packed copy and ready-to-open copy of the original annotated Ghidra program.

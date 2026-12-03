@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4643,
+  "new_notes": 12,
+  "renamed_functions": [
+    {
+      "address": "0001c80a",
+      "old": "activate_RPM_limiter",
+      "new": "Fuel_UpdateSpeedRpmAndOverrunState",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "db0c866c982234acb47fe1a2a49bd808451632c8a97b7b15ce167aff79f0edef",
+  "fresh_import_verified": true,
+  "native_cases": 92232,
+  "diagnostic_cases": 1024,
+  "scheduler_ticks": 2000,
+  "firmware_modified": false,
+  "ecu_access": false
+}

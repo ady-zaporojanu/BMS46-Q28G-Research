@@ -1,0 +1,103 @@
+{
+  "time": "2026-11-17T16:16:17.075431",
+  "ecu": "BMS46DS1",
+  "job": "AIF_LESEN",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.875,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "bms46ds1"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "AIF_LESEN"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "BMS46DS1"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "AIF_DATUM": {
+        "type": 6,
+        "value": "06.12.99"
+      },
+      "AIF_FG_NR": {
+        "type": 6,
+        "value": "WBA00000000000002"
+      },
+      "AIF_SW_NR": {
+        "type": 4,
+        "value": "7503299"
+      },
+      "AIF_ZB_NR": {
+        "type": 4,
+        "value": "7503298"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "AIF_KM_STAND": {
+        "type": 4,
+        "value": "0"
+      },
+      "AIF_PROGG_NR": {
+        "type": 6,
+        "value": "5"
+      },
+      "AIF_WERKSCODE": {
+        "type": 6,
+        "value": "0"
+      },
+      "AIF_ANZAHL_PROG": {
+        "type": 2,
+        "value": "1"
+      },
+      "AIF_BEHOERDEN_NR": {
+        "type": 4,
+        "value": "1430122"
+      },
+      "AIF_AENDERUNGS_INDEX": {
+        "type": 6,
+        "value": "DA"
+      }
+    }
+  ]
+}

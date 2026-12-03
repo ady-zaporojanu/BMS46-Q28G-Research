@@ -1,0 +1,65 @@
+[
+  {
+    "source": "0002DF52",
+    "function": "; FUNCTION 0002df0a read_Lambda_adjustment BODY [[0002df0a, 0002df5f]]",
+    "kind": "UNCONDITIONAL_JUMP",
+    "target": "0002df32",
+    "instruction": "0002DF52  60 DE                                            bra.b 0x0002df32"
+  },
+  {
+    "source": "0002E024",
+    "function": "; FUNCTION 0002dffa apply_Lambda_adjustment BODY [[0002dffa, 0002e083]]",
+    "kind": "CONDITIONAL_JUMP",
+    "target": "0002e04e",
+    "instruction": "0002E024  66 28                                            bne.b 0x0002e04e"
+  },
+  {
+    "source": "0002E02E",
+    "function": "; FUNCTION 0002dffa apply_Lambda_adjustment BODY [[0002dffa, 0002e083]]",
+    "kind": "CONDITIONAL_JUMP",
+    "target": "0002e03a",
+    "instruction": "0002E02E  67 0A                                            beq.b 0x0002e03a"
+  },
+  {
+    "source": "0002E038",
+    "function": "; FUNCTION 0002dffa apply_Lambda_adjustment BODY [[0002dffa, 0002e083]]",
+    "kind": "UNCONDITIONAL_JUMP",
+    "target": "0002e07c",
+    "instruction": "0002E038  60 42                                            bra.b 0x0002e07c"
+  },
+  {
+    "source": "0002E04C",
+    "function": "; FUNCTION 0002dffa apply_Lambda_adjustment BODY [[0002dffa, 0002e083]]",
+    "kind": "UNCONDITIONAL_JUMP",
+    "target": "0002e07c",
+    "instruction": "0002E04C  60 2E                                            bra.b 0x0002e07c"
+  },
+  {
+    "source": "0002E052",
+    "function": "; FUNCTION 0002dffa apply_Lambda_adjustment BODY [[0002dffa, 0002e083]]",
+    "kind": "CONDITIONAL_JUMP",
+    "target": "0002e074",
+    "instruction": "0002E052  66 20                                            bne.b 0x0002e074"
+  },
+  {
+    "source": "0002E05C",
+    "function": "; FUNCTION 0002dffa apply_Lambda_adjustment BODY [[0002dffa, 0002e083]]",
+    "kind": "CONDITIONAL_JUMP",
+    "target": "0002e064",
+    "instruction": "0002E05C  63 06                                            bls.b 0x0002e064"
+  },
+  {
+    "source": "0002E068",
+    "function": "; FUNCTION 0002dffa apply_Lambda_adjustment BODY [[0002dffa, 0002e083]]",
+    "kind": "CONDITIONAL_JUMP",
+    "target": "0002e06c",
+    "instruction": "0002E068  64 02                                            bcc.b 0x0002e06c"
+  },
+  {
+    "source": "0002E072",
+    "function": "; FUNCTION 0002dffa apply_Lambda_adjustment BODY [[0002dffa, 0002e083]]",
+    "kind": "UNCONDITIONAL_JUMP",
+    "target": "0002e044",
+    "instruction": "0002E072  60 D0                                            bra.b 0x0002e044"
+  }
+]

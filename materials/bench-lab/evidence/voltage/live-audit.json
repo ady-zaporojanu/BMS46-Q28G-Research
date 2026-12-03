@@ -1,0 +1,12 @@
+{
+  "audit": "PASS",
+  "requests": 16,
+  "responses": 16,
+  "xor": "all valid",
+  "vin": "WBA00000000000001",
+  "firmware": "01119700F000Q28G",
+  "voltage_samples": 12,
+  "voltage_min": 13.271999999999998,
+  "voltage_max": 13.461599999999999,
+  "source": "logs\\identify_20261114_222455_395_0b2511.log"
+}

@@ -1,0 +1,31 @@
+Ultima continuare Ghidra - 19.11.2026 - surse stare lambda secundara si programare apeluri
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_secondary_producers_20261119\project\Q28G_Secondary_Producers.gpr
+Program: Q28G_secondary_bias_annotated (nume mostenit; include noile rezultate).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva Ghidra pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_secondary_producers_annotated.gzf
+SHA256: 0942102f50e09a60729cc72d01fc72e2a62eee39a76164323cf377e2d09d2756
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\secondary-lambda-producers.md
+
+Dovezi in research/mixture:
+native-secondary-lambda-state.json
+native-lambda-schedule.json
+secondary-lambda-producer-links.json
+project-secondary-producers-verification.json
+secondary-producers-instruction-coverage.json
+
+209262 cazuri native/model trecute: rutina2AD0A345/345 instructiuni, initializare2ACE4 8/8.
+Lookup15A42 real; rutina254CE pentru stocare DTC este substituita cu inregistrarea argumentelor.
+2000 ticuri scheduler cu inregistrare/coada/dispecer originale; doua callbackuri si helper107B0 substituite.
+Frontal: repeat10,phase5,primultic15. Secundar: repeat98,phase1,primultic99.
+Ordine statica consecutiva:2AD0A apoi2B212 apoi2B2AE; frontalul este in alt callback.
+758 functii,45168 instructiuni si4640 comentarii anterioare pastrate;14 note noi,2 redenumiri cu aliasuri pastrate.
+Arhiva reimportata si verificata; firmware neschimbat; fara acces ECU.
+
+Ramane de verificat complet producatorul triggerului84E5.bit7 la1C80A, scari fizice, surse status si resetarea din apelantii initializarii.
+Catalogul anterior cu10 descriptori ramane separat; curbele97CA/97DC sunt documentate in raportul nou.

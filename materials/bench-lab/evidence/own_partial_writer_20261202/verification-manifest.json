@@ -1,0 +1,67 @@
+{
+  "scope": "Offline protocol and byte-stream verification only; no native programming adapter or live write in this work",
+  "files": {
+    "src/PartialWrite.cs": "4106fd101423eef222189533358d6a49fd6227da373d8a85450a40d247d75b07",
+    "src/ProgrammingStream.cs": "8e65df26b6581ee3aabf2da50bef326e9feba9de77dd0dfd937789981fe45f92",
+    "tests/PartialWriteTests.cs": "ddff4dbbef9ebb1522153162f4e82e8771cdb90422b599285b8ff954bae7fd01",
+    "tests/ProgrammingStreamTests.cs": "9e62eea47c5eca3b183d3e27553cb8730db5c340ebc21aa412696b452fcb8385",
+    "tests/prepare_write_fixtures.py": "0491e42b9db481b2527541e985ea908afde1f40f74bf1df8018135bbbef7ed45",
+    "tests/fixtures/partial_write/standard.json": "67daee339a65bb03240559f8c99f17e8258a7ef690b601a64062df2b4765b357",
+    "tests/fixtures/partial_write/fast.json": "c88e26e3f054bed3d319275bac3d459bfd622b0fe43e6346c8a58eca06e55292",
+    "tests/fixtures/partial_write/reference_partial.bin": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+    "tests/fixtures/partial_write/post_reset_partial.bin": "cf291dd1b497fdc55fbe165327680d34d75debf86134242e7d98b354c504885f",
+    "tests/results.txt": "4f7e157e147a2db4db377fc3aafb3162f7a1e864f3ec2fc7d144bf03baa348b2",
+    "BMW Lab Identifier.exe": "f4d60bcbeb66c9fb2295006a766263882261b1e601c21b1f8238fbcce0d6200c"
+  },
+  "test_result": "TOTAL PASSED: 2292",
+  "simulations": {
+    "standard": {
+      "OfflineOnly": true,
+      "LiveWriteValidated": false,
+      "TranscriptMatched": true,
+      "DestructivePhaseEntered": true,
+      "NeedsRecoveryAssessment": false,
+      "State": "OfflineSequenceComplete_LiveResetAndReadbackNotPerformed",
+      "Error": null,
+      "InputSha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+      "CalibrationSha256": "10e2f4d6f752a9764e943e735bef5d8d7fa7fac634d2d90e01dbbe969b6544b4",
+      "CaptureSha256": "9a27207e91fd2f437423a1d925932925914d4f57329791bda4646ccb526057d7",
+      "Mode": "Standard capture",
+      "Requests": 160,
+      "CalibrationBytesAcknowledged": 32752,
+      "CalibrationBlocksAcknowledged": 134,
+      "Journal": [
+        "Identify",
+        "Prepare",
+        "EraseRequested",
+        "Transfer",
+        "Finalize",
+        "OfflineSequenceComplete_LiveResetAndReadbackNotPerformed"
+      ]
+    },
+    "fast": {
+      "OfflineOnly": true,
+      "LiveWriteValidated": false,
+      "TranscriptMatched": true,
+      "DestructivePhaseEntered": true,
+      "NeedsRecoveryAssessment": false,
+      "State": "OfflineSequenceComplete_LiveResetAndReadbackNotPerformed",
+      "Error": null,
+      "InputSha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+      "CalibrationSha256": "10e2f4d6f752a9764e943e735bef5d8d7fa7fac634d2d90e01dbbe969b6544b4",
+      "CaptureSha256": "b768af33378a46d0454c6edaad57de84847d7cf12814db5fcee884c4ede45e58",
+      "Mode": "Fast capture",
+      "Requests": 162,
+      "CalibrationBytesAcknowledged": 32752,
+      "CalibrationBlocksAcknowledged": 134,
+      "Journal": [
+        "Identify",
+        "Prepare",
+        "EraseRequested",
+        "Transfer",
+        "Finalize",
+        "OfflineSequenceComplete_LiveResetAndReadbackNotPerformed"
+      ]
+    }
+  }
+}

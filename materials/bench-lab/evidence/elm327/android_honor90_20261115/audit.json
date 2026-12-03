@@ -1,0 +1,96 @@
+[
+  {
+    "archive": "BMWLab_20261115_174333_78d2f01f.zip",
+    "sha256": "7ca26273c70c7ad5d52ddd9afa9bc0613d71a7972b84a87c3eda8edc57b2d216",
+    "device": "00:00:00:00:00:00",
+    "wire_rows": 0,
+    "sample_rows": 0,
+    "end": "Oprit: read failed, socket might closed or timeout, read ret: -1",
+    "validated_obd_frames": 0,
+    "live_samples": 0,
+    "historical_samples": 0,
+    "values": {},
+    "commands": {},
+    "scope": "Bench only, user supplied. Screen-off/background duration and vehicle operation not established."
+  },
+  {
+    "archive": "BMWLab_20261115_174505_4134d88b.zip",
+    "sha256": "7f516e1f4945eff5b2430279db11d6853f4bd07cb279305d7dc12b3c9ae878c9",
+    "device": "00:00:00:00:00:00",
+    "wire_rows": 166,
+    "sample_rows": 66,
+    "end": "Sesiune încheiată",
+    "validated_obd_frames": 77,
+    "live_samples": 54,
+    "historical_samples": 12,
+    "values": {
+      "0C": [
+        0.0
+      ],
+      "04": [
+        0.0
+      ],
+      "05": [
+        -40.0
+      ],
+      "07": [
+        20.3125
+      ],
+      "FF_04": [
+        35.68627450980392
+      ],
+      "FF_05": [
+        78.0
+      ],
+      "FF_06": [
+        20.3125
+      ],
+      "FF_07": [
+        20.3125
+      ],
+      "FF_0C": [
+        1850.75
+      ],
+      "FF_0D": [
+        52.0
+      ]
+    },
+    "commands": {
+      "ATI": 1,
+      "ATDPN": 1,
+      "ATPC": 2,
+      "ATIB10": 1,
+      "ATH1": 1,
+      "0100": 1,
+      "010C": 14,
+      "0104": 14,
+      "0105": 13,
+      "0107": 13,
+      "0101": 2,
+      "03": 2,
+      "07": 2,
+      "020000": 2,
+      "020200": 2,
+      "020400": 2,
+      "020500": 2,
+      "020600": 2,
+      "020700": 2,
+      "020C00": 2,
+      "020D00": 2
+    },
+    "wire_duration_seconds": 46.539,
+    "live_query_median_seconds": 0.488,
+    "live_query_range_seconds": [
+      0.418,
+      0.648
+    ],
+    "uninterrupted_cycle_count": 11,
+    "uninterrupted_four_pid_cycle_median_seconds": 2.227,
+    "uninterrupted_four_pid_cycle_range_seconds": [
+      2.131,
+      2.41
+    ],
+    "diagnostics": "Citire: 2026-11-15T15:45:43.608Z\nFără ștergerea erorilor.\n\nMIL: ON; număr DTC: 3\nMemorate: [P0170, P0170, P0130]\nÎn așteptare: [P0135, P0120, P0111]\nFreeze frame PID suportate: [2, 3, 4, 5, 6, 7, 12, 13]\nFreeze frame 00: P0170\nValori ISTORICE, nu date live:\nSarcină motor: 35.69 %\nLichid răcire: 78.00 °C\nCorecție scurtă B1: 20.31 %\nCorecție lungă B1: 20.31 %\nTurație: 1851 rpm\nViteză: 52.00 km/h\n",
+    "scope": "Bench only, user supplied. Screen-off/background duration and vehicle operation not established."
+  }
+]

@@ -1,0 +1,10 @@
+2026-11-15T12:03:00.5372164Z Serial=DEMO0002; count=3; same process PID=17920; application_sha256=c89337549ca53de0e6158f85feb843294e12567bc1084d3f1a9398e064ef07b2
+2026-11-15T12:03:00.5382192Z START run=1
+2026-11-15T12:03:48.0893856Z STOP: BmwLab.ReadTimeoutException: Raspuns incomplet din driver: 84/98 bytes; interval fara date confirmat=True.
+   at BmwLab.Exchange.<>c__DisplayClass2.<QueryPacket>b__0(Int32 count)
+   at BmwLab.Exchange.QueryPacket(String name, Byte[] tx, Int32 size, Int32 timeout)
+   at BmwLab.Exchange.ReadPartialBlock(Int32 block)
+   at BmwLab.PartialReader.<>c__DisplayClass3.<Acquire>b__1(String name, Func`1 request)
+   at BmwLab.PartialReader.Acquire(IWire wire, Dictionary`2 identity, Action`1 log, Action`1 progress, CancellationToken cancel, Int32 gapMs, Action`1 retried, Int32 passes)
+   at BmwLab.Program.ReadPartial(String serial, Action`1 display, Action`1 identified, Action`1 progress, CancellationToken cancel, Int32 passes)
+   at ReadSeries.Main(String[] args)

@@ -1,0 +1,11 @@
+{
+  "application_sha256": "4bb2c047329e261920014386c41cca42af1ebf97f60a5997e163eea4f3cf0bac",
+  "transport": "FTDI D2XX",
+  "status": "diagnostics_added_seven_successful_reads_root_cause_not_reproduced",
+  "offline_tests": 761,
+  "latest_live_log": "logs/identify_20261115_124827_612_d813a0.log",
+  "latest_live_result": "Seven diagnostic reads and three baseline control reads correct; no UART flags; cause of historical failure remains unconfirmed.",
+  "ui_change_after_live_test": "None",
+  "quickflash_control_log": "evidence/quickflash106/control_20261115/proxy.log",
+  "latest_test_report": "evidence/ftdi_diagnostics/RESULT.md"
+}

@@ -1,0 +1,32 @@
+Ultima continuare Ghidra - 19.11.2026 - overrun fuel cut, producator si identitate diagnoza
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_overrun_trigger_20261119\project\Q28G_Overrun_Trigger.gpr
+Program: Q28G_secondary_producers_annotated (nume mostenit; include noua analiza).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva Ghidra pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_overrun_trigger_annotated.gzf
+SHA256: db0c866c982234acb47fe1a2a49bd808451632c8a97b7b15ce167aff79f0edef
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\overrun-trigger.md
+
+Dovezi in research/mixture:
+native-lambda-trigger.json
+native-overrun-diagnostic.json
+native-lambda-trigger-schedule.json
+project-overrun-trigger-verification.json
+overrun-trigger-instruction-coverage.json
+
+FF84E5.bit7 identificat ca starea software Schubabschaltung / overrun fuel cut.
+Legatura: raspuns byte3.bit5 -> BMS46DS1 STAT_SCHUB -> STAT_SCHUBAB_EIN.
+92232 cazuri pentru corpul1C80A;1024 pentru raspunsul complet de diagnoza.
+280/286 instructiuni atinse;6 excluse de constantele canonice, documentate.
+1910E substituit in testele complete;752 cazuri executa calea lui reala inactiva.
+1863A executa scrierea registrului in RAM emulat; nu este test fizic de injectoare.
+Scheduler2000 ticuri: frontal10+faza5,producator20+faza3,secundar98+faza1.
+758 functii,45168 instructiuni si4643 comentarii anterioare pastrate;12 note noi,1 redenumire cu alias pastrat.
+Arhiva reimportata si verificata; firmware neschimbat; fara acces ECU.
+
+Urmeaza: incarcarea pragurilor84DC..84E4/84EA, inhibit8594.bit5, scari fizice si calea hardware1910E.

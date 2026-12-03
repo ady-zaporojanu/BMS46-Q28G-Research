@@ -1,0 +1,20 @@
+{
+  "time": "2026-11-17T19:00:20.033798",
+  "ecu": "KOMBI46",
+  "job": "STATUS_CAN_SIGNALE_LESEN",
+  "arguments": "",
+  "state": 3,
+  "error": "13: IFH-0003: DATATRANSMISSION TO INTERFACE DISTURBED",
+  "duration_s": 0.188,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\cluster_live_190000\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {}
+  ]
+}

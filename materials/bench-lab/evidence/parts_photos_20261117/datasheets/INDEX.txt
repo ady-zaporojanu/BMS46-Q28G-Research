@@ -1,0 +1,42 @@
+DOCUMENTATIE PENTRU COMPONENTELE ECU - 17.11.2026
+
+PDF-uri descarcate si deschise cu succes:
+1. MC68336_376_manual.pdf - 434 pagini, Motorola/NXP.
+   CPU32, registre, periferice TPU/QADC/QSM, temporizatoare, pini si suport de dezvoltare.
+   Familie candidata pentru procesorul fotografiat; echivalenta ZC439505MFT20 neconfirmata.
+2. TPURM.pdf - 142 pagini, Motorola/NXP.
+   Temporizare, parametri canale, scheduler si functii TPU.
+3. VND05BSP.pdf - 9 pagini, ST, gazduit de DigiKey.
+   Pini, schema bloc, limite si diagnostic pentru driverul identificat.
+4. LM293_family.pdf - 56 pagini, Texas Instruments.
+   Comparatorul LM293 este inclus; nu confunda caracteristicile sale cu variantele B moderne.
+5. BMW_Z3_2000_ETM_BMS46.pdf - 413 pagini, BMW AG, gazduit de Porterbility.
+   Sectiunea 1210.24 BMS46/M43. Manual Z3 RHD 2000, util pentru comparatie.
+   NU este schema E46 1999 si nu confirma automat pinoutul masinii utilizatorului.
+
+PDF-uri suplimentare descarcate de utilizator, verificate si copiate local:
+AM29F200B, document AMD/Spansion (Mouser):
+https://www.mouser.com/datasheet/2/196/spansion_inc_am29f200b_eol_21526d7-3004260.pdf
+TLE4267, Infineon:
+https://www.infineon.com/assets/row/public/documents/10/49/infineon-tle4267-datasheet-en.pdf
+AM29F200B.pdf: 42 pagini. TLE4267.pdf: 20 pagini.
+Importul local este consemnat in manifest.json; esecurile anterioare raman istoric.
+Pentru cipul vechi
+trebuie comparata exact varianta de capsula/revizie, nu presupusa echivalenta totala.
+
+BMW WDS E46, oglinda a documentatiei BMW:
+https://wds.psjr.org/en/e46/Complete%20vehicle/Drive/Engine%20management%20BMS46%20%28DME%20Motor%20Electronics%20BMS46%29
+Util: conexiunile externe DME, senzori, actuatoare, alimentare si diagnoza.
+Nu este schema interna a placii ECU sau fisier de fabricatie PCB.
+
+NECONFIRMATE / NEGASITE IN ACEASTA CAUTARE:
+- Echivalenta oficiala a codului Motorola ZC439505MFT20.
+- Datasheet de producator pentru Bosch 30356, 30424, 30442, 30382, 30021.
+- Datasheet verificat pentru marcajul ST T128D/T1280 (transcriere inca de verificat).
+- Schema interna completa BMS46, BOM, Gerber si sursa firmware BMW/Bosch.
+Rezultatele comerciale si forumurile nu sunt dovezi suficiente pentru pinout/echivalente.
+Absenta din cautare nu demonstreaza inexistenta documentelor.
+
+Sursele, numarul de pagini si SHA256 sunt in manifest.json si supplement_manifest.json.
+Nicio comunicatie sau modificare ECU nu a fost efectuata.
+

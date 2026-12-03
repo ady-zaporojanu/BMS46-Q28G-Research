@@ -1,0 +1,25 @@
+{
+  "completed": true,
+  "read_only": true,
+  "profile": "mode06",
+  "responses": {
+    "0100": {
+      "status": "valid",
+      "frame_hex": "486b124100be1ff810eb",
+      "payloads_hex": [
+        "be1ff810"
+      ],
+      "raw_hex": "303130300d42555320494e49543a204f4b3438200d3642200d3132200d3431200d3030204245200d3146200d4638200d3130200d4542200d0d3e"
+    },
+    "0600": {
+      "status": "unvalidated",
+      "reason": "Header, service, identifier or checksum mismatch",
+      "frame_hex": "486b124600e4000000ee",
+      "raw_hex": "303630300d3438200d3642200d3132200d3436200d3030200d4534200d3030200d3030200d3030200d4545200d0d3e"
+    }
+  },
+  "freeze_frame": {},
+  "vehicle_info": {},
+  "adapter_voltage": "12.8V",
+  "port_closed": true
+}

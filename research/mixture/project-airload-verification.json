@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4659,
+  "new_notes": 20,
+  "renamed_functions": [
+    {
+      "address": "0001cecc",
+      "old": "UNKNOWN_FUN_01CECC",
+      "new": "Airflow_AccumulateSensorSample",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001cfe8",
+      "old": "PROVISIONAL_CAL_CONSUMER_01CFE8",
+      "new": "AirLoad_UpdateMeasuredAndSubstitute",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "e342df5dd2e78eedc7de46c7bc7a0eb6ed0b1df0bd4db1b4c76b60453237f47c",
+  "fresh_import_verified": true,
+  "native_cases": 145975,
+  "firmware_modified": false,
+  "ecu_access": false
+}

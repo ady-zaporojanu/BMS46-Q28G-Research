@@ -1,0 +1,1 @@
+build.ps1 -OutputName "BMW Lab Fast Verify.exe": exit 0; TOTAL PASSED: 2399. Executed after adding the explicit pre-reset readback command; earlier offline-tests-final.txt belongs to the preceding build.

@@ -1,0 +1,10 @@
+{
+  "status": "partial",
+  "identification": "saved, OKAY",
+  "fault_memory": "saved, OKAY, 5 entries",
+  "coding": "failed IFH-0003; no coding backup obtained",
+  "remaining_reads": "not executed",
+  "diagnose_end": "failed IFH-0003",
+  "retry": "API session did not complete; local retry process stopped",
+  "ecu_writes": false
+}

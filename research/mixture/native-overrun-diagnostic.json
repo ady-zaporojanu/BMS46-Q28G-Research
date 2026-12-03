@@ -1,0 +1,560 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": 1024,
+  "prg_sha256": "fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990",
+  "source_hashes": {
+    "best2": "4e2cee5311567c69f23ced0b3e86127eeed1c87ba978e4752493f5a369c8f166",
+    "integration": "38b24f1f7c9984aaf0fdc63bd972091e534ba1397c96ad81a8112cde83a16871"
+  },
+  "table_row": [
+    "STAT_SCHUB",
+    "0",
+    "0x20",
+    "0x20"
+  ],
+  "job_result": {
+    "name": "STAT_SCHUBAB_EIN",
+    "type": "int",
+    "comment": "STAT Schubabschaltung 0=Aus / 1=Ein"
+  },
+  "bytecode_evidence": [
+    {
+      "offset": 97580,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "#$5.L"
+      ]
+    },
+    {
+      "offset": 97587,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 97590,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "offset": 97594,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "#$3.L"
+      ]
+    },
+    {
+      "offset": 97601,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L1",
+        "#$5.L"
+      ]
+    },
+    {
+      "offset": 97608,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S4",
+        "S1[L0]L1"
+      ]
+    },
+    {
+      "offset": 97614,
+      "opcode": 35,
+      "mnemonic": "slen",
+      "operands": [
+        "L0",
+        "S4"
+      ]
+    },
+    {
+      "offset": 98858,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "\"STAT_SCHUB\""
+      ]
+    },
+    {
+      "offset": 98874,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 98880,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 98883,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "offset": 98887,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 98893,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 98896,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "I0",
+        "S0[#$A]"
+      ]
+    },
+    {
+      "offset": 98902,
+      "opcode": 21,
+      "mnemonic": "jpl",
+      "operands": [
+        "__00018261"
+      ]
+    },
+    {
+      "offset": 98908,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "I1",
+        "#$-1.I"
+      ]
+    },
+    {
+      "offset": 98913,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 98916,
+      "opcode": 80,
+      "mnemonic": "atsp",
+      "operands": [
+        "L2",
+        "#$4.L"
+      ]
+    },
+    {
+      "offset": 98923,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "\"STAT_SCHUB\""
+      ]
+    },
+    {
+      "offset": 98939,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L2",
+        "#$0.L"
+      ]
+    },
+    {
+      "offset": 98946,
+      "opcode": 124,
+      "mnemonic": "tabseek",
+      "operands": [
+        "\"NAME\"",
+        "S1"
+      ]
+    },
+    {
+      "offset": 98956,
+      "opcode": 16,
+      "mnemonic": "jz",
+      "operands": [
+        "__000182EE"
+      ]
+    },
+    {
+      "offset": 98962,
+      "opcode": 125,
+      "mnemonic": "tabget",
+      "operands": [
+        "S1",
+        "\"BYTE\""
+      ]
+    },
+    {
+      "offset": 98972,
+      "opcode": 103,
+      "mnemonic": "a2fix",
+      "operands": [
+        "L0",
+        "S1"
+      ]
+    },
+    {
+      "offset": 98976,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "offset": 98980,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 98983,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "B4",
+        "S1[L0]"
+      ]
+    },
+    {
+      "offset": 98988,
+      "opcode": 125,
+      "mnemonic": "tabget",
+      "operands": [
+        "S1",
+        "\"MASK\""
+      ]
+    },
+    {
+      "offset": 98998,
+      "opcode": 103,
+      "mnemonic": "a2fix",
+      "operands": [
+        "L0",
+        "S1"
+      ]
+    },
+    {
+      "offset": 99002,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "B5",
+        "B0"
+      ]
+    },
+    {
+      "offset": 99006,
+      "opcode": 125,
+      "mnemonic": "tabget",
+      "operands": [
+        "S1",
+        "\"VALUE\""
+      ]
+    },
+    {
+      "offset": 99017,
+      "opcode": 103,
+      "mnemonic": "a2fix",
+      "operands": [
+        "L0",
+        "S1"
+      ]
+    },
+    {
+      "offset": 99021,
+      "opcode": 7,
+      "mnemonic": "and",
+      "operands": [
+        "B4",
+        "B5"
+      ]
+    },
+    {
+      "offset": 99025,
+      "opcode": 9,
+      "mnemonic": "xor",
+      "operands": [
+        "B4",
+        "B0"
+      ]
+    },
+    {
+      "offset": 99029,
+      "opcode": 17,
+      "mnemonic": "jnz",
+      "operands": [
+        "__000182E2"
+      ]
+    },
+    {
+      "offset": 99035,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L2",
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 99042,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 99048,
+      "opcode": 11,
+      "mnemonic": "jump",
+      "operands": [
+        "__000182F4"
+      ]
+    },
+    {
+      "offset": 99054,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$0.L"
+      ]
+    },
+    {
+      "offset": 99060,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 99063,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "L2"
+      ]
+    },
+    {
+      "offset": 99067,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S0[#$A]",
+        "B0"
+      ]
+    },
+    {
+      "offset": 99073,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S0[#$B]",
+        "B1"
+      ]
+    },
+    {
+      "offset": 107375,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 107378,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "I0",
+        "S0[#$A]"
+      ]
+    },
+    {
+      "offset": 107384,
+      "opcode": 21,
+      "mnemonic": "jpl",
+      "operands": [
+        "__0001A383"
+      ]
+    },
+    {
+      "offset": 107390,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "I1",
+        "#$-1.I"
+      ]
+    },
+    {
+      "offset": 107395,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 107398,
+      "opcode": 80,
+      "mnemonic": "atsp",
+      "operands": [
+        "L0",
+        "#$4.L"
+      ]
+    },
+    {
+      "offset": 107405,
+      "opcode": 55,
+      "mnemonic": "ergi",
+      "operands": [
+        "\"STAT_SCHUBAB_EIN\"",
+        "I0"
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "flags": 0,
+      "neighbors": 0,
+      "response_byte3": 0,
+      "STAT_SCHUBAB_EIN": 0
+    },
+    {
+      "flags": 0,
+      "neighbors": 1,
+      "response_byte3": 199,
+      "STAT_SCHUBAB_EIN": 0
+    },
+    {
+      "flags": 0,
+      "neighbors": 127,
+      "response_byte3": 223,
+      "STAT_SCHUBAB_EIN": 0
+    },
+    {
+      "flags": 0,
+      "neighbors": 255,
+      "response_byte3": 223,
+      "STAT_SCHUBAB_EIN": 0
+    },
+    {
+      "flags": 127,
+      "neighbors": 0,
+      "response_byte3": 0,
+      "STAT_SCHUBAB_EIN": 0
+    },
+    {
+      "flags": 127,
+      "neighbors": 1,
+      "response_byte3": 199,
+      "STAT_SCHUBAB_EIN": 0
+    },
+    {
+      "flags": 127,
+      "neighbors": 127,
+      "response_byte3": 223,
+      "STAT_SCHUBAB_EIN": 0
+    },
+    {
+      "flags": 127,
+      "neighbors": 255,
+      "response_byte3": 223,
+      "STAT_SCHUBAB_EIN": 0
+    },
+    {
+      "flags": 128,
+      "neighbors": 0,
+      "response_byte3": 32,
+      "STAT_SCHUBAB_EIN": 1
+    },
+    {
+      "flags": 128,
+      "neighbors": 1,
+      "response_byte3": 231,
+      "STAT_SCHUBAB_EIN": 1
+    },
+    {
+      "flags": 128,
+      "neighbors": 127,
+      "response_byte3": 255,
+      "STAT_SCHUBAB_EIN": 1
+    },
+    {
+      "flags": 128,
+      "neighbors": 255,
+      "response_byte3": 255,
+      "STAT_SCHUBAB_EIN": 1
+    },
+    {
+      "flags": 255,
+      "neighbors": 0,
+      "response_byte3": 32,
+      "STAT_SCHUBAB_EIN": 1
+    },
+    {
+      "flags": 255,
+      "neighbors": 1,
+      "response_byte3": 231,
+      "STAT_SCHUBAB_EIN": 1
+    },
+    {
+      "flags": 255,
+      "neighbors": 127,
+      "response_byte3": 255,
+      "STAT_SCHUBAB_EIN": 1
+    },
+    {
+      "flags": 255,
+      "neighbors": 255,
+      "response_byte3": 255,
+      "STAT_SCHUBAB_EIN": 1
+    }
+  ],
+  "chain": "FF84E5.bit7 -> response byte3.bit5 -> S4[0]&0x20 -> S0[0xA] -> STAT_SCHUBAB_EIN",
+  "limits": [
+    "Original full24830 digital-response builder; final serial TX substituted if invoked.",
+    "PRG mapping inspected from parsed bytecode and tables, not executed by an EDIABAS VM.",
+    "Diagnostic label means overrun fuel cut; software state is not proof of physical injector output."
+  ]
+}

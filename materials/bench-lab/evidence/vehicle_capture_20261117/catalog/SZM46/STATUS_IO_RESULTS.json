@@ -1,0 +1,435 @@
+{
+  "time": "2026-11-17T16:15:35.673302",
+  "ecu": "SZM46",
+  "job": "_RESULTS",
+  "arguments": "STATUS_IO",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.172,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "szm46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "27"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "SZM46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TASTE_SITZHEIZUNG_LINKS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Taste Sitzheizung links"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TASTE_SITZHEIZUNG_RECHTS_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Taste Sitzheizung rechts"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TASTE_SONNENROLLO_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Taste Sonnenrollo"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TASTE_SURROUND_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Taste SURROUND"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LED_SURROUND_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "LED SURROUND"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FUNKTION_SURROUND_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Funktion SURROUND"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME_R_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Status Klemme R"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME_15_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Status Klemme 15"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME_50_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Status Klemme 50"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME_30_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Spannung Klemme 30"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME_30_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Volt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SONNENROLLO_AUF"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Sonnenrollo Verstellung nach oben aktiv"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SONNENROLLO_AB"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Sonnenrollo Verstellung nach unten aktiv"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TIST_SITZHEIZUNG_LINKS_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Isttemperatur Sitzheizung links"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TIST_SITZHEIZUNG_LINKS_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad C"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TIST_SITZHEIZUNG_RECHTS_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Isttemperatur Sitzheizung rechts"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TIST_SITZHEIZUNG_RECHTS_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Grad C"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LEISTUNG_SITZHEIZUNG_LINKS_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Heizleistung Sitzheizung links"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LEISTUNG_SITZHEIZUNG_LINKS_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "%"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LEISTUNG_SITZHEIZUNG_RECHTS_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Heizleistung Sitzheizung rechts"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LEISTUNG_SITZHEIZUNG_RECHTS_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "%"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MOTORSTROM_SONNENROLLO_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Motorstrom Sonnenrollo"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MOTORSTROM_SONNENROLLO_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Ampere"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SITZHEIZUNG_LINKS_STUFE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Sitzheizungsstufe links"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SITZHEIZUNG_RECHTS_STUFE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Sitzheizungsstufe rechts"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "TELEGRAMM"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "time": "2026-11-17T19:00:04.788598",
+  "ecu": "KOMBI46",
+  "job": "_RESULTS",
+  "arguments": "STATUS_TOENS_SG",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.313,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\cluster_live_190000\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "kombi46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "37"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "KOMBI46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_LOW_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "gemessene TOENS-Signal-Lowzeit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_LOW_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "ms"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_HIGH_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "gemessene TOENS-Signal-Highzeit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_HIGH_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "ms"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_STATUS_FLAG_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Status Flags"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_STATUS_FLAG_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "--"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DELAY_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Startverzoegerung abgelaufen"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_OELKALT_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "kaltes Oel erkannt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_OELWARM_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "warmes Oel erkannt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FKWREADY_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "orient. Messung abgelaufen"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FIRSTAML_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "erster, vorgezogener Mittelwert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_IGNOREMW_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Messwertausblendung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_FUNKTION_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Funktionsanz. im TOENS-Takt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_IMP_COUNTER_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Messwertzaehler fuer Kurzzeit-Mittelwert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_IMP_COUNTER_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "--"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MITTEL_LANG_COUNT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Messwertzaehler fuer Langzeit-Mittelwert"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_MITTEL_LANG_COUNT_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "--"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DREHZAHL_MITTEL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Mittelwert der Motordrehzahl"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DREHZAHL_MITTEL_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1/min"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_HIGH_MITTEL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Kurzzeitmittelwert der TOENS-Heizzeit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_HIGH_MITTEL_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "ms"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_NIVEAU_MITTEL_1_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Kurzzeitmittelwert des Oelniveaus"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NK_TOG_N_MITTEL_1_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Kurzzeitmittelwert des Oelniveaus auf 1/10 genau"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_NIVEAU_MITTEL_1_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "mm"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_NIVEAU_MITTEL_KORR_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "drehzahlkorregierter Kurzzeitmittelwert des Oelniveaus"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NK_TOG_N_MITTEL_KORR_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "drehzahlkorregierter Kurzzeitmittelwert des Oelniveaus auf 1/10 genau"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_NIVEAU_MITTEL_KORR_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "mm"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_NIVEAU_MITTEL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Langzeitmittelwert des Oelniveaus"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NK_TOG_N_MITTEL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Langzeitmittelwert des Oelniveaus auf 1/10 genau"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOG_NIVEAU_MITTEL_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "mm"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOGINFO_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "TOGINFO Flags"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TOGINFO_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "--"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WARNUNGH_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Warnung Oelverlust"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WARNUNGL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Warnung Oelverbrauch"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_NOSIGNAL_EIN"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Kein Sensorsignal"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    }
+  ]
+}

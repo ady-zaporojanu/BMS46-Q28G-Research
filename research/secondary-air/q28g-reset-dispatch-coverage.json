@@ -1,0 +1,136 @@
+{
+  "native_result": "q28g-reset-dispatch-native.json",
+  "native_result_sha256": "212faa45fb223ace49be800e51ace56996837f82ea4ce8812cc224307d096a2e",
+  "coverage": [
+    {
+      "function": "0001b7d6",
+      "instructions": 63,
+      "executed": 63,
+      "missing": []
+    },
+    {
+      "function": "0001b636",
+      "instructions": 38,
+      "executed": 38,
+      "missing": []
+    },
+    {
+      "function": "0001bc48",
+      "instructions": 60,
+      "executed": 60,
+      "missing": []
+    },
+    {
+      "function": "0001b8d4",
+      "instructions": 55,
+      "executed": 49,
+      "missing": [
+        "0001b942",
+        "0001b946",
+        "0001b948",
+        "0001b974",
+        "0001b978",
+        "0001b97a"
+      ]
+    },
+    {
+      "function": "00018674",
+      "instructions": 18,
+      "executed": 18,
+      "missing": []
+    },
+    {
+      "function": "0001b6c8",
+      "instructions": 63,
+      "executed": 63,
+      "missing": []
+    },
+    {
+      "function": "0001a7ee",
+      "instructions": 13,
+      "executed": 13,
+      "missing": []
+    },
+    {
+      "function": "0001a6e8",
+      "instructions": 38,
+      "executed": 38,
+      "missing": []
+    },
+    {
+      "function": "0001b8b2",
+      "instructions": 7,
+      "executed": 7,
+      "missing": []
+    },
+    {
+      "function": "0002c336",
+      "instructions": 70,
+      "executed": 9,
+      "missing": [
+        "0002c35a",
+        "0002c35e",
+        "0002c362",
+        "0002c366",
+        "0002c36a",
+        "0002c370",
+        "0002c376",
+        "0002c378",
+        "0002c37a",
+        "0002c37c",
+        "0002c37e",
+        "0002c384",
+        "0002c386",
+        "0002c388",
+        "0002c38a",
+        "0002c390",
+        "0002c392",
+        "0002c394",
+        "0002c396",
+        "0002c398",
+        "0002c39a",
+        "0002c3a0",
+        "0002c3a2",
+        "0002c3a6",
+        "0002c3a8",
+        "0002c3ac",
+        "0002c3ae",
+        "0002c3b4",
+        "0002c3ba",
+        "0002c3bc",
+        "0002c3be",
+        "0002c3c0",
+        "0002c3c2",
+        "0002c3c4",
+        "0002c3ca",
+        "0002c3d0",
+        "0002c3d2",
+        "0002c3d4",
+        "0002c3d6",
+        "0002c3d8",
+        "0002c3da",
+        "0002c3dc",
+        "0002c3e2",
+        "0002c3e4",
+        "0002c3e6",
+        "0002c3ea",
+        "0002c3ec",
+        "0002c3ee",
+        "0002c3f4",
+        "0002c3f6",
+        "0002c3f8",
+        "0002c3fa",
+        "0002c3fc",
+        "0002c3fe",
+        "0002c400",
+        "0002c402",
+        "0002c404",
+        "0002c406",
+        "0002c408",
+        "0002c40a",
+        "0002c40c"
+      ]
+    }
+  ],
+  "scope": "Complete1B7D6 dispatcher,1B636 watchdog and1BC48 recovery with real callees and modeled TPU completion. Other reset callers, full10C26, interrupts and physical sensor timing remain unverified; no-completion control included."
+}

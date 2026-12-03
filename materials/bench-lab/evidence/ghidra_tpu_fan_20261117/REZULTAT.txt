@@ -1,0 +1,86 @@
+GHIDRA Q28G - CANAL TPU12 SI CONTROL VENTILATOR, 17.11.2026
+
+PROIECT ACTUALIZAT
+D:\BMW Lab\evidence\ghidra_tpu_fan_20261117\project\Q28G_CPU32_Research.gpr
+Contine adnotarile precedente de diagnoza plus 11 comentarii noi.
+Deschide proiectul in Ghidra 12.1.2, apoi Q28G_MC68020.bin.
+Numele programului este istoric; procesorul selectat este CPU32_STATUS_V2.
+
+CONCLUZII VERIFICATE PE CODUL NATIV
+1. Rutina 18F06 configureaza canalul TPU12:
+   prioritate 0 -> parametrii +0/+2=0, +4/+6=1136 -> functie B -> HSQR0 ->
+   cerere HSR2 -> prioritate3 -> intrerupere canal dezactivata.
+   Au fost executate instructiunile originale si subrutinele reale, cu 64 de stari
+   initiale diferite ale registrelor. Campurile celorlalte canale au ramas pastrate.
+   HSR2 este cerut la prioritate0; helperul nu asteapta terminarea lui.
+   In emulator ramane pending. Pe hardware, TPU il poate prelua asincron.
+
+2. Rutina 23EF2 scrie parametrul FFFFC4:
+   daca poarta FF8A40.bit0 este oprita: comanda afisata=0, parametru=1136;
+   altfel, pentru c=0: parametru=1136;
+   pentru c nenul: parametru=floor(1136*(255-c)/256).
+   Controlul de diagnoza FF885A.bit1 selecteaza FF8817 cu prioritate fata de
+   cererea normala si de suprimarea FF84A2. Fara override, FF8817 este sters.
+   Au trecut 2048 combinatii: toate valorile brute, poarta, suprimare si override.
+   Acesta este parametrul scris de CPU; sensul electric nu a fost demonstrat.
+
+3. Constanta ROM85D4 este 1D, deci bit3 este SETAT in imaginea canonica.
+   In consecinta, aceasta configuratie sare peste decrementarea celor doua contoare
+   FF8810/FF8811. Alte 768 cazuri confirma ocolirea, nu executia ramurii alternative.
+   Nu exista justificare pentru atribuirea unei durate in milisecunde acestor contoare.
+
+4. FFFFC6 este initializat cu1136, dar nu este o constanta globala:
+   alta rutina, 2FC20, sterge atat FFFFC4, cat si FFFFC6.
+   Run_EFAN nu modifica FFFFC6 in cazurile testate.
+
+5. TPUMCR este initializat din ROM14AB0 cu4A05.
+   Interpretat conform MC68336: STOP0, TCR1P2, TCR2P1, EMU0, T2CG1, PSCK0, IARB5.
+   Rezulta TCR1=fsys/128 pentru aceasta configuratie. Acest raport nu stabileste
+   frecventa ventilatorului: lipsesc identificarea microcodului, alegerea bazei
+   temporale a functiei si confirmarea frecventei sistemului in configuratia reala.
+
+DE CE NU ETICHETAM INCA PARAMETRUL DREPT PWMHI/PERIOD
+Codul functiei selectate este B. Manualul MC68336, tabelul11-3, atribuie B functiei
+PMA/PMM pentru masca A si UART pentru masca G; PWM simplu din masca A are cod9.
+Prin urmare, layoutul PWM standard nu poate fi transferat automat acestui canal.
+Un set personalizat de functii este o ipoteza plauzibila, nu o masca identificata.
+EMU0 din initializare indica operare normala conform manualului; nu este o citire
+a registrului de pe ECU si nu demonstreaza identitatea exacta a cipului fotografiat.
+Sursa locala: datasheet MC68336_376_manual.pdf, paginile PDF250,391,392.
+Sursa oficiala verificata online:
+https://www.nxp.com/docs/en/user-guide/MC68336376UM11.pdf
+https://www.nxp.com/docs/en/user-guide/MC68336376UM.pdf
+
+LEGATURA CU DIAGNOZA, PASTRATA DIN ETAPA PRECEDENTA
+FF8818 este c, octetul trimis in raspunsul0B03 la pozitia46.
+DS1 afiseaza c*0.39062 [%]. Aceasta scalare nu este identica cu parametrul TPU.
+Exemple (comanda / procent diagnoza / parametru TPU):
+  0   / 0          / 1136
+  1   / 0.39062    / 1127
+  29  / 11.32798   / 1002
+  228 / 89.06136   / 119
+  255 / 99.6081    / 0
+Valorile extreme din teste nu sunt comenzi trimise masinii. Domeniul acceptat
+de un job de actuator trebuie analizat separat de domeniul matematic al octetului.
+
+VALIDARE SI REPRODUCERE
+analyze_tpu_fan.py: 2880 cazuri, Unicorn2.1.4, instructiuni comune M68020/CPU32.
+Nu este o emulare completa CPU32, TPU sau ECU; MMIO este reprezentat ca memorie.
+Nu s-a simulat terminarea serviciilor TPU si nu s-a masurat un semnal electric.
+native_evidence.asm/json: instructiuni si octeti verificati fata de ROM canonical.
+clock_decode.json: decodarea campurilor TPUMCR si limitele interpretarii.
+fan_command_transfer.json: toate cele256 comenzi si cele doua reprezentari numerice.
+test_results.json: numarul cazurilor si limitele testelor.
+annotations.json: cele11 comentarii adaugate; marker BMWLAB_TPU_FAN_20261117.
+final_verification.json: verificarea salvarii, a pastrarii continutului vechi si a hashurilor.
+verify_project.py: reproducerea comparatiei cu baseline si proiectele anterioare.
+final/_Q28G_MC68020.bin/: exportul nativ dupa redeschiderea proiectului.
+
+CONTINUARE
+Trebuie identificata implementarea functiei TPU B pentru acest MCU sau verificat
+controlat semnalul pe banc, inainte de atribuirea unitatilor fizice/polaritatii.
+In paralel se pot continua offline producatorii cererii FF8804 si lantul de calcul
+al cererii normale; acestia nu necesita presupunerea unui layout PWM standard.
+
+Proiectul original si copia etapei precedente sunt pastrate. Nu s-au modificat
+firmware-ul, XDF sau aplicatiile de diagnoza. Nu s-au deschis porturi si nu s-a accesat ECU.

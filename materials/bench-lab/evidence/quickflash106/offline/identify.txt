@@ -1,0 +1,38 @@
+PROCESS id=30608 path=D:\BMW Lab\evidence\quickflash106\offline\BMS46 Quickflash.exe
+WINDOW name=BMS46 Quickflash v1.06 redacted@example.invalid fad8 class=WindowsForms10.Window.8.app.0.3e799b_r6_ad1 automation_id=Form1
+CONTROL type=ControlType.TabItem name=Read automation_id= enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Identify automation_id=button13 enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Back by small amount automation_id=SmallDecrement enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Forward by small amount automation_id=SmallIncrement enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Read Full automation_id=button3 enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Read Tune automation_id=button1 enabled=False offscreen=False
+CONTROL type=ControlType.TabItem name=Flash automation_id= enabled=False offscreen=False
+CONTROL type=ControlType.TabItem name=Diag automation_id= enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Minimize automation_id=Minimize enabled=True offscreen=False
+CONTROL type=ControlType.Button name=Maximize automation_id=Maximize enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Close automation_id=Close enabled=True offscreen=False
+Product is up to date
+g
+CLICK text=Identify automation_id=button13 enabled=True
+Identifying ECU...
+Write: 12-04-00-16
+Read: 12-2E-A0-31-34-33-30-39-34-30-36-31-30-30-41-37-36-30-33-34-39-39-30-30-31-30-32-31-33-35-31-30-46-30-30-30-30-30-30-33-34-30-37-34-37-97
+Write: 12-04-0D-1B
+Read: 12-4C-A0-01-45-9A-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-FF-00-80-10-01-44-B0-01-45-9C-00-3F-E6-03-FC-B0-03-FD-60-01-45-9D-03-FD-20-00-3F-20-8D
+BMS46
+VIN: WBA00000000000003
+Firmware: 1430940
+
+CAPTURE_DONE
+WINDOW name=BMS46 Quickflash v1.06 redacted@example.invalid fad8H class=WindowsForms10.Window.8.app.0.3e799b_r6_ad1 automation_id=Form1
+CONTROL type=ControlType.TabItem name=Read automation_id= enabled=True offscreen=False
+CONTROL type=ControlType.Button name=Identify automation_id=button13 enabled=True offscreen=False
+CONTROL type=ControlType.Button name=Back by small amount automation_id=SmallDecrement enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Forward by small amount automation_id=SmallIncrement enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Read Full automation_id=button3 enabled=True offscreen=False
+CONTROL type=ControlType.Button name=Read Tune automation_id=button1 enabled=True offscreen=False
+CONTROL type=ControlType.TabItem name=Flash automation_id= enabled=True offscreen=False
+CONTROL type=ControlType.TabItem name=Diag automation_id= enabled=True offscreen=False
+CONTROL type=ControlType.Button name=Minimize automation_id=Minimize enabled=True offscreen=False
+CONTROL type=ControlType.Button name=Maximize automation_id=Maximize enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Close automation_id=Close enabled=True offscreen=False

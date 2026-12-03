@@ -1,0 +1,102 @@
+[
+  {
+    "source": "C:\\EDIABAS\\ECU\\ZKE5.PRG",
+    "copy": "references/ecu/ZKE5.PRG",
+    "sha256": "6572a20805d2dd1c07d8b367fedff62109cdfbe438f2c98610cd572701118e94"
+  },
+  {
+    "source": "C:\\EDIABAS\\ECU\\BMS46DS1.PRG",
+    "copy": "references/ecu/BMS46DS1.PRG",
+    "sha256": "fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990"
+  },
+  {
+    "source": "C:\\EDIABAS\\ECU\\KOMBI46.PRG",
+    "copy": "references/ecu/KOMBI46.PRG",
+    "sha256": "72c3e4743cb3b3eda9ab24d4a9cca79a4ff175a5b317438e49137eb0b923e5bf"
+  },
+  {
+    "source": "C:\\EDIABAS\\ECU\\LSZ.PRG",
+    "copy": "references/ecu/LSZ.PRG",
+    "sha256": "19ba5af03303276ba29d2ccc41b1424875a5821d75c2348aff03eea0b2623ce5"
+  },
+  {
+    "source": "C:\\EDIABAS\\ECU\\EWS3.PRG",
+    "copy": "references/ecu/EWS3.PRG",
+    "sha256": "177b880f5967b74aa3393ab83c33b9716eff096e9d4fd610dad32d472615ab26"
+  },
+  {
+    "source": "C:\\EDIABAS\\ECU\\MRS3.PRG",
+    "copy": "references/ecu/MRS3.PRG",
+    "sha256": "8f378caa58a60d17d48a54fe1b6465cd8204029285dd0643ee89e27a9d7aec43"
+  },
+  {
+    "source": "C:\\EDIABAS\\ECU\\IHKA46.PRG",
+    "copy": "references/ecu/IHKA46.PRG",
+    "sha256": "48d9be03388cb9541aa7c09133d21364a85c78012a624686d913723b31b7271f"
+  },
+  {
+    "source": "C:\\EDIABAS\\ECU\\ASCMK20.PRG",
+    "copy": "references/ecu/ASCMK20.PRG",
+    "sha256": "456abc1cb1a1726ff584375b70318a9ab5dae6925ccba00d85663b35c8c439c7"
+  },
+  {
+    "source": "C:\\EDIABAS\\ECU\\SHD46.PRG",
+    "copy": "references/ecu/SHD46.PRG",
+    "sha256": "2342ff1475a22e26b687ca7b411aa2b962219bbb23075bdcd17f5a1c785b98e4"
+  },
+  {
+    "source": "C:\\EDIABAS\\ECU\\SZM46.PRG",
+    "copy": "references/ecu/SZM46.PRG",
+    "sha256": "f6ecd46674ea4e8e63b871b5f22b33ca0fb21d4d99857b18c06af350ce950bc0"
+  },
+  {
+    "source": "C:\\NCSEXPER\\DATEN\\E46\\MRS3.C31",
+    "copy": "references/daten/E46/MRS3.C31",
+    "sha256": "c0617222e674003031d9095efb720425d78215c16b2550af07defd8a739dbec1"
+  },
+  {
+    "source": "C:\\NCSEXPER\\DATEN\\E46\\MK20E_I.C04",
+    "copy": "references/daten/E46/MK20E_I.C04",
+    "sha256": "b4b8ef10b33b0e78d66597ab9ffdcc86c76224c04f439009e3d28775079b4169"
+  },
+  {
+    "source": "C:\\NCSEXPER\\DATEN\\E46\\EWS.C81",
+    "copy": "references/daten/E46/EWS.C81",
+    "sha256": "fad284688f55f8866ee3fac5b0b477dce77b90c776744eb0a299ab06b35d50ec"
+  },
+  {
+    "source": "C:\\NCSEXPER\\DATEN\\E46\\GM5.C01",
+    "copy": "references/daten/E46/GM5.C01",
+    "sha256": "970d59da2ca9d5fdb5f52ec0cfe8a323c82836144fe8e75b1954a6cc5d0a8b8c"
+  },
+  {
+    "source": "C:\\NCSEXPER\\DATEN\\E46\\IHK_E46.C03",
+    "copy": "references/daten/E46/IHK_E46.C03",
+    "sha256": "15c5e4877685bcaefdca133ea75719b8be8bad50e906a39b033c6479247f8e00"
+  },
+  {
+    "source": "C:\\NCSEXPER\\DATEN\\E46\\KMB_E46.C04",
+    "copy": "references/daten/E46/KMB_E46.C04",
+    "sha256": "efc4cdff5bb2f95b484bc2c27c626847c303d2f572ba48c33e44d76ba8f2d40d"
+  },
+  {
+    "source": "C:\\NCSEXPER\\DATEN\\E46\\LSZ.C28",
+    "copy": "references/daten/E46/LSZ.C28",
+    "sha256": "7ee10e034198e5672f437084c3fea8d12ddbae1dca44285e9df47e3fe190b7a6"
+  },
+  {
+    "source": "C:\\NCSEXPER\\DATEN\\E46\\SHD.C01",
+    "copy": "references/daten/E46/SHD.C01",
+    "sha256": "1b9aa8677850a3ca94c798f7a17f173ee4d1fb59d24f1398bbbfce8c9900aaff"
+  },
+  {
+    "source": "C:\\EDIABAS\\Api\\WIN64\\Api.h",
+    "copy": "references/api_headers/Api.h",
+    "sha256": "c62eae99ab913f11c78be02c4ae62ef31fa9ae92e7c8865c49b3df83126a4dcb"
+  },
+  {
+    "source": "C:\\EDIABAS\\Api\\WIN64\\Apidll.h",
+    "copy": "references/api_headers/Apidll.h",
+    "sha256": "7f644d8ab3d631cf85990d9838c25c0ad2a684614519aac4fa0519577a2b1e47"
+  }
+]

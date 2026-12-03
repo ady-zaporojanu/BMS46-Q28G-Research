@@ -1,0 +1,35 @@
+{
+  "purpose": "Analysis only: union of valid RX from two sessions; no BIN saved; does not replace a completed Full read",
+  "covered_bytes": 211136,
+  "sources": [
+    {
+      "source": "evidence/full_read/quickflash106_live/proxy.log",
+      "added_bytes": 211040
+    },
+    {
+      "source": "logs/identify_20261115_131931_770_56b0d6.log",
+      "added_bytes": 96
+    }
+  ],
+  "overlap_differences": [],
+  "checksums": [
+    {
+      "region": "boot",
+      "stored": "3B15",
+      "computed": "3B15",
+      "valid": true
+    },
+    {
+      "region": "program",
+      "stored": "8294",
+      "computed": "8294",
+      "valid": true
+    },
+    {
+      "region": "calibration",
+      "stored": "E868",
+      "computed": "E868",
+      "valid": true
+    }
+  ]
+}

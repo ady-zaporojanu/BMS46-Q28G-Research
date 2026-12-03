@@ -1,0 +1,4 @@
+2026-11-15T12:48:27.6080588Z Serial=DEMO0002; count=1; same process PID=17624; application_sha256=4bb2c047329e261920014386c41cca42af1ebf97f60a5997e163eea4f3cf0bac
+2026-11-15T12:48:27.6080588Z START run=1
+2026-11-15T12:49:29.5044402Z PASS run=1; seconds=61,8647518; retries=0; log=D:\BMW Lab\logs\identify_20261115_124827_612_d813a0.log
+2026-11-15T12:49:29.5044402Z COMPLETE; all ports closed by application after each read.

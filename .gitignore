@@ -31,3 +31,8 @@ MANIFEST.sha256
 # Explicitly published research inputs (all validated against a manifest).
 !materials/library/firmware/*.bin
 !materials/ghidra/*.gzf
+
+# Reviewed public bench derivatives; compiled programs remain ignored.
+!materials/bench-lab/tests/fixtures/**/*.bin
+!materials/bench-lab/tests/fixtures/*.bin
+!materials/bench-lab/**/*.log

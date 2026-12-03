@@ -1,0 +1,241 @@
+{
+  "time": "2026-11-17T19:05:55.591612",
+  "ecu": "KOMBI46",
+  "job": "_ARGUMENTS",
+  "arguments": "STEUERN_LEUCHTE",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.172,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\cluster_lamp_190555\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "kombi46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "4"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_ARGUMENTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "KOMBI46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "ARG": {
+        "type": 6,
+        "value": "BYTE1"
+      },
+      "ARGTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "ARGCOMMENT0": {
+        "type": 6,
+        "value": "Belegung 1. Datenbytes: (0-0xFF)"
+      },
+      "ARGCOMMENT1": {
+        "type": 6,
+        "value": "Bit0: RDKS Rot"
+      },
+      "ARGCOMMENT2": {
+        "type": 6,
+        "value": "Bit1: RDKS Gelb"
+      },
+      "ARGCOMMENT3": {
+        "type": 6,
+        "value": "Bit2: Gas"
+      },
+      "ARGCOMMENT4": {
+        "type": 6,
+        "value": "Bit3: Bremsbelag"
+      },
+      "ARGCOMMENT5": {
+        "type": 6,
+        "value": "Bit4: Tankverschluss"
+      },
+      "ARGCOMMENT6": {
+        "type": 6,
+        "value": "Bit5: Allgem Bremsleuchte"
+      },
+      "ARGCOMMENT7": {
+        "type": 6,
+        "value": "Bit6: frei"
+      },
+      "ARGCOMMENT8": {
+        "type": 6,
+        "value": "Bit7: frei"
+      }
+    },
+    {
+      "ARG": {
+        "type": 6,
+        "value": "BYTE2"
+      },
+      "ARGTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "ARGCOMMENT0": {
+        "type": 6,
+        "value": "Belegung 2. Datenbytes: (0-0xFF)"
+      },
+      "ARGCOMMENT1": {
+        "type": 6,
+        "value": "Bit0: CC-Kontur"
+      },
+      "ARGCOMMENT2": {
+        "type": 6,
+        "value": "Bit1: CC-Tuer vorn rechts"
+      },
+      "ARGCOMMENT3": {
+        "type": 6,
+        "value": "Bit2: CC-Tuer vorn links"
+      },
+      "ARGCOMMENT4": {
+        "type": 6,
+        "value": "Bit3: CC-Tuer hinten rechts"
+      },
+      "ARGCOMMENT5": {
+        "type": 6,
+        "value": "Bit4: CC-Tuer hinten links"
+      },
+      "ARGCOMMENT6": {
+        "type": 6,
+        "value": "Bit5: CC-Heckklappe"
+      },
+      "ARGCOMMENT7": {
+        "type": 6,
+        "value": "Bit6: CC-Abblendlicht links"
+      },
+      "ARGCOMMENT8": {
+        "type": 6,
+        "value": "Bit7: CC-Abblendlicht rechts"
+      }
+    },
+    {
+      "ARG": {
+        "type": 6,
+        "value": "BYTE3"
+      },
+      "ARGTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "ARGCOMMENT0": {
+        "type": 6,
+        "value": "Belegung 3. Datenbytes: (0-0xFF)"
+      },
+      "ARGCOMMENT1": {
+        "type": 6,
+        "value": "Bit0: Kuehlmittelstand"
+      },
+      "ARGCOMMENT2": {
+        "type": 6,
+        "value": "Bit1: Check Engine CARB"
+      },
+      "ARGCOMMENT3": {
+        "type": 6,
+        "value": "Bit2: ASC"
+      },
+      "ARGCOMMENT4": {
+        "type": 6,
+        "value": "Bit3: Tempomat"
+      },
+      "ARGCOMMENT5": {
+        "type": 6,
+        "value": "Bit4: Nebelscheinwerfer"
+      },
+      "ARGCOMMENT6": {
+        "type": 6,
+        "value": "Bit5: CC-Ruecklicht links"
+      },
+      "ARGCOMMENT7": {
+        "type": 6,
+        "value": "Bit6: CC-Ruecklicht rechts"
+      },
+      "ARGCOMMENT8": {
+        "type": 6,
+        "value": "Bit7: Waschwasser"
+      }
+    },
+    {
+      "ARG": {
+        "type": 6,
+        "value": "BYTE4"
+      },
+      "ARGTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "ARGCOMMENT0": {
+        "type": 6,
+        "value": "Belegung 4. Datenbytes: (0-0xFF)"
+      },
+      "ARGCOMMENT1": {
+        "type": 6,
+        "value": "Bit0: Tankreserve"
+      },
+      "ARGCOMMENT2": {
+        "type": 6,
+        "value": "Bit1: Kuehlmitteluebertemperatur"
+      },
+      "ARGCOMMENT3": {
+        "type": 6,
+        "value": "Bit2: Gurtwarnung"
+      },
+      "ARGCOMMENT4": {
+        "type": 6,
+        "value": "Bit3: Oeldruck Rot"
+      },
+      "ARGCOMMENT5": {
+        "type": 6,
+        "value": "Bit4: Oeldruck Gelb"
+      },
+      "ARGCOMMENT6": {
+        "type": 6,
+        "value": "Bit5: Ladekontrolle"
+      },
+      "ARGCOMMENT7": {
+        "type": 6,
+        "value": "Bit6: DDE Vorgluehen"
+      },
+      "ARGCOMMENT8": {
+        "type": 6,
+        "value": "Bit7: Reserve1"
+      }
+    }
+  ]
+}

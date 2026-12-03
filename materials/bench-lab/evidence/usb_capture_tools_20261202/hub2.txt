@@ -1,0 +1,96 @@
+arg {number=0}{call=--snaplen}{display=Snapshot length}{tooltip=Snapshot length}{type=unsigned}{default=65535}
+arg {number=1}{call=--bufferlen}{display=Capture buffer length}{tooltip=USBPcap kernel-mode capture buffer length in bytes}{type=integer}{range=0,134217728}{default=1048576}
+arg {number=2}{call=--capture-from-all-devices}{display=Capture from all devices connected}{tooltip=Capture from all devices connected despite other options}{type=boolflag}{default=true}
+arg {number=3}{call=--capture-from-new-devices}{display=Capture from newly connected devices}{tooltip=Automatically start capture on all newly connected devices}{type=boolflag}{default=true}
+arg {number=4}{call=--inject-descriptors}{display=Inject already connected devices descriptors into capture data}{type=boolflag}{default=true}
+arg {number=99}{call=--devices}{display=Attached USB Devices}{tooltip=Select individual devices to capture from}{type=multicheck}
+value {arg=99}{value=1}{display=[1] USB Input Device}{enabled=true}
+value {arg=99}{value=1_1}{display=HID-compliant mouse}{enabled=false}{parent=1}
+value {arg=99}{value=2}{display=[2] USB Serial Converter}{enabled=true}
+value {arg=99}{value=2_1}{display=USB Serial Port (COM1)}{enabled=false}{parent=2}
+value {arg=99}{value=3}{display=[3] USB Composite Device}{enabled=true}
+value {arg=99}{value=3_1}{display=K66}{enabled=false}{parent=3}
+value {arg=99}{value=3_2}{display=Speakers (K66)}{enabled=false}{parent=3_1}
+value {arg=99}{value=3_3}{display=Microphone (K66)}{enabled=false}{parent=3_1}
+value {arg=99}{value=3_4}{display=USB Input Device}{enabled=false}{parent=3}
+value {arg=99}{value=3_5}{display=HID-compliant vendor-defined device}{enabled=false}{parent=3_4}
+value {arg=99}{value=3_6}{display=HID-compliant consumer control device}{enabled=false}{parent=3_4}
+value {arg=99}{value=4}{display=[4] USB Composite Device}{enabled=true}
+value {arg=99}{value=4_1}{display=Dell ControlVault w/ Fingerprint Touch Sensor}{enabled=false}{parent=4}
+value {arg=99}{value=4_2}{display=Control Vault w/ Fingerprint Touch Sensor}{enabled=false}{parent=4_1}
+value {arg=99}{value=4_3}{display=Microsoft Usbccid Smartcard Reader (WUDF)}{enabled=false}{parent=4}
+value {arg=99}{value=4_4}{display=Smart card filter driver}{enabled=false}{parent=4_3}
+value {arg=99}{value=4_5}{display=Microsoft Usbccid Smartcard Reader (WUDF)}{enabled=false}{parent=4}
+value {arg=99}{value=4_6}{display=Smart card filter driver}{enabled=false}{parent=4_5}
+value {arg=99}{value=4_7}{display=NFC USB Bus Driver}{enabled=false}{parent=4}
+value {arg=99}{value=4_8}{display=NFC Proximity Provider}{enabled=false}{parent=4_7}
+value {arg=99}{value=5}{display=[5] USB Composite Device}{enabled=true}
+value {arg=99}{value=5_1}{display=Integrated Webcam}{enabled=false}{parent=5}
+value {arg=99}{value=5_2}{display=Integrated Webcam}{enabled=false}{parent=5}
+value {arg=99}{value=6}{display=[6] Intel(R) Wireless Bluetooth(R)}{enabled=true}
+value {arg=99}{value=6_1}{display=Bluetooth Device (RFCOMM Protocol TDI)}{enabled=false}{parent=6}
+value {arg=99}{value=6_2}{display=Standard Serial over Bluetooth link (COM5)}{enabled=false}{parent=6_1}
+value {arg=99}{value=6_3}{display=Standard Serial over Bluetooth link (COM8)}{enabled=false}{parent=6_1}
+value {arg=99}{value=6_4}{display=Standard Serial over Bluetooth link (COM7)}{enabled=false}{parent=6_1}
+value {arg=99}{value=6_5}{display=Standard Serial over Bluetooth link (COM6)}{enabled=false}{parent=6_1}
+value {arg=99}{value=6_6}{display=Microsoft Bluetooth Enumerator}{enabled=false}{parent=6}
+value {arg=99}{value=6_7}{display=Wireless iAP}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_8}{display=Bluetooth Peripheral Device}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_9}{display=Service Discovery Service}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_10}{display=Object Push Service}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_11}{display=HONOR 90 A2DP SNK}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_12}{display=Headset Audio Gateway Service}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_13}{display=Personal Area Network Service}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_14}{display=Personal Area Network NAP Service}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_15}{display=HONOR 90 Hands-Free HF}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_16}{display=HONOR 90 Hands-Free HF Audio}{enabled=false}{parent=6_15}
+value {arg=99}{value=6_17}{display=Phonebook Access Pse Service}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_18}{display=SMS/MMS}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_19}{display=Bluetooth Peripheral Device}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_20}{display=Bluetooth Peripheral Device}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_21}{display=Bluetooth Peripheral Device}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_22}{display=Bluetooth Peripheral Device}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_23}{display=Bluetooth Peripheral Device}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_24}{display=Bluetooth Peripheral Device}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_25}{display=Bluetooth Peripheral Device}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_26}{display=AAP Server}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_27}{display=BrManagerInsecure}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_28}{display=NearbyPcServerSocket}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_29}{display=OBDII}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_30}{display=Tellur Receiver}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_31}{display=Powerbeats³}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_32}{display=HONOR 90}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_33}{display=Tellur Receiver}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_34}{display=Powerbeats³}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_35}{display=Tellur Receiver Avrcp Transport}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_36}{display=Powerbeats³ Avrcp Transport}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_37}{display=HONOR 90 Avrcp Transport}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_38}{display=Tellur Receiver Avrcp Transport}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_39}{display=Powerbeats³ Avrcp Transport}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_40}{display=HONOR 90 Avrcp Transport}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_41}{display=Tellur Receiver Hands-Free AG}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_42}{display=Tellur Receiver Hands-Free}{enabled=false}{parent=6_41}
+value {arg=99}{value=6_43}{display=Powerbeats³ Hands-Free AG}{enabled=false}{parent=6_6}
+value {arg=99}{value=6_44}{display=Powerbeats³ Hands-Free}{enabled=false}{parent=6_43}
+value {arg=99}{value=6_45}{display=Bluetooth Device (Personal Area Network)}{enabled=false}{parent=6}
+value {arg=99}{value=6_46}{display=Microsoft Bluetooth LE Enumerator}{enabled=false}{parent=6}
+value {arg=99}{value=6_47}{display=OBDII}{enabled=false}{parent=6_46}
+value {arg=99}{value=6_48}{display=Generic Access Profile}{enabled=false}{parent=6_47}
+value {arg=99}{value=6_49}{display=Generic Attribute Profile}{enabled=false}{parent=6_47}
+value {arg=99}{value=6_50}{display=Bluetooth LE Generic Attribute Service}{enabled=false}{parent=6_47}
+value {arg=99}{value=6_51}{display=Xbox Wireless Controller}{enabled=false}{parent=6_46}
+value {arg=99}{value=6_52}{display=Generic Access Profile}{enabled=false}{parent=6_51}
+value {arg=99}{value=6_53}{display=Generic Attribute Profile}{enabled=false}{parent=6_51}
+value {arg=99}{value=6_54}{display=Device Information Service}{enabled=false}{parent=6_51}
+value {arg=99}{value=6_55}{display=Bluetooth LE Generic Attribute Service}{enabled=false}{parent=6_51}
+value {arg=99}{value=6_56}{display=Bluetooth LE XINPUT compatible input device}{enabled=false}{parent=6_51}
+value {arg=99}{value=6_57}{display=Bluetooth LE Generic Attribute Service}{enabled=false}{parent=6_51}
+value {arg=99}{value=6_58}{display=HONOR 90}{enabled=false}{parent=6_46}
+value {arg=99}{value=6_59}{display=Generic Attribute Profile}{enabled=false}{parent=6_58}
+value {arg=99}{value=6_60}{display=Generic Access Profile}{enabled=false}{parent=6_58}
+value {arg=99}{value=6_61}{display=Bluetooth LE Generic Attribute Service}{enabled=false}{parent=6_58}
+value {arg=99}{value=6_62}{display=Bluetooth LE Generic Attribute Service}{enabled=false}{parent=6_58}
+value {arg=99}{value=6_63}{display=Bluetooth LE Generic Attribute Service}{enabled=false}{parent=6_58}
+value {arg=99}{value=6_64}{display=Bluetooth LE Generic Attribute Service}{enabled=false}{parent=6_58}
+value {arg=99}{value=6_65}{display=Bluetooth LE Generic Attribute Service}{enabled=false}{parent=6_58}
+value {arg=99}{value=6_66}{display=Bluetooth LE Generic Attribute Service}{enabled=false}{parent=6_58}

@@ -1,0 +1,309 @@
+{
+  "time": "2026-11-17T16:15:27.995998",
+  "ecu": "LSZ",
+  "job": "_RESULTS",
+  "arguments": "FS_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.11,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "lsz"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "18"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "LSZ"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ORT_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerort"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ORT_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Nummer des Fehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART_ANZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "immer 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW_ANZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "immer 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART1_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerartnummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART1_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerarttext"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_HFK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Haeufigkeit des Einzelfehlers"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_HEX_CODE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hexdaten des Fehlers"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ZAHL_BLOCK_1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehler im Block 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ZAHL_BLOCK_2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehler im Block 2"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ZAHL_BLOCK_3"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehler im Block 3"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ZAHL_BLOCK_4"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehler im Block 4"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ZAHL_BLOCK_5"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehler im Block 5"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ZAHL_BLOCK_6"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehler im Block 6"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ZAHL_BLOCK_7"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehler im Block 7"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ZAHL_BLOCK_8"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehler im Block 8"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ZAHL"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Gesamtfehler der Bloecke 1 bis 3 (schwere Fehler)"
+      }
+    }
+  ]
+}

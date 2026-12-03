@@ -1,0 +1,13 @@
+{
+  "source": "OFFLINE SIMULATION ONLY",
+  "quickflash_sha256": "a675257fa47712f3eab191da13f061c44fe9d709dfbbe65a6934482ab5c0ede9",
+  "saved_sha256": "6aae117f48a47a0ac6247a54be1297b68e4db4bf244e37bd2e1d19ee5ca86323",
+  "bytes": 262144,
+  "requests": 2202,
+  "read_bytes": 211136,
+  "filled_bytes": 51008,
+  "both_saves_identical": true,
+  "saved_matches_reconstructed": true,
+  "first_trace_missing_packets": true,
+  "complete_plan_source": "second execution, no concurrent log reader"
+}

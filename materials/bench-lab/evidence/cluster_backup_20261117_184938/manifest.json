@@ -1,0 +1,127 @@
+[
+  {
+    "path": "capture_status.json",
+    "bytes": 340,
+    "sha256": "263e236453bb07a479896096ae122a8fbf3c440a1ed606fd8cd42d9c0a9caf39"
+  },
+  {
+    "path": "environment\\EDIABAS.INI",
+    "bytes": 26287,
+    "sha256": "11606dc5acc838b332a898f5dd8b23965ccf822c61e76642309d3bbd59ab7a98"
+  },
+  {
+    "path": "environment\\KOMBI46.PRG",
+    "bytes": 230206,
+    "sha256": "72c3e4743cb3b3eda9ab24d4a9cca79a4ff175a5b317438e49137eb0b923e5bf"
+  },
+  {
+    "path": "environment\\OBD.INI",
+    "bytes": 1012,
+    "sha256": "35f7faa2138b8775052475f1919d770f769986bd62860126937256e6240eb1df"
+  },
+  {
+    "path": "live\\CODIERDATEN_LESEN.json",
+    "bytes": 487,
+    "sha256": "80d9f3693fdc55afa4ba2277685cf7fa8cae610176b140c287268be2ee5660bf"
+  },
+  {
+    "path": "live\\DIAGNOSE_ENDE.json",
+    "bytes": 483,
+    "sha256": "b30ea394a61bc30ccdaabd052f3e50c9f02597eaabf7e83c8e787f88058b463e"
+  },
+  {
+    "path": "live\\FS_LESEN.json",
+    "bytes": 9125,
+    "sha256": "15520fe59e6a80588c658e3c593ed4e3c3399cf8e17a664ed7a8b37b9487024d"
+  },
+  {
+    "path": "live\\IDENT.json",
+    "bytes": 2154,
+    "sha256": "6b061064adcb1ae7ac2edc1edf7786bf4b43b7ed79cf7e8818d94f3978f5a31b"
+  },
+  {
+    "path": "metadata\\AIF_FG_NR_LESEN_ARGUMENTS.json",
+    "bytes": 1149,
+    "sha256": "2a10882850911f4bddbab45f0266d6f629e3ed3b132415220a0436f47edfa8e5"
+  },
+  {
+    "path": "metadata\\AIF_FG_NR_LESEN_JOBCOMMENTS.json",
+    "bytes": 1272,
+    "sha256": "4cf2ab3496bcdfcb2615dab22f8d52854e41e6c8df25d8391d4d2a1364bf8b1c"
+  },
+  {
+    "path": "metadata\\AIF_SIA_DATEN_LESEN_ARGUMENTS.json",
+    "bytes": 1153,
+    "sha256": "0709cb8a1e7c15c3d5545cc250e74f238cb663e2906cda25cac4713f65dded68"
+  },
+  {
+    "path": "metadata\\AIF_SIA_DATEN_LESEN_JOBCOMMENTS.json",
+    "bytes": 1279,
+    "sha256": "9527dcf133181a4715d748a5e5981cbb6a576afdce7c26ba6feb53bb3de2136e"
+  },
+  {
+    "path": "metadata\\CODIERDATEN_LESEN_ARGUMENTS.json",
+    "bytes": 1151,
+    "sha256": "5522e83d70bb04540c71b1d67940b2f46b2151317b5e38295a04f267d4667b45"
+  },
+  {
+    "path": "metadata\\CODIERDATEN_LESEN_JOBCOMMENTS.json",
+    "bytes": 1264,
+    "sha256": "8f25e01c7849c84f30321445eded07f104f5ff16425a827eacc09fdf9cb93e23"
+  },
+  {
+    "path": "metadata\\FS_LESEN_ARGUMENTS.json",
+    "bytes": 1142,
+    "sha256": "daff4192323f2534dc81b43102d73054efc18eaf67ef934df20135fad801aa3b"
+  },
+  {
+    "path": "metadata\\FS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1268,
+    "sha256": "072dfa7bdea8355ce3da5193e5530d54c8d1559a0a47164942260696e6837d31"
+  },
+  {
+    "path": "metadata\\KALIBRIERFAKTOR_VERBRAUCH_LESEN_ARGUMENTS.json",
+    "bytes": 1165,
+    "sha256": "011b45bb2e3fbbc7b2b90a870cecf31638f9176bafb81effcad24a1ff564c286"
+  },
+  {
+    "path": "metadata\\KALIBRIERFAKTOR_VERBRAUCH_LESEN_JOBCOMMENTS.json",
+    "bytes": 1310,
+    "sha256": "c424092f74edcee40ce2de32083318b70282b5bcf2d2bad264c7ed1b985b77a4"
+  },
+  {
+    "path": "metadata\\TACHO_ENDWERT_LESEN_ARGUMENTS.json",
+    "bytes": 1153,
+    "sha256": "5a203d274e69da9a9cb565d935f246c6fa01bf185833b65afb1adaa180cf6a9b"
+  },
+  {
+    "path": "metadata\\TACHO_ENDWERT_LESEN_JOBCOMMENTS.json",
+    "bytes": 1293,
+    "sha256": "c30ec6986aa6b2283a18233b1e66f173a56ccb0ac5cd573d99f665eb1536bba6"
+  },
+  {
+    "path": "metadata\\ZCS_LESEN_ARGUMENTS.json",
+    "bytes": 1143,
+    "sha256": "76f707afcfee3c4defc27526993df5d97c085265b335ec5a951cbff17ba9a39d"
+  },
+  {
+    "path": "metadata\\ZCS_LESEN_JOBCOMMENTS.json",
+    "bytes": 1275,
+    "sha256": "f53c25da3fe9c9ae281e1d58dc09c3ca1cd2868a76a3bfe5e1989bb0127c2e47"
+  },
+  {
+    "path": "retry\\IDENT.json",
+    "bytes": 475,
+    "sha256": "4fc954c7819b503dd08d5da6925dcde1e73b82b03c2c0bfd902ccbbd80609f59"
+  },
+  {
+    "path": "traces\\api.trc",
+    "bytes": 224448,
+    "sha256": "bf01238dfb9ca8790053f5a478203aae701430211bdcde7107d166763af17d59"
+  },
+  {
+    "path": "traces\\ifh.trc",
+    "bytes": 9321,
+    "sha256": "5ff38cd1cf1bff5df3132510f32438d52d379bd622aee919888f6583d7951113"
+  }
+]

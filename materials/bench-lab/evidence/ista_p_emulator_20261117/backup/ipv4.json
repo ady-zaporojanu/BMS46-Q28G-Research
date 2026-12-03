@@ -1,0 +1,47 @@
+[
+  {
+    "InterfaceAlias": "Bluetooth Network Connection",
+    "IPAddress": "169.254.214.210",
+    "PrefixLength": 16
+  },
+  {
+    "InterfaceAlias": "Ethernet 2",
+    "IPAddress": "192.168.56.1",
+    "PrefixLength": 24
+  },
+  {
+    "InterfaceAlias": "Radmin VPN",
+    "IPAddress": "26.37.74.233",
+    "PrefixLength": 8
+  },
+  {
+    "InterfaceAlias": "Local Area Connection* 10",
+    "IPAddress": "169.254.16.204",
+    "PrefixLength": 16
+  },
+  {
+    "InterfaceAlias": "Local Area Connection* 1",
+    "IPAddress": "169.254.191.200",
+    "PrefixLength": 16
+  },
+  {
+    "InterfaceAlias": "Ethernet",
+    "IPAddress": "192.168.1.5",
+    "PrefixLength": 24
+  },
+  {
+    "InterfaceAlias": "Wi-Fi",
+    "IPAddress": "169.254.19.9",
+    "PrefixLength": 16
+  },
+  {
+    "InterfaceAlias": "OpenVPN Data Channel Offload for Surfshark",
+    "IPAddress": "169.254.135.90",
+    "PrefixLength": 16
+  },
+  {
+    "InterfaceAlias": "Loopback Pseudo-Interface 1",
+    "IPAddress": "127.0.0.1",
+    "PrefixLength": 8
+  }
+]

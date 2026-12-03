@@ -1,0 +1,195 @@
+{
+  "time": "2026-11-17T16:16:24.463060",
+  "ecu": "MRS3",
+  "job": "STATUS_LESEN",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.188,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "mrs3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_LESEN"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "MRS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "STAT_SBE": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ZK0": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK1": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK2": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK3": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK4": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK5": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK6": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK7": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK8": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ZK9": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK10": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK11": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK12": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK13": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK14": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ZK15": {
+        "type": 2,
+        "value": "1"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "_TEL_ANTWORT": {
+        "type": 7,
+        "value": "a40ba0fffef0fffffffffe"
+      },
+      "STAT_SBE2_OOP": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_F_LEHNE_V": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SBE2_KIND": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_BF_LEHNE_V": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_F_LEHNE_NV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BF_LEHNE_NV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SACSL_FEHLER": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_SACSR_FEHLER": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_SBE_X_FEHLER": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_GURTSCHLOSS_F": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_GURTSCHLOSS_BF": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_F_LEHNE_MODUL_FEHLER": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_BF_LEHNE_MODUL_FEHLER": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_F_LEHNE_SYSTEM_FEHLER": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_BF_LEHNE_SYSTEM_FEHLER": {
+        "type": 2,
+        "value": "1"
+      }
+    }
+  ]
+}

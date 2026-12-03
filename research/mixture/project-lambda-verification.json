@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4623,
+  "new_notes": 16,
+  "renamed_function": {
+    "address": "0001D9CE",
+    "old": "get_Lambda",
+    "new": "Lambda_UpdateFrontClosedLoopController",
+    "old_alias_preserved": true
+  },
+  "gzf_sha256": "591c6d52f095a15d309c1c40f5e5e0f9029da309d855d95930a71c120b6dc1e2",
+  "fresh_import_verified": true,
+  "native_cases": 34223,
+  "firmware_modified": false,
+  "ecu_access": false
+}

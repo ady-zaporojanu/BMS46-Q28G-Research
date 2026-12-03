@@ -1,0 +1,8 @@
+2026-11-15T12:37:24.5295570Z Serial=DEMO0002; count=3; same process PID=16588; application_sha256=4bb2c047329e261920014386c41cca42af1ebf97f60a5997e163eea4f3cf0bac
+2026-11-15T12:37:24.5305552Z START run=1
+2026-11-15T12:38:26.2797946Z PASS run=1; seconds=61,7188225; retries=0; log=D:\BMW Lab\logs\identify_20261115_123724_534_e4d37d.log
+2026-11-15T12:38:27.2937933Z START run=2
+2026-11-15T12:39:29.2360116Z PASS run=2; seconds=61,9260788; retries=0; log=D:\BMW Lab\logs\identify_20261115_123827_293_f7565f.log
+2026-11-15T12:39:30.2520114Z START run=3
+2026-11-15T12:40:31.5989134Z PASS run=3; seconds=61,328193; retries=0; log=D:\BMW Lab\logs\identify_20261115_123930_252_7d5705.log
+2026-11-15T12:40:31.5989134Z COMPLETE; all ports closed by application after each read.

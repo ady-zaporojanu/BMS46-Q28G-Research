@@ -1,0 +1,337 @@
+{
+  "status": "PASS",
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "emulator": "Unicorn 2.1.4 M68020 common subset",
+  "cases": {
+    "vmax_speed_flags_and_factor": 8192,
+    "thermostat_speed_hysteresis": 512,
+    "thermostat_rpm_throttle_qualification": 15360,
+    "thermostat_alternative_wot_status_path": 52,
+    "thermostat_other_temperature_request_slices": 1024,
+    "thermostat_low_ambient_hysteresis": 512,
+    "thermostat_high_coolant_hysteresis": 512,
+    "thermostat_target_selection": 3072,
+    "thermostat_output_pwm_ticks": 10100,
+    "thermostat_output_gating_and_override": 24,
+    "thermostat_diagnostic_actuator_conversion": 512,
+    "thermostat_native_actuator_dispatch": 256
+  },
+  "total": 40128,
+  "wot_table": {
+    "descriptor": "0x8260",
+    "rpm_axis_raw": [
+      18,
+      50,
+      90,
+      117,
+      122,
+      128
+    ],
+    "throttle_threshold_raw": [
+      75,
+      103,
+      109,
+      118,
+      51,
+      39
+    ]
+  },
+  "alternative_wot_timelines": [
+    {
+      "fault_address": "0xff96a4",
+      "fault_mask": 524288,
+      "wot_flag": 0,
+      "states": [
+        {
+          "call": 1,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 2,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 3,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 4,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 5,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 6,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 7,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 8,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 9,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 10,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 11,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 12,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 13,
+          "flags": 0,
+          "counter": 0
+        }
+      ]
+    },
+    {
+      "fault_address": "0xff96a4",
+      "fault_mask": 524288,
+      "wot_flag": 4,
+      "states": [
+        {
+          "call": 1,
+          "flags": 32,
+          "counter": 1
+        },
+        {
+          "call": 2,
+          "flags": 32,
+          "counter": 2
+        },
+        {
+          "call": 3,
+          "flags": 32,
+          "counter": 3
+        },
+        {
+          "call": 4,
+          "flags": 32,
+          "counter": 4
+        },
+        {
+          "call": 5,
+          "flags": 32,
+          "counter": 5
+        },
+        {
+          "call": 6,
+          "flags": 32,
+          "counter": 6
+        },
+        {
+          "call": 7,
+          "flags": 32,
+          "counter": 7
+        },
+        {
+          "call": 8,
+          "flags": 32,
+          "counter": 8
+        },
+        {
+          "call": 9,
+          "flags": 32,
+          "counter": 9
+        },
+        {
+          "call": 10,
+          "flags": 32,
+          "counter": 10
+        },
+        {
+          "call": 11,
+          "flags": 32,
+          "counter": 11
+        },
+        {
+          "call": 12,
+          "flags": 65,
+          "counter": 0
+        },
+        {
+          "call": 13,
+          "flags": 65,
+          "counter": 0
+        }
+      ]
+    },
+    {
+      "fault_address": "0xff96a8",
+      "fault_mask": 2,
+      "wot_flag": 0,
+      "states": [
+        {
+          "call": 1,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 2,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 3,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 4,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 5,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 6,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 7,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 8,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 9,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 10,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 11,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 12,
+          "flags": 0,
+          "counter": 0
+        },
+        {
+          "call": 13,
+          "flags": 0,
+          "counter": 0
+        }
+      ]
+    },
+    {
+      "fault_address": "0xff96a8",
+      "fault_mask": 2,
+      "wot_flag": 4,
+      "states": [
+        {
+          "call": 1,
+          "flags": 32,
+          "counter": 1
+        },
+        {
+          "call": 2,
+          "flags": 32,
+          "counter": 2
+        },
+        {
+          "call": 3,
+          "flags": 32,
+          "counter": 3
+        },
+        {
+          "call": 4,
+          "flags": 32,
+          "counter": 4
+        },
+        {
+          "call": 5,
+          "flags": 32,
+          "counter": 5
+        },
+        {
+          "call": 6,
+          "flags": 32,
+          "counter": 6
+        },
+        {
+          "call": 7,
+          "flags": 32,
+          "counter": 7
+        },
+        {
+          "call": 8,
+          "flags": 32,
+          "counter": 8
+        },
+        {
+          "call": 9,
+          "flags": 32,
+          "counter": 9
+        },
+        {
+          "call": 10,
+          "flags": 32,
+          "counter": 10
+        },
+        {
+          "call": 11,
+          "flags": 32,
+          "counter": 11
+        },
+        {
+          "call": 12,
+          "flags": 65,
+          "counter": 0
+        },
+        {
+          "call": 13,
+          "flags": 65,
+          "counter": 0
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Canonical ROM bytes unmodified; no ECU, serial or EDIABAS access.",
+    "M68020 common-subset execution, not full CPU32/peripheral validation.",
+    "Thermostat output register is passive memory; no physical pin, polarity or frequency proof.",
+    "Qualification/release timings are calls, not seconds.",
+    "VMAX tests stop at 0x1C936, before the remaining RPM/DFCO paths.",
+    "Thermostat controller arithmetic at 0x1E934 and adaptive state at 0x1ECB8 are not exhaustively modeled."
+  ]
+}

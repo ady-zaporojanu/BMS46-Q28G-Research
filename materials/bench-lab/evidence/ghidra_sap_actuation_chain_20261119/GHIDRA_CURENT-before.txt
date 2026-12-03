@@ -1,0 +1,32 @@
+PROIECT GHIDRA CURENT — Q28G — 19.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_output_recovery_20261119/project/Q28G_Output_Recovery.gpr
+Păstrează alături directorul Q28G_Output_Recovery.rep.
+Program intern: Q28G_output_inhibit_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_output_recovery_annotated.gzf
+SHA-256 arhivă: de19e0f61fa736a2e3616f82b099bfc12086228a8bbc41eb28105eeabb55d01e
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/output-recovery-loops.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/project-output-recovery-verification.json
+
+Etapă: reconstruirea canalelor6..9 și cele două bucle centrale din1BC48.
+12.544 verificări native/model PASS; 107 instrucțiuni din trei rutine complete
+și 33 de instrucțiuni din segmentul1BC7A..1BCDC atinse.
+8.192 apeluri originale de reluare după cele2.048 scenarii de recuperare.
+Nouă note noi; două funcții redenumite cu aliasurile vechi păstrate.
+758 funcții, 45.168 instrucțiuni și 4.722 comentarii anterioare păstrate.
+Export și reimport separat verificate.
+Validare repository: 412 fișiere sursă / 375 materiale PASS; git diff --check PASS.
+ROM nemodificat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Rezultat:4000 este șters pe ramura cu selector11; pe ramura14 rămâne dacă era setat.
+Ambele ramuri setează8000; reconstruirea selectează funcția14 și șterge2000.
+Două treceri reconstruiesc fiecare canalele6..9, în total opt apeluri1990C.
+Reluarea prin18BF0 șterge8000, fără să elimine un4000 rămas.
+
+Limite: cererile perifericului sunt confirmate prin model explicit la185C4.
+Întârzierea1552A este executată, dar nu transformată în timp fizic.
+Rutina părinte1BC48 este verificată numai pe segmentul central; apelanții nu sunt executați.
+Fără acces ECU, modificare firmware sau publicare în acest pas.
+Următorul pas: începutul/finalul1BC48, stările de sincronizare și sursaD2
+pentru scrierea octetului inferior înFFFF1A.

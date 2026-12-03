@@ -1,0 +1,28 @@
+Ultima continuare Ghidra - 19.11.2026 - praguri overrun si legatura ASC
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_overrun_sources_20261119\project\Q28G_Overrun_Sources.gpr
+Program: Q28G_overrun_trigger_annotated (nume mostenit; include noua analiza).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_overrun_sources_annotated.gzf
+SHA256: a8f445167afc3d68b5b09e0ed26e7d1a7370ab5216070dfb05fdcc6b6f04b640
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\overrun-calibration-asc.md
+Dovezi in research/mixture:
+native-overrun-sources.json
+project-overrun-sources-verification.json
+overrun-sources-instruction-coverage.json
+
+Sapte curbe brute pentru praguri, initializare selectiva si selector FF84EA.
+ASC 33634 si 20E54: originea inhibitului FF8594.bit5, validare mesaje si retinere/stergere stare.
+348421 cazuri native/model PASS; 315/315 instructiuni atinse in cele cinci functii.
+758 functii, 45168 instructiuni si 4650 comentarii anterioare pastrate.
+16 note noi; 3 redenumiri cu aliasurile vechi pastrate.
+Arhiva verificata prin reimport; firmware neschimbat; fara acces ECU.
+
+Limite: modelul furnizeaza pachetul ASC si raspunsurile unor rutine de diagnostic.
+Nu valideaza hardware CAN, stocarea persistenta DTC sau scari fizice ale axelor.
+Urmeaza: scari fizice, consumatori vecini ai starii, rutinele reale de transport/diagnostic si calea periferica 1910E.

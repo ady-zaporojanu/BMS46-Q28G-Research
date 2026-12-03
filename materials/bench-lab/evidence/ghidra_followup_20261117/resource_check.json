@@ -1,0 +1,74 @@
+{
+  "canonical_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "baseline_functions": 756,
+  "baseline_language": "68000:BE:32:CPU32_STATUS_V2",
+  "tpu_initializer_existing_rows_reverified": 17,
+  "captured_reference_files_hash_verified": 20,
+  "flash_mapping_status": "CONDITIONAL: chip byte offsets compared to logical reader; photo-to-captured-ECU identity and bus mapping not independently established",
+  "sector_coverage": [
+    {
+      "sector": "SA0",
+      "start": "000000",
+      "end_exclusive": "004000",
+      "size": 16384,
+      "read_bytes": 16384,
+      "synthetic_bytes": 0
+    },
+    {
+      "sector": "SA1",
+      "start": "004000",
+      "end_exclusive": "006000",
+      "size": 8192,
+      "read_bytes": 0,
+      "synthetic_bytes": 8192
+    },
+    {
+      "sector": "SA2",
+      "start": "006000",
+      "end_exclusive": "008000",
+      "size": 8192,
+      "read_bytes": 0,
+      "synthetic_bytes": 8192
+    },
+    {
+      "sector": "SA3",
+      "start": "008000",
+      "end_exclusive": "010000",
+      "size": 32768,
+      "read_bytes": 32768,
+      "synthetic_bytes": 0
+    },
+    {
+      "sector": "SA4",
+      "start": "010000",
+      "end_exclusive": "020000",
+      "size": 65536,
+      "read_bytes": 62302,
+      "synthetic_bytes": 3234
+    },
+    {
+      "sector": "SA5",
+      "start": "020000",
+      "end_exclusive": "030000",
+      "size": 65536,
+      "read_bytes": 65536,
+      "synthetic_bytes": 0
+    },
+    {
+      "sector": "SA6",
+      "start": "030000",
+      "end_exclusive": "040000",
+      "size": 65536,
+      "read_bytes": 34146,
+      "synthetic_bytes": 31390
+    }
+  ],
+  "modifications": "Only this offline report directory. No Ghidra database, firmware, XDF or ECU modified.",
+  "priorities": [
+    "Correlate BMS46DS1 PRG request/response fields to Q28G handler 0x024830 and its RAM producers; preserve variant-specific uncertainty.",
+    "Resolve fan STATUS formula marked UNRESOLVED_BYTECODE using complete BEST2 control flow.",
+    "Trace TPU timing configuration and channel function semantics before assigning physical dwell/injection units.",
+    "Relate native flash erase addressing to documented bottom-boot sectors; do not infer complete backup or safe partial write.",
+    "Add evidence-backed comments/types on a separate Ghidra working copy, then compare export and unchanged ROM hash."
+  ]
+}

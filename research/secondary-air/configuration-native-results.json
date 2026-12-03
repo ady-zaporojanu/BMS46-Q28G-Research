@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "canonical_rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": {
+    "normal_activation_counterexample": 4,
+    "system_test_override": 4,
+    "direct_diagnostic_override": 4,
+    "postcat_heater_collateral_effect": 4,
+    "zero_duration_cold_initialized_temp_time_boundary": 1785,
+    "zero_duration_error_state_restart_counterexample": 4
+  },
+  "total": 1805,
+  "temperature_inputs": 278,
+  "counterexamples": {
+    "stock": {
+      "normal_pump_commands": [
+        255
+      ],
+      "reason": 13,
+      "system_test_pump_commands": [
+        255
+      ],
+      "diagnostic_pump_start_accepted": true,
+      "postcat_heater_callback_return": 0
+    },
+    "shared_feature_off": {
+      "normal_pump_commands": [],
+      "reason": 4,
+      "system_test_pump_commands": [],
+      "diagnostic_pump_start_accepted": true,
+      "postcat_heater_callback_return": 1
+    },
+    "zero_max_duration": {
+      "normal_pump_commands": [
+        0
+      ],
+      "reason": 6,
+      "system_test_pump_commands": [
+        255
+      ],
+      "diagnostic_pump_start_accepted": true,
+      "postcat_heater_callback_return": 0
+    },
+    "monitor_gate_off": {
+      "normal_pump_commands": [
+        255
+      ],
+      "reason": 13,
+      "system_test_pump_commands": [
+        255
+      ],
+      "diagnostic_pump_start_accepted": true,
+      "postcat_heater_callback_return": 0
+    }
+  },
+  "zero_duration_error_state_counterexamples": [
+    {
+      "ff96a8_mask": "0x20000",
+      "pump_commands_by_handler_call": [
+        [
+          0,
+          255
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "ff96a8_mask": "0x40000",
+      "pump_commands_by_handler_call": [
+        [
+          0,
+          255
+        ],
+        [
+          0
+        ]
+      ]
+    }
+  ],
+  "limits": [
+    "Synthetic alternative ROM images exist only in emulator memory; never exported.",
+    "TPU wrapper190B6 substituted by argument capture; no physical outputs.",
+    "Temperature/time coverage is a boundary grid, not every possible ECU state.",
+    "Normal cases begin from initializer2C118; no complete boot, history or long-duration vehicle simulation.",
+    "Readiness, checksum acceptance, physical performance and all diagnostic side effects remain unverified."
+  ]
+}

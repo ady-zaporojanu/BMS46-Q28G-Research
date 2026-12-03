@@ -1,0 +1,42 @@
+[
+  {
+    "path": "D:\\BMS46_LAB\\13_BMS46_Q28G_REVERSE_ENGINEERING_MASTER\\firmware\\01119700F000Q28G_CANONICAL.bin",
+    "sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+    "size": 262144
+  },
+  {
+    "path": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\references\\ecu\\BMS46DS1.PRG",
+    "sha256": "fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990",
+    "size": 388611
+  },
+  {
+    "path": "D:\\BMS46\\work\\research\\ediabas_extracted\\best2\\BMS46DS1.instructions.jsonl",
+    "sha256": "565d2069655dd654d5c78fefd5d8c0c4cb2449f79590c31c3bacc24af0a9e658",
+    "size": 3275436
+  },
+  {
+    "path": "D:\\BMS46\\work\\research\\ediabas_extracted\\best2\\BMS46DS1.best2.json",
+    "sha256": "596f29ae54e8bba69a786b5b56c30c4c2cd3dbea6c0c4e34db76175003f5aa33",
+    "size": 148279
+  },
+  {
+    "path": "D:\\BMW Lab\\evidence\\ghidra_followup_20261117\\baseline\\_Q28G_MC68020.bin\\all_instructions.jsonl",
+    "sha256": "54e60dd1e37f383fd0cb90c28288d1e82b60164fdb87a8e70652f961fbdca63c",
+    "size": 5478084
+  },
+  {
+    "path": "D:\\BMW Lab\\evidence\\ghidra_followup_20261117\\best_runtime_docs\\ator.htm",
+    "sha256": "32b321014df7ba0af93e26d52689a4dd13fd721153839601a3a7486c086e4a61",
+    "size": 8802
+  },
+  {
+    "path": "C:\\EDIABAS\\HELP\\B2RUNTIM.chm",
+    "sha256": "a442d52089d0101f54dfd2114f03f72c3961c54704eea2fef81353e782fec0a3",
+    "size": 208915
+  },
+  {
+    "path": "D:\\BMS46\\work\\catalogs\\ediabas_formulas.csv",
+    "sha256": "7c6464b465862396565ace303c40960465eff59cdf524ed84f9fabe8a1fd3a06",
+    "size": 511184
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "status": "LIVE_IDENTIFICATION_PARSER_EXCEPTION",
+  "actual_windows_ftdi_backend": true,
+  "transmitted_commands": [
+    "12 04 00 16",
+    "12 04 0D 1B",
+    "12 09 06 00 03 FD 60 0D 8E"
+  ],
+  "received_valid_frames": 6,
+  "blocked_commands": 0,
+  "identity_matches_simulation": true,
+  "argument_out_of_range_at_substring": true,
+  "flash_button_pressed": false,
+  "erase_or_program_commands_sent": false,
+  "backup_files_unchanged": true,
+  "log_sha256": "3141ffc9c407fc06dda86df57503d6cb4fbf77355f0ee67a4ac56a999ee38a71"
+}

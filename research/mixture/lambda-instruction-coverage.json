@@ -1,0 +1,22 @@
+{
+  "native_result": "native-lambda-integrator.json",
+  "native_result_sha256": "174c68d27d3c93edd614f6f57ed30b228a98a9cd35fb3c9a9f74f425abf90ed4",
+  "coverage": [
+    {
+      "function": "0001D9CE",
+      "instructions": 262,
+      "executed": 262,
+      "missing": []
+    },
+    {
+      "function": "00017F0E",
+      "instructions": 35,
+      "executed": 33,
+      "missing": [
+        "00017f52",
+        "00017f54"
+      ]
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

@@ -1,0 +1,84 @@
+GHIDRA Q28G - CONTINUARE FINALIZATA, 17.11.2026
+
+PROIECTUL ACTUALIZAT
+D:\BMW Lab\evidence\ghidra_followup_20261117\project\Q28G_CPU32_Research.gpr
+Deschidere in Ghidra 12.1.2: File > Open Project, apoi Q28G_MC68020.bin.
+Numele programului este istoric; limbajul verificat este 68000:BE:32:CPU32_STATUS_V2.
+Proiectul original din D:\BMS46\work\re_acceleration\analysis_projects\cpu32_research
+nu a fost modificat. Cele 12 fisiere originale au aceleasi hashuri.
+
+CE AM ADAUGAT
+- 72 de comentarii, la rutina de diagnoza, sursele RAM/registre si controlul ventilatorului.
+- 35 de campuri de raspuns corelate automat cu instructiunile exacte ale firmware-ului.
+  Majoritatea corelarilor erau cunoscute; acum sunt reverificate si insotite de dovezi.
+- Tipul /BMWLab/Diagnostics/Q28G_DS2_0B03_Response, cu lungimea cadrului complet de 74 bytes.
+  Campurile sunt bytes bruti, pentru a nu impune o interpretare semnata nesustinuta.
+  Tipul de referinta nu este aplicat peste RAM. Tipul vechi de 73 bytes ramane pastrat;
+  el nu include octetul final al cadrului. Zonele inca neexplicate raman undefined.
+- Manifestul surselor, probele BEST2 si scripturile pentru reproducerea analizei.
+
+REZULTAT NOU: FORMULA VENTILATORULUI
+BMS46DS1 revizia 1.9, STATUS_E_LUEFTER_TV:
+  STAT_E_LUEFTER_TV_WERT = unsigned(response[46]) * 0.39062 [%]
+Firmware: 0x24A44 copiaza octetul de la 0xFF8818 in response[46].
+PRG: 0x16166..0x16182 converteste si scaleaza; rezultatul este emis la 0x161E1.
+Constanta din PRG este scrisa "0,39062". Extractorul vechi accepta numai punctul
+zecimal si lasase formula nerezolvata. Documentatia BMW B2RUNTIM/ator accepta virgula.
+Octetul 2 este statusul raspunsului, nu o parte a valorii ventilatorului.
+Modelul restrans al secventei BEST2 trece 1024 cazuri: toate cele 256 valori brute,
+cu patru umpleri diferite ale celorlalti octeti. Domeniul rezultat este 0..99.6081.
+Acesta este un test offline al caii de conversie dupa acceptarea raspunsului,
+nu o emulare completa EDIABAS/ECU si nici o verificare a rotunjirii native EDIABAS.
+FF8818 este o comanda intermediara, nu o masurare a turatiei ventilatorului.
+Formula nu demonstreaza polaritatea sau factorul de umplere electric de la ventilator.
+
+ALTE PRECIZARI IMPORTANTE
+- KL15: sursa FF832B este un octet, extins cu zero in cei doi octeti ai raspunsului.
+- Injectie: catalogul/bytecode-ul DS1 foloseste X * 0.004 + 0 ms; formulele altor
+  variante nu trebuie transferate automat. Valoarea afisata nu certifica timpul electric
+  real de deschidere al injectorului sau compensarea lui de tensiune.
+- Semnificatia semnata si scalarea campurilor raman dependente de jobul/varianta PRG.
+
+VERIFICARI INCHEIATE CU SUCCES
+- 45151 instructiuni comparate cu octetii imaginii canonice.
+- 17 cadre 0B03 din captura reala: lungime de 74 bytes si XOR verificate.
+- 11 rezultate, din 8 joburi, reconciliate intre IFH, API si fisierele JSON salvate.
+  Exemple: UBATT 14.0304 V, KL15 13.9356 V, temperatura aerului 20.7688481 grade C.
+  Unele rezultate sunt zero, cu motorul oprit: acestea nu valideaza intregul domeniu.
+- 72 comentarii regasite dupa salvarea si redeschiderea proiectului.
+- Toate cele 4441 comentarii existente au fost pastrate integral.
+- Instructiunile, functiile, referintele, simbolurile, memoria si tipurile existente
+  sunt neschimbate. S-au adaugat tipul de referinta si dependenta byte[2].
+- ROM exportat identic, SHA256:
+  d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+FISIERE PENTRU CONTINUARE
+- final_verification.json: rezultatul verificarii proiectului, PASS.
+- diagnostic_response_fields.json: adrese, offseturi si octeti masina pentru cele 35 campuri.
+- annotations.json: toate adnotarile introduse in Ghidra.
+- fan_bytecode_evidence.json: secventa BEST2 si limitele testului.
+- captured_frame_validation.json: comparatiile cu datele masinii si referintele exacte.
+- diagnostic_source_manifest.json: surse si SHA256.
+- final/_Q28G_MC68020.bin/: export nativ complet al proiectului actualizat.
+- build_diagnostic_evidence.py: reconstruieste dovezile offline.
+- ApplyDiagnosticEvidence.java + run_ghidra.ps1 -Stage apply: importul in copia proiectului.
+- run_ghidra.ps1 -Stage final: exportul de verificare.
+- verify_capture_and_project.py: verificarea capturii si comparatia finala cu baseline.
+
+DOCUMENTATIA HARDWARE, ETAPA INITIALA
+resource_check.json reverifica cele 17 valori ale initializarii TPU si 20 fisiere
+referinta ale capturii. flash_sector_coverage.csv coreleaza geometria AM29F200BB
+cu intervalele cititorului logic. SA1 si SA2 lipsesc integral, SA4 si SA6 partial.
+Identitatea cipului fotografiat fata de ECU-ul citit si maparea fizica raman de confirmat.
+Aceste corelari nu certifica siguranta scrierii sau continutul zonelor umplute sintetic.
+
+CE RAMANE DESCHIS
+Timpii reali TPU, polaritatea semnalelor, zonele Flash necitite si identitatea exacta
+intre ECU-ul capturat si firmware-ul canonic nu au fost rezolvate in aceasta etapa.
+Pentru ventilator exista verificare statica, nu un rezultat live nominal validat.
+NCS/GM5/KOMBI descriu alte module; nu au fost confundate cu firmware-ul motorului.
+Urmatoarea etapa utila este legarea rutinei de control de parametrii TPU si de unitati,
+folosind manualele si o verificare separata pe banc atunci cand este necesara.
+
+Toata aceasta continuare a fost offline. Nu s-au deschis porturi seriale,
+nu s-a accesat ECU si nu s-a scris firmware sau modificat XDF.

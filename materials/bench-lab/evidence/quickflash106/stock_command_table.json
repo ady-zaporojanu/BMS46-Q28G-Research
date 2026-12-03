@@ -1,0 +1,110 @@
+[
+  {
+    "command": "00",
+    "handler": "0001276C"
+  },
+  {
+    "command": "53",
+    "handler": "000128F0"
+  },
+  {
+    "command": "9E",
+    "handler": "00012B36"
+  },
+  {
+    "command": "9F",
+    "handler": "00012B4A"
+  },
+  {
+    "command": "0B",
+    "handler": "00024830"
+  },
+  {
+    "command": "0C",
+    "handler": "00025106"
+  },
+  {
+    "command": "04",
+    "handler": "00027324"
+  },
+  {
+    "command": "05",
+    "handler": "00012A4A"
+  },
+  {
+    "command": "14",
+    "handler": "00027510"
+  },
+  {
+    "command": "1B",
+    "handler": "000313D8"
+  },
+  {
+    "command": "1C",
+    "handler": "00030F7A"
+  },
+  {
+    "command": "90",
+    "handler": "000128AE"
+  },
+  {
+    "command": "06",
+    "handler": "00031C7E"
+  },
+  {
+    "command": "07",
+    "handler": "00031E0E"
+  },
+  {
+    "command": "0A",
+    "handler": "000128BC"
+  },
+  {
+    "command": "43",
+    "handler": "00012A66"
+  },
+  {
+    "command": "0D",
+    "handler": "00012B6E"
+  },
+  {
+    "command": "6C",
+    "handler": "00012A9C"
+  },
+  {
+    "command": "6D",
+    "handler": "00012AF0"
+  },
+  {
+    "command": "40",
+    "handler": "0002DF0A"
+  },
+  {
+    "command": "41",
+    "handler": "0002DF60"
+  },
+  {
+    "command": "42",
+    "handler": "0002DFFA"
+  },
+  {
+    "command": "0E",
+    "handler": "0002E09A"
+  },
+  {
+    "command": "0F",
+    "handler": "0002E0D6"
+  },
+  {
+    "command": "22",
+    "handler": "000252DA"
+  },
+  {
+    "command": "23",
+    "handler": "0002537C"
+  },
+  {
+    "command": "2B",
+    "handler": "0002541E"
+  }
+]

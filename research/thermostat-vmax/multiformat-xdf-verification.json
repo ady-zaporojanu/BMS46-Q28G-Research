@@ -1,0 +1,434 @@
+{
+  "status": "PASS",
+  "source_xdf_sha256": "30521f8210d15751477c203e5aed3ae51022d14cc12fe158a29888987151d4fe",
+  "layouts": [
+    {
+      "name": "GALLETTO32",
+      "addresses": [
+        {
+          "title": "Thermostat - vehicle speed request threshold",
+          "full_address": "0x81f2",
+          "file_offset": "0x1e2",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - vehicle speed request hysteresis",
+          "full_address": "0x81f3",
+          "file_offset": "0x1e3",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - high intake air temperature request",
+          "full_address": "0x81f4",
+          "file_offset": "0x1e4",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - intake air request hysteresis",
+          "full_address": "0x81f5",
+          "file_offset": "0x1e5",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - high radiator outlet temperature request",
+          "full_address": "0x81f6",
+          "file_offset": "0x1e6",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - outlet temperature request hysteresis",
+          "full_address": "0x81f7",
+          "file_offset": "0x1e7",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - high coolant threshold and target",
+          "full_address": "0x8225",
+          "file_offset": "0x215",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - requested target WITH detected A/C equipment",
+          "full_address": "0x8226",
+          "file_offset": "0x216",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - requested target WITHOUT detected A/C equipment",
+          "full_address": "0x8227",
+          "file_offset": "0x217",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - initial hot controller phase threshold",
+          "full_address": "0x8257",
+          "file_offset": "0x247",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - external request release delay",
+          "full_address": "0x8258",
+          "file_offset": "0x248",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - speed request release delay",
+          "full_address": "0x825a",
+          "file_offset": "0x24a",
+          "bytes": 2
+        },
+        {
+          "title": "Thermostat - throttle request qualification count",
+          "full_address": "0x825c",
+          "file_offset": "0x24c",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - cold intake air inhibition threshold",
+          "full_address": "0x825d",
+          "file_offset": "0x24d",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - cold intake air release margin",
+          "full_address": "0x825e",
+          "file_offset": "0x24e",
+          "bytes": 1
+        },
+        {
+          "title": "VMAX - main vehicle speed threshold",
+          "full_address": "0xa3b7",
+          "file_offset": "0x23a7",
+          "bytes": 1
+        },
+        {
+          "title": "VMAX - upper hysteresis margin",
+          "full_address": "0xa3b8",
+          "file_offset": "0x23a8",
+          "bytes": 1
+        },
+        {
+          "title": "VMAX - lower hysteresis margin",
+          "full_address": "0xa3b9",
+          "file_offset": "0x23a9",
+          "bytes": 1
+        }
+      ],
+      "rpm_axis_file_offset": "0x25a",
+      "table_file_offset": "0x260"
+    },
+    {
+      "name": "QUICKFLASH_PARTIAL32",
+      "addresses": [
+        {
+          "title": "Thermostat - vehicle speed request threshold",
+          "full_address": "0x81f2",
+          "file_offset": "0x1f2",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - vehicle speed request hysteresis",
+          "full_address": "0x81f3",
+          "file_offset": "0x1f3",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - high intake air temperature request",
+          "full_address": "0x81f4",
+          "file_offset": "0x1f4",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - intake air request hysteresis",
+          "full_address": "0x81f5",
+          "file_offset": "0x1f5",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - high radiator outlet temperature request",
+          "full_address": "0x81f6",
+          "file_offset": "0x1f6",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - outlet temperature request hysteresis",
+          "full_address": "0x81f7",
+          "file_offset": "0x1f7",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - high coolant threshold and target",
+          "full_address": "0x8225",
+          "file_offset": "0x225",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - requested target WITH detected A/C equipment",
+          "full_address": "0x8226",
+          "file_offset": "0x226",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - requested target WITHOUT detected A/C equipment",
+          "full_address": "0x8227",
+          "file_offset": "0x227",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - initial hot controller phase threshold",
+          "full_address": "0x8257",
+          "file_offset": "0x257",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - external request release delay",
+          "full_address": "0x8258",
+          "file_offset": "0x258",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - speed request release delay",
+          "full_address": "0x825a",
+          "file_offset": "0x25a",
+          "bytes": 2
+        },
+        {
+          "title": "Thermostat - throttle request qualification count",
+          "full_address": "0x825c",
+          "file_offset": "0x25c",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - cold intake air inhibition threshold",
+          "full_address": "0x825d",
+          "file_offset": "0x25d",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - cold intake air release margin",
+          "full_address": "0x825e",
+          "file_offset": "0x25e",
+          "bytes": 1
+        },
+        {
+          "title": "VMAX - main vehicle speed threshold",
+          "full_address": "0xa3b7",
+          "file_offset": "0x23b7",
+          "bytes": 1
+        },
+        {
+          "title": "VMAX - upper hysteresis margin",
+          "full_address": "0xa3b8",
+          "file_offset": "0x23b8",
+          "bytes": 1
+        },
+        {
+          "title": "VMAX - lower hysteresis margin",
+          "full_address": "0xa3b9",
+          "file_offset": "0x23b9",
+          "bytes": 1
+        }
+      ],
+      "rpm_axis_file_offset": "0x26a",
+      "table_file_offset": "0x270"
+    },
+    {
+      "name": "QUICKFLASH_FULL256",
+      "addresses": [
+        {
+          "title": "Thermostat - vehicle speed request threshold",
+          "full_address": "0x81f2",
+          "file_offset": "0x81f2",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - vehicle speed request hysteresis",
+          "full_address": "0x81f3",
+          "file_offset": "0x81f3",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - high intake air temperature request",
+          "full_address": "0x81f4",
+          "file_offset": "0x81f4",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - intake air request hysteresis",
+          "full_address": "0x81f5",
+          "file_offset": "0x81f5",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - high radiator outlet temperature request",
+          "full_address": "0x81f6",
+          "file_offset": "0x81f6",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - outlet temperature request hysteresis",
+          "full_address": "0x81f7",
+          "file_offset": "0x81f7",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - high coolant threshold and target",
+          "full_address": "0x8225",
+          "file_offset": "0x8225",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - requested target WITH detected A/C equipment",
+          "full_address": "0x8226",
+          "file_offset": "0x8226",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - requested target WITHOUT detected A/C equipment",
+          "full_address": "0x8227",
+          "file_offset": "0x8227",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - initial hot controller phase threshold",
+          "full_address": "0x8257",
+          "file_offset": "0x8257",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - external request release delay",
+          "full_address": "0x8258",
+          "file_offset": "0x8258",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - speed request release delay",
+          "full_address": "0x825a",
+          "file_offset": "0x825a",
+          "bytes": 2
+        },
+        {
+          "title": "Thermostat - throttle request qualification count",
+          "full_address": "0x825c",
+          "file_offset": "0x825c",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - cold intake air inhibition threshold",
+          "full_address": "0x825d",
+          "file_offset": "0x825d",
+          "bytes": 1
+        },
+        {
+          "title": "Thermostat - cold intake air release margin",
+          "full_address": "0x825e",
+          "file_offset": "0x825e",
+          "bytes": 1
+        },
+        {
+          "title": "VMAX - main vehicle speed threshold",
+          "full_address": "0xa3b7",
+          "file_offset": "0xa3b7",
+          "bytes": 1
+        },
+        {
+          "title": "VMAX - upper hysteresis margin",
+          "full_address": "0xa3b8",
+          "file_offset": "0xa3b8",
+          "bytes": 1
+        },
+        {
+          "title": "VMAX - lower hysteresis margin",
+          "full_address": "0xa3b9",
+          "file_offset": "0xa3b9",
+          "bytes": 1
+        }
+      ],
+      "rpm_axis_file_offset": "0x826a",
+      "table_file_offset": "0x8270"
+    }
+  ],
+  "ui_test": "No new UI save test in this generator. Source v1.0 had a separate TunerPro roundtrip.",
+  "flash_validated": false,
+  "known_bad_quickflash_full": {
+    "bytes": 262144,
+    "sha256": "1de24515e3cf8dea3dd80696c1fb69924da58e16a0e1e46e29662ac4f3c90b0b",
+    "status": "UNVERIFIED_CONTENT",
+    "flash_validated": false,
+    "xdf": null,
+    "layout_candidate": "QUICKFLASH_FULL256",
+    "checksums": [
+      {
+        "region": "calibration",
+        "stored": "E868",
+        "computed": "E868",
+        "matches": true
+      },
+      {
+        "region": "boot",
+        "stored": "3B15",
+        "computed": "3B15",
+        "matches": true
+      },
+      {
+        "region": "program",
+        "stored": "8294",
+        "computed": "2B28",
+        "matches": false
+      }
+    ],
+    "reason": "Header/layout matches, but bytes outside defined edits differ from all verified baselines."
+  },
+  "actual_quickflash_partial": {
+    "bytes": 32768,
+    "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+    "status": "MATCHED_REFERENCE",
+    "flash_validated": false,
+    "xdf": "BMS46_Q28G_QUICKFLASH_PARTIAL32_Thermostat_VMAX_v1.1.xdf",
+    "layout_candidate": "QUICKFLASH_PARTIAL32",
+    "checksums": [
+      {
+        "region": "calibration",
+        "stored": "E868",
+        "computed": "E868",
+        "matches": true
+      }
+    ],
+    "baseline": "actual QuickFlash 1.06 partial",
+    "layout": "QUICKFLASH_PARTIAL32",
+    "note": "Definition/layout match only. No transport completeness, hardware compatibility or flash approval."
+  },
+  "logical_full": {
+    "bytes": 262144,
+    "sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5",
+    "status": "MATCHED_REFERENCE",
+    "flash_validated": false,
+    "xdf": "BMS46_Q28G_QUICKFLASH_FULL256_Thermostat_VMAX_v1.1.xdf",
+    "layout_candidate": "QUICKFLASH_FULL256",
+    "checksums": [
+      {
+        "region": "calibration",
+        "stored": "E868",
+        "computed": "E868",
+        "matches": true
+      },
+      {
+        "region": "boot",
+        "stored": "3B15",
+        "computed": "3B15",
+        "matches": true
+      },
+      {
+        "region": "program",
+        "stored": "8294",
+        "computed": "8294",
+        "matches": true
+      }
+    ],
+    "baseline": "BMW Lab logical full (same address layout; not a physical full dump)",
+    "layout": "QUICKFLASH_FULL256",
+    "note": "Definition/layout match only. No transport completeness, hardware compatibility or flash approval."
+  },
+  "numeric_roundtrips": 70144,
+  "input_binaries_modified": false
+}

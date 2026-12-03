@@ -1,0 +1,34 @@
+PROIECT GHIDRA CURENT — Q28G — 20.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_sap_fault_recovery_20261120/project/Q28G_SAP_Fault_Recovery.gpr
+Păstrează alături directorul Q28G_SAP_Fault_Recovery.rep.
+Program intern: Q28G_SAP_watchdog_reload_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_SAP_fault_recovery_annotated.gzf
+SHA-256 arhivă: 7ccbe0031368ddcb3d94e0074b9264f5fa8388027f259c5fad9df6f11ca7dc11
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-fault-recovery.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-fault-recovery-project-verification.json
+Situația SAP: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-coverage-and-open-items.md
+
+5.024 de cazuri PASS;5.328 de invocări native de nivel superior, plus funcțiile copil reale.
+Nouă secvențe integrate. Șapte comentarii cumulative noi, fără redenumiri.
+758 funcții,45.168 instrucțiuni și4.756 înregistrări anterioare de comentarii păstrate.
+Export/reimport separat PASS. Repository:496 fișiere sursă/384 materiale PASS.
+git diff --check PASS. Firmware nemodificat; fără acces ECU sau publicare.
+
+Confirmări:
+-96A8 este cuvântul publicat al măștii de erori, copiat din96B4.
+-Indexul intern24 seteazăbit4 după5 evaluări calificate cu pondere1;
+  îl eliberează după180 evaluări bune în starea verificată. Index23:5/78.
+-CORECȚIE: a doua intrare CH0 la1A976 este accesibilă sincron prin copilul
+  set_DTC de la1A924. Nu necesită întrerupere externă în secvența demonstrată.
+-432 cazuri CH0 și5 secvențe leagă publicarea erorii de1BC48 ->1B8D4 ->8360=120.
+-980C.bit7 este inițializat de calea de fază CH0 și șters de grupulbit6 al2DD0C.
+-Indici31/32:10 evaluări publicăbiții17/18; în starea SAP testată prima execuție
+  după eroare comandă0 apoi255, următoarea0. Tranziție software, nu măsurare fizică.
+
+Acoperire în această suită: set_DTC268/407;CH0152/310;DTC_clear_all154/154;
+adaptări78/78;controllerSAP186/478. Toate sunt apeluri offline în harness.
+Limite: CPU M68020, porturi RAM, confirmare TPU modelată; fără temporizare fizică/IRQ.
+Urmează1B9C8 și ceilalți apelanți1BC48, apoi callbackurile complete10C26/10D8A.
+Descrierile externe BMW/P-code și posibilitatea fizică a plafonării SAP nu sunt deduse.

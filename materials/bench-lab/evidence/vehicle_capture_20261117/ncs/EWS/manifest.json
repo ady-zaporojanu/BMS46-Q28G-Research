@@ -1,0 +1,51 @@
+{
+  "module": "EWS",
+  "variant": "EWS.C81",
+  "observed_job": "CODIERDATEN_LESEN",
+  "observed_result": "Coding ended",
+  "files": [
+    {
+      "name": "FSW_PSW.TRC",
+      "mtime": "2026-11-17T16:22:27.785338",
+      "size": 466,
+      "sha256": "1f06e23e1937ae1ba13dc8a3f380f55377b330bb4a71589587a6c33ae972f2b5"
+    },
+    {
+      "name": "NETTODAT.TRC",
+      "mtime": "2026-11-17T16:22:27.776333",
+      "size": 32,
+      "sha256": "29239c4a39f59c233afc776442a5be81e9dac6c4bb66e6679c9d8b50ae9064f3"
+    },
+    {
+      "name": "SYSDATEN.TRC",
+      "mtime": "2026-11-17T16:19:28.363158",
+      "size": 431,
+      "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+    },
+    {
+      "name": "ASW.TRC",
+      "mtime": "2026-11-17T16:22:27.476768",
+      "size": 222,
+      "sha256": "b6d35738fca23776439714419152260f8b56e632b65b56135a8914d44b540eb7"
+    },
+    {
+      "name": "ASW1.TRC",
+      "mtime": "2026-11-17T16:19:46.534753",
+      "size": 198,
+      "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+    },
+    {
+      "name": "ASW2.TRC",
+      "mtime": "2026-11-17T16:22:27.516285",
+      "size": 222,
+      "sha256": "b6d35738fca23776439714419152260f8b56e632b65b56135a8914d44b540eb7"
+    },
+    {
+      "name": "ABLAUF.TRC",
+      "mtime": "2026-11-17T16:22:27.287731",
+      "size": 24,
+      "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+    }
+  ],
+  "note": "Auxiliary traces can be stale; use individual mtimes. FSW_PSW/NETTODAT captured immediately after this module read."
+}

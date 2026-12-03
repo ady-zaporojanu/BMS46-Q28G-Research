@@ -1,0 +1,2751 @@
+!This program cannot be run in DOS mode.
+`Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+l$ VATAUAVAWH
+)|$pM
+H9\$0
+H9\$0H
+z'u%I
+(|$pH
+L$hH3
+A_A^A]A\^
+t$ WH
+SWATH
+t-L)(u
+t=~'H
+T$PE3
+t$PH9t$Xu
+L9d$`u
+D$`L)"u
+t$PL9l$`
+D$XH)
+T$XL)"u
+\$PL)"u
+D$`E3
+\$`H9\$Xu
+\$XH;
+L$`E3
+L9l$Xu
+L9l$Pu
+l$`L9l$Pu
+d$8E3
+D$(E3
+\$XH;
+L9d$`u
+D$`L)"u
+|$XL9t$`
+D$PH)
+T$PL)"u
+|$XL)"u
+\$PE3
+\$PH;
+T$XE3
+L9l$Pu
+H9\$Xu
+l$`L9l$Xu
+d$8E3
+D$(E3
+\$PH;
+L9d$`u
+D$`L)"u
+|$PL9t$`
+\$XL)!u
+\$XH;
+T$XE3
+L9l$Xu
+H9\$Pu
+l$`L9l$Pu
+d$8E3
+D$(E3
+\$XH;
+L9d$`u
+D$`L)"u
+|$XL9t$`
+\$PH;
+T$XE3
+H9D$Pu
+H9\$Xu
+l$`L9l$Xu
+\$PH;
+L$XE3
+L9|$P
+D$PE3
+L9|$`tBH
+\$`H;
+L$XE3
+UWAWH
+tOL;5
+tOH;=i
+H9,8u
+PA__]
+t$ WH
+|$8D+
+tsL;=
+@SUVWH
+@UATAUAVH
+tOL;=
+x.uJH
+L$pH3
+A^A]A\]
+VWATAVAWH
+x.ueH
+0A_A^A\_^
+|$ UATAUAVAWH
+|$ E3
+l$ E3
+A_A^A]A\]
+@USVWAVH
+A^_^[]
+UVWATAUAVAWH
+tlH;=
+ A_A^A]A\_^]
+t$ WATAUAVAWH
+D$8L+
+D$XL+
+L;5;~
+L$hH3
+A_A^A]A\_
+t$ WH
+USVWATAUAVAWH
+D$hL9
+A_A^A]A\_^[]
+t$`I9u
+H9D$P
+|$HL;P
+tDL;5
+M)<$u
+L;=s_
+D$`H9w
+D$@H9w
+|$HL;W
+t8L;%
+t$ WH
+t$ WAVAWH
+ A_A^_
+SAVAWH
+D9yxt
+`A_A^[
+L9x`tB
+`A_A^[
+UVAUI
+|$PE3
+T$`E3
+|$8tBH
+t$ WH
+t$ WH
+SAUAVH
+D9qxt
+`A^A][
+T$(E3
+L9p`tB
+`A^A][
+|$ UATAUAVAWH
+H;=y$
+H;=]%
+L;=B"
+L;=&#
+I9H ~
+H;=+!
+A_A^A]A\]
+UWAUI
+l$hH;
+l$XH;
+t$ WH
+\$ UVWATAWH
+t5H;=
+tdH;='
+A_A\_^]
+@SUVWH
+UAUAVH
+PA^A]]
+PA^A]]
+D$xH9h`
+t<L;5
+H9N ~
+D$HL9n
+D9l$X
+T$XE3
+x>D9l$@L
+SUVAUAWH
+@A_A]^][
+T$ E3
+@A_A]^][
+tOH;5
+VWAVH
+ A^_^
+ A^_^
+UVWATAUAVAWH
+)t$pD
+)D$`H
+D$XE3
+L$XH3
+(t$pD
+(D$`H
+A_A^A]A\_^]
+@USVWAVAWH
+A_A^_^[]
+t$ WH
+t$ WH
+UAVAWI
+I)4$u
+I)4$u
+]PH9C
+H;5w}
+H;=8}
+uNM9~
+A_A^]
+@SUVWH
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+L;5:U
+L;52T
+x.uPH
+tKH;=
+d$0E3
+tEH;5
+|$pE3
+\$@u(H
+D$@E3
+\$@L+
+tFH;=
+\$pE3
+|$0E3
+|$0E3
+tZH;=
+\$pE3
+t$@E3
+|$0E3
+t$@E3
+|$0E3
+T$PI9D$
+L;5M(
+t$@E3
+|$0E3
+u&L;5
+L;5w&
+u&L;5.&
+t$@E3
+|$0E3
+VWATAVAWH
+0A_A^A\_^
+@SVWH
+ATAVH
+hA^A\
+SUVWAVAWH
+I9O ~ I
+HA_A^_^][
+@USVWAVH
+A^_^[]
+@SUVWAVH
+A^_^][
+H9O ~
+x.uiH
+UVWATAUAVAWH
+t$`H9t$Xu
+\$PH9\$Xu
+D$XH;
+\$`H)9u
+t$`H9t$Xu
+t$PH9t$X
+\$`H9\$Xu
+\$PH9\$Xu
+D$XH;
+\$`H9\$Pu
+H9t$Pu
+L$XE3
+t$XH9t$Pu
+L$`E3
+t$`H9t$Pu
+|$XH9t$`u
+\$PH9\$`u
+H9t$`u
+H9t$Xu
+H9t$Xu
+L$XE3
+L$Xt8
+L$`E3
+l$0E3
+t$PL9t$Xu
+\$PE3
+|$@E3
+t$PH9t$hu
+t$hE3
+D$8E3
+D$0E3
+L$PE3
+l$`L9l$hu
+t$hL9t$`u
+D$`E3
+l$pE3
+l$pE3
+L$Pu&
+L$hu&
+L$Pu&
+L$hu&
+L$hH;
+\$PH9\$hu
+L$hH;
+|$PE3
+L$hE3
+T$`E3
+l$pE3
+l$pE3
+T$hE3
+l$pE3
+l$pE3
+l$pE3
+l$pE3
+T$hE3
+t$@E3
+t$XE3
+L$hE3
+D$PL+
+T$hE3
+T$PE3
+T$PE3
+D$8E3
+D$xE3
+|$xL9|$X
+|$PH9|$Xu
+L9|$Xu
+t$XH9t$xu
+l$XL9l$xu
+A_A^A]A\_^]
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+t$ UATAUAVAWH
+D$PE3
+D$XE3
+|$ E3
+T$hE3
+T$xE3
+A_A^A]A\]
+UVWATAUAVAWH
+ A_A^A]A\_^]
+UVWATAUAVAWH
+A_A^A]A\_^]
+|$ E3
+@tZH;
+|$ AVH
+@tbH;
+|$ ATAVAWH
+ A_A^A\
+t$ ATAVAWH
+D$0E3
+T$8E3
+D$0H9
+A_A^A\
+L$ UVWATAUAVAWH
+L$pff
+tTH98tLH
+0A_A^A]A\_^]
+@UAVH
+I94$tNL
+VWAVH
+0A^_^
+|$ UAVAWH
+@A_A^]
+t$ WAVAWH
+'9\$pt
+?9|$xt2I
+ A_A^_
+l$ AVH
+@SUVWAVH
+L$HH3
+PA^_^][
+UVWATAUAVAWH
+@A_A^A]A\_^]
+|$ AVH
+|$ ATAVAWH
+0A_A^A\
+L9Y A
+t$ AWH
+uWH9G
+l$ WH
+}6H;-
+\$ UVWATAWH
+ A_A\_^]
+ A_A\_^]
+SVWAUAVH
+`A^A]_^[
+`A^A]_^[
+`A^A]_^[
+\$ VH
+t$ WH
+|$ AVH
+)t$0H
+(t$0H
+H9Q ~
+UVWAVAWH
+)|$`H
+)t$pH
+H9t$ 
+H9|$ 
+H9|$ H
+z&u$I
+(t$pH
+L$XH3
+(|$`H
+A_A^_^]
+)t$0t}H
+(t$03
+(t$0H
+(t$0H
+ _^]H
+@t*L;
+)t$0H
+(t$03
+(t$0H
+(t$0H
+u0L9J
+)t$0M;
+(t$0H
+(t$0H
+(t$0H
+(t$0H
+)t$0H
+(t$0H
+\$8E3
+(t$03
+(t$0H
+(t$0H
+(t$0H
+(t$0H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+(|$ H
+\$8E3
+(t$03
+(t$0H
+(t$0H
+(t$0H
+\$0E3
+SVATAUAVH
+|$xE3
+D$@H;
+L$hH3
+A^A]A\^[
+VATAUAWH
+HA_A]A\^
+l$@L#
+t$xfff
+HA_A]A\^
+\$ WH
+WATAUAVAWH
+}%9t/
+0A_A^A]A\_
+@VWAWH
+ A__^
+ A__^
+ A__^
+tyH;5
+T$ E3
+|$@E3
+tqH;-c0
+T$ E3
+\$PH9B
+@SWAVH
+ A^_[
+H90t9H
+ A^_[
+@UWATAWH
+D$0E3
+L$`H3
+A_A\_]
+Fp9Cxu
+VWAUAVAWH
+A_A^A]_^
+AVAWH
+l$Ht1H
+(A_A^
+(A_A^
+|$8H;
+|$ AVH
+VWAVH
+@A^_^
+@SVWH
+t$ WH
+C:\Users\REDACTED\ronin-suite\bms46_table_db.c
+bms46_table_db.py
+detect_ecu_platform
+bms46_table_db.detect_ecu_platform
+get_default_stock_bytes
+bms46_table_db.get_default_stock_bytes
+platform
+bytes
+route_me92_sw_family
+bms46_table_db.route_me92_sw_family
+sw_str
+get_me92_family_metadata
+bms46_table_db.get_me92_family_metadata
+sw_ver
+is_sw_version_supported
+bms46_table_db.is_sw_version_supported
+sw_version
+get_supported_baseline
+bms46_table_db.get_supported_baseline
+load_database
+bms46_table_db.load_database
+clean_unit_string
+bms46_table_db.clean_unit_string
+category
+math_str
+clean_math_display
+bms46_table_db.clean_math_display
+equation
+translate_slug_to_english
+bms46_table_db.translate_slug_to_english
+object of type 'NoneType' has no len()
+argument of type 'NoneType' is not iterable
+replace
+'NoneType' object has no attribute '%.30s'
+split
+_sanitize_table_description
+bms46_table_db._sanitize_table_description
+bms46_table_db._sanitize_table_description.genexpr
+genexpr
+_format_descriptive_title
+bms46_table_db._format_descriptive_title
+raw_title
+_humanize_ident
+bms46_table_db._format_descriptive_title._humanize_ident
+bms46_table_db._format_descriptive_title._humanize_ident.genexpr
+normalize_compare_label
+bms46_table_db.normalize_compare_label
+get_friendly_table_info
+bms46_table_db.get_friendly_table_info
+bms46_table_db.get_friendly_table_info.genexpr
+get_categories
+bms46_table_db.get_categories
+bms46_table_db.get_categories.genexpr
+evaluate_math
+bms46_table_db.evaluate_math
+bms46_table_db.evaluate_math.genexpr
+invert_math
+size_bits
+bms46_table_db.invert_math
+lambda5
+bms46_table_db.invert_math.lambda5
+'NoneType' object is not subscriptable
+detect_sw_version
+bms46_table_db.detect_sw_version
+bms46_table_db.detect_sw_version.genexpr
+get_table_by_index
+bms46_table_db.get_table_by_index
+get_table_by_slug
+bms46_table_db.get_table_by_slug
+list_tables_by_category
+bms46_table_db.list_tables_by_category
+extract_table
+bms46_table_db.extract_table
+_fail_closed_result
+z_addr_val
+bms46_table_db.extract_table._fail_closed_result
+reason
+_endian_prefix
+bms46_table_db.extract_table._endian_prefix
+bms46_table_db.__pyx_scope_struct___sanitize_table_description
+bms46_table_db.__pyx_scope_struct_1_genexpr
+bms46_table_db.__pyx_scope_struct_2_genexpr
+bms46_table_db.__pyx_scope_struct_3_get_friendly_table_info
+bms46_table_db.__pyx_scope_struct_4_genexpr
+bms46_table_db.__pyx_scope_struct_5_genexpr
+bms46_table_db.__pyx_scope_struct_6_genexpr
+bms46_table_db.__pyx_scope_struct_7_invert_math
+bms46_table_db.__pyx_scope_struct_8_genexpr
+bms46_table_db.__pyx_scope_struct_9_genexpr
+bms46_table_db.__pyx_scope_struct_10_genexpr
+bms46_table_db.__pyx_scope_struct_11_genexpr
+bms46_table_db.__pyx_scope_struct_12_extract_table
+bms46_table_db
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+__loader__
+loader
+__file__
+origin
+__package__
+parent
+__path__
+submodule_search_locations
+Module 'bms46_table_db' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+init bms46_table_db
+name '%U' is not defined
+ while calling a Python object
+NULL result without error in PyObject_Call
+CythonUnboundCMethod
+%s() got multiple values for keyword argument '%U'
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+Expected %.42s, got %.200s
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)%s%U
+'%.200s' object is unsliceable
+join() result is too long for a Python string
+keywords must be strings
+'NoneType' object is not iterable
+dictionary changed size during iteration
+strings are too large to concat
+local variable '%s' referenced before assignment
+free variable '%s' referenced before assignment in enclosing scope
+generator raised StopIteration
+cannot fit '%.200s' into an index-sized integer
+'%.200s' object is not subscriptable
+_cython_3_3_0
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+__module__
+_cython_3_3_0._common_types_metatype
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+__defaults__ must be set to a tuple object
+changes to cyfunction.__defaults__ will not currently affect the values used in function calls
+__kwdefaults__ must be set to a dict object
+changes to cyfunction.__kwdefaults__ will not currently affect the values used in function calls
+__annotations__ must be set to a dict object
+ cyfunction __annotations__.__get__
+__annotate__ must return a dict
+cython __annotate__ called without 'self' argument
+ in cyfunction annotate
+__annotate__ cannot be deleted
+__annotate__ must be callable or None
+%.200s() %s (%zd given)
+%.200s() %s
+func_doc
+__doc__
+func_name
+__name__
+__qualname__
+func_dict
+__dict__
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__annotate__
+__dictoffset__
+__vectorcalloffset__
+__weaklistoffset__
+__annotate_cython__
+Placeholder __annotate__ function to allow 'functools.wraps' to work on Cython functions.
+__reduce__
+Bad call flags for CyFunction
+<cyfunction %U at %p>
+takes no arguments
+takes exactly one argument
+takes no keyword arguments
+unbound method %.200S() needs an argument
+needs an argument
+_cython_3_3_0.cython_function_or_method
+unsupported operand type(s) for %.3s: '%.200s' and '%.200s'
+Argument '%.200s' has incorrect type (expected %.5s, got %.200s)
+Expected %.5s, got %.200s
+float
+raise: arg 3 must be a traceback or None
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+cannot create %.200s instances
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+generator already executing
+generator ignored GeneratorExit
+throw takes between 1 and 3 positional arguments
+cannot pickle '%.200s' object
+send(arg) -> send 'arg' into generator,
+return next yielded value or raise StopIteration.
+throw
+throw(typ[,val[,tb]]) -> raise exception in generator,
+return next yielded value or raise StopIteration.
+close
+close() -> raise GeneratorExit inside generator.
+__reduce_ex__
+gi_yieldfrom
+object being iterated by 'yield from', or None
+gi_code
+name of the generator
+qualified name of the generator
+gi_frame
+Frame of the generator
+gi_running
+_cython_3_3_0.generator
+does not match
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+LZSS string data decompression failed
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__int__ returned non-int (type %.200s)
+an integer is required
+    Detect ECU platform using checksum engine's fail-closed detect_ecu_type.
+    Returns 'MS43', 'MS42', 'BMS46', 'ME9.2', or 'UNKNOWN'.
+    Detect exact software version string from binary dump.
+    Supports BMS46 (32K/256K), MS43 (64K/512K), MS42 (32K/512K), and ME9.2 (128K/256K/1MB/1.44MB).
+    Never falls back to a supported baseline if unrecognized - fails closed to 'UNKNOWN'.
+    Extract human-friendly English titles, professional tuning assistant advice,
+    and primary tuning categorization for calibration tables.
+Normalize a table title for duplicate-bracket suppression across UI views.
+    Format TunerPro math equations into clean, human-readable math expressions.
+    Simplifies redundant trailing zeros and replaces '+ -' with '- '.
+    Example: '0.375000 * X+ -23.625000' -> '0.375 * X - 23.625'
+    Intelligently translate Bosch / Siemens A2L abbreviations into clean, human-friendly English titles.
+    Handles technical identifiers across MS43, MS42, BMS46, and ME9.2.
+Clean trailing dimensions/@addr tags and convert snake_case symbol tokens into readable titles.
+Return human-readable revision description and verified XDF filename for a ME9.2 family.
+  &  ( .
+.  bits 
+(must be
+ 8 or 16
+. hardwa
+re range
+ [ is ou
+esentablUe:
+vs %' X-
+[0x' Y
+s cou
+ld no
+lved.' 3
+has inva
+pped dim
+ension
+ veri
+ing{ f
+ soft
+uns?upportS
+t siz
+e author
+itative 
+ regist
+56KB Pro
+gram Sec
+@.(\d
++)\.0+(?
+d*?[1-9]})
+)) an
+!t avail
+bin a ).
++ -+-,- 
+...0x.2
+f0.3750.
+50087
+{2}05
+X06X1/mi
+n205 km/
+kmph36
+82484043o0037
+X00143
+\d{4}77m
+N;?\s*fu
+` inf
+`from
+Bsymbol 
+only\.?<
+>?After-
+Start Fu
+el Inje8
+Enrich
+irflow /
+ Load
+throttle
+-mode
+imap.A
+ll Categ
+`esAnti-
+JerkBMS4
+6 Revi
+23I, Q20
+G, P24
+etc.)
+BMW ME9 
+VALVETRO
+s-mas
+se Igni
+Advance 
+- 91 ,
+Intake>
+NwOS)
+spark a
+regula
+@. Us
+s knock
+ery boun
+tane fal
+lback.Bo
+ Compati
+etronic 
+70B, 
+amshaft 
+points a
+d. Opt
+high 
+Conver
+as Temp 
+oop mixt
+da con
+trims
+modifi
+ove?rrun i
+ells pro_duces
+old-s
+.C?oolant
+!Calcul
+Custo
+m XDF 
+D-GainDI
+ir (SAP)=D
+e RPM ac'ros
+s withou
+. T[yp
+target: 
+700 - 8
+.Driv
+questDry
+ WallE-FwanE
+ Limi
+@Thresh
+which
+n Cruise
+ON. Low
+this 
+allows bwurb
+inue dow
+VANOS
+ Angle
+(Full
+ /_ WOT)
+ficiency
+ Ensures
+ smooth 
+trans
+justs pu
+lse wide
+oxygen
+ sensor."
+neral
+s. Ra
+ain (hy
+draulic?
+ (ICV)
+Trim (
+ghost-ca
+duty ?cycle.
+Coil Ch
+@e (Dwe
+c. Tun
+deton
+grees BT
+) whil
+e monito
+GearInd
+ue M.
+cam i
+mproves 
+ oAmpl
+param
+eter. Se
+coteri)
+2ME9.
+IFIED.xd
+fME92_N4
+2_E46_EN
+6B18_
+S43 M
+ap Switc
+Maxim;um
+Stock
+sfirge D
+ultipl
+ 0.85
+n natura
+lly aspi
+M54/M
+52TU.Non
+-zero en~
+s per-
+eNote t
+hat Cyth
+el?y stri
+n PEP-48
+ubclasse
+s of bui
+ n typ
+f you ne
+'anno
+ False.
+-Loop
+w/ Qui
+/ ?Flame C%
+; doe
+rigge
+= X*4O0).P
+!PriIm
+Mapsxr
+ = 6280
+a'ir-
+$Premigum)
+ (EK924 
+E46 318i
+Ci N42
+/N46)
+ 2.0L 2
+DAMOS
+ Referen
+ce)Scala
+readW by
+s MS42} 
+ (Sta
+d OEM
+0069 (Fi
+36Z3_
+8_EU3_LH
+D.biny
+M54BK30)
+OFF. Kee
+mildly
+ popsa=N
+"e)o. Wi
+patch,
+to -10
+illumi
+.Step-
+delay
+s) b?efore 
+.0s ?- 2.5s
+nouncedq 
+wheel
+bu3tt
+ors shut
+ off 
+nident
+raw)Unkn
+: SUn
+@r abo
+).!'t
+lue Vari
+icle 
+VMAX;
+AAN92020
+NA93288_
+ORIGINAL
+_STOCK_P?ARTIAL
+t]{2,}[]
+ [^a-z
+$\1\b
++\b\s*I
+?by Cla
+s*\s*Q2[
+lled|des
+uessed):
+.]*)?\.
+repo 
+name)?)|
+ghidra)[
+^)]*\)
+r wor
+]\s+@0x
+[0-9A-Fa
+d+x\d
+!] ex
+ buffe
+ip|kf|kl
+|k|c|lc)
+C_]+^U
+NCONFIRM
+ED \(no 
+damos
+an:\s*_
+add_no
+tebms46_
+_db.jso}n
+pydeg
+rtenlUW9
+ed/5X0tC
+CEJOABEo
+uQEAixGS
+GxI0ASOw
+IsMJvB2O
+DIOF6CjW
+1szGJkJL
+EZDNiOvG
+I7iRO3kD
+3O1GncJG
+3GqScTt5
+lOpkuSps
+5Mxu1Mz3
+QybX49jZ
+v4/b5vEZ
+bt9qTn/O
+af3znvc3
+Xfve97v+
+97t++99/
+t9T8styy
+1EAAxZWV
+kFeQZDpc
+FgaDSaar
+7p3la/Tl
+3RYlLXZ5
+vUtqwCdU
+WFWl3dpl
+aXGdVqYD
+GsgzzJS6
+KpotWg7j
+eatoWIUX
+sAEHFHSM
+dTdxAxfg
+AR3mZETM
+kQ4fkjIn
+xvctUEB0
+Agwp0NcQ
+To+yEehX
+wkfU/Svd
+w7BEIoDW
+KIPNj0l4
+HoK0KrBC
+pL31N5Jn
+uv9B4zMg
+Uy+ynoAU
+m0DBQIun
+0Hkai+YW
+3jI84tW/
+n8R5z9g3
+fvMiVDUL
+LW0bhhS+
+/8Z+o9BD
+ENixOHy+
+MKg4BAZ6
+ul3nXv9Z
+38myJHQQ
+2k4Ei+df
+/m1N6+/9
+8+/uIVaW
+npdz9wmq
+NIMKMURh
+vCLyzeBw
+P0sDhFyU
+dIgvnDsu
+7wF4V0Ob
+vwR4iuh7
+p0Q+1AI2
+tTdsxma1
+rv10W03W
+lo6Nm12O
+p29NwBiL
+efnL13Hi
+a8UCH2lI
+AN0KJ/3G
+3I+vNshP
+oZEuEpvN
+Ducg3Ctd
+MCD4vfMB
+CddUoUzc
++bdgwRhx
+o6BIZd96
+2P7TckCm
+Kmv7UaZX
+YwbkRQTe
+27W+zk/g
+fgrAT8iK
+m9dvw9hI
+lkkwpWxC
+SgsShlPX
+lQoOjHDj
+LQm21qUk
+W9vZ0bXn
+QDP3cJ4i
+tz2UVPHg
+lQeIQ+NT
+kw151Y1M
+xykvng/5
+WHKdl9I7
+3u3ke8OQ
+kaIMoho0
+36fj0DOY
+QJpLSGax
+BBMtlwpI
+6cuIkDrJ
+tsxrjLJP
+rpuwPWW4
+1T+oLp6N
+AqJxRxaD
+yd3IgFud
+PTNLgfO+
+uRjCNPZ9
+59VxKYWB
+kjqE4lwj
+bGyo3/cF
+6M1lq1zD
+vhCZAqNJ
+jW7RC5Xq
+PWG/LrQc
+E3amuySh
+jA8Ob3AW
+t6OR+ozC
+6zNg5EKS
+Gvax6OUe
+lNZbcdsV
+DSZbjwWI
+H3XX5Iem
+5RsKKyWy
+2N1awptr
+aHhSVnZJ
+dUdYXia0
+Wpv6MUj0
+3Os9jZXp
+ALSdaT09
+AJ7c/tEL
+dk0FSN99
+Tzot$
+kl0tCISF
+BTiTxCoR
+SJQ2Thkb
+GxIrFUhi
+tiVaJgmB
+BlrFoULJ
+NHxqgSgi
+TSsKhYNa
+RyKFYnMG
+PVjzDc3u
+/j1t7+Y0
+B9ezAMN3
+aMa43rfB
+ddr9y86D
+r+/Jmu+Y
+sTXe4z+i
+GJS/6oxM
+XlBvDvBX
+7HXp/G6P
+SFRygSVL
+pUW7I+99
+FkS8cXTq
+LquEhFrw
+/3NLk+zL
+N9LR1Oub
+@Ff5D
+F+iE00du
+hGiFQDd4
+mOxsyPdB
+5u8hNiPB
+B+inrl+g
+j1z/hv4d
+OBGHClzE
+xcidZ1hM
+CF1fv3X7
+xzF66xEx
+qTf7qFpE
+XB4GA4Dr
+eYLQ1NK6
+jeMZBB99
+hTwqkltt
+folv4Blu
+/Z7RM89p
+xFPqnfAI
+c38GCZSG
+UvvW8V
+xe0J+PfE
+EgOycdRa
+l+a3BxSz
+k8Dg2yRY
+8iJNlFtY
+0G/4L62Z
+AYnjNvrm
+N1B51GAo
+PR7hz1ET
+NF+bmme9
+Rye/u2vl
+30SUCvKX
+KUZJ0LP7
+3g6u+h19
+AE7NcTrQ
+IBik0rbH
+tXbx994V
+MCVFdvyI
+pP0ME1fU
+1Wdm5uYV
+FxscXS1t
+ 6dynQ
+tUy0QmwT
+CHEVLBVf
+tCbFZNmw
+Ytg/4p6Y
+upC5eceA
+a2ZOV1S7
+cXjhDJ6U
+advtOy0L
+1Rp7lp4N
+kUYn2V2L
+6FndjVDf
+DQLJCaXi
+esh7DbCm
+r8Hc/AJh
+@ssOl
+h3k7ch/h
+xhrrkzzy
+ExrqPne/
+IjhKkcvi
+sTrtEhuI
+MddvJjhA
+VLcnowgS
+SC0UCS+i
+dMqAQl4A
+XJNBmOHr
+tj39KrP7
+nldFLJY4
+9NPkklR1
+/97oe3EP
+PELxHGE+
+f0cPiw9d
+O136Fqf0
+URHCRiWv
+gl3cKQkF
+AFU9eHCF
+PCHMACWw
+uUKGYXuS
+sQqYwFVT
+27VMa2nf
+sXrr4doZ
+BKi1pjUA
+QukUQq
+jwiDNAwQ
+CqkYVpuY
+SoOChChA
+FgGy0klZ
+8YysqfGB
+gR//oB1B
+uu/ta/WQ
+7tnz+IKN
+Sj170iG1
+WOzNckjN
+ZludCLlc
+CuIRVwkS
+cC5Ku0
+EDDCB7Bo
+WB0lu4Lu
+5bPMSz8B
+YwOfYi38
+H/XLAgfD
+9ILnZIDF
+K57HO+mV
+/Nd/Gv8f
+9LEC2oFC
+wI/lNYIb
+wk4olOi3
+4XZAl6W/
+yaJAWkpY
+JUI+Kv3b
+7vxLeJK5
+cfq/s1YU
+COJqdblK
+4ELfQMQs
+xGAkXPkH
+thaXVvhf
+55LAiL6h
+xYGtzc7G
+AoVqD0DC
+0POjs6GI
+qN4lke7K
+itZihlQG
+kAirO5ia
+GUIyzR0r
+msCBU
+pPUCiSIS
+rLUDyzt3
+rmxw+Gvo
+RIJkoyWT
+vc/E29Mt
+5frmFVah
+XiikFB7h
+pZZSyRnN
+SZQGe2DU
+emWzoHrv
+73xtHt77
+f/55PXTr
+p47n99cO
+baXuPOzV
+8+NBvDXC
+ISwiSpVR
+uqJpeuf3
+1ye3r3Z8
+a9vnhve3
+Gz7+DXfw
+IYG8/3J5
+zcujvW2V
+yJawz21i
+M8Xy3Cji
+wQzcnYk4
+guEYml4t
+Eqv12sUc
+hEKbhbxQ
+1Qqfz9bk
+DAqMbPQv
+XRdiQeJY
+K9i6K3Qf
+xiWgRUcx
+2Mz3maob
+X5qVlxco
+vVrsDOkQ
+G2HvTTad
+RtxMJGdx
+1NqkRYI/
+Ltcggtt8
+5RQOoNxE
+Q+oApg+n
+kvoEv3hX
+gmywEbqw
+qj9Ciwe6
+X0l3PtL3
+O3M3i0LS
+0LoT0QgR
+ZURoB3dM
+M+WgatJS
+kUoYykCT
+5Sx4apKK
+QNmDMlTX
+L8VjGjRL
+xEZr/jHY
+yvoWnpz5
+363UoyFy
+cj2b6Gfh
+c7h8Un6l
+ACKSJoYp
+!gDFP
+@QU4FCeB
+5DArMVTK
+PBVeo0xD
+6wGEjLqZ
+Imqj74wP
+ltgl4R3n
+9H2MZ90+
+f3bmqqYC
+i3aUpzRZ
+HJ7ISZJv
+gvQFjhr/
+Q2YZwTP5
+GqmRZcRg
+JdGszQ++
+5HN5amBD
+Ma+i3ElU
+QST0DuGY
+jfhjOr+g
+8bVseFqx
+sICl69Ey
+govY+KjA
+wPDwscu8
+4Tl37w
+Jc3ScBNw
+m/jcP3rL
+CEsq6Fz5
+9StuLkN5
+i5RXvnfl
+H0syo8<
+lzhSz5P
+rD3XFaU9
+12OS0mti
+krNaY5Kt
+vTHJRX33
+znP3tECg
+pE4r+ur6
+G/AUYvwE
+N+K2zVo+
+YuqbRPz0
+jfsXVi5n
+a0P8WuIl
+Z9vSuX9l
+0tmRHeGn
+eoBqtGxe
+WLl0Yih3
+lTqK+G3r
+t+88gXp7
+V7XsEBJF
+REYp2tdv
+30VNIllE
+l4z9tRLS
+Jmha19zS
+PjDiUQFC
+QxWq1RJe
+pOUo0BgZ
+h5E4vr1j
+y9bd7umF
+qyoVHgqr
+B1epAmbK
+0tG3sJSo
+UdHP+P2j
+caFQoUoz
+lNRvUuXX
+9AweX87J
+y6ttOXsl
+KyuvZMvM
+mXh9ekXX
+rCtKk+nY
+OjkUlpxl
+dY65uFpD
+0dqdu7jq
+5AJr/WYU
+IG3if1Wa
+SyCIUmmt
+lfZYdVJH
+z3ZmRbje
+egtMqlcI
+4hn/laYE
+7Pdkf5NK
+yf6qVCpV
+4CjQVAWF
+v0zl/UaE
+/oScKqfG
+6byBonGk
+D58iIz/A
+vp+uE4mU
+SenGUlAz
+pS7L0rln
+6Yqlsdu1
+eOZ5om7X
+7KWPPvsa
+TsOLb/8e
+rKPDy9d+
+TlpJL928
+Rd4S3/+M
+Sogf/xdt
+Pf2E8ac/
+KQDZuRCP
+wu6lRwZk
+RtWoG7nQ
+RXQNfczB
+uPGc5zl2
+KmziPEKF
+HcwTs7BV
+OtAgugJ8
+6ZxbnH7O
+Bk4PZz/n
+IOc1sb/V
+PiSQyMJw
+leY+mw32
+ffcxHhbf
+ucQTJ2z1
+uD1uelkc
+8gT4Qu6D
+pBWWUWjv
+54VEg3Hs
+Ck2vffT8
+W58EJBff
+/jQ0oWzL
+czdvh8bk
+dT75vZ+E
+RqRUDPte
+9s/H42DB
+6Gr37N9u
+z2dqXoQt
+3kVQp497
+iqlnQSIB
+ty0hKc3Y
+2HfA6xPJ
+onUmy9oN
+O1ynXxkl
+cXBgYHJm
+ZobKDx8c
+3A+g80ND
+1R+ZPj
+g0PAInae
+eGBhi8iM
+HDu47SOU
+OHRod9nO
+MuVyHD48
+fpvKu8XG
+3e9xN5w+
+`7JCTrvA
+i7XYX9+D
+G6ZXhxHv
+ODO6wuuf
+iSWfCaGg
+yeM+NNbo
+rcCxu6EQ
+ERbsLw
+9wdcpNaP
+e6ekLTlV
+O34Fpz5x
+ToXFs8xw
+7swOPyG0
+dO3vWK8d
+1pQOXnkX
+SsBhD2+Q
+ichJCkfK
+sTHZnaWB
+AcKhYfKf
+rTG8zY/N
+7eUiwvn/
+UfeL0Gyu
++6b2Ba+e
+OWIAr4+/
+TUbE4DCe
+RkpaRGZ+
+WaTKZ4sm
+LKTPT9I0
+IkPzlw5I
+xTBQkjcK
+wIHF4tFA
+cIleqgkP
+DFdFqWaQ
+yNi4xFBy
+4JD0eq07
+UGyPik1P
+XlEQlpOe
+aq1TJWUX
+21gDJf35
+Y8sTEhHd
+iYvrIzMT
+k5PTc0SN
+T09NzJ08
+emZ6ePXl
+6cXZqev7
+ksbmp6dm
+F2YmpqZm
+ZKc/UxOS
+E1w1Xr9e
+tloh7z/S
+eAW8dDX5
+wSalTfvU
+/yetvMCO
+nRpjGvM3
+n3NHvvNc
+Cb5RAgOv
+NDqePrl1
+CIZiCmEI
+QBREFIQX
+E+1yrrbw
+jsWWPpnv
+Sm/ba5vc
+MREh13d3
+dHllewJ7
+hzQPZSlW
+GuSU209a
+y5ygIlkY
+mkhd1mlQ
+WEa3NjIy
+MSUg1q7U
+6Q0GTLj2
+n+pFhpq3
+FSJCQ1+D
+c6utwbu3
+p7+EccBH
+CwvaZ91P
+p1TX+dwh
+Lyxj4Fk8
+Ixj1N+Q6
+crabOlay
+yrhlGF19
+E8jC1NiU
+jv6Sqfl3
+3zv4D3rN
+Ts0eOHJk
+5Mjd/dH
+urIDHOSv
+IzIdiboj
+IsUGOo1O
+EGy6wcvr
+Tx18YyPW
+rWkNf4S4
+td2u44vj
+3YVpsB+6
+vkQ4ruwf
+yE0w0nnh
+nPv8H6F/
+T1/WfBLy
+VGg3ebc4
+rVhPxJUC
+K8FmYKT8
+YCz2/OiX
+BJBr31rY
+ 7zvih
+NenZpw/q
+H5K4cOe
+cY9Y4dGR
+0ZGXYcOH
+T7sOgS5w
+8OQd42Sa
+981PuoaG
+zkE2ZGxc
+djExkYPD
+Q8Nj425P
+WR+aGjo0
+Phhj9flG
+hkaPDgyT
+q1z18GBw
+RFg8MD6d
++0bGBk7P
+D5+GCS79
+h0Yc43Dr
+kDmDxw8R
+C59KBlzD
+Q2NAYWUT
+tLGDwOZ2
+i7JTcFFc
+bu90J4xF
+9k8yI+MU
+VnX2GG3N
+7CnAl5Ia
+IzeaC8qb
+yG3WgpjY
+2MQR2BgA
+zhfhlNGR
+y6G/pnMg
+rL6Tdv6p
+hdn3cN9W
+7q7TpyYn
+3Hv39F1+
+uTinHdwZ
+9fpUycWJ
+w/2dZ09f
+fLEzMFdX
+fPe8YN7+
+7d3DQ/u3
+bWld2vX3
+l07tzm7N
+3WtaoMIz
+H+lSqvPo
+Pb73t5e7
+i2xihPMS
+ZAVv02gX
+h+BtBwCc
+dBNFE6eF
+2ME3aapE
+hSKlNqMP
+Ku9ZdO2v
+aOTi2eff
+gHxhUESe
+WSsNtVYa
+KttbN9I1
+zJVigR0L
+U0UGKqFt
+GWhV/35l
+srqesb7m
+rKS3lIDu
+J5r1qxJT
+01hqDbKh
+9q8cDUfk
+J19zweaK
+oN9VZtht
+juhvGHz/
+oV3jIb09
+EQFLoI0T
+Qtpaoo2I
+T4qlJ+gi
+Y2OjpRjc
+MHDZRIej
+ofJ5cFiX
+oCscoFIa
+SyBPYeRd
+TUyEg8DX
+iw5OUETr
+8SF/jQ2V
+hEVF4nzl
+Uocj44Iw
+6KiwsIjw
+2WMrCnwA
+5UJGU
+0tEoVzUi
+n/MCGz
+HWWbIXsS
+/49u4OuT
+lnQO1evD
+rBGgLrwD
+lQhE/Pvp
++6/iiwwW
+eoHJFyVQ
+YNk4kPic
+/pB2//wx
+UbVFtS/G
+3GUyXLes
+JKPVFZiC
+JnAyo6rk
+1TqmT1pA
+lwsLdjJK
+k2SnqFgN
+GVm8ewk/
+U5qAkd85
+/KVN35Iv
+q3tuKeZE
+1KM4sysd
+Q7PTa9N8
+7oPLu7yn
+p2vPnzyb
+ACX7OH9H
+P2/gG5TB
+Hg0AkX8a
+MC7U6q2V
+GhTZllLs
+rVpV3pmF
+srMMqEsU
+w7DNWGFa
+IFo4/E4X
+PK35AcpA
+/bNaRUSG
+ZBxpXKlH
+fWtDKLxl
+eUVfmXU7
+qjd+BX8y
+moLSM7Eh
+zm5v+P9h
+ueBk4YM9
+zjhlFGgZ
+tRhAncOZ
+8KNRf7fR
+xv5DEc6w
+upbOlZ2g
+iSEJLGS2
+NVn1wSWy
+DE55rdup
+w1Q0rlzF
+5qf91Oya
+AohkzHe1
+bSRoURHE
+zducDjIR
+R6FSIVUp
+5q2Pk9GB
+9HJ5S8H/
+dF5QxyrW
+oeb1sOTE
+83wZCvCX
+IgOsot04
+CoqCXQLu
+XgE4SK4O
+g4i7MA99
+XuI/43k
+1986/1bB
+LLu8b10/
+YNf/eZ3f
+/jjl3e+u
+st8Zfgd4
+ovhcKVd2
+Bd8Yt5CL
+2n/KYlxm
+UzP598hv
+xKA1+kdR
+8EIzsM4T
+UpmTrGD+
+OL2h++/e
+fZARxn01
+XsBohvKy
+zoOnH3z/
+Q9vf0E4i
+nMyUzRx0
+REyZiy8H
+nKtPOpee
+inQI/CS3
+hu4qivXz
+aYMbSTOn
+Kw/Rhius
+zstRbnZA
+Sf1RLAY9
+t0Se7uzf
+3TGhzQ5N
+V393mMXn
+0CymKTM/
+Aq73Y7kM
+Umm0rqm5
+hYUGpOSb
+atrbe9As
+tjUHGtDa
+1cXCo1Lz
+SlztHV1o
+1BVam65o
+727B4WpU
+/PKHW09W
+1F4fGpBh
+aO9pxfh8
+ekkrbsb4
+SRfN4p
+IgFxjS0t
+LgG57J4O
+FAS2iG/R
+cXYWlqCA
+7u7mupqy
+0pKi5sbq
+izGptXFt
+XVV5e1lJ
+fX1ldXu6
+oqykvt5U
+lltKG
+xvXra0rt
+7W3r2tsq
+LM54FpbW
+by+uqaiz
+FwQWNtUs
+DBMrTOUN
+PZs2z3qi
+8lf3+/2X
+eb8byKwt
+ulgYX5JW
+WOPc+eBU
+ffxgtZH9
+4xM+MTi4
+BCpTB4Gb
+rEyOiYGf
+rFxqni1W
+pOQkKDWa
+hMTE3UJi
+YlJSTp9W
+mpqGsCQa
+cgymnJN2
+Tm5efkle
+XApKCwpy
+M8vKCopC
+axtJghTG
+v3jWNPvh
+TNBqoDtX
+hUbo1THq
+1QgPwHE6
+vQpqWAmZ
+xmzsnPzA
+78cHSG/
+PWjoGVkT
+QPIFYGo
+VcgUjM6N
+SPIM6Cra
+cr6Rggva
+5QVQZKzi
+rZTKDSti
+3LBNo8/t
+znBDp49V
+/AC/P+02
+/hevoW4X
++X6J3z6y
+ntiI0xNq
+BHiuQhuJ
+r6bLa+p2
+/QM7voC5
+UCZPLQ0D
+CwnDQJWr
+qFHhnYfr
+V7zoukYc
+y7ak8owg
+q3z/gwgV
+jCUMIQVr
+YHKEFyJU
+ORI36S0e
+4919NckZ
+crlHV5ub
+zqxBTX0N
+7ctVpRZ3
+nFD3avSx
+aJCUmiec
+uk36p9Ef
+FCcwaCuV
+jAO5hnJR
+iu1BrL7T
+19/UMzvo
+GTl6/OzQ
+LAbyPNTT
+IuHJ2bW5
+ifn1+Yn5
+tbXFxY8J
+04fvz0SZ
+/v1EnAiR
+MnAqQ997
+A08AgmPG
+632wNW3I
+TH4wFfYJ
+qUDlbs7N
+`wtGj
+J48fO3bh
+1KlTF8+c
+ORMg7fmH
+pR0hTWCQ
+MD05OUlK
+HF+fkz0C
+`3znTvt8
+5yF/HiQG
+SHvhYWlk
+R4+QPSUl
+zR89+vix
+hYVTPp/v
+wtLJk89c
+euKJZy49
++eQzTz/1
+1NNPPfnk
+pScvXmSk
+XUIiiVRe
+UrZ9x3Gu
+mPQ0goRM
+ydNkia68
+fef86fLC
+LGNOgdnG
+lDyDROBW
+bugfm/FJ
+ZaG4KqWo
+gSm5jMRi
+PL9tP5Sc
+WxIIRWJ5
+hNpYXseU
+fguJQqTa
+RKO9zsHH
+MB6Ph/ln
+79tIFKkx
+FrcNzPgS
+EmBHVUQy
++uP+3r0S
+nS5Jq4qO
+imRKXkXy
+FGOBzd7Y
+Tq3emYXj
+PiSWR8XG
+J4CbZzCa
+TMYshvNl
+JMKjdOaO
+7v0z+ixj
+LqxQM1Py
+CpQkGezO
+wRmffX33
+rgP7H/N7
+ZFfIEqO9
+e3DCt2N4
+/Ojjx+eZ
+1eC+iiRl
+FU0dzm2D
+o7PQy7sv
+vfzqd994
+90c/++hj
+5ku5+zUk
+KSgpq3a0
+d23euvPc
+EkcgCpLI
+QsPCw8P5
+DMd3kVwS
+maA3Wu2U
+nHEQJAmR
+RyjiNGnG
+nBJreU29
+f0RfB06w
+YgM5o2Pj
+4hPTsgqt
+FU2t6zds
+3MRwXnuY
+01JeUVlt
+b2ju2Lhj
+156BA4MM
+5xtIEiwJ
+keIR65rH
+3eeWRCJw
+LoODSWdT
+wlh35PuF
+ZUzw+js/
+/Y8Nm3e5
+Fy6goLj8
+qk0oXFfa
+sE2qyWnY
+eDAlt/aR
+fScDdHJF
+LgxTqnVp
+OM+AqbnQ
+MTR39
+TNejpIzM
+jDQdyq0r
+g3MT1a5v
+qTQbUd2G
+Dc11Fahy
+Y3dbYx3S
+l5ZVlBai
+mDW5hQV5
+KDqzAE4X
+FGuqqK0q
+Q/mbdrbW
+V6CCnr72
+tVUoo7Z1
+XUM1is2u
+s0NZZKq1
+zFqMotJs
+lWWliP7v
+BdWyvxOJ
+pJGqxNQ1
+xtxS2Hr3
+uxd8137x
+KfUeyn3q
+3Lt3IO0c
+cc9fv0l8
+XrF568Cp
+pZ9+kNnQ
+vGXk0LEl
+ja2ydUff
+0AS+xljR
+uXHHAY4y
+Pmdti3N3
+QJ+/I5ek
+GEuqG9u7
+VnWwsMxO
+9/rC5RdI
+E4DD4wtI
+cPkiMay0
+UPJ7WBhO
+vnOFgwWg
+JE8XVTyF
+uHjmmAHQ
+Oeq4SVRr
+NFQuCUAS
+ycMnWa/X
+QwbSlB&
+rPWEMeQ0
+byFMoy0m
+dRobm4xG
+jKoQ4kyJ
+ZQxIIiMw
+mGg0QBzV
+5AIp9+lv
+R58vOmXn
+rC/8VXBJ
+5TlMo+6j
+NbrKVpao
+YaRPpTG
+x8bHgxkk
+M/C0yqVl
+7mRQFM6R
+oZs88E48
+v4Z4Cyw1
+sHsxPuwJ
+QWJS+WS1
+YBaUlVlW
+wXB++jBn
+LtV+aHUx
+dKG01MLU
+/QmC09Q5
+GiINw5n3
+BB+Dxet4
+dMWZoY+m
+v7d4fokw
+sVydj3hC
+GcPzK4SB
+27ISJBIw
+a9HzrwhT
+Ge2jQYoY
+OUP5N/Kb
+p/fciy8e
+HaXtfs9n
+iBvdu3lz
+f6V4U6tQ
+EIyJwI7g
+cTkcPibh
+cjk2o3+U
+tJRvG0f6
+tjk5KvKM
+lDInYzIS
+9I+4F86/
+OTg1f/L8
+CaY1eiR4
+518+/PS/
+vx4c3Ldz
+fRlDjUe8
+pIkbadp4
+Rqoa8ZBQ
+pkpIZu41
+CJPJXYdJ
+qyTAY0+U
+C0LidEWV
+YN1t2dY/
+CMroc074
+Ll99PzNJ
+m6BRW/Pz
+cnNMleai
+wvy8WpvF
+Ulpih/G3
+ldrLbDZr
+Sa0VKOba
+YlCMQvpq
+SleWwE
+GnbWpqrK
+y3LausqK
+i3NZYXma
+zljZYr
+XaLpaTYH
+NCGJLk0x
+L8HbKH3A
+CU45mX0i
+oC2FBebC
+/NMhrRkX
+VKiVmuxg
+aziwrycb
+Nissyqqq
+qurbKXmw
+oL8vLy8q
+pra2poKG
+1lBUVFRd
+a3dXltVA
+ezQ8OLae
+odjrb26k
+r6tW9vY6
+GiorwONK
+qqsvgObK
+ndfX19fY
+qKwgpyMu
+ttdfV1cF
+WAiLg1k6
+V1VSVQ//
+NheS/npq
+aGtcCAaT
+AzbrmZtJ
+WBQvVVt/
+gaFq3rsk
+Bksga6ho
+cjY619bU
+1lTZLaUU
+lAMaFbJc
+Wk2e8+Wr
+dt3zjpHf
+S9ceO0fP
+vA+ffWd4
+vrtY6uep
+TSzJsbg6
+PbfyjWW7
+niDfcf9H
+qYnVRJES
+9tEShtNd
+Q6Mwoiev
+2zZd+KJF
+75z7Xvfk
+yZXtTq3b
+d++nS_
+Jov/l9RC
+CQnWmYlh
+sKCI2IdV
+ktvwlH
+YtOw8hHl
+8ckWwuf/
+A/YlR70s
+Q8pj3bh0
+advheOLb
++y+K2
+q1o7UHQc
+@La+4NLe
+99+Ml0sf
+Dek6m0Yq
+zvGzlx5v
+zFUsemwT
+HXuMZQ1N
+z9iFOoSi
+tvbG2DHT
+Q4PDoGPF
+R9rhUaE5
+mYkQsOmS
+xWm174sJ
+fur0Unl8
+ofOI3u18
+TcnGxjhj
+pCJqHers
+LOUlyYmR
+QTFRmB43
+hZOXguRS
+Z9gloVFx
+dHznB5aX
+6GLjFBo9
+FUVlVVVV
+iLjGkpoM
+NJtF6WFZ
+myMjMyMm
+pBvew1la
+W52aYsg6
+Ga1OBKS1
+7WmvQUvb
+6quqamuq
+I015CRpk
+9OBlWvri
+q35BszM1
+JTUqCop
+0laYa1qT
+nl5LKmZd
+XbXFnGfM
+MoAGNzTU
+SotgndQ
+wd9Sqyam
+iFNpeVUI
+uoWwbCUt
+hDqwlg8H
+AjEU6jEW
+GUKJIMJR
+t9LxWYrG
+3dG8fcM0
+8vkLIN+b
+q4hQRYXK
+ZRCivCMh
+nZd3La7X
+a1bwS4M+
+H0SDzIau
+QCBH9TT9
+gHhJEPIk
+M7AK9yYn
+rnWvWpOT
+kwNZIwmg
+0ZmcbC03
+GfKMRuQh
+yFqhPBEi
+Mi+iEgv4
+up4MMQOH
+zv/wS8XF
+Hh/9vQ2T
+K+HT3AUx
+LHvnsDRy
+jwj3c7bj
+bIQZZeMO
+V7m6chxt
+xv1t4F1/
+NcvAAd5H
+71wAnABm
+oHLBxuBi
+T49LR/3y
+g74kFB/z
+4935cfjA
+XrhiHvPL
+BZGAy
+CQ5eavMo
+gd5BA/w0
+1eMg0k4A
+qo6aCE8D
+nmazvyCq
+R+fS0kG+
+//+0tUfJ
+RYT3sv/l
+R9i5oSaC
+BEZOeQHC
+2qy4Edmq
+S8YiCfiU
+BMFeQ7c0
+R80qIchi
+nhkdpPeo
+bp4+ouOb
+3w79w9Me
+JcJ/8iE9
+5jwN4LzO
+h3+avmXd
+ECTTBhkw
+hYm9DFhL
+xMexDgTH
+gD3Gh0eq
+u8LOvjlc
+7vpsFrez
+IS1TKhgQ
+i0d0BQT/
+Fimg5+Pu
+54Oq/Iym
+LCGCZlMM
+DDhHBOeZ
+MIZOnA76
+IDmmOCXl
+86Eb5LL8
+H3j/FyiA
+4UH458X
+8yONfUyE
+igTc5u2+
+05fvHz+p
+QWZCrFgw
+YIFCxYsW
+LD4/xAE
+vBELEncM
+/RC3E8v8
+FZ1VK8Q=
+label rp
+grad ci
+_norm
+kfzw k
+g/hme9.2
+okewms4
+?only f
+dtc lo
+g counte
+rorig
+neric 
+20i xdf
+:unconfi
+rmed 
+lambda>A
+CAFRASC
+BBASE_D
+EGORIES
+BYTE_Bat
+Cataly
+stCor
+DWORD_D
+ECUEF0
+EVAPEW
+aalHI
+ATICVID_
+IGNOREC
+ralJSON_
+PATHKFZWj
+OPKF_KL_
+Load?MAFME9
+MS43X001
+ap_?MaxMin
+ingO2AGP
+IDPedalQ
+CGRONRP
+MSAISAP
+ORTED
+aLINES
+TAB_T~
+Torque
+UNKNOWN
+TXX28GZW
+GRU__DB
+`EFAUL
+B64_ME
+IPASS_RE
+_NOISE
+ERNS_TIT
+LE_TOKEN
+_OVERRID
+ES____Py
+Dict_N
+extRef__
+getitem9
+f{il1
+funcZ
+endian_
+prefix_f
+ail_clos
+ed_resul
+locals>.
+_humaniz
+is_co
+routine_
+pathacac
+safrai
+rflowant
+ijerkasc
+ataxax
+token
+4decodeb
+ase64bat
+tbin_by
+cc_c_
+ntcam
+sha}f>
+pital
+egory
+chchecks
+ _displa
+unit_s
+tringcl
+ back
+bcols
+crccr
+kcur_igc
+ustomcy
+cnrddbde
+detect_e
+sw_ve
+adgaind?ictdir
+rywalldt
+cdwelle_
+efane
+`inge
+g_valeqe
+er_nv5
+evvtews
+plexist
+ d_xdf
+ff_hif
+`f_midfa_cfall
+irst_wor
+dflflags
+floatfm
+t_1bfrie
+romfun_0
+0024512
+_meta
+ported_
+wggridgr
+ouphhPah
+`gich
+ihi_eng
+rholdoff
+idxig
+_accino_puc
+ron_91
+_pl_i
+knock
+increasi
+ip_is
+imaryis_
+siemens_
+digitis
+eykf_
+"llam
+elutlv_m
+trmaxmba
+midmi
+facmixtu
+remonmsm
+secmtn
+n_min
+ucn_s
+Ane{xt
+compare
+@offo
+ffset
+nosout
+edped_v_
+ppidp
+ntpucrr_
+ntrawr
+aw_exac
+rbrerea}d
+onref
+srpmss
+ersafe
+_eqsaisa
+psawupse
+archsend
+sig_wraw
+sslope
+205km
+phspl#
+sstartsw
+ithstep
+_inmc
+syst~
+t_oilt
+@_tco
+emptextt
+wtitoi_as
+l_ceWlls
+shtra
+uning
+stuunkn
+unpackun
+uppe;rv
+erifie
+invls
+rmupwet
+swotxx_
+x_eOndx_
+edxaxd
+seryy0
+y1y100yo
+zazlibz
+wgruZZZZ
+    Check if a specific software version has verified calibration table definitions.
+    Returns True if and only if exact table addresses exist in the platform database.
+Safe evaluation of TunerPro math equations.
+Strip internal reverse-engineering/audit chatter from table descriptions.
+    Map a raw Bosch ME9.2 software identification string to its canonical sub-revision family.
+    Strictly preserves distinct sub-revision offsets (H vs G vs H570B vs 770115XE).
+Ronin BMS46: Comprehensive 223-Table Reverse-Engineered Calibration Database
+Encapsulates all 223 tables across all 11 BMW Siemens BMS46 firmware releases:
+Q23I, Q20G (EF00), P24I, X28G, Q22I, Q28G, O2AG, P2AG, P2FG, Q2AG, Q2CG.
+Load the calibration database for the requested platform ('BMS46', 'MS43', 'MS42', or 'ME9.2').
+Return authentic stock calibration dump for table previewing.
+    Safe inverse evaluation from engineering value back to raw binary integer.
+    Supports signed/unsigned 8-bit and 16-bit elements.
+    When strict_range=True, raises ValueError if eng_val exceeds representable hardware bounds.
+Return human-readable supported baseline description for platform.
+    Clean raw XDF unit strings, resolving mojibake and standardizing automotive engineering units.
+    Strictly prevents crankshaft degree units [CRK] from being misinterpreted as Celsius [C].
+    Extract table breakpoints, 2D matrix, units, and headers from binary dump.
+    table_ref can be an integer index or table dict.
+    Supports BMS46 (32KB/256KB) and MS43 (64KB/512KB) images.
+Return categories list for the given platform.
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.pdata
+.rsrc$01
+.rsrc$02
+bms46_table_db.cp311-win_amd64.pyd
+PyInit_bms46_table_db
+Py_GenericAlias
+PySequence_List
+PyBaseObject_Type
+_PyDict_NewPresized
+PyGC_Enable
+PyObject_SetAttr
+PyUnicode_InternFromString
+PyCFunction_Type
+PyOS_snprintf
+PyThreadState_Get
+PyExc_Exception
+PyException_GetTraceback
+PyErr_SetObject
+PyDict_SetDefault
+PyCode_NewEmpty
+PyErr_GivenExceptionMatches
+_PyObject_CallFunction_SizeT
+PyUnicode_Resize
+PyErr_WarnEx
+PyExc_RuntimeWarning
+PyThreadState_GetFrame
+PyFrame_New
+_Py_ascii_whitespace
+PyLong_AsSsize_t
+PyUnicode_Replace
+PyExc_DeprecationWarning
+PyExc_KeyError
+Py_LeaveRecursiveCall
+PyBytes_AsString
+PyImport_ImportModuleLevelObject
+PyErr_NormalizeException
+PyObject_SelfIter
+PyErr_Occurred
+PyArg_ValidateKeywordArguments
+PyLong_FromSsize_t
+PyUnicode_DecodeUTF8
+PyList_Sort
+PyObject_GenericGetAttr
+PyUnicode_AsUTF8AndSize
+PyNumber_Absolute
+PyTraceBack_Here
+_PyThreadState_UncheckedGet
+PyExc_RuntimeError
+PyMethod_New
+PyObject_SetAttrString
+PyNumber_FloorDivide
+PyLong_FromLong
+PyObject_GC_UnTrack
+PyObject_Hash
+PyUnicode_Concat
+PyExc_UnboundLocalError
+PyErr_SetNone
+PyDict_GetItemWithError
+PyInterpreterState_GetID
+PyObject_GetAttr
+PyDict_Contains
+PyUnicode_FromOrdinal
+PyFloat_AsDouble
+_Py_NoneStruct
+PyTuple_New
+PySequence_Contains
+PyObject_GenericSetDict
+PyDict_SetItemString
+PyDict_Size
+PyLong_FromLongLong
+PyFloat_FromDouble
+PyGC_Disable
+PySet_Add
+PyExc_AttributeError
+PyTuple_GetSlice
+PyUnicode_New
+PyUnicode_Split
+PyNumber_Multiply
+PyErr_SetString
+PyIter_Next
+PyErr_WriteUnraisable
+PyObject_GetIter
+PyNumber_Add
+PyErr_WarnFormat
+PyExc_ValueError
+PyUnicode_InternInPlace
+PyLong_FromUnsignedLong
+PyDict_Next
+PyErr_Format
+PyDict_Type
+PyObject_RichCompare
+PyBool_Type
+PyTuple_Type
+_Py_FalseStruct
+PyImport_GetModule
+PyNumber_InPlaceAdd
+PyFloat_Type
+PyOS_string_to_double
+PyModule_NewObject
+PyMethod_Type
+PyLong_Type
+PyType_IsSubtype
+PyNumber_Subtract
+PyUnicode_Join
+PyExc_OverflowError
+PyCode_NewWithPosOnlyArgs
+_Py_Dealloc
+PyTuple_GetItem
+PyImport_GetModuleDict
+PyModule_GetDict
+PyObject_Format
+PyErr_ExceptionMatches
+PyUnicode_FindChar
+PyObject_GC_Del
+PyLong_AsLong
+PyObject_GenericGetDict
+PyObject_ClearWeakRefs
+PyObject_Init
+PyObject_Vectorcall
+PyUnicode_FromFormat
+Py_Version
+PySet_New
+PyList_New
+PyMemoryView_Type
+PySlice_New
+PyObject_GC_IsFinalized
+PyImport_AddModule
+PyType_Ready
+PyUnicode_Contains
+PyObject_GetAttrString
+PyErr_Clear
+PyList_Append
+PyBytes_Type
+PyObject_RichCompareBool
+PyLong_AsDouble
+PyException_SetTraceback
+_PyObject_GenericGetAttrWithDict
+PyObject_VectorcallDict
+PyDict_SetItem
+PyDict_New
+PyUnicode_Type
+_PyUnicode_IsWhitespace
+PyObject_CallFinalizerFromDealloc
+_PyDict_GetItem_KnownHash
+PyObject_VectorcallMethod
+PyNumber_Index
+PyMem_Free
+PyExc_StopIteration
+PyCMethod_New
+PyList_Type
+PyErr_NoMemory
+PyDict_GetItemString
+PyObject_GetItem
+PyUnicode_FromKindAndData
+PyModuleDef_Init
+PyObject_GC_Track
+PyBytes_FromStringAndSize
+_Py_NotImplementedStruct
+PyNumber_Check
+PyDict_DelItem
+PyNumber_Long
+PyUnicode_Compare
+PyObject_IsSubclass
+PyExc_TypeError
+PyUnicode_Tailmatch
+PyType_FromModuleAndSpec
+PyMem_Realloc
+PyObject_IsTrue
+PyObject_Str
+PyExc_NameError
+PyTuple_Pack
+_PyByteArray_empty_string
+_PyUnicode_Ready
+PyCallable_Check
+PyMem_Malloc
+PyExc_IndexError
+Py_EnterRecursiveCall
+PyExc_ImportError
+_Py_TrueStruct
+PyExc_SystemError
+_PyUnicode_FastCopyCharacters
+PyObject_SetItem
+_PyObject_GC_New
+PyException_SetCause
+PyType_Modified
+PyNumber_TrueDivide
+PyTraceBack_Type
+PyMethodDescr_Type
+PyExc_GeneratorExit
+PyRange_Type
+PyUnicode_FromString
+_PyLong_Copy
+_PyType_Lookup
+PyObject_Size
+PyObject_Call
+PyOS_double_to_string
+PyByteArray_Type
+PyNumber_Float
+PyType_Type
+PySequence_Tuple
+PyUnicode_Substring
+PyUnicode_FromStringAndSize
+PyFloat_FromString
+PyIter_Check
+python311.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+IsProcessorFeaturePresent
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+DisableThreadLibraryCalls
+InitializeSListHead
+IsDebuggerPresent
+KERNEL32.dll
+strrchr
+__C_specific_handler
+__std_type_info_destroy_list
+memset
+VCRUNTIME140.dll
+_initterm
+_initterm_e
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_execute_onexit_table
+_cexit
+api-ms-win-crt-runtime-l1-1-0.dll
+memcmp
+memcpy
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+</assembly>

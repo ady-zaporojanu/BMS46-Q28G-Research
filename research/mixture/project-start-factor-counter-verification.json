@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4690,
+  "new_notes": 12,
+  "renamed_functions": [
+    {
+      "address": "000115a2",
+      "old": "UNKNOWN_FUN_0115A2",
+      "new": "Scheduler_TickEventCounterAndSlots",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "00011602",
+      "old": "get_00ff8270",
+      "new": "Scheduler_ReadEventCounter",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "c768da25723f51857df29c7855e8389c5e4220c3fd56b4af365fe7a8395b9cac",
+  "fresh_import_verified": true,
+  "native_cases": 70042,
+  "firmware_modified": false,
+  "ecu_access": false
+}

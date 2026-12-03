@@ -1,0 +1,38 @@
+{
+  "BenchTrialValidated": true,
+  "Scope": "Single unchanged-calibration standard write on BMS46 Q28G 0000001; not general modified-image or fast-mode qualification",
+  "PowerCycle": "Operator confirmed power off for at least 10 seconds, then power on; not electronically measured",
+  "NativeSequenceCompleted": true,
+  "IndependentUsbCaptureMatched": true,
+  "TwoNewLiveReadsIdentical": true,
+  "BothReadbacksEqualBeforeWriteBackup": true,
+  "CalibrationEqualsIntended": true,
+  "CalibrationBytes": 32752,
+  "FullPartialBytes": 32768,
+  "Crc": "E868",
+  "ReadRetries": [
+    0,
+    0
+  ],
+  "ReadbackSha256": "cf291dd1b497fdc55fbe165327680d34d75debf86134242e7d98b354c504885f",
+  "IntendedSha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "BeforeSha256": "cf291dd1b497fdc55fbe165327680d34d75debf86134242e7d98b354c504885f",
+  "ReadSeconds": [
+    62.067175899999995,
+    62.0439082
+  ],
+  "InputHeaderDifferenceOffsets": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "Reports": [
+    "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261202_222049_188_2b5b4c9c_partial.json",
+    "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261202_222151_372_88939832_partial.json"
+  ],
+  "VehicleEngineOperationTested": false,
+  "FullPhysicalFlashVerified": false,
+  "ModifiedCalibrationWritesQualified": false,
+  "FastWritesQualified": false
+}

@@ -1,0 +1,46 @@
+{
+  "canonical_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "cases": 5120,
+  "routes": [
+    {
+      "dispatcher": "00025106",
+      "record": "000150BA",
+      "selector": "58",
+      "callback": "0002C29E",
+      "cases": 1024
+    },
+    {
+      "dispatcher": "00025106",
+      "record": "000150C0",
+      "selector": "74",
+      "callback": "0002C21A",
+      "cases": 1024
+    },
+    {
+      "dispatcher": "000252DA",
+      "record": "000150D2",
+      "selector": "02",
+      "callback": "00025068",
+      "cases": 1024
+    },
+    {
+      "dispatcher": "0002537C",
+      "record": "000150D8",
+      "selector": "02",
+      "callback": "000250AE",
+      "cases": 1024
+    },
+    {
+      "dispatcher": "0002541E",
+      "record": "000150DE",
+      "selector": "02",
+      "callback": "000250CC",
+      "cases": 1024
+    }
+  ],
+  "limits": [
+    "Dispatchers execute canonical instructions; SAP callback bodies return a marker and are not executed here.",
+    "All256 argument bytes and all4 combinations of 8A40.bit0/885A.bit6 tested for each selected route.",
+    "This establishes internal request dispatch, not end-to-end serial/DS2 transport or physical actuation."
+  ]
+}

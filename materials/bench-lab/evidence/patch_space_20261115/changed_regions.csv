@@ -1,0 +1,38 @@
+start,end_exclusive,bytes,classification,stock_hex,capture_hex,same_as_archived_v134f
+003F64,003F70,12,Persistent/security-related data; reserved; attribution not established,d7 a8 c7 b4 ff bc ff ff ff ff ff ff,30 31 31 31 39 37 30 30 46 30 30 30,False
+008000,008004,4,Calibration header; reserved,aa 55 aa 55,ff ff ff ff,False
+010BA6,010BA8,2,Existing v1.34F fuel scheduler hook,11 14,df 0a,True
+010BF6,010BF8,2,Existing v1.34F ignition scheduler hook,03 4e,e0 9a,True
+0144B0,0144CA,26,Application identification/programming metadata; CRC-excluded,ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff,30 31 31 31 39 37 30 30 46 30 30 30 31 34 33 30 39 34 30 31 34 33 30 39 34 30,False
+015280,015281,1,Existing v1.34F removal of service 40 lookup entry,40,00,True
+015292,015293,1,Existing v1.34F removal of service 0E lookup entry,0e,00,True
+028E27,028E28,1,Matches inherited QuickFlash EWS-associated signature,30,1e,False
+02905B,02905C,1,Matches inherited QuickFlash EWS-associated signature,fc,ea,False
+02965E,02965F,1,Matches inherited QuickFlash EWS-associated signature,67,60,False
+02968A,02968C,2,Matches inherited QuickFlash EWS-associated signature,66 1c,4e 71,False
+02DF0A,02DF1A,16,Existing v1.34F fuel wrapper; replaces service 40 body,2f 0a 24 7c 00 ff 89 9c 22 7c 00 ff 89 a0 20 79,4e b9 00 02 e0 20 08 38 00 00 83 d8 67 1e 08 38,True
+02DF1B,02DF38,29,Existing v1.34F fuel wrapper; replaces service 40 body,ff 89 98 10 28 00 03 0c 00 00 01 66 1a 20 52 11 79 00 ff 85 30 00 03 20 52 11 7c 00 a0,07 84 e5 67 16 08 38 00 04 84 e5 67 0e 08 38 00 00 84 98 67 06 11 fc 00 04 84 e8 4e f9,True
+02DF3A,02DF3C,2,Existing v1.34F fuel wrapper; replaces service 40 body,12 bc,11 14,True
+02E010,02E024,20,Existing v1.34F rejection path for service 42; Existing v1.34F A/C double-press state machine,22 7c 00 00 8b 47 20 79 00 ff 89 98 12 28 00 03 0c 01 00 01,20 54 11 7c 00 b0 00 02 42 13 4c df 1c 00 4e 75 4a 38 83 db,True
+02E025,02E028,3,Existing v1.34F A/C double-press state machine,28 08 39,0e 11 fc,True
+02E029,02E036,13,Existing v1.34F A/C double-press state machine,02 00 00 85 d4 67 0a 20 54 11 7c 00 a2,01 83 db 11 f8 85 db 83 d9 60 4a 08 38,True
+02E037,02E053,28,Existing v1.34F A/C double-press state machine,02 60 42 13 f9 00 ff 85 30 00 ff 98 59 20 54 11 7c 00 a0 00 02 60 2e 0c 01 00 02 66,06 85 db 67 10 08 38 00 06 83 d9 66 30 08 f8 00 06 83 d9 60 0e 08 38 00 06 83 d9 67,True
+02E054,02E06E,26,Existing v1.34F A/C double-press state machine,10 12 b0 39 00 00 8b 46 63 06 14 b9 00 00 8b 46 10 12 b0 11 64 02 14 91 13 d2,08 b8 00 06 83 d9 4a 38 83 da 67 0c 08 78 00 00 83 d8 42 38 83 da 60 12 11 fc,True
+02E06F,02E072,3,Existing v1.34F A/C double-press state machine,ff 98 5a,3c 83 da,True
+02E073,02E082,15,Existing v1.34F A/C double-press state machine,d0 20 54 11 7c 00 b0 00 02 42 13 4c df 1c 00,0a 4a 38 83 da 67 04 53 38 83 da 4e 75 4e 71,True
+02E083,02E084,1,Existing v1.34F A/C double-press state machine,75,71,True
+02E09A,02E0A4,10,Existing v1.34F ignition code; replaces service 0E body,2f 0a 24 7c 00 ff 89 9c 22 7c,08 38 00 00 83 d8 67 1c 08 38,True
+02E0A5,02E0AC,7,Existing v1.34F ignition code; replaces service 0E body,ff 98 56 20 52 11 79,07 84 e5 67 14 08 38,True
+02E0AD,02E0C0,19,Existing v1.34F ignition code; replaces service 0E body,ff 98 56 00 03 20 52 11 69 00 01 00 04 20 52 11 69 00 02,00 84 98 67 0c 4a 38 84 e8 67 06 11 fc 00 06 84 18 4e f9,True
+02E0C1,02E0C4,3,Existing v1.34F ignition code; replaces service 0E body,05 20 52,02 03 4e,True
+037560,037562,2,Program CRC,54 bc,82 94,False
+03FD20,03FD24,4,Upper identification/configuration area; reserved; not patch attribution,33 34 39 39,30 37 30 30,False
+03FD25,03FD27,2,Upper identification/configuration area; reserved; not patch attribution,32 36,31 38,False
+03FD48,03FD4B,3,Upper identification/configuration area; reserved; not patch attribution,33 34 30,34 32 31,False
+03FD4D,03FD4E,1,Upper identification/configuration area; reserved; not patch attribution,37,39,False
+03FD63,03FD64,1,Upper identification/configuration area; reserved; not patch attribution,95,99,False
+03FD66,03FD67,1,Upper identification/configuration area; reserved; not patch attribution,05,03,False
+03FD68,03FD6D,5,Upper identification/configuration area; reserved; not patch attribution,34 c5 24 30 c9,35 40 14 51 07,False
+03FD6E,03FD70,2,Upper identification/configuration area; reserved; not patch attribution,24 e3,c1 00,False
+03FD7F,03FD84,5,Upper identification/configuration area; reserved; not patch attribution,30 30 30 30 30,34 32 33 32 34,False
+03FD85,03FD87,2,Upper identification/configuration area; reserved; not patch attribution,00 61,30 21,False

@@ -1,0 +1,51 @@
+{
+  "module": "KMB",
+  "variant": "KMB_E46.C04",
+  "observed_job": "CODIERDATEN_LESEN",
+  "observed_result": "Coding ended",
+  "files": [
+    {
+      "name": "FSW_PSW.TRC",
+      "mtime": "2026-11-17T16:21:08.758272",
+      "size": 3942,
+      "sha256": "84a5c2ed57aeffaf7da6a8dd00b5f40bb4681bb861c859d408f7458231f847ef"
+    },
+    {
+      "name": "NETTODAT.TRC",
+      "mtime": "2026-11-17T16:21:08.754269",
+      "size": 895,
+      "sha256": "76bc6007dd26ad2dedfdeae52f3003909ab6c049366cf46e39df900fb259b676"
+    },
+    {
+      "name": "SYSDATEN.TRC",
+      "mtime": "2026-11-17T16:19:28.363158",
+      "size": 431,
+      "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+    },
+    {
+      "name": "ASW.TRC",
+      "mtime": "2026-11-17T16:21:07.139922",
+      "size": 210,
+      "sha256": "d644c998e92be5c00a88c1227f40c35a6670d90212d46a477c1297a08a469a0b"
+    },
+    {
+      "name": "ASW1.TRC",
+      "mtime": "2026-11-17T16:19:46.534753",
+      "size": 198,
+      "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+    },
+    {
+      "name": "ASW2.TRC",
+      "mtime": "2026-11-17T16:21:07.179920",
+      "size": 210,
+      "sha256": "d644c998e92be5c00a88c1227f40c35a6670d90212d46a477c1297a08a469a0b"
+    },
+    {
+      "name": "ABLAUF.TRC",
+      "mtime": "2026-11-17T16:21:06.946880",
+      "size": 24,
+      "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+    }
+  ],
+  "note": "Auxiliary traces can be stale; use individual mtimes. FSW_PSW/NETTODAT captured immediately after this module read."
+}

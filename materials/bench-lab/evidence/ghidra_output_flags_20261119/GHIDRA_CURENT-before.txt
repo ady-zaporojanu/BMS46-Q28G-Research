@@ -1,0 +1,27 @@
+PROIECT GHIDRA CURENT — Q28G — 19.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_output_phase_20261119/project/Q28G_Output_Phase.gpr
+Păstrează alături directorul Q28G_Output_Phase.rep.
+Program intern: Q28G_output_sources_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_output_phase_annotated.gzf
+SHA-256 arhivă: ad6925bd8e864ccc437d2ae08435841af212e463521c5795c6878bf1f305f40d
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/output-phase-and-gates.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/project-output-phase-verification.json
+
+Etapă: 19F96 complet — calcul modulo30720, bazele celor patru canale,
+pragul strict30, condițiile de blocare și prioritatea argumentului de forțare.
+136.528 cazuri native/model PASS; toate cele 67 instrucțiuni atinse.
+2.000 teste integrate cu producătorul și interpolările originale, fără apeluri înlocuite.
+9 note noi, o funcție redenumită cu aliasul vechi păstrat.
+758 funcții, 45.168 instrucțiuni și 4.711 comentarii anterioare păstrate.
+Export și reimport separat verificate.
+Validare repository: 382 fișiere sursă / 372 materiale PASS; git diff --check PASS.
+ROM nemodificat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Limite: registrele periferice sunt simulate în memorie; microcodul TPU nu este emulat.
+Doar canalele6..9 sunt validate. Unitățile fizice, ordinea cilindrilor și
+temporizarea electrică rămân neconfirmate.
+Fără acces ECU, scriere firmware sau publicare în acest pas.
+Următorul pas: sincronizarea completă a perioadei, sursele FFFF1A și ale fanioanelor,
+configurarea periferică necesară pentru stabilirea unităților fizice.

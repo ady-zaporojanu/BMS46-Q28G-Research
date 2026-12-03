@@ -1,0 +1,37 @@
+{
+  "native_result": "native-overrun-sources.json",
+  "native_result_sha256": "30a520430423fa36659c12669b1d697d4eb128dd99a7e1c1420872e67c590992",
+  "coverage": [
+    {
+      "function": "0001CD5E",
+      "instructions": 30,
+      "executed": 30,
+      "missing": []
+    },
+    {
+      "function": "0001CDCC",
+      "instructions": 5,
+      "executed": 5,
+      "missing": []
+    },
+    {
+      "function": "0001CDF0",
+      "instructions": 59,
+      "executed": 59,
+      "missing": []
+    },
+    {
+      "function": "00020E54",
+      "instructions": 76,
+      "executed": 76,
+      "missing": []
+    },
+    {
+      "function": "00033634",
+      "instructions": 145,
+      "executed": 145,
+      "missing": []
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

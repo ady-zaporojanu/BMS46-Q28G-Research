@@ -1,0 +1,94 @@
+{
+  "version": "Q28G R1 OFFLINE CANDIDATE",
+  "flash_allowed": false,
+  "reason_not_flashable": "Derived from a logical read with 51008 synthetic bytes; full ECU/interrupt/stack/hardware validation not performed.",
+  "source": "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261115_134500_342_951d1518_full_logical.bin",
+  "source_sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5",
+  "output": "D:\\BMW Lab\\evidence\\patch_revision_20261115\\Q28G_R1_OFFLINE_ONLY_NOT_FOR_FLASH.bin",
+  "sha256": "6f1f45f1f9cb7c5d0f0481bfb69f39f906c37a9db545c53349f8a54b08d36f69",
+  "program_crc": "5049",
+  "edits": [
+    {
+      "start": "02DF0A",
+      "end_exclusive": "02DF60",
+      "before": "4eb90002e0200838000083d8671e0838000784e567160838000484e5670e083800008498670611fc000484e84ef9000211140001245f4e750c0000022052660a117900ff843b000360de117c00b000024211245f4e75",
+      "after": "4eb90002e0204ef900021114103884e80838000083d8671c0838000784e567140838000484e5670c0838000084986704103c00044a004e750838000683d8670611f883db84184eb9000173144e754e714e714e714e71",
+      "reason": "state wrapper, local factor selector, baseline restore wrapper"
+    },
+    {
+      "start": "02E020",
+      "end_exclusive": "02E084",
+      "before": "4a3883db660e11fc000183db11f885db83d9604a0838000685db67100838000683d9663008f8000683d9600e0838000683d9672008b8000683d94a3883da670c0878000083d8423883da601211fc003c83da600a4a3883da6704533883da4e754e714e71",
+      "after": "0838000783d8660e08f8000783d811f885db83d9604a0838000685db67100838000683d9663008f8000683d9600e0838000683d9672008b8000683d94a3883da670c0878000083d8423883da601211fc003c83da600a4a3883da6704533883da4e754e71",
+      "reason": "A/C state layout revised within same four RAM bytes"
+    },
+    {
+      "start": "02E09A",
+      "end_exclusive": "02E0D6",
+      "before": "0838000083d8671c0838000784e56714083800008498670c4a3884e8670611fc000684184ef90002034e117c00a0000213fc000300ff89a0245f4e75",
+      "after": "11d583db08f8000683d80838000083d8671e0838000784e56716083800008498670e4eb90002df164a0067041abc00067c001c1570004e754e714e71",
+      "reason": "advance request inserted before cylinder calculations"
+    },
+    {
+      "start": "010BEC",
+      "end_exclusive": "010BF2",
+      "before": "4eb900017314",
+      "after": "4eb90002df42",
+      "reason": "restore original advance history before stock update"
+    },
+    {
+      "start": "010BF2",
+      "end_exclusive": "010BF8",
+      "before": "4eb90002e09a",
+      "after": "4eb90002034e",
+      "reason": "restore original continuation call"
+    },
+    {
+      "start": "0173D4",
+      "end_exclusive": "0173DA",
+      "before": "7c001c157000",
+      "after": "4eb90002e09a",
+      "reason": "replace three instructions with hook; replay in stub"
+    },
+    {
+      "start": "01C4E4",
+      "end_exclusive": "01C4EA",
+      "before": "4a3900ff84e8",
+      "after": "4eb90002df16",
+      "reason": "test selected local fuel factor instead of persistent factor"
+    },
+    {
+      "start": "01C508",
+      "end_exclusive": "01C510",
+      "before": "7000103900ff84e8",
+      "after": "70004eb90002df16",
+      "reason": "zero extend and multiply with same selected factor"
+    }
+  ],
+  "changed_bytes": 249,
+  "additional_flash_allocation": 0,
+  "additional_ram_allocation": 0,
+  "reserved_code_bodies_exclusive": [
+    "02DF0A-02DF60",
+    "02DFFA-02E084",
+    "02E09A-02E0D6"
+  ],
+  "ram_layout": {
+    "FF83D8": "bit0 ACTIVE; bit7 state initialized; bit6 baseline valid",
+    "FF83D9": "previous A/C bit6",
+    "FF83DA": "double-edge countdown",
+    "FF83DB": "previous original common advance"
+  },
+  "compatibility": "Old logger interpretation of FF83DB as initialization marker is no longer valid. ACTIVE bit0 unchanged.",
+  "semantic_limits": [
+    "Raw ignition request06 remains subject to original corrections and clamps; exact physical −18 degrees is not promised.",
+    "No temperature/RPM/duration guards added; inherited activation policy retained.",
+    "Original diagnostic services40/0E remain removed and42 remains rejected.",
+    "Extra nested calls require up to12 additional stack bytes on the inserted timing path, excluding interrupts; full stack margin unverified."
+  ],
+  "synthetic_ranges_unchanged": [
+    "004000-008000",
+    "01335E-014000",
+    "037562-03F000"
+  ]
+}

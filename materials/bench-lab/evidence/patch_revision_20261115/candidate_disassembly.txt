@@ -1,0 +1,73 @@
+02DF0A 4e b9 00 02 e0 20            jsr       $2e020.l
+02DF10 4e f9 00 02 11 14            jmp       $21114.l
+02DF16 10 38 84 e8                  move.b    $84e8.w, d0
+02DF1A 08 38 00 00 83 d8            btst.b    #$0, $83d8.w
+02DF20 67 1c                        beq.b     $2df3e
+02DF22 08 38 00 07 84 e5            btst.b    #$7, $84e5.w
+02DF28 67 14                        beq.b     $2df3e
+02DF2A 08 38 00 04 84 e5            btst.b    #$4, $84e5.w
+02DF30 67 0c                        beq.b     $2df3e
+02DF32 08 38 00 00 84 98            btst.b    #$0, $8498.w
+02DF38 67 04                        beq.b     $2df3e
+02DF3A 10 3c 00 04                  move.b    #$4, d0
+02DF3E 4a 00                        tst.b     d0
+02DF40 4e 75                        rts       
+02DF42 08 38 00 06 83 d8            btst.b    #$6, $83d8.w
+02DF48 67 06                        beq.b     $2df50
+02DF4A 11 f8 83 db 84 18            move.b    $83db.w, $8418.w
+02DF50 4e b9 00 01 73 14            jsr       $17314.l
+02DF56 4e 75                        rts       
+02DF58 4e 71                        nop       
+02DF5A 4e 71                        nop       
+02DF5C 4e 71                        nop       
+02DF5E 4e 71                        nop       
+02E020 08 38 00 07 83 d8            btst.b    #$7, $83d8.w
+02E026 66 0e                        bne.b     $2e036
+02E028 08 f8 00 07 83 d8            bset.b    #$7, $83d8.w
+02E02E 11 f8 85 db 83 d9            move.b    $85db.w, $83d9.w
+02E034 60 4a                        bra.b     $2e080
+02E036 08 38 00 06 85 db            btst.b    #$6, $85db.w
+02E03C 67 10                        beq.b     $2e04e
+02E03E 08 38 00 06 83 d9            btst.b    #$6, $83d9.w
+02E044 66 30                        bne.b     $2e076
+02E046 08 f8 00 06 83 d9            bset.b    #$6, $83d9.w
+02E04C 60 0e                        bra.b     $2e05c
+02E04E 08 38 00 06 83 d9            btst.b    #$6, $83d9.w
+02E054 67 20                        beq.b     $2e076
+02E056 08 b8 00 06 83 d9            bclr.b    #$6, $83d9.w
+02E05C 4a 38 83 da                  tst.b     $83da.w
+02E060 67 0c                        beq.b     $2e06e
+02E062 08 78 00 00 83 d8            bchg.b    #$0, $83d8.w
+02E068 42 38 83 da                  clr.b     $83da.w
+02E06C 60 12                        bra.b     $2e080
+02E06E 11 fc 00 3c 83 da            move.b    #$3c, $83da.w
+02E074 60 0a                        bra.b     $2e080
+02E076 4a 38 83 da                  tst.b     $83da.w
+02E07A 67 04                        beq.b     $2e080
+02E07C 53 38 83 da                  subq.b    #$1, $83da.w
+02E080 4e 75                        rts       
+02E082 4e 71                        nop       
+02E09A 11 d5 83 db                  move.b    (a5), $83db.w
+02E09E 08 f8 00 06 83 d8            bset.b    #$6, $83d8.w
+02E0A4 08 38 00 00 83 d8            btst.b    #$0, $83d8.w
+02E0AA 67 1e                        beq.b     $2e0ca
+02E0AC 08 38 00 07 84 e5            btst.b    #$7, $84e5.w
+02E0B2 67 16                        beq.b     $2e0ca
+02E0B4 08 38 00 00 84 98            btst.b    #$0, $8498.w
+02E0BA 67 0e                        beq.b     $2e0ca
+02E0BC 4e b9 00 02 df 16            jsr       $2df16.l
+02E0C2 4a 00                        tst.b     d0
+02E0C4 67 04                        beq.b     $2e0ca
+02E0C6 1a bc 00 06                  move.b    #$6, (a5)
+02E0CA 7c 00                        moveq     #$0, d6
+02E0CC 1c 15                        move.b    (a5), d6
+02E0CE 70 00                        moveq     #$0, d0
+02E0D0 4e 75                        rts       
+02E0D2 4e 71                        nop       
+02E0D4 4e 71                        nop       
+010BEC 4e b9 00 02 df 42            jsr       $2df42.l
+010BF2 4e b9 00 02 03 4e            jsr       $2034e.l
+0173D4 4e b9 00 02 e0 9a            jsr       $2e09a.l
+01C4E4 4e b9 00 02 df 16            jsr       $2df16.l
+01C508 70 00                        moveq     #$0, d0
+01C50A 4e b9 00 02 df 16            jsr       $2df16.l

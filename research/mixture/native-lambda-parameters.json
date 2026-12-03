@@ -1,0 +1,765 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "total_cases": 141612,
+  "counts": {
+    "front_all_raw_axis_pairs": 65536,
+    "secondary_original_body": 75776,
+    "secondary_step_helper_boundaries": 300
+  },
+  "executed_addresses": [
+    "0001D50A",
+    "0001D50C",
+    "0001D512",
+    "0001D518",
+    "0001D51A",
+    "0001D520",
+    "0001D522",
+    "0001D528",
+    "0001D52A",
+    "0001D530",
+    "0001D532",
+    "0001D538",
+    "0001D53E",
+    "0001D544",
+    "0001D54A",
+    "0001D54E",
+    "0001D550",
+    "0002AC5C",
+    "0002AC60",
+    "0002AC64",
+    "0002AC68",
+    "0002AC6E",
+    "0002AC70",
+    "0002AC72",
+    "0002AC74",
+    "0002AC76",
+    "0002AC78",
+    "0002AC7A",
+    "0002AC7C",
+    "0002AC7E",
+    "0002AC80",
+    "0002AC84",
+    "0002AC86",
+    "0002AC88",
+    "0002AC8A",
+    "0002AC8C",
+    "0002AC8E",
+    "0002AC90",
+    "0002AC92",
+    "0002AC98",
+    "0002AC9A",
+    "0002AC9C",
+    "0002ACA0",
+    "0002B212",
+    "0002B214",
+    "0002B21A",
+    "0002B220",
+    "0002B226",
+    "0002B228",
+    "0002B230",
+    "0002B232",
+    "0002B238",
+    "0002B23E",
+    "0002B244",
+    "0002B24A",
+    "0002B24C",
+    "0002B250",
+    "0002B252",
+    "0002B254",
+    "0002B258",
+    "0002B25A",
+    "0002B25C",
+    "0002B262",
+    "0002B266",
+    "0002B268",
+    "0002B26C",
+    "0002B26E",
+    "0002B274",
+    "0002B278",
+    "0002B27A",
+    "0002B280",
+    "0002B284",
+    "0002B286",
+    "0002B28A",
+    "0002B28E",
+    "0002B292",
+    "0002B296",
+    "0002B29A",
+    "0002B29C",
+    "0002B2A0",
+    "0002B2A2",
+    "0002B2A4",
+    "0002B2A6",
+    "0002B2AA",
+    "0002B2AC"
+  ],
+  "front_tables": [
+    {
+      "descriptor": "000091A4",
+      "input_addresses": [
+        "00FF8334",
+        "00FF837C"
+      ],
+      "output_address": "00FF84FA",
+      "x_axis": [
+        20,
+        25,
+        31,
+        37,
+        44,
+        50,
+        63,
+        75,
+        100,
+        125
+      ],
+      "y_axis": [
+        25,
+        38,
+        49,
+        64,
+        91,
+        114
+      ],
+      "values": [
+        [
+          10,
+          10,
+          18,
+          20,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          41,
+          43,
+          45,
+          47
+        ],
+        [
+          31,
+          43,
+          47,
+          51,
+          51,
+          51
+        ],
+        [
+          31,
+          47,
+          51,
+          51,
+          51,
+          51
+        ],
+        [
+          47,
+          47,
+          51,
+          51,
+          51,
+          51
+        ],
+        [
+          51,
+          51,
+          51,
+          51,
+          51,
+          51
+        ],
+        [
+          51,
+          51,
+          51,
+          51,
+          51,
+          51
+        ],
+        [
+          51,
+          51,
+          51,
+          51,
+          51,
+          51
+        ],
+        [
+          51,
+          51,
+          51,
+          51,
+          51,
+          51
+        ],
+        [
+          51,
+          51,
+          51,
+          51,
+          51,
+          51
+        ]
+      ],
+      "values_full_offset": "000091C2",
+      "dimensions": 2,
+      "physical_axis_units": null
+    },
+    {
+      "descriptor": "000092DA",
+      "input_addresses": [
+        "00FF8334",
+        "00FF837C"
+      ],
+      "output_address": "00FF8517",
+      "x_axis": [
+        20,
+        40,
+        60,
+        80,
+        100,
+        150
+      ],
+      "y_axis": [
+        25,
+        38,
+        49,
+        64,
+        91,
+        114
+      ],
+      "values": [
+        [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      ],
+      "values_full_offset": "000092F4",
+      "dimensions": 2,
+      "physical_axis_units": null
+    },
+    {
+      "descriptor": "000091FE",
+      "input_addresses": [
+        "00FF8334",
+        "00FF837C"
+      ],
+      "output_address": "00FF84F9",
+      "x_axis": [
+        20,
+        25,
+        31,
+        37,
+        44,
+        50,
+        63,
+        75,
+        100,
+        125
+      ],
+      "y_axis": [
+        25,
+        38,
+        49,
+        64,
+        91,
+        114
+      ],
+      "values": [
+        [
+          4,
+          4,
+          8,
+          9,
+          14,
+          23
+        ],
+        [
+          4,
+          4,
+          9,
+          10,
+          19,
+          26
+        ],
+        [
+          7,
+          10,
+          13,
+          16,
+          25,
+          30
+        ],
+        [
+          11,
+          17,
+          19,
+          24,
+          26,
+          32
+        ],
+        [
+          15,
+          22,
+          25,
+          28,
+          29,
+          36
+        ],
+        [
+          17,
+          23,
+          28,
+          32,
+          37,
+          40
+        ],
+        [
+          20,
+          28,
+          32,
+          36,
+          40,
+          50
+        ],
+        [
+          21,
+          31,
+          39,
+          42,
+          46,
+          62
+        ],
+        [
+          23,
+          34,
+          44,
+          54,
+          60,
+          71
+        ],
+        [
+          30,
+          39,
+          49,
+          59,
+          75,
+          86
+        ]
+      ],
+      "values_full_offset": "0000921C",
+      "dimensions": 2,
+      "physical_axis_units": null
+    },
+    {
+      "descriptor": "00009258",
+      "input_addresses": [
+        "00FF8334",
+        "00FF837C"
+      ],
+      "output_address": "00FF84FB",
+      "x_axis": [
+        20,
+        25,
+        31,
+        37,
+        44,
+        50,
+        63,
+        75,
+        100,
+        125
+      ],
+      "y_axis": [
+        25,
+        38,
+        49,
+        64,
+        91,
+        114
+      ],
+      "values": [
+        [
+          135,
+          135,
+          133,
+          132,
+          133,
+          133
+        ],
+        [
+          137,
+          139,
+          136,
+          133,
+          134,
+          135
+        ],
+        [
+          137,
+          139,
+          136,
+          135,
+          135,
+          137
+        ],
+        [
+          139,
+          139,
+          139,
+          141,
+          139,
+          137
+        ],
+        [
+          143,
+          141,
+          141,
+          145,
+          142,
+          137
+        ],
+        [
+          143,
+          138,
+          144,
+          148,
+          143,
+          136
+        ],
+        [
+          139,
+          137,
+          140,
+          142,
+          139,
+          134
+        ],
+        [
+          139,
+          136,
+          136,
+          135,
+          133,
+          130
+        ],
+        [
+          136,
+          134,
+          135,
+          135,
+          132,
+          130
+        ],
+        [
+          136,
+          134,
+          135,
+          134,
+          132,
+          130
+        ]
+      ],
+      "values_full_offset": "00009276",
+      "dimensions": 2,
+      "physical_axis_units": null
+    },
+    {
+      "descriptor": "0000918E",
+      "input_addresses": [
+        "00FF8334"
+      ],
+      "output_address": "00FF8503",
+      "x_axis": [
+        89,
+        113,
+        125,
+        131,
+        148,
+        153
+      ],
+      "y_axis": [],
+      "values": [
+        190,
+        171,
+        150,
+        137,
+        115,
+        0
+      ],
+      "values_full_offset": "0000919E",
+      "dimensions": 1,
+      "physical_axis_units": null
+    },
+    {
+      "descriptor": "000092C8",
+      "input_addresses": [
+        "00FF8334"
+      ],
+      "output_address": "00FF8520",
+      "x_axis": [
+        33,
+        60,
+        105,
+        150
+      ],
+      "y_axis": [],
+      "values": [
+        100,
+        107,
+        113,
+        100
+      ],
+      "values_full_offset": "000092D6",
+      "dimensions": 1,
+      "physical_axis_units": null
+    }
+  ],
+  "secondary_tables": [
+    {
+      "descriptor": "00009828",
+      "input_addresses": [
+        "00FF8334",
+        "00FF837C"
+      ],
+      "output_address": "00FF860F",
+      "x_axis": [
+        20,
+        25,
+        31,
+        37,
+        44,
+        50,
+        63,
+        75,
+        100,
+        125
+      ],
+      "y_axis": [
+        25,
+        38,
+        49,
+        64,
+        91,
+        114
+      ],
+      "values": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "values_full_offset": "00009846",
+      "dimensions": 2,
+      "physical_axis_units": null
+    },
+    {
+      "descriptor": "00009802",
+      "input_addresses": [
+        "00FF8334",
+        "00FF837C"
+      ],
+      "output_address": "00FF860E",
+      "x_axis": [
+        35,
+        50,
+        75,
+        100
+      ],
+      "y_axis": [
+        47,
+        74,
+        100,
+        123
+      ],
+      "values": [
+        [
+          141,
+          137,
+          79,
+          43
+        ],
+        [
+          133,
+          131,
+          121,
+          145
+        ],
+        [
+          111,
+          133,
+          155,
+          143
+        ],
+        [
+          72,
+          129,
+          151,
+          155
+        ]
+      ],
+      "values_full_offset": "00009818",
+      "dimensions": 2,
+      "physical_axis_units": null
+    },
+    {
+      "descriptor": "000097EE",
+      "input_addresses": [
+        "00FF8374"
+      ],
+      "output_address": "00FF8614",
+      "x_axis": [
+        100,
+        170,
+        180,
+        190,
+        199
+      ],
+      "y_axis": [],
+      "values": [
+        50,
+        60,
+        70,
+        80,
+        90
+      ],
+      "values_full_offset": "000097FD",
+      "dimensions": 1,
+      "physical_axis_units": null
+    }
+  ],
+  "stubs": [],
+  "findings": [
+    "Every raw pair0..255 for front inputs tested through all six original lookups.",
+    "Stock descriptor9828 scale table is all zero, so this routine writes FF8612=0 on both enabled and disabled paths.",
+    "Other secondary influences, including FF8615/FF8619, are separate and not thereby disabled."
+  ],
+  "limits": [
+    "Original ROM only; nonzero values in the zero scale table were not invented or flashed.",
+    "Physical axis conversions and all upstream producers are not newly established here.",
+    "Synthetic RAM inputs, no hardware connection or nonvolatile write."
+  ]
+}

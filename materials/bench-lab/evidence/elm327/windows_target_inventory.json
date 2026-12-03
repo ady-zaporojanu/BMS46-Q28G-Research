@@ -1,0 +1,38 @@
+[
+  {
+    "Class": "Bluetooth",
+    "Status": "OK",
+    "FriendlyName": "OBDII",
+    "InstanceId": "BTHLE\\DEV_1CA135698DC5\\7&29F87275&2&1CA135698DC5"
+  },
+  {
+    "Class": "Bluetooth",
+    "Status": "OK",
+    "FriendlyName": "Generic Attribute Profile",
+    "InstanceId": "BTHLEDEVICE\\{00001801-0000-1000-8000-00805F9B34FB}_1CA135698DC5\\8&589D5B4&6&0004"
+  },
+  {
+    "Class": "Bluetooth",
+    "Status": "OK",
+    "FriendlyName": "OBDII",
+    "InstanceId": "BTHENUM\\DEV_1CA135698DC5\\7&39EC78DE&3&BLUETOOTHDEVICE_1CA135698DC5"
+  },
+  {
+    "Class": "Bluetooth",
+    "Status": "OK",
+    "FriendlyName": "Bluetooth LE Generic Attribute Service",
+    "InstanceId": "BTHLEDEVICE\\{0000FFF0-0000-1000-8000-00805F9B34FB}_1CA135698DC5\\8&589D5B4&6&0008"
+  },
+  {
+    "Class": "Bluetooth",
+    "Status": "OK",
+    "FriendlyName": "Generic Access Profile",
+    "InstanceId": "BTHLEDEVICE\\{00001800-0000-1000-8000-00805F9B34FB}_1CA135698DC5\\8&589D5B4&6&0001"
+  },
+  {
+    "Class": "Ports",
+    "Status": "OK",
+    "FriendlyName": "Standard Serial over Bluetooth link (COM7)",
+    "InstanceId": "BTHENUM\\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\\7&38412E1E&1&1CA135698DC5_C00000000"
+  }
+]

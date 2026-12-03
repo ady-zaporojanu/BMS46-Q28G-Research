@@ -1,0 +1,29 @@
+Ultima continuare Ghidra - 19.11.2026 - activarea contributiei lambda secundare
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_secondary_bias_20261119\project\Q28G_Secondary_Bias.gpr
+Program: Q28G_lambda_parameters_annotated (nume mostenit; include noua analiza).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva Ghidra pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_secondary_bias_annotated.gzf
+SHA256: 6bd9bfba0429e5f0a39e562b8f70a3d5eb763df0cffa689ee5bf9b81f4c6894c
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\secondary-bias-state.md
+Catalog:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\lambda-parameter-catalog.json
+
+Verificari in research/mixture:
+project-secondary-bias-verification.json
+native-secondary-bias-gate.json
+secondary-bias-instruction-coverage.json
+
+758 functii, 45168 instructiuni si 4640 comentarii anterioare pastrate.
+11 note noi; 2B2AE redenumita Lambda_UpdateSecondaryBiasState, aliasul vechi pastrat.
+23628 cazuri native/model; 117/117 instructiuni ale rutinei atinse.
+Lookup15A42 real; fara substitutie in2B2AE. In secventele cu regulator frontal, stocarea DTC254CE este interceptata.
+Catalog10 descriptori cu dovezi native de apelant; axele raman in unitati brute.
+Activarea, incarcarea70 si selectarea fazei frontale sunt evenimente distincte.
+Originea unor indicatori externi si temporizarea reala raman de urmarit.
+Arhiva reimportata si verificata; firmware neschimbat; fara acces ECU.

@@ -1,0 +1,197 @@
+{
+  "time": "2026-11-17T19:00:03.032511",
+  "ecu": "KOMBI46",
+  "job": "_RESULTS",
+  "arguments": "STATUS_CAN_GETRIEBEINFO_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.156,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\cluster_live_190000\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "kombi46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "10"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "KOMBI46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Job-Status: OKAY, ERROR_.."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GANG_INFO_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "gibt an in welchem Gang sich zur Zeit das Getriebe befindet"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GANG_INFO_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "gibt an in welchem Gang sich zur Zeit das Getriebe befindet"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GANG_WHL_ANZ_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "gibt Waehlhebelposition an: 1,2,3,4,D,N,R,P,5,6,Zwischenstellung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GANG_WHL_ANZ_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "gibt Waehlhebelposition an: 1,2,3,4,D,N,R,P,5,6,Zwischenstellung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_PRG_INF_ANZ_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "gibt Programminfo aus: E,M,S,W,A,Anzeige aus"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_PRG_INF_ANZ_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "gibt Programminfo aus: E,M,S,W,A,Anzeige aus"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_L_GETR_STEUERUNG_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "gibt Zustand der Getriebesteuerung an: Getriebenotprogramm ein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_L_GETR_STEUERUNG_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "gibt Zustand der Getriebesteuerung an: Getriebenotprogramm ein"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm von SG"
+      }
+    }
+  ]
+}

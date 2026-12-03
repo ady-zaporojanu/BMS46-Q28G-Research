@@ -1,0 +1,30 @@
+{
+  "application_sha256": "4997382d8ff4f3fbf19eae3dba5d56a58ed4a495da71635b3bfb07b1cd5d6f0b",
+  "quickflash_transfer_seconds": 60.316,
+  "runs": [
+    {
+      "audit": "evidence\\fast_read\\run1.json",
+      "log": "logs\\identify_20261115_100721_632_30a357.log",
+      "binary": "reads\\WBA00000000000001_BMS46_20261115_100824_342_0cf1e318_partial.bin",
+      "total_read_seconds": 62.703,
+      "transfer_seconds": 61.371,
+      "exact_quickflash_memory_request_sequence": true,
+      "read_retries": 0,
+      "crc": "E868",
+      "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a"
+    },
+    {
+      "audit": "evidence\\fast_read\\run2.json",
+      "log": "logs\\identify_20261115_100901_679_ef70e1.log",
+      "binary": "reads\\WBA00000000000001_BMS46_20261115_101004_502_a2c97097_partial.bin",
+      "total_read_seconds": 62.816,
+      "transfer_seconds": 61.749,
+      "exact_quickflash_memory_request_sequence": true,
+      "read_retries": 0,
+      "crc": "E868",
+      "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a"
+    }
+  ],
+  "measurement": "Transfer: first memory TX through last memory RX. Total: identify through port close; excludes disk save.",
+  "limit": "These successful bench runs do not prove the absence of all future communication failures."
+}

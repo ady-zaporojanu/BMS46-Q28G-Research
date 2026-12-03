@@ -1,0 +1,59 @@
+{
+  "native_result": "q28g-system-test-native.json",
+  "native_result_sha256": "9e6f0b73d9bf08a6ec4f4db0dc90e05e0c3e5866ac770b19c43733f0d728a605",
+  "coverage": [
+    {
+      "function": "000252DA",
+      "instructions": 47,
+      "executed": 47,
+      "missing": []
+    },
+    {
+      "function": "0002537C",
+      "instructions": 47,
+      "executed": 47,
+      "missing": []
+    },
+    {
+      "function": "0002541E",
+      "instructions": 52,
+      "executed": 52,
+      "missing": []
+    },
+    {
+      "function": "00025068",
+      "instructions": 20,
+      "executed": 17,
+      "missing": [
+        "000250a8",
+        "000250aa",
+        "000250ac"
+      ]
+    },
+    {
+      "function": "000250AE",
+      "instructions": 6,
+      "executed": 6,
+      "missing": []
+    },
+    {
+      "function": "000250CC",
+      "instructions": 16,
+      "executed": 16,
+      "missing": []
+    },
+    {
+      "function": "0002C118",
+      "instructions": 59,
+      "executed": 59,
+      "missing": []
+    },
+    {
+      "function": "0002D936",
+      "instructions": 10,
+      "executed": 10,
+      "missing": []
+    }
+  ],
+  "scope": "Three system-test dispatchers, actual callbacks, reset/init/table/pump helpers. Three canonical-gate exclusions; no controller progression or physical output validation."
+}

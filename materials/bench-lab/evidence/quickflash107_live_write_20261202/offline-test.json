@@ -1,0 +1,9 @@
+{
+  "status": "PASS_OFFLINE_PASSTHROUGH",
+  "blocks": 342,
+  "bytes": 32768,
+  "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "status_and_count_preserved": true,
+  "physical_driver_loaded": false,
+  "fixture": "offline_capture_uv6o1452"
+}

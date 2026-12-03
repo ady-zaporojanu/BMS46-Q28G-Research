@@ -1,0 +1,505 @@
+{
+  "time": "2026-11-17T16:15:30.669131",
+  "ecu": "MRS3",
+  "job": "_RESULTS",
+  "arguments": "FS_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.188,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "mrs3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "32"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "MRS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "normalerweise OKAY"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_HEX_CODE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hex-Fehlerdaten je Fehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ORT_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "identisch Fehlerbytemaske"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ORT_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerort als Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_HFK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerhaeufigkeit"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART_ANZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehlerarten (hier: immer 8)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART1_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index der 1. Fehlerart"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART1_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1. Fehlerart als Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART2_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index der 2. Fehlerart"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART2_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "2. Fehlerart als Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART3_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index der 3. Fehlerart"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART3_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "3. Fehlerart als Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART4_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index der 4. Fehlerart"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART4_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "4. Fehlerart als Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART5_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index der 5. Fehlerart"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART5_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "5. Fehlerart als Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART6_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index der 6. Fehlerart"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART6_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "6. Fehlerart als Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART7_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index der 7. Fehlerart"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART7_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "7. Fehlerart als Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART8_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index der 8. Fehlerart"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART8_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "8. Fehlerart als Text"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW_ANZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Umweltbedingungen (hier: immer 2)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW_SATZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Umweltsaetze (hier: immer 1)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index der 1. Umweltbedingung (hier: immer 1)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Text zur 1. Umweltbedingung (hier: immer Beginnfehleruhr)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Wert der 1. Umweltbedingung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW1_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit der 1. Umweltbedingung (hier: immer Sek.)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW2_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index der 2. Umweltbedingung (hier: immer 2)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW2_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Text zur 2. Umweltbedingung (hier: immer Endefehleruhr)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW2_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Wert der 2. Umweltbedingung"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW2_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Einheit der 2. Umweltbedingung (hier: immer Sek.)"
+      }
+    }
+  ]
+}

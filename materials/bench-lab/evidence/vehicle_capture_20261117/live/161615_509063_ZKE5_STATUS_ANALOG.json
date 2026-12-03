@@ -1,0 +1,187 @@
+{
+  "time": "2026-11-17T16:16:15.509063",
+  "ecu": "ZKE5",
+  "job": "STATUS_ANALOG",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.156,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "zke5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_ANALOG"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ZKE5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "_TEL_ANTWORT": {
+        "type": 7,
+        "value": "0017a08980000100000101465b2700000001ceceffff84"
+      },
+      "STAT_GKL_EINH": {
+        "type": 6,
+        "value": "1"
+      },
+      "STAT_GKL_WERT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KMH_EINH": {
+        "type": 6,
+        "value": "km/h"
+      },
+      "STAT_KMH_WERT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_IFBH_WERT": {
+        "type": 8,
+        "value": 0.24
+      },
+      "STAT_IFFH_WERT": {
+        "type": 8,
+        "value": 0.0
+      },
+      "STAT_IFHB_WERT": {
+        "type": 8,
+        "value": 0.24
+      },
+      "STAT_IFHF_WERT": {
+        "type": 8,
+        "value": 0.24
+      },
+      "STAT_V30E_WERT": {
+        "type": 8,
+        "value": 13.7
+      },
+      "STAT_V30P_WERT": {
+        "type": 8,
+        "value": 12.8
+      },
+      "STAT_EKSBH_EINH": {
+        "type": 6,
+        "value": "1"
+      },
+      "STAT_EKSBH_WERT": {
+        "type": 2,
+        "value": "255"
+      },
+      "STAT_EKSBT_EINH": {
+        "type": 6,
+        "value": "1"
+      },
+      "STAT_EKSBT_WERT": {
+        "type": 2,
+        "value": "206"
+      },
+      "STAT_EKSFH_EINH": {
+        "type": 6,
+        "value": "1"
+      },
+      "STAT_EKSFH_WERT": {
+        "type": 2,
+        "value": "255"
+      },
+      "STAT_EKSFT_EINH": {
+        "type": 6,
+        "value": "1"
+      },
+      "STAT_EKSFT_WERT": {
+        "type": 2,
+        "value": "206"
+      },
+      "STAT_I_ULQ_WERT": {
+        "type": 8,
+        "value": 0.0
+      },
+      "STAT_STROM_EINH": {
+        "type": 6,
+        "value": "Ampere"
+      },
+      "STAT_SWINT_WERT": {
+        "type": 8,
+        "value": 3.9
+      },
+      "STAT_V_VA1_WERT": {
+        "type": 8,
+        "value": 0.0
+      },
+      "STAT_IFBHMax_WERT": {
+        "type": 8,
+        "value": 0.0
+      },
+      "STAT_IFFHMax_WERT": {
+        "type": 8,
+        "value": 0.0
+      },
+      "STAT_IFHBMax_WERT": {
+        "type": 8,
+        "value": 21.84
+      },
+      "STAT_IFHFMax_WERT": {
+        "type": 8,
+        "value": 16.8
+      },
+      "STAT_SPANNUNG_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_POTI_STUFE_EINH": {
+        "type": 6,
+        "value": "1"
+      },
+      "STAT_POTI_STUFE_WERT": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_V_KL30_EKS_WERT": {
+        "type": 8,
+        "value": 13.2
+      }
+    }
+  ]
+}

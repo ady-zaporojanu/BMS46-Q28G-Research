@@ -1,0 +1,20 @@
+[
+  {
+    "offset": "015282",
+    "target": "02DF0A",
+    "capture_same_bytes": true,
+    "warning": "Raw aligned four-byte match; not automatically a live code pointer."
+  },
+  {
+    "offset": "01528E",
+    "target": "02DFFA",
+    "capture_same_bytes": true,
+    "warning": "Raw aligned four-byte match; not automatically a live code pointer."
+  },
+  {
+    "offset": "015294",
+    "target": "02E09A",
+    "capture_same_bytes": true,
+    "warning": "Raw aligned four-byte match; not automatically a live code pointer."
+  }
+]

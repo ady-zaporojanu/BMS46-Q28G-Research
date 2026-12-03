@@ -1,0 +1,20 @@
+{
+  "time": "2026-11-17T19:06:18.043843",
+  "ecu": "KOMBI46",
+  "job": "STEUERN_LEUCHTE",
+  "arguments": "0;0;0;0",
+  "state": 3,
+  "error": "13: IFH-0003: DATATRANSMISSION TO INTERFACE DISTURBED",
+  "duration_s": 0.032,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\cluster_lamp_190555\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {}
+  ]
+}

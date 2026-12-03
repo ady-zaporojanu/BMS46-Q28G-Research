@@ -1,0 +1,211 @@
+{
+  "time": "2026-11-17T16:15:21.137428",
+  "ecu": "BMS46DS1",
+  "job": "_RESULTS",
+  "arguments": "AIF_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.078,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "bms46ds1"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "11"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "BMS46DS1"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": ""
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AIF_FG_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fahrgestellnummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AIF_DATUM"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fertigungsdatum"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AIF_AENDERUNGS_INDEX"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Aenderungsindex"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AIF_SW_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Softwarenummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AIF_BEHOERDEN_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Behoerdennummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AIF_ZB_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Zusbaunummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AIF_PROGG_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Programmiergeraet Seriennummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AIF_WERKSCODE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Haendlernummer (Werkscode)"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AIF_KM_STAND"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "long"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "km-Stand"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "AIF_ANZAHL_PROG"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl Programmiervorgaenge"
+      }
+    }
+  ]
+}

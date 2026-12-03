@@ -1,0 +1,135 @@
+{
+  "time": "2026-11-17T19:08:42.551964",
+  "ecu": "KOMBI46",
+  "job": "STATUS_IO_LESEN",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.14,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\cluster_buttons_190842\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "kombi46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_IO_LESEN"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "KOMBI46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "ANTWORT": {
+        "type": 7,
+        "value": "800ba0b543ef3a86f72059"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "STAT_KLR_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_LSS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KL15_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KL30_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KL50_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_GONGT3_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SUMMER_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_OELDRUCK_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_SIA_RESET_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TASTE_UHR_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_HANDBREMSE_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TASTE_TWSZ_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_GURTKONTAKT_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KUEHLMITTELSTAND_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_UHRTASTE_VORLAUF_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_BREMSFLUESSIGKEIT_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_UHRTASTE_RUECKLAUF_EIN": {
+        "type": 2,
+        "value": "0"
+      }
+    }
+  ]
+}

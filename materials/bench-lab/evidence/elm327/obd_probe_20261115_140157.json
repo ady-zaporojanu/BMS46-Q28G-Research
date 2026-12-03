@@ -1,0 +1,84 @@
+{
+  "purpose": "One OBD Mode 01 PID 00 read on previously selected ISO 9141-2",
+  "port": "COM7",
+  "events": [
+    {
+      "event": "opened",
+      "utc": "2026-11-15T14:01:58.148360+00:00"
+    },
+    {
+      "event": "tx",
+      "ascii": "ATI",
+      "utc": "2026-11-15T14:01:58.261097+00:00"
+    },
+    {
+      "event": "rx",
+      "command": "ATI",
+      "ascii": "ATI\rELM327 v1.5\r\r>",
+      "hex": "4154490d454c4d3332372076312e350d0d3e",
+      "prompt": true,
+      "seconds": 0.016,
+      "utc": "2026-11-15T14:01:58.280138+00:00"
+    },
+    {
+      "event": "tx",
+      "ascii": "ATDPN",
+      "utc": "2026-11-15T14:01:58.281140+00:00"
+    },
+    {
+      "event": "rx",
+      "command": "ATDPN",
+      "ascii": "ATDPN\r3\r\r>",
+      "hex": "415444504e0d330d0d3e",
+      "prompt": true,
+      "seconds": 0.031,
+      "utc": "2026-11-15T14:01:58.304179+00:00"
+    },
+    {
+      "event": "tx",
+      "ascii": "0100",
+      "utc": "2026-11-15T14:01:58.304179+00:00"
+    },
+    {
+      "event": "rx",
+      "command": "0100",
+      "ascii": "0100\rBUS INIT: OK00 \r00 \r00 \r00 \r00 \r00 \r00 \r00 \r00 \r\r>",
+      "hex": "303130300d42555320494e49543a204f4b3030200d3030200d3030200d3030200d3030200d3030200d3030200d3030200d3030200d0d3e",
+      "prompt": true,
+      "seconds": 3.063,
+      "utc": "2026-11-15T14:02:01.372654+00:00"
+    },
+    {
+      "event": "tx",
+      "ascii": "ATKW",
+      "utc": "2026-11-15T14:02:01.373655+00:00"
+    },
+    {
+      "event": "rx",
+      "command": "ATKW",
+      "ascii": "ATKW\r1:08 2:08 >",
+      "hex": "41544b570d313a303820323a3038203e",
+      "prompt": true,
+      "seconds": 0.015,
+      "utc": "2026-11-15T14:02:01.380180+00:00"
+    },
+    {
+      "event": "tx",
+      "ascii": "ATPC",
+      "utc": "2026-11-15T14:02:01.380180+00:00"
+    },
+    {
+      "event": "rx",
+      "command": "ATPC",
+      "ascii": "ATPC\rOK\r\r>",
+      "hex": "415450430d4f4b0d0d3e",
+      "prompt": true,
+      "seconds": 0.047,
+      "utc": "2026-11-15T14:02:01.433787+00:00"
+    },
+    {
+      "event": "closed",
+      "utc": "2026-11-15T14:02:01.434788+00:00"
+    }
+  ]
+}

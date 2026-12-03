@@ -1,0 +1,1535 @@
+{
+  "job": "STATUS_UBATT",
+  "start_offset": 64992,
+  "end_offset": 65950,
+  "instructions": [
+    {
+      "offset": 64992,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 64995,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "offset": 64999,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65005,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65008,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "{$12.B,$05.B,$0B.B,$03.B}"
+      ]
+    },
+    {
+      "offset": 65017,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65023,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S2"
+      ]
+    },
+    {
+      "offset": 65026,
+      "opcode": 42,
+      "mnemonic": "xsend",
+      "operands": [
+        "S2",
+        "{$12.B,$05.B,$0B.B,$03.B}"
+      ]
+    },
+    {
+      "offset": 65035,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65041,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65044,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65047,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65050,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65053,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65056,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65059,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "\"JobResult\""
+      ]
+    },
+    {
+      "offset": 65074,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65080,
+      "opcode": 123,
+      "mnemonic": "tabset",
+      "operands": [
+        "\"JobResult\""
+      ]
+    },
+    {
+      "offset": 65094,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65100,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65103,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65106,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65109,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65112,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65115,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "\"SB\""
+      ]
+    },
+    {
+      "offset": 65123,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65129,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "#$2.L"
+      ]
+    },
+    {
+      "offset": 65136,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65139,
+      "opcode": 80,
+      "mnemonic": "atsp",
+      "operands": [
+        "L1",
+        "#$4.L"
+      ]
+    },
+    {
+      "offset": 65146,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65149,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "offset": 65153,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65156,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "B0",
+        "S1[L1]"
+      ]
+    },
+    {
+      "offset": 65161,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65164,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65167,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65170,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65173,
+      "opcode": 80,
+      "mnemonic": "atsp",
+      "operands": [
+        "L2",
+        "#$4.L"
+      ]
+    },
+    {
+      "offset": 65180,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "L2"
+      ]
+    },
+    {
+      "offset": 65184,
+      "opcode": 121,
+      "mnemonic": "fix2hex",
+      "operands": [
+        "S1",
+        "B0"
+      ]
+    },
+    {
+      "offset": 65188,
+      "opcode": 124,
+      "mnemonic": "tabseek",
+      "operands": [
+        "\"SB\"",
+        "S1"
+      ]
+    },
+    {
+      "offset": 65196,
+      "opcode": 16,
+      "mnemonic": "jz",
+      "operands": [
+        "__0000FEBE"
+      ]
+    },
+    {
+      "offset": 65202,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65208,
+      "opcode": 11,
+      "mnemonic": "jump",
+      "operands": [
+        "__0000FEC4"
+      ]
+    },
+    {
+      "offset": 65214,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$0.L"
+      ]
+    },
+    {
+      "offset": 65220,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65223,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65226,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65229,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65232,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65235,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65238,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "offset": 65242,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65248,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65251,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "\"STATUS_TEXT\""
+      ]
+    },
+    {
+      "offset": 65268,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65274,
+      "opcode": 125,
+      "mnemonic": "tabget",
+      "operands": [
+        "S3",
+        "\"STATUS_TEXT\""
+      ]
+    },
+    {
+      "offset": 65291,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65297,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65300,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65303,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65306,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65309,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65312,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65315,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "offset": 65319,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65325,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65328,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "\"BUSY\""
+      ]
+    },
+    {
+      "offset": 65338,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65344,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65351,
+      "opcode": 143,
+      "mnemonic": "strcmp",
+      "operands": [
+        "S3",
+        "\"BUSY\""
+      ]
+    },
+    {
+      "offset": 65361,
+      "opcode": 16,
+      "mnemonic": "jz",
+      "operands": [
+        "__0000FF5E"
+      ]
+    },
+    {
+      "offset": 65367,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "#$0.L"
+      ]
+    },
+    {
+      "offset": 65374,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65377,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65380,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65383,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65386,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65389,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "#$0.L"
+      ]
+    },
+    {
+      "offset": 65396,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65399,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65402,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65405,
+      "opcode": 2,
+      "mnemonic": "comp",
+      "operands": [
+        "L0",
+        "L1"
+      ]
+    },
+    {
+      "offset": 65409,
+      "opcode": 16,
+      "mnemonic": "jz",
+      "operands": [
+        "__0000FF93"
+      ]
+    },
+    {
+      "offset": 65415,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$0.L"
+      ]
+    },
+    {
+      "offset": 65421,
+      "opcode": 11,
+      "mnemonic": "jump",
+      "operands": [
+        "__0000FF99"
+      ]
+    },
+    {
+      "offset": 65427,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65433,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65436,
+      "opcode": 16,
+      "mnemonic": "jz",
+      "operands": [
+        "__0000FFA8"
+      ]
+    },
+    {
+      "offset": 65442,
+      "opcode": 11,
+      "mnemonic": "jump",
+      "operands": [
+        "__0000FDE0"
+      ]
+    },
+    {
+      "offset": 65448,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65451,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "offset": 65455,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65461,
+      "opcode": 57,
+      "mnemonic": "ergs",
+      "operands": [
+        "\"JOB_STATUS\"",
+        "S1"
+      ]
+    },
+    {
+      "offset": 65477,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65480,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65483,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "offset": 65487,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65493,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65496,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "\"OKAY\""
+      ]
+    },
+    {
+      "offset": 65506,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65512,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65519,
+      "opcode": 143,
+      "mnemonic": "strcmp",
+      "operands": [
+        "S3",
+        "\"OKAY\""
+      ]
+    },
+    {
+      "offset": 65529,
+      "opcode": 16,
+      "mnemonic": "jz",
+      "operands": [
+        "__00010006"
+      ]
+    },
+    {
+      "offset": 65535,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "#$0.L"
+      ]
+    },
+    {
+      "offset": 65542,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65545,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65548,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65551,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65554,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65557,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65560,
+      "opcode": 16,
+      "mnemonic": "jz",
+      "operands": [
+        "__00010022"
+      ]
+    },
+    {
+      "offset": 65566,
+      "opcode": 28,
+      "mnemonic": "nop",
+      "operands": []
+    },
+    {
+      "offset": 65568,
+      "opcode": 29,
+      "mnemonic": "eoj",
+      "operands": []
+    },
+    {
+      "offset": 65570,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "#$A.L"
+      ]
+    },
+    {
+      "offset": 65577,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65580,
+      "opcode": 80,
+      "mnemonic": "atsp",
+      "operands": [
+        "L1",
+        "#$4.L"
+      ]
+    },
+    {
+      "offset": 65587,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65590,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "offset": 65594,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65597,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "B0",
+        "S1[L1]"
+      ]
+    },
+    {
+      "offset": 65602,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65605,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65608,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65611,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65614,
+      "opcode": 80,
+      "mnemonic": "atsp",
+      "operands": [
+        "L0",
+        "#$4.L"
+      ]
+    },
+    {
+      "offset": 65621,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S0[#$0]",
+        "B0"
+      ]
+    },
+    {
+      "offset": 65627,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S0[#$1]",
+        "B1"
+      ]
+    },
+    {
+      "offset": 65633,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S0[#$2]",
+        "B2"
+      ]
+    },
+    {
+      "offset": 65639,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S0[#$3]",
+        "B3"
+      ]
+    },
+    {
+      "offset": 65645,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65648,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65651,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "offset": 65655,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65661,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "F0",
+        "F1"
+      ]
+    },
+    {
+      "offset": 65665,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65671,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "S0[#$0]"
+      ]
+    },
+    {
+      "offset": 65677,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65680,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65683,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "\"0.0948\""
+      ]
+    },
+    {
+      "offset": 65695,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65701,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65704,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "\"0\""
+      ]
+    },
+    {
+      "offset": 65711,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65717,
+      "opcode": 80,
+      "mnemonic": "atsp",
+      "operands": [
+        "L2",
+        "#$C.L"
+      ]
+    },
+    {
+      "offset": 65724,
+      "opcode": 104,
+      "mnemonic": "fix2flt",
+      "operands": [
+        "F1",
+        "L2"
+      ]
+    },
+    {
+      "offset": 65728,
+      "opcode": 58,
+      "mnemonic": "a2flt",
+      "operands": [
+        "F0",
+        "\"0.0948\""
+      ]
+    },
+    {
+      "offset": 65740,
+      "opcode": 61,
+      "mnemonic": "fmul",
+      "operands": [
+        "F1",
+        "F0"
+      ]
+    },
+    {
+      "offset": 65744,
+      "opcode": 58,
+      "mnemonic": "a2flt",
+      "operands": [
+        "F0",
+        "\"0\""
+      ]
+    },
+    {
+      "offset": 65751,
+      "opcode": 59,
+      "mnemonic": "fadd",
+      "operands": [
+        "F1",
+        "F0"
+      ]
+    },
+    {
+      "offset": 65755,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65758,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "offset": 65762,
+      "opcode": 2,
+      "mnemonic": "comp",
+      "operands": [
+        "S1[#$0]",
+        "#$0.B"
+      ]
+    },
+    {
+      "offset": 65768,
+      "opcode": 16,
+      "mnemonic": "jz",
+      "operands": [
+        "__000100F2"
+      ]
+    },
+    {
+      "offset": 65774,
+      "opcode": 56,
+      "mnemonic": "ergr",
+      "operands": [
+        "S4",
+        "F1"
+      ]
+    },
+    {
+      "offset": 65778,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65784,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65787,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65790,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65793,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "L0",
+        "L2"
+      ]
+    },
+    {
+      "offset": 65797,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S0[#$0]",
+        "B0"
+      ]
+    },
+    {
+      "offset": 65803,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S0[#$1]",
+        "B1"
+      ]
+    },
+    {
+      "offset": 65809,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S0[#$2]",
+        "B2"
+      ]
+    },
+    {
+      "offset": 65815,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S0[#$3]",
+        "B3"
+      ]
+    },
+    {
+      "offset": 65821,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65824,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65827,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65830,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "L1"
+      ]
+    },
+    {
+      "offset": 65833,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65836,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "F0",
+        "F1"
+      ]
+    },
+    {
+      "offset": 65840,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65846,
+      "opcode": 56,
+      "mnemonic": "ergr",
+      "operands": [
+        "\"STAT_UBATT_WERT\"",
+        "F0"
+      ]
+    },
+    {
+      "offset": 65867,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65870,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "F0",
+        "F1"
+      ]
+    },
+    {
+      "offset": 65874,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65880,
+      "opcode": 56,
+      "mnemonic": "ergr",
+      "operands": [
+        "\"STATUS_UBATT_WERT\"",
+        "F0"
+      ]
+    },
+    {
+      "offset": 65903,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65906,
+      "opcode": 1,
+      "mnemonic": "clear",
+      "operands": [
+        "S1"
+      ]
+    },
+    {
+      "offset": 65909,
+      "opcode": 0,
+      "mnemonic": "move",
+      "operands": [
+        "S1",
+        "\"V\""
+      ]
+    },
+    {
+      "offset": 65916,
+      "opcode": 30,
+      "mnemonic": "push",
+      "operands": [
+        "#$1.L"
+      ]
+    },
+    {
+      "offset": 65922,
+      "opcode": 57,
+      "mnemonic": "ergs",
+      "operands": [
+        "\"STAT_UBATT_EINH\"",
+        "S1"
+      ]
+    },
+    {
+      "offset": 65943,
+      "opcode": 31,
+      "mnemonic": "pop",
+      "operands": [
+        "L0"
+      ]
+    },
+    {
+      "offset": 65946,
+      "opcode": 29,
+      "mnemonic": "eoj",
+      "operands": []
+    },
+    {
+      "offset": 65948,
+      "opcode": 29,
+      "mnemonic": "eoj",
+      "operands": []
+    }
+  ]
+}

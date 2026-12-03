@@ -1,0 +1,15 @@
+Ultima continuare Ghidra - 17.11.2026
+
+Proiect:
+D:\BMW Lab\evidence\ghidra_fan_demand_20261117\project\Q28G_CPU32_Research.gpr
+
+Raport:
+D:\BMW Lab\evidence\ghidra_fan_demand_20261117\REZULTAT.txt
+
+Verificare:
+D:\BMW Lab\evidence\ghidra_fan_demand_20261117\final_verification.json
+
+Include diagnoza (72 adnotari), TPU/ventilator (11 adnotari) si producerea/calculul
+cererii normale (14 adnotari). Ultima etapa: 74049 cazuri offline trecute.
+Originalul si copiile etapelor anterioare sunt pastrate separat.
+Programul din proiect: Q28G_MC68020.bin; limbajul efectiv este CPU32_STATUS_V2.

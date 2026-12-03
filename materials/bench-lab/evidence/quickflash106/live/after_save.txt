@@ -1,0 +1,44 @@
+WINDOW id= class=WindowsForms10.Window.8.app.0.3e799b_r6_ad1
+ControlType.Button id=Minimize name=Minimize enabled=True offscreen=True
+ControlType.Button id=Maximize name=Maximize enabled=True offscreen=True
+ControlType.Button id=Close name=Close enabled=True offscreen=True
+WINDOW id=Form1 class=WindowsForms10.Window.8.app.0.3e799b_r6_ad1
+ControlType.Text id=label13 name=  enabled=True offscreen=False
+ControlType.Text id=label9 name=? enabled=True offscreen=False
+ControlType.Text id=label4 name=Cable connected! enabled=True offscreen=False
+ControlType.Button id=button13 name=Identify enabled=True offscreen=False
+ControlType.Document id=textBox5 name=Product is up to date
+Identifying ECU...
+VIN: WBA00000000000001
+Firmware: 1430940
+
+Identifying ECU...
+Error communicating with ECU
+
+Identifying ECU...
+Reading partial...
+Partial read complete
+
+ enabled=True offscreen=False
+TEXT Product is up to date
+Identifying ECU...
+VIN: WBA00000000000001
+Firmware: 1430940
+
+Identifying ECU...
+Error communicating with ECU
+
+Identifying ECU...
+Reading partial...
+Partial read complete
+
+
+ControlType.Button id=SmallDecrement name=Back by small amount enabled=False offscreen=False
+ControlType.Button id=SmallIncrement name=Forward by small amount enabled=False offscreen=False
+ControlType.Button id=button3 name=Read Full enabled=True offscreen=False
+ControlType.Button id=button1 name=Read Tune enabled=True offscreen=False
+ControlType.Text id=label1 name=Time: 01:05 enabled=True offscreen=False
+ControlType.ProgressBar id=pBar name=Time: 01:05 enabled=True offscreen=False
+ControlType.Button id=Minimize name=Minimize enabled=True offscreen=False
+ControlType.Button id=Maximize name=Maximize enabled=False offscreen=False
+ControlType.Button id=Close name=Close enabled=True offscreen=False

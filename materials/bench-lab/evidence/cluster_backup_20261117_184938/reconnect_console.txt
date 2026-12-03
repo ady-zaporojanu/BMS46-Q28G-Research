@@ -1,0 +1,3 @@
+Opening API
+{"time": "2026-11-17T18:53:10.919154", "ecu": "KOMBI46", "job": "IDENT", "arguments": "", "state": 3, "error": "28: IFH-0018: INITIALIZATION ERROR", "duration_s": 0.0, "config": {"Interface": "STD:OBD", "Simulation": "0", "EcuPath": "C:\\EDIABAS\\ECU", "TracePath": "D:\\BMW Lab\\evidence\\cluster_backup_20261117_184938\\reconnect\\tra", "ApiTrace": "7", "IfhTrace": "3"}, "sets": [{}]}
+Closing API

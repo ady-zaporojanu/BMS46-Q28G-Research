@@ -1,0 +1,229 @@
+{
+  "time": "2026-11-17T16:15:34.313942",
+  "ecu": "SHD46",
+  "job": "_RESULTS",
+  "arguments": "FS_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.093,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "shd46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "10"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "SHD46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "table JobResult STATUS_TEXT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_HEX_CODE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerdaten pro Fehler als Hexcode"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ORT_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Index fuer Fehlerort"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "momentan identisch Fehlerbyte"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ORT_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerort als Text"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "table FOrtTexte ORTTEXT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_HFK"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Fehlerhaeufigkeit"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0 - 31"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART_ANZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Fehlerarten"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: immer 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_UW_ANZ"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Anzahl der Umweltbedingungen"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: immer 0"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART1_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1. (einzige) Fehlerart"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "Bereich: 0, 1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "F_ART1_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "1. (einzige) Fehlerart als Text"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "table FArtTexte ARTTEXT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hex-Antwort von SG"
+      }
+    }
+  ]
+}

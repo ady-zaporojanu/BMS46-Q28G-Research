@@ -1,0 +1,126 @@
+GHIDRA Q28G - SURSA CERERII SI CALCULUL COMENZII VENTILATORULUI
+17.11.2026
+
+PROIECT ACTUALIZAT
+D:\BMW Lab\evidence\ghidra_fan_demand_20261117\project\Q28G_CPU32_Research.gpr
+Include cele doua etape anterioare si 14 adnotari noi.
+Program: Q28G_MC68020.bin; limbajul efectiv ramane CPU32_STATUS_V2.
+
+REZULTATUL PRINCIPAL
+Am legat sursa cererii FF8804 de calculul comenzii normale FF880E si de rutina
+care o transforma in FF8818/parametrul TPU FFFFC4. Legatura este demonstrata
+pe codul nativ pentru configuratia canonica, fara acces la ECU.
+
+1. CEREREA RECEPTIONATA
+Tabela de la35186 are intrari de10 bytes. Intrarea7, la351CC, contine ID0615
+si callback33CFA. Executarea dispatcherului32DBA ajunge la acest callback cu
+contextul asteptat. Configurarea foloseste ID-ul intrarii la32D4E..32D66.
+Aceasta dovedeste asocierea din firmware, nu o captura noua de trafic CAN.
+
+In ramura de decodare:
+  FF8804 = payload[1] >> 4
+Deci cererea este un nivel0..15. Nu este un simplu bit A/C si nici un procent.
+Bitul0 din acelasi octet controleaza separat FF846A.bit4.
+Payload[0] distribuie alte campuri: low5 ->FF85DE; bit5 ->FF8554.bit4;
+bit6 ->FF85D0.bit7; bit7 ->FF85D1.bit0.
+FF96A4.bit30 opreste decodarea, pastrand cererea veche.
+Clear-ul FF8804 de la33E6E este conditionat: o iesire timpurie dupa set_DTC
+poate ocoli aceasta scriere. Nu am etichetat toate erorile drept "cerere zero".
+Testele decodarii incep dupa preluarea mesajului si tratarea DTC; nu simuleaza
+controlerul extern sau receptia fizica.
+
+2. CELE TREI CURBE, VERIFICATE PE TOATE VALORILE BRUTE
+8198: FF8804 -> FF8812, apoi FF8805.
+  axa: 0,1,2,3,5,7,9,11,13,15
+  valori: 0,97,113,128,156,187,215,251,255,255
+81B6: FF8328 -> FF8813, apoi FF8806; cererea asociata temperaturii.
+81D4: FF832D -> FF8814; corectie asociata vitezei.
+  axa: 0,20,160,170
+  valori: 205,255,255,0
+Unitatile fizice ale axelor nu sunt stabilite de aceasta etapa.
+Interpolarea include limitarea la capetele axei si rotunjirea intre puncte.
+
+3. LANTUL NORMAL, ROM85D4.bit3=1
+  a = curba8198(nivel receptionat)
+  b = curba81B6(temperatura bruta)
+  e = ROM81EA=255 daca FF96A4.bit23 este setat, altfel0
+  d = max(a,b,e)
+  x = floor(d * curba81D4(viteza bruta) / 256)
+Coeficientul255 nu inseamna exact100%, fiindca impartirea este la256.
+
+Histerezis: high=FF8815, low=FF8816, banda=37.
+  daca x>=high: high=x; low=max(0,x-37)
+  apoi, separat, daca x<=low: low=x; high=min(255,x+37)
+  in a doua ramura, x=0 forteaza high=0
+Cele doua comparatii sunt succesive; nu sunt ramuri mutual exclusive.
+
+Filtrare: tinta=high, precedent=FF880D, coeficient=2.
+  pas = floor((2*(tinta-precedent)+128)/256), cu aritmetica semnata
+  daca pas=0 si valorile difera, deplasare cu1 spre tinta
+  altfel se adauga pasul
+Aceasta este evolutia pe apeluri ale functiei; nu am atribuit milisecunde.
+
+Normalizare: f=valoarea filtrata, v=octetulFF832C.
+  n = min(255, floor(f*146/(v+1)))
+  t = floor(153*n/128)
+  b = max(0,t-76), salvat inFF880B
+  FF880E = 0 daca b<3, altfel clamp(b,29,228)
+FF832C este distinct de FF832A, octetul bateriei din diagnoza.
+Nu se poate folosi o valoare in volti direct in formula de mai sus.
+
+Toate cele65536 perechi(f,v) au trecut pe secventa nativa. Comanda normala are
+169 valori distincte: zero si168 valori nenule in limitele29..228.
+32 valori dintre limite sunt sarite din cauza cuantizarii aritmetice.
+Lista exacta este in normalization_output_domain.json.
+Suprascrierea de diagnoza este o cale separata; acest domeniu nu o descrie.
+
+4. OPRIREA SI MEMORIA STARII
+Daca FF8A40.bit0 este0 sau FF84A2 este nenul, FF880C/D/E sunt sterse.
+Istoricul histerezisului FF8815/16 ramane pastrat in aceasta functie.
+Ulterior,23EF2 selecteaza comanda finala si scrie parametrul TPU, conform
+etapei precedente. Parametrul nu este o masurare a turatiei sau a semnalului electric.
+
+5. EXEMPLE OFFLINE CU PORNIRE DIN STARE ZERO
+La v brut145 si viteza bruta0, nivelul receptionat15 conduce dupa320 apeluri
+la valoare filtrata204, comanda167 si parametruTPU390.
+Nu conduce direct la comanda255. Acelasi rezultat apare in scenariul cu
+cerere suplimentara255 sau cu temperatura bruta224 si celelalte conditii egale.
+Cu viteza bruta170, curba de viteza este0, iar scenariul testat ajunge la comanda0.
+Acestea sunt intrari brute sintetice, nu kilometri/ora, grade sau masuratori live.
+Scenariile complete sunt in scenarios.json; axa temporala este numarul de apeluri.
+
+VERIFICARI
+74049 cazuri offline:
+  1 dispatcher
+  1024 decodare payload
+  256 pastrare cerere cand decodarea este inhibata
+  768 interpolare, toate cele256 intrari pentru fiecare dintre3 curbe
+  65536 normalizare tensiune/valoare filtrata
+  4096 calcul complet al cererii + rutina de iesire, cu subrutinele originale
+  768 poarta oprita/suprimare
+  1600 pasi succesivi, in5 scenarii
+Motor: Unicorn2.1.4, subset comun M68020/CPU32; nu emulare completa CPU32.
+Calibrarile folosite sunt cele canonice, nemodificate.
+Nu sunt simulate perifericele TPU, receptia fizica, intreruperile sau frecventele.
+
+FISIERE PENTRU RELUARE
+analyze_fan_demand.py - analiza, modelul independent si cazurile native
+receive_dispatch.json - proba intrarii0615/callback33CFA
+calibration_curves.json - descriptorii si datele exacte ale curbelor
+normalization_output_domain.json - domeniul exact al comenzii normale
+scenarios.json - evolutia in apeluri succesive
+native_evidence.asm/json - instructiuni cu octeti verificati fata de canonical
+annotations.json - cele14 comentarii, marker BMWLAB_FAN_DEMAND_20261117
+test_results.json - rezultatele si limitele testelor
+final_verification.json - comparatia dupa salvarea/redeschiderea Ghidra
+verify_project.py - reproducerea verificarii proiectului
+final/_Q28G_MC68020.bin/ - export nativ actualizat
+
+CE RAMANE DESCHIS
+Producatorul si scalarea fizica a FF832C, semnificatia completa a bitului
+FF96A4.bit23, temporizarea reala a taskului si identitatea functiei TPU B.
+Ramura alternativa cu ROM85D4.bit3=0 nu a fost validata in aceasta etapa.
+Intregul receptor si tratarea DTC nu au fost simulate; doar sectiunile declarate.
+
+Firmware-ul, aplicatiile si XDF sunt neschimbate. Originalul si etapele anterioare
+sunt pastrate. Nu s-au deschis porturi si nu s-au transmis comenzi masinii.

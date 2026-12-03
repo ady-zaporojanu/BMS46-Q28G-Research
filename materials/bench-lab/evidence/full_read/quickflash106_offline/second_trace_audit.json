@@ -1,0 +1,19 @@
+{
+  "audit": "PASS",
+  "source": "OFFLINE SIMULATION via QuickFlash 1.06",
+  "bin": "evidence\\full_read\\quickflash106_offline\\SIMULATED_Q28G_full_second.bin",
+  "log": "evidence\\full_read\\quickflash106_offline\\second_trace.log",
+  "requests": 2205,
+  "memory_requests": 2202,
+  "saved_matches_all_rx": true,
+  "crcs": {
+    "boot": "3B15",
+    "program": "54BC",
+    "calibration": "E868"
+  },
+  "sha256": "6aae117f48a47a0ac6247a54be1297b68e4db4bf244e37bd2e1d19ee5ca86323",
+  "calibration_sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "filled_bytes": 51008,
+  "read_bytes": 211136,
+  "transfer_seconds": 6.875
+}

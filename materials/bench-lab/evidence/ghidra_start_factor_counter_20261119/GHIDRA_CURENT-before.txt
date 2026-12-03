@@ -1,0 +1,33 @@
+Ultima continuare Ghidra - 19.11.2026 - stari pornire si apel salvare la oprire
+
+Proiect cumulativ:
+D:/BMW Lab/evidence/ghidra_start_state_20261119/project/Q28G_Start_State.gpr
+Program: Q28G_throttle_retention_annotated (nume mostenit).
+Limbaj:68000:BE:32:CPU32_STATUS_V2
+
+Arhiva:
+D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_start_state_annotated.gzf
+SHA256: 438d589855cab29bc7e0b28f6d9966520a524a83cf3faac311a7841496e2cf8c
+
+Raport:
+D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/start-state-lifecycle.md
+
+Dovezi: research/mixture/start-state-evidence.json, native-start-state.json,
+project-start-state-verification.json, start-state-instruction-coverage.json
+
+FF84A2: stare de pornire cu mai multi biti; producator1BE92 verificat125/125 instructiuni.
+1BE88 seteaza bit0; nu comanda singur un releu de demaror.
+1BE92: calificare dupa8334 si contor8270, iesire lazero,10 curbe, efecte auxiliare.
+Trecerea lazero poate produce increment768 in9802; fault gate blocheaza incrementul dar consuma istoricul.
+1C6A8: gate oprire verificat46/46 instructiuni; callbackuri substituite explicit.
+Apel static13194 ->2EEE8 in rutina shutdown; nu s-a executat oprirea hardware.
+42328 cazuri PASS; lookup44/45, exceptie axa egala imposibila pentru tabele canonice.
+758 functii,45168 instructiuni,4682 comentarii precedente pastrate.
+14 note noi,3 redenumiri cu aliasuri. Reimport verificat. Firmware neschimbat.
+Validare334 fisiere sursa si367 materiale PASS; git diff --check PASS.
+
+Limite: unitatile contorului8270 si intrarii ADCFFF3C6 neatribuite.
+254CE substituit pentru testele cuplate;1C6A8 foloseste stub13126/199DA/19A1C.
+Apeluri controlate, fara ECU, fara scriere de firmware; nu reprezinta temporizare pe masina.
+Urmeaza: consumatorii/unitatile84A4, producatorii contorului8270, pregatirea opririi si taskurile complete.
+Toate proiectele/arhivele anterioare sunt pastrate.

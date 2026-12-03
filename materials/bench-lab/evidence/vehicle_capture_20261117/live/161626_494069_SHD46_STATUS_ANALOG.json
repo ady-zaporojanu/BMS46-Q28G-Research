@@ -1,0 +1,75 @@
+{
+  "time": "2026-11-17T16:16:26.494069",
+  "ecu": "SHD46",
+  "job": "STATUS_ANALOG",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.11,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "shd46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_ANALOG"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "SHD46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "_TEL_ANTWORT": {
+        "type": 7,
+        "value": "080ba0c0008200a100f6b6"
+      },
+      "STAT_SHD_POSITION_EINH": {
+        "type": 6,
+        "value": "Motorumdrehungen"
+      },
+      "STAT_SHD_POSITION_WERT": {
+        "type": 8,
+        "value": 61.5
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4650,
+  "new_notes": 16,
+  "renamed_functions": [
+    {
+      "address": "0001cd5e",
+      "old": "PROVISIONAL_CAL_CONSUMER_01CD5E",
+      "new": "Fuel_LoadOverrunAndSpeedThresholds",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001cdcc",
+      "old": "set_RPM_Limiter",
+      "new": "Fuel_InitializeOverrunState",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001cdf0",
+      "old": "set_Engine_Limiter",
+      "new": "Fuel_SelectRpmLimitAndMonitorVehicleSpeed",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "a8f445167afc3d68b5b09e0ed26e7d1a7370ab5216070dfb05fdcc6b6f04b640",
+  "fresh_import_verified": true,
+  "native_cases": 348421,
+  "firmware_modified": false,
+  "ecu_access": false
+}

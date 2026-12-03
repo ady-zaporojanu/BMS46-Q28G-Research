@@ -1,0 +1,235 @@
+{
+  "time": "2026-11-17T16:16:21.121302",
+  "ecu": "BMS46DS1",
+  "job": "STATUS_DIGITAL",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.235,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "bms46ds1"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_DIGITAL"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "BMS46DS1"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "STAT_SSP": {
+        "type": 2,
+        "value": "1"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "STAT_AC_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_EWS_OK": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KO_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LL_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_TL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_VL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SLP_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SLV_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TEV_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KL15_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_SG_JUNGF": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TAUPUNKT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STATUS_AC_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STATUS_KO_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STATUS_LL_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STATUS_TL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STATUS_VL_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_START_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_AD_GUT_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_OV_B_KLIMA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STATUS_SLS_TEST": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SCHUBAB_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LU_AKTIV_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_OV_B_AUTOMAT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ASC_VORHANDEN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_EGS_VORHANDEN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FAHRSTUFE_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KAT_VORHANDEN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_TAUPUNKT_NKAT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_IN_OUT_FZG_TYP": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FEHLERLAMPE_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KLIMA_VORHANDEN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ASC_EINGRIFF_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STATUS_MILANSTEUERUNG": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KLOPFREGELUNG_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KO_ANSTEUERUNG_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_EKP_ANSTEUERUNG_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DISA_ANSTEUERUNG_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LAMBDAREGELUNG_1_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LAMBDASONDENHEIZUNG_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LAMBDASONDENBEREITSCHAFT_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LAMBDASONDENHEIZUNG_GETAKTET_EIN": {
+        "type": 2,
+        "value": "0"
+      }
+    }
+  ]
+}

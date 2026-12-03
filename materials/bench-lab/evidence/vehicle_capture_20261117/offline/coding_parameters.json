@@ -1,0 +1,3297 @@
+[
+  {
+    "module": "ABG",
+    "variant": "MRS3.C31",
+    "source": "ncs/ABG/FSW_PSW.TRC",
+    "netto_source": "ncs/ABG/NETTODAT.TRC",
+    "count": 79,
+    "functions": [
+      {
+        "function": "GURTSTRAFFER_FAHRER_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "GURTSTRAFFER_BEIFAHRER_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KOPFBAG_FOND_LINKS_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KOPFBAG_FOND_RECHTS_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KOPFBAG_FOND_LINKS_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KOPFBAG_FOND_RECHTS_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GURTSCHLOSS_SPANNUNGSS_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GURTSCHLOSS_SPANNUNGSS_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FOND_MODUL_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FOND_MODUL_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SBE2_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SBE2_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HWL_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HWL_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "MRS1_EMULATION_1",
+        "values": [
+          "mrs3_modus"
+        ]
+      },
+      {
+        "function": "MRS1_EMULATION_2",
+        "values": [
+          "mrs3_modus"
+        ]
+      },
+      {
+        "function": "TRIGGERSCHALTER_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "TRIGGERSCHALTER_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ERKENNUNG_SITZBELEGUNG_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ERKENNUNG_SITZBELEGUNG_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "GURTSTRAFFER_FAHRER_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "GURTSTRAFFER_BEIFAHRER_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ZAE2_EMULATION_1",
+        "values": [
+          "mrs_modus"
+        ]
+      },
+      {
+        "function": "ZAE2_EMULATION_2",
+        "values": [
+          "mrs_modus"
+        ]
+      },
+      {
+        "function": "BAUREIHE",
+        "values": [
+          "e46"
+        ]
+      },
+      {
+        "function": "NICHT_BELEGT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "BPLUS_TRENNUNG2_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "BPLUS_TRENNUNG2_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "CRASHPARAMETER_0",
+        "values": [
+          "e46",
+          "e46_5"
+        ]
+      },
+      {
+        "function": "CRASHPARAMETER_01",
+        "values": [
+          "e46",
+          "e46_5"
+        ]
+      },
+      {
+        "function": "CRASHPARAMETER_02",
+        "values": [
+          "e46",
+          "e46_5"
+        ]
+      },
+      {
+        "function": "CRASHPARAMETER_03",
+        "values": [
+          "e46",
+          "e46_5"
+        ]
+      },
+      {
+        "function": "CRASHPARAMETER_04",
+        "values": [
+          "e46",
+          "e46_5"
+        ]
+      },
+      {
+        "function": "CRASHPARAMETER_05",
+        "values": [
+          "e46",
+          "e46_5"
+        ]
+      },
+      {
+        "function": "CRASHPARAMETER_06",
+        "values": [
+          "e46",
+          "e46_5"
+        ]
+      },
+      {
+        "function": "CRASHPARAMETER_07",
+        "values": [
+          "e46",
+          "e46_5"
+        ]
+      },
+      {
+        "function": "CRASHPARAMETER_08",
+        "values": [
+          "e46",
+          "e46_5"
+        ]
+      },
+      {
+        "function": "CRASHPARAMETER_09",
+        "values": [
+          "e46",
+          "e46_5"
+        ]
+      },
+      {
+        "function": "CRASHPARAMETER_0A",
+        "values": [
+          "e46",
+          "e46_5"
+        ]
+      },
+      {
+        "function": "AIRBAG_FAHRER_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "AIRBAG_FAHRER_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FAHRERBAG_STUFE2_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FAHRERBAG_STUFE2_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "AIRBAG_BEIFAHRER_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "AIRBAG_BEIFAHRER_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BEIFAHRERBAG_STUFE2_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BEIFAHRERBAG_STUFE2_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SIDEBAG_LINKS_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SIDEBAG_RECHTS_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SIDEBAG_LINKS_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SIDEBAG_RECHTS_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "GURTSCHLOSS_STROMSS_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GURTSCHLOSS_STROMSS_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ITS_LINKS_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ITS_RECHTS_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ITS_LINKS_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ITS_RECHTS_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SIDEBAG_FOND_LINKS_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SIDEBAG_FOND_RECHTS_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SIDEBAG_FOND_LINKS_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SIDEBAG_FOND_RECHTS_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "VERRIEGELN_SITZLEHNE_FA_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "VERRIEGELN_SITZLEHNE_FA_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "VERRIEGELN_SITZLEHNE_BF_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "VERRIEGELN_SITZLEHNE_BF_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "UEBER_ROLLSENSOR_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "UEBER_ROLLSENSOR_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "B_SATELLIT_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "B_SATELLIT_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "GURTSCHLOSS_FAHRER_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GURTSCHLOSS_FAHRER_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "BPLUS_TRENNUNG1_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BPLUS_TRENNUNG1_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "AUSLOESEKRITERIUM_1",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "AUSLOESEKRITERIUM_2",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "GURTSCHLOSS_BEIFAHRER_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GURTSCHLOSS_BEIFAHRER_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "LENKSEITE_1",
+        "values": [
+          "linkslenker"
+        ]
+      },
+      {
+        "function": "LENKSEITE_2",
+        "values": [
+          "linkslenker"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "ASC",
+    "variant": "MK20E_I.C04",
+    "source": "ncs/ASC/FSW_PSW.TRC",
+    "netto_source": "ncs/ASC/NETTODAT.TRC",
+    "count": 14,
+    "functions": [
+      {
+        "function": "BREMSLICHTSCHALTER",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "REIFENTOL_ABGLEICH_ASC",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "REIFENTOLERANZABGLEICH",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "CORNERING_BREAK_CONTROL",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "PRE_CBC_FUNKTION",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BREMSWARNLEUCHTE",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ADRESSE_AUSWERTEN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "AMR_TYP",
+        "values": [
+          "typ_1",
+          "typ_4"
+        ]
+      },
+      {
+        "function": "BMR_TYP",
+        "values": [
+          "typ_2"
+        ]
+      },
+      {
+        "function": "HYDR_BREMSKRAFTVERTEILUNG",
+        "values": [
+          "typ_1"
+        ]
+      },
+      {
+        "function": "LOGIK_HA_SPERRE",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "MOTOR_ART_ASC",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "DV_OFFSET",
+        "values": [
+          "line0"
+        ]
+      },
+      {
+        "function": "GETRIEBE",
+        "values": [
+          "handschaltung"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "EWS",
+    "variant": "EWS.C81",
+    "source": "ncs/EWS/FSW_PSW.TRC",
+    "netto_source": "ncs/EWS/NETTODAT.TRC",
+    "count": 7,
+    "functions": [
+      {
+        "function": "K_BUS_FREI_OHNE",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ZEIT_BIS_AUTOM_SPERREN",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "EWS_3_SCHNITTSTELLE",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "PARK/NEUTRAL_EINGANG",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ABSCHALTDREHZAHL_ANLASSER",
+        "values": [
+          "4_zylinder_benziner",
+          "6_zylinder_benziner",
+          "8_zylinder_benziner",
+          "12_zylinder_benziner"
+        ]
+      },
+      {
+        "function": "ZEITDAUER_BIS_ABSCHALTUNG",
+        "values": [
+          "benziner",
+          "diesel"
+        ]
+      },
+      {
+        "function": "SCHALT_KRITERIUM_EWS_3",
+        "values": [
+          "4_zylinder_benziner",
+          "4_zylinder_diesel",
+          "6_zylinder_benziner",
+          "6_zylinder_diesel",
+          "8_zylinder_benziner",
+          "8_zylinder_diesel",
+          "12_zylinder_benziner"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "GM5",
+    "variant": "GM5.C01",
+    "source": "ncs/GM5/FSW_PSW.TRC",
+    "netto_source": "ncs/GM5/NETTODAT.TRC",
+    "count": 92,
+    "functions": [
+      {
+        "function": "WISCHERPOTI",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ANLAUFSTROMBEGRENZ_MEMO",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SCHEIBENABSENK_OHNE_EKS",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FH_NACH_TUERE_AUF",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "E52_FUNKTIONEN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FENSTERHEBER_VORNE",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "DIFFERENZ_ANLAUF_BLOCK",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "FH_FAHRERTUER_TIPP_AUF",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FH_BEIFAHRERTUER_TIPP_AUF",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FH_TUEREN_HINTEN_TIPP_AUF",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FH_ZTR_SCHALTER_TIPP_AUF",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FH_ZTR_SCHALTER_TIPP_ZU",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SCHEIBE_ABSENKZEIT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ZEIT_TUER/SCHLIESSZEIT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "VERRIEGELN_AUT_AB_X_KM/H",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "VERRIEGELN_AUT_NACH_2_MIN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SOFT_ON/OFF",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "IB_EIN_SCHLOSS_ENTRIEGELN",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "IB_BEI_KL.R_AUS",
+        "values": [
+          "aktiv_mit_kl.58"
+        ]
+      },
+      {
+        "function": "ABSCHALTUNG_VERBRAUCHER",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "HECKKLAPPEN_LOGIK",
+        "values": [
+          "geschlossen"
+        ]
+      },
+      {
+        "function": "KOMFORTSCHLIE_FB_OHNE_SHD",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "EINGANG_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "EINGANG_2_KONTAKT_GESCHL",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "QUIT_AKUST_SCHAERF",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "INNENLICHT_AN_MEHRFACH_ZV",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "VERZUG_PANIK_MODUS_0.2_S",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "VERRIEGELN_XKM/H_SENDER_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HKL_SPERREN_BEI_ZS",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "VERRIEGELN_XKM/H_SENDER_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "VERRIEGELN_XKM/H_SENDER_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "VERRIEGELN_XKM/H_SENDER_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "WISCHER_RUECK_GESCHW",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "EKS_OFFEN/UNTERBRECHUNG",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "EKS_GEDRUECKT/OFFEN",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "CODIERUNG_ERFOLGT_1",
+        "values": [
+          "codierung_erfolgt"
+        ]
+      },
+      {
+        "function": "EINSTIEGSHILFE",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "EINSTIEGSHILFE_SENDER_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "EINSTIEGSHILFE_SENDER_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "EINSTIEGSHILFE_SENDER_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "EINSTIEGSHILFE_SENDER_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "WISCHERINTERVALL",
+        "values": [
+          "5_sec"
+        ]
+      },
+      {
+        "function": "ENTSICHERN_CENTERLOCK",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "QUIT_AKUST_SCHAERF_KLAPPE",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "QUIT_AKUST_ENTSCH",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ALARM_OPT_FERNLICHT",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "PANIK_MODUS",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SCHEINWERFERREINIGUNG",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SENSOR_REGEN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "STANDRUECKSCHALTUNG",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "HUB_VERZOEGERUNG_FH_VORN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FH_ABSCHALTKRITERIUM",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "FH_ABSENKUNG_SPERREN",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FUNKTION_CABRIO",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KOMFORTOEFFNUNG_FB",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FH_ABSENKEN_VERDECK_OEFF",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "AUSSTELLFENSTER",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FENSTERHEBER_HINTEN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "EINKLEMMSCH_VORNE",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "EINKLEMMSCH_HINTEN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "EINKLEMMSCH_REVERSIEREN",
+        "values": [
+          "kurz"
+        ]
+      },
+      {
+        "function": "FH_FAHRERTUER_TIPP_ZU",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FH_BEIFAHRERTUER_TIPP_ZU",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FH_TUEREN_HINTEN_TIPP_ZU",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ZV_SELEKTIV",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FUNKTIONEN_TOURING",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HECKSCHEIBE_ENTR_SENDER_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HECKSCHEIBE_ENTR_SENDER_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HECKSCHEIBE_ENTR_SENDER_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HECKSCHEIBE_ENTR_SENDER_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HECKSCHEIBE_ENTRI_INNEN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KOMFORTSCHLIE_FB_O_FH_HI",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "DWA",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "NEIGUNGSGEBER",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FUNK_INNENRAUMSCHUTZ",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SCHAERFEN/ENTSCHAERFEN",
+        "values": [
+          "schloss_und_fernbedienung"
+        ]
+      },
+      {
+        "function": "ALARM_AKUSTISCH",
+        "values": [
+          "intervallton"
+        ]
+      },
+      {
+        "function": "ALARM_AKUSTISCH_LANG",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ALARM_OPT_WARNBLINKER",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ALARM_OPT_ABBLENDLICHT",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "QUIT_OPT_SCHAERF",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "QUIT_OPT_SCHAERF_KLAPPE",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "QUIT_OPT_ENTSCH",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FUNKINNENRAUMSCHUTZ_HI",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FERNBEDIENUNG",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KOMFORTSCHLIESSUNG_FB",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "IR_FERNBEDIENUNG",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SEL_ZV_SENDER_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SEL_ZV_SENDER_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SEL_ZV_SENDER_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SEL_ZV_SENDER_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "BEDIENSTELLE_BFT",
+        "values": [
+          "nicht_aktiv"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "IHK",
+    "variant": "IHK_E46.C03",
+    "source": "ncs/IHK/FSW_PSW.TRC",
+    "netto_source": "ncs/IHK/NETTODAT.TRC",
+    "count": 84,
+    "functions": [
+      {
+        "function": "MIN_WT_SOLLWERT",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HECKSCHEIBE_HEIZZEIT",
+        "values": [
+          "verlaengert"
+        ]
+      },
+      {
+        "function": "UEBERLAUFSTEPS_BEI_100%",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "TAKTUNG_HHS",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "UEBERLAUFSCHRITTE_BEI_0",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "DISPLAY",
+        "values": [
+          "anzeige_32_grad"
+        ]
+      },
+      {
+        "function": "AUTO_LED_GEBL_MANUELL",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "AUTO_LED/SCHRIFTZUG",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KENNFELDKUEHLUNG",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KLIMATASTE_SPERREN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "LDA_BEI_VERBRAUCHER",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "LDA_BEI_UNTERSPANNUNG",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "DISPLAYANZEIGE_HIGH",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "DISPLAYANZEIGE_LOW",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KENNLINIE_WAERMETAUSCHER",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "DISPLAY_GEBLAESRAHMEN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_ABH_GEBL_ANH_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_ABH_GEBL_ANH_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_ABH_GEBL_ANH_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_ABH_GEBL_ANH_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "LUFTVER_AUT_B_ZUEND_EIN_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "TAKTEN_HIGH_LOW_ANZEIGE_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "LUFTVER_AUT_B_ZUEND_EIN_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "TAKTEN_HIGH_LOW_ANZEIGE_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "LUFTVER_AUT_B_ZUEND_EIN_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "TAKTEN_HIGH_LOW_ANZEIGE_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "LUFTVER_AUT_B_ZUEND_EIN_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "TAKTEN_HIGH_LOW_ANZEIGE_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBLAESEKORREKTUR_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBLAESEBALKEN_AUT_MOD_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BELUEFTUNGSKLAPPE_OEFF_1",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KLAPPEN_OEFFNEN_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SOLLWERT_KORREKTUR_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KLIMABETR_BEI_ZUEND_EIN_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBL_AUT_B_ZUEND_EIN_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBLAESEKORREKTUR_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBLAESEBALKEN_AUT_MOD_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BELUEFTUNGSKLAPPE_OEFF_2",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KLAPPEN_OEFFNEN_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SOLLWERT_KORREKTUR_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KLIMABETR_BEI_ZUEND_EIN_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBL_AUT_B_ZUEND_EIN_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBLAESEKORREKTUR_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBLAESEBALKEN_AUT_MOD_3",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BELUEFTUNGSKLAPPE_OEFF_3",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KLAPPEN_OEFFNEN_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SOLLWERT_KORREKTUR_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KLIMABETR_BEI_ZUEND_EIN_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBL_AUT_B_ZUEND_EIN_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBLAESEKORREKTUR_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBLAESEBALKEN_AUT_MOD_4",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BELUEFTUNGSKLAPPE_OEFF_4",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KLAPPEN_OEFFNEN_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SOLLWERT_KORREKTUR_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KLIMABETR_BEI_ZUEND_EIN_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GEBL_AUT_B_ZUEND_EIN_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ZUHEIZER",
+        "values": [
+          "konventionell"
+        ]
+      },
+      {
+        "function": "AUTOM_UMLUFT_CONTROL",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "UMLUFT_MEMORY",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ZUHEIZ_RELAIS",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "BORDMONITOR",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ZYLINDER_ZAHL",
+        "values": [
+          "4_zylinder"
+        ]
+      },
+      {
+        "function": "MOTOR_ART",
+        "values": [
+          "benziner"
+        ]
+      },
+      {
+        "function": "GEREGELTER_KOMPRESSOR",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SOLARSENSOR",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SOLARSENSOR_GEBL_BALKEN",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ZUSATZWASSERPUMPE",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "EL_DURCHLAUFERHITZER",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FUSSRAUMKLAPPE_SCHLIES_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ENTFROSTKLAPPE_SCHLIES_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KENNLINIE_AUTO_GEBLAESE_1",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FUSSRAUMKLAPPE_SCHLIES_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ENTFROSTKLAPPE_SCHLIES_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KENNLINIE_AUTO_GEBLAESE_2",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FUSSRAUMKLAPPE_SCHLIES_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ENTFROSTKLAPPE_SCHLIES_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KENNLINIE_AUTO_GEBLAESE_3",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FUSSRAUMKLAPPE_SCHLIES_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ENTFROSTKLAPPE_SCHLIES_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KENNLINIE_AUTO_GEBLAESE_4",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "EINSCHALTSCHW_AUTO_UMLUFT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AUSSCHALTSCHW_AUTO_UMLUFT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AUTO_UMLUFT_ZEIT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TEMPERATUR_EINHEIT",
+        "values": [
+          "grad_c"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "KMB",
+    "variant": "KMB_E46.C04",
+    "source": "ncs/KMB/FSW_PSW.TRC",
+    "netto_source": "ncs/KMB/NETTODAT.TRC",
+    "count": 125,
+    "functions": [
+      {
+        "function": "FEHLERZAEHLER",
+        "values": [
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "FEHLER_1_CODE",
+        "values": [
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "FEHLER_1_HAEUFIGKEIT",
+        "values": [
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "FEHLER_2_CODE",
+        "values": [
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "FEHLER_2_HAEUFIGKEIT",
+        "values": [
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "FEHLER_3_CODE",
+        "values": [
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "FEHLER_3_HAEUFIGKEIT",
+        "values": [
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "FEHLER_4_CODE",
+        "values": [
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "FEHLER_4_HAEUFIGKEIT",
+        "values": [
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "FEHLER_5_CODE",
+        "values": [
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "FEHLER_5_HAEUFIGKEIT",
+        "values": [
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "KALIBRIERFAKTOR_VERBRAUCH",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "CODIERUNG_ERFOLGT",
+        "values": [
+          "codierung_erfolgt"
+        ]
+      },
+      {
+        "function": "OFFSET_GESAMTWEGSTRECKE",
+        "values": [
+          "wert_01",
+          "grundcode_var"
+        ]
+      },
+      {
+        "function": "WARN_MEDIUM_GURT",
+        "values": [
+          "piezo"
+        ]
+      },
+      {
+        "function": "WARN_MEDIUM_ZUENDSCHL",
+        "values": [
+          "piezo"
+        ]
+      },
+      {
+        "function": "WARN_MEDIUM_LIMIT",
+        "values": [
+          "piezo"
+        ]
+      },
+      {
+        "function": "CC_LAMPEN",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "CC_TUEREN",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "WARN_MEDIUM_TOG",
+        "values": [
+          "piezo"
+        ]
+      },
+      {
+        "function": "WARN_MEDIUM_AUSSENTEMP",
+        "values": [
+          "piezo"
+        ]
+      },
+      {
+        "function": "LICHTWARNUNG",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "WARNUNG_MOTOR_OELSTAND",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "MOTOR_OELSTAND_PREDRIVE",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "WARN_MEDIUM_RDKS",
+        "values": [
+          "piezo"
+        ]
+      },
+      {
+        "function": "AKUSTIK_PARKBREMSE",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "WARN_MEDIUM_PARKBREMSE",
+        "values": [
+          "piezo"
+        ]
+      },
+      {
+        "function": "ANZEIGE_EML",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ASC",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "AKUSTIK_WARNUNG_T1",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AKUSTIK_WARNUNG_T2",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AKUSTIK_WARNUNG_T3",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "KUEHLMITTELNIV_FILTERZEIT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "A_TEMP_DELTA_OFFSET",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "A_TEMP_OFFSET_SCHWELLE",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_ANZ_FEHLER_1",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_ANZ_FEHLER_2",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TANK_ADC_FEHLER_UG",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TANK_ADC_FEHLER_OG",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TANK_FILTER_NACHTANKERK",
+        "values": [
+          "1.1_l/sec"
+        ]
+      },
+      {
+        "function": "TANK_FILTER_KL15",
+        "values": [
+          "7_schritte"
+        ]
+      },
+      {
+        "function": "TANK_FILTER_FALLEND",
+        "values": [
+          "1.9_l/min"
+        ]
+      },
+      {
+        "function": "TANK_FILTER_STEIGEND",
+        "values": [
+          "0.9_l/min"
+        ]
+      },
+      {
+        "function": "TANK_VORHALT_REICHW",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TANK_SCHWELLE_AUF/AB",
+        "values": [
+          "6_l"
+        ]
+      },
+      {
+        "function": "TANK_BERUHIGUNGSZEIT",
+        "values": [
+          "10_sec"
+        ]
+      },
+      {
+        "function": "TANK_MITTLUNGSZEIT",
+        "values": [
+          "5_sec"
+        ]
+      },
+      {
+        "function": "TANK_SICHERHEITSFAKTOR",
+        "values": [
+          "1.3"
+        ]
+      },
+      {
+        "function": "KUEHLMITTELTEMP_ANZEIGEWI",
+        "values": [
+          "kennlinie_01"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_SPERRZEIT_3",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_SPERRZEIT_2",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "MOTOR_ABKUEHLZEIT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_DELTA_K1",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_DELTA_K2",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_ZEITKONST_Z1",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_ZEITKONST_Z2",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_ZEITKONST_Z3",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_ZEITKONST_Z4",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "KURZMITTELUNG_ANZAHL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "KALTBEWERTUNG_ANZAHL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "MITTELWERT_ANZAHL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "WARMBEWERTUNG_ANZAHL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TEMP_SCHWELLE_WARMLAUF",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TEMP_SCHWELLE_BETRIEB",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "SCHWELLE_STARTVERZOEGER",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "SCHWELLE_SIGNALAUSFALL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "NIVEAU_1",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "DELTA_NIVEAU",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "DELTA_ZEIT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "GEBER_ZEIT_LOW",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "GAL_LOW",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TANK_SCHWELLE_RESERVE",
+        "values": [
+          "8_l"
+        ]
+      },
+      {
+        "function": "TLETZ",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ASC_PREDRIVE_UEBER_SG",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "DELTA_LIMIT_GESETZ",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ZEIT_SITZLEHNENANZEIGE",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "DIAGNOSE_DELAY_ZEIT",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "LITERGRENZ_SIA_RESET",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TAGEGRENZE_SIA_RESET",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "SIA_RESET_KI_TASTE",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ANZEIGE_UHR_IM_DISPLAY",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "ZUENDSCHLUESSEL_WARNUNG",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "MOTOR_ART",
+        "values": [
+          "benziner"
+        ]
+      },
+      {
+        "function": "K_ZAHL_TACHO",
+        "values": [
+          "4961_imp/km"
+        ]
+      },
+      {
+        "function": "K_ZAHL_TACHO_KOMPL",
+        "values": [
+          "4961_imp/km"
+        ]
+      },
+      {
+        "function": "K_ZAHL_WEG",
+        "values": [
+          "4912_imp/km"
+        ]
+      },
+      {
+        "function": "K_ZAHL_WEG_KOMPL",
+        "values": [
+          "4912_imp/km"
+        ]
+      },
+      {
+        "function": "SIA_LITER_GRENZE",
+        "values": [
+          "n42b20_aut_comp",
+          "m43b19_85kw_man_lim",
+          "m43b19_85kw_man_coup"
+        ]
+      },
+      {
+        "function": "KM_SERVICE_INTERVALL",
+        "values": [
+          "25.000_km"
+        ]
+      },
+      {
+        "function": "NG_MOTORVARIANTEN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SCHWELLEN",
+        "values": [
+          "n40b16",
+          "n42b20",
+          "n43b20",
+          "n44b20",
+          "m43b19"
+        ]
+      },
+      {
+        "function": "MOTOR_KENNFELD",
+        "values": [
+          "wert_02"
+        ]
+      },
+      {
+        "function": "SPRACHE",
+        "values": [
+          "deutsch"
+        ]
+      },
+      {
+        "function": "WEG_EINHEIT",
+        "values": [
+          "km"
+        ]
+      },
+      {
+        "function": "WEG_DURCHSCHNITT",
+        "values": [
+          "km/h"
+        ]
+      },
+      {
+        "function": "WEG_REICHWEITE",
+        "values": [
+          "km"
+        ]
+      },
+      {
+        "function": "WEG_LIMIT",
+        "values": [
+          "km"
+        ]
+      },
+      {
+        "function": "ZEIT_EINHEIT",
+        "values": [
+          "24_stunden"
+        ]
+      },
+      {
+        "function": "TEMPERATUR_EINHEIT",
+        "values": [
+          "grad_c"
+        ]
+      },
+      {
+        "function": "VERBRAUCH_D1",
+        "values": [
+          "l/100km"
+        ]
+      },
+      {
+        "function": "WARNUNG_GESCHW_LIMIT",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GURTWARNUNG",
+        "values": [
+          "ohne_gurtschlosskontakt"
+        ]
+      },
+      {
+        "function": "AKUSTIK_GURT_WARN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ANZEIGE_SITZLEHNE_VER",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_SENSOR",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "CC_AUSSENTEMPERATUR",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "BC",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "AUSSENTEMP_WARN_AKUSTIK",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "QUITT_A_TEMP_WARNUNG_LSS",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "RDKS",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "AKUSTIK_RDKS",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "LENKSTOCKSCHALTER_KLR",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "LL/RL",
+        "values": [
+          "linkslenker"
+        ]
+      },
+      {
+        "function": "GETRIEBE_ANZEIGE_GANG",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "RUECKWAERTSGANG_WARN_MED",
+        "values": [
+          "piezo"
+        ]
+      },
+      {
+        "function": "RUECKWAERTSGANG_WARNUNG",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SIA_ANZEIGEPARAMETER",
+        "values": [
+          "mit_zeitinspektion"
+        ]
+      },
+      {
+        "function": "SI_ZEITZAEHLUNG",
+        "values": [
+          "mit_zeitinspektion"
+        ]
+      },
+      {
+        "function": "SIA_GRENZE_ZEIT",
+        "values": [
+          "716_tage"
+        ]
+      },
+      {
+        "function": "AUSBL_DREHZAHL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "NAVI_DIST_TO_JUNCTION",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GURTKONTAKT_MELDUNG_UEBER",
+        "values": [
+          "k_bus"
+        ]
+      },
+      {
+        "function": "HBA",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "BC_V_KORREKTUR",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "TANK_KENNLINIE",
+        "values": [
+          "60_l_literskala",
+          "dad_tank_diesel",
+          "metalltank"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "LSZ",
+    "variant": "LSZ.C28",
+    "source": "ncs/LSZ/FSW_PSW.TRC",
+    "netto_source": "ncs/LSZ/NETTODAT.TRC",
+    "count": 118,
+    "functions": [
+      {
+        "function": "KALTUEBERWACHUNG_RL",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KALTUEBERWACHUNG_KZL",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FEHLER_RUECKLICHT",
+        "values": [
+          "melden"
+        ]
+      },
+      {
+        "function": "FEHLER_ABBLENDLICHT",
+        "values": [
+          "melden"
+        ]
+      },
+      {
+        "function": "FEHLER_FERNLICHT",
+        "values": [
+          "melden"
+        ]
+      },
+      {
+        "function": "FEHLER_SIDEMARKER",
+        "values": [
+          "melden"
+        ]
+      },
+      {
+        "function": "FEHLER_BL_BLINKEN",
+        "values": [
+          "nicht_melden"
+        ]
+      },
+      {
+        "function": "BL_DIMMEN",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BETR_STD_NICHT_LOESCHEN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FEHLER_BREMSLICHT",
+        "values": [
+          "melden"
+        ]
+      },
+      {
+        "function": "FEHLER_KENNZ_LICHT",
+        "values": [
+          "melden"
+        ]
+      },
+      {
+        "function": "TELEGRAMM_ZEIT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "FEHLER_ANHAENGER",
+        "values": [
+          "melden"
+        ]
+      },
+      {
+        "function": "SCHALTER_BREMSL_SCHWELLW",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "SCHALTER_BREMSL_WARTEZEIT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ABSCHALTUNG_UNTERSPG",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "WARNBLINKER",
+        "values": [
+          "einfachimpuls"
+        ]
+      },
+      {
+        "function": "KALTUEBERWACHUNG_BLK_VO",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KALTUEBERWACHUNG",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "FAHRZEUG_HERSTELLER",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "VERZOEG_SCHNELLE_KALTABFR",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ENTPRELLZAHL_FEHLERERK",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TASTVERH_KL_58G_MIN",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ZUWACHS_TASTVERH_KL_58G",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "HEIMLEUCHTEN_AL",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "HEIMLEUCHTEN_KZL",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "HEIMLEUCHTEN_NSW",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HEIMLEUCHTEN_FL",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HEIMLEUCHTEN_BL",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "ABFRAGEZEIT_AHM",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "MELDUNG_AENDERUNG_DIMMER",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "HEIMLEUCHTEN",
+        "values": [
+          "wert_02"
+        ]
+      },
+      {
+        "function": "EINZEIT_GED_BLK_V",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "MIN_AUSZEIT_SL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "MAX_SPANNUNG_SL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ADU_UNTERGRENZE",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ADU_OBERGRENZE",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "SCHWELLE_TAG/NACHT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ANZAHL_ABSOLUT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ANZAHL_LANGFRIST_MITTEL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "DELTA_TELEGRAMM",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "REL_TOLERANZ_LANGSAME_REG",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "V_ABHAENGIG",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "REL_TOLERANZ_SCHNELLE_REG",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ABS_TOLERANZ_SCHNELLE_REG",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "WARTEZEIT_ZW_TEL_N_KL_R",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "WARTEZEIT_ZW_TEL_DIMMER",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "WARTEZEIT_ZW_TELEGRAMMEN",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "SLEEP_MODE",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ABS_TOLERANZ_LANGSAME_REG",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TESTBETRIEB",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "BEWERTUNG_FEHLER_32",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BEWERTUNG_FEHLER_31",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BEWERTUNG_FEHLER_30",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "BEWERTUNG_FEHLER",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "U_POTI_STELLUNG_0",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "U_POTI_STELLUNG_1",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "U_POTI_STELLUNG_2",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "SCHRITTABSTAND_GRENZE",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "TEMPERATUR_GRENZE",
+        "values": [
+          "grad_-20"
+        ]
+      },
+      {
+        "function": "REFERENZL_SCHRITTANZAHL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "REFERENZL_SCHRITTABSTAND",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "REFERENZL_MODE_TEIL2",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "REFERENZL_MODE_TEIL1",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "LWR_NEIGUNG_KONSTANTE",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "KENNLINIE_GESCHWINDIGKEIT",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "PERIODE_GED_BLK_V",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "KALTUEBERWACHUNG_FL",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KALTUEBERWACHUNG_SL",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KALTUEBERWACHUNG_NSL",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FEHLER_STANDLICHT",
+        "values": [
+          "melden"
+        ]
+      },
+      {
+        "function": "SL_VO_ANSTEUERUNG",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "FERNLICHT_DRL",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "EINZEIT_GED_BL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "PERIODE_GED_BL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "EINZEIT_DRL",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "LEUCHTWEITENREGELUNG",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "HEIMLEUCHTEN_KL58G",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "TAXI_ENABLE",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "FEHLER_NSL_LINKS",
+        "values": [
+          "melden"
+        ]
+      },
+      {
+        "function": "FEHLER_NSL_RECHTS",
+        "values": [
+          "nicht_melden"
+        ]
+      },
+      {
+        "function": "TAGFAHRLICHT",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_1",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_2",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_3",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_4",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_5",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_6",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_7",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_8",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_9",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_10",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_11",
+        "values": [
+          "ece"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_12",
+        "values": [
+          "ece",
+          "us"
+        ]
+      },
+      {
+        "function": "PROGRAMMPARAMETER_LSZ_13",
+        "values": [
+          "ece",
+          "us"
+        ]
+      },
+      {
+        "function": "SCHRITTE_STELLUNG_1",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "SCHRITTE_STELLUNG_2",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "ABS_MIN_STELLUNG_2",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "KALTUEBERWACHUNG_AL",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SCHRITTE_STELLUNG_0",
+        "values": [
+          "wert_01",
+          "wert_02"
+        ]
+      },
+      {
+        "function": "HYSTERESE_STARTBEDINGUNG",
+        "values": [
+          "wert_01",
+          "wert_02"
+        ]
+      },
+      {
+        "function": "ABSTAND_HOLD_NORMAL_MODE",
+        "values": [
+          "wert_01",
+          "wert_02"
+        ]
+      },
+      {
+        "function": "LEUCHTWEITENREG_AUTOM",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "HALB/VOLLSCHRITT",
+        "values": [
+          "halbschritt",
+          "vollschritt"
+        ]
+      },
+      {
+        "function": "FEHLER_SCHALTER_BREMSL",
+        "values": [
+          "nicht_melden"
+        ]
+      },
+      {
+        "function": "BLS_PRUEFEN",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "LWR_VORZEICHEN",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KENNLINIE_LWR_SENSOR_VO",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "KENNLINIE_LWR_SENSOR_HI",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "DEF_LWR_SENSOR_HI",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "OFFSET_LWR",
+        "values": [
+          "wert_01"
+        ]
+      },
+      {
+        "function": "BLK_DIMMEN",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SCHALTER2_BL",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "KALTUEBERWACHUNG_BL",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KALTUEBERWACHUNG_BLK_HI",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "HEIMLEUCHTEN_SL_H",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "HEIMLEUCHTEN_SL_V",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SCHRITTABSTAND_STARTPHASE",
+        "values": [
+          "kennlinie_01"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "SHD",
+    "variant": "SHD.C01",
+    "source": "ncs/SHD/FSW_PSW.TRC",
+    "netto_source": "ncs/SHD/NETTODAT.TRC",
+    "count": 12,
+    "functions": [
+      {
+        "function": "BAUREIHE",
+        "values": [
+          "e46"
+        ]
+      },
+      {
+        "function": "SCHIEBEHEBEDACH_TIPP_AUF",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "KOMFORTFUNK_BEREICH_HEB",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "GLASDACH",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SCHIEBEHEBEDACH_TIPP_ZU",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "SCHIEBEHEBEDACH_TIPP_HEB",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "OPTIMIERTE_SCHLIESSFKT",
+        "values": [
+          "aktiv"
+        ]
+      },
+      {
+        "function": "HERSTELLER",
+        "values": [
+          "bmw"
+        ]
+      },
+      {
+        "function": "ANTI_DROEHN_STELLUNG",
+        "values": [
+          "nicht_aktiv"
+        ]
+      },
+      {
+        "function": "SEITENTUEREN",
+        "values": [
+          "4_tueren"
+        ]
+      },
+      {
+        "function": "EINKLEMMSCH_REVERSIER_SHD",
+        "values": [
+          "kurz"
+        ]
+      },
+      {
+        "function": "HECKKLAPPE",
+        "values": [
+          "nicht_aktiv"
+        ]
+      }
+    ]
+  }
+]

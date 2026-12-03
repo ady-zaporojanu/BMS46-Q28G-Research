@@ -1,0 +1,124 @@
+{
+  "scope": "Static saved-file analysis only; no ECU access, patch generation or firmware changes.",
+  "all_ranges": "Start inclusive, end exclusive; full-image addresses unless RAM.",
+  "capture_sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5",
+  "canonical_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "read_bytes": 211136,
+  "synthetic_bytes": 51008,
+  "changed_read_bytes_vs_stock": 276,
+  "changed_runs": 37,
+  "two_saved_logical_reads_identical": true,
+  "v134f_signatures_match": true,
+  "candidate_flash_bytes_approved": 0,
+  "new_ram_bytes_approved": 0,
+  "assembly_records_byte_checked_against_stock": 52474,
+  "ram_reference_annotations": 10745,
+  "conservative_observed_ram_access_bytes": 2162,
+  "ram_coverage_limit": "Static resolved access footprints only. No assertion of completeness; unseen bytes are not free.",
+  "logger_status_definitions": 45,
+  "logger_groups": {
+    "0B A3": 1,
+    "0B 03": 42,
+    "0B 04": 1,
+    "0B A2": 1
+  },
+  "checksums": [
+    {
+      "region": "boot",
+      "computed": "3B15",
+      "stored": "3B15",
+      "matches": true,
+      "includes_synthetic_fill": false
+    },
+    {
+      "region": "calibration",
+      "computed": "E868",
+      "stored": "E868",
+      "matches": true,
+      "includes_synthetic_fill": false
+    },
+    {
+      "region": "program",
+      "computed": "8294",
+      "stored": "8294",
+      "matches": true,
+      "includes_synthetic_fill": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261115_134500_342_951d1518_full_logical.json",
+      "bytes": 1734,
+      "sha256": "aee5a57b131c5f867608a65088ab5928e12f976509f114f65cd610bf0401c1b1"
+    },
+    {
+      "path": "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261115_134500_342_951d1518_full_logical.bin",
+      "bytes": 262144,
+      "sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5"
+    },
+    {
+      "path": "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261115_133549_355_c5ce2439_full_logical.json",
+      "bytes": 1734,
+      "sha256": "2824cc38a5cddeff8d5ca0adf0f099004bfc42853e430727ff164cc09766cee6"
+    },
+    {
+      "path": "D:\\BMW Lab\\reads\\WBA00000000000001_BMS46_20261115_133549_355_c5ce2439_full_logical.bin",
+      "bytes": 262144,
+      "sha256": "79aee1f7e6bd1f132c09ff39700ecf0c8754e0d77dd604d68c8adc8ea932b0b5"
+    },
+    {
+      "path": "D:\\BMS46_LAB\\13_BMS46_Q28G_REVERSE_ENGINEERING_MASTER\\firmware\\01119700F000Q28G_CANONICAL.bin",
+      "bytes": 262144,
+      "sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d"
+    },
+    {
+      "path": "D:\\BMS46_LAB\\13_BMS46_Q28G_REVERSE_ENGINEERING_MASTER\\ghidra_exports\\BMS46_Q28G_CURRENT_ANNOTATED.asm",
+      "bytes": 6604659,
+      "sha256": "59e542e2be39306ae8f6c421128f043102720cdb463b0912a5308a16c700da54"
+    },
+    {
+      "path": "D:\\BMS46_LAB\\06_LOGS_DATA\\596f29ae54e8bba6_BMS46DS1.best2.json",
+      "bytes": 148279,
+      "sha256": "596f29ae54e8bba69a786b5b56c30c4c2cd3dbea6c0c4e34db76175003f5aa33"
+    },
+    {
+      "path": "D:\\BMS46_LAB\\07_SOURCE_SCRIPTS\\242dbd93727c1ed8_BMS46DS1.asm",
+      "bytes": 1349413,
+      "sha256": "242dbd93727c1ed80f05460b3316efb219be9cfede713e44080ee73b1733e3f8"
+    },
+    {
+      "path": "C:\\EDIABAS\\ECU\\BMS46DS1.prg",
+      "bytes": 388611,
+      "sha256": "fc3db2ecfe45566ebc5013a8dd732b3b1aa6e35e92a91d3a329eb2fa81681990"
+    },
+    {
+      "path": "D:\\BMS46_LAB\\02_COLLECTED\\d1c8cb74601c490b_BMS46_Q28G_LIVE_CONTROL_v1.34F_DOUBLE_PRESS_FUEL_6P25.zip",
+      "bytes": 98519,
+      "sha256": "d1c8cb74601c490bb3384a787f04e5401d0716c4df961149b1a252f203bb38cf"
+    },
+    {
+      "path": "D:\\BMS46\\work\\catalogs\\diagnostic_runtime_links.csv",
+      "bytes": 89193,
+      "sha256": "544b9530d6dadf4f2d1e2ee3071de9922beae755a9fa7379b37d368bd1c4e6af"
+    },
+    {
+      "path": "D:\\BMW Lab\\evidence\\patch_space_20261115\\inventory.json",
+      "bytes": 14812,
+      "sha256": "80b13c4050bb8bb811c6108e92c9b175726b9a351ad36a837ac5d26f034f2c01"
+    },
+    {
+      "path": "D:\\BMW Lab\\evidence\\patch_space_20261115\\build_memory_map.py",
+      "bytes": 24574,
+      "sha256": "a7f5b64f5620ffc7a700811510f8a8fda3dea02597f109c3638a9df4400be204"
+    }
+  ],
+  "next_work": "Review 014160..014200 and calibration-space lifetime/write behavior; resolve indirect RAM accesses before allocating buffer; implement grouped DS2 decoder offline before live test.",
+  "limitations": [
+    "Current vehicle firmware not freshly read.",
+    "Canonical assembly does not describe inserted patch instructions; those checked by byte signature against archived v1.34F.",
+    "Physical flash sector layout and erase/program preservation not certified.",
+    "No worst-case stack bound or whole-program indirect-memory proof.",
+    "ELM support for BMW DS2 not demonstrated; catalog targets a validated DS2 transport such as K+DCAN.",
+    "CRC agreement does not authenticate safety or prove unread regions."
+  ]
+}

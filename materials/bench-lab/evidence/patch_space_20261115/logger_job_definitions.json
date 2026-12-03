@@ -1,0 +1,1567 @@
+[
+  {
+    "name": "STATUS_DIGITAL_OBDII",
+    "offset": 46495,
+    "end_offset": 55672,
+    "instruction_count": 1588,
+    "arg_count": 0,
+    "result_count": 22,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": "Status der Kommunikation (z.B. ACK)"
+      },
+      {
+        "name": "STAT_MIL",
+        "type": "int",
+        "comment": "Ueberwachung MIL Status (DATA A, Byte 6, 1xxx xxxx)"
+      },
+      {
+        "name": "ANZAHL_MIL",
+        "type": "int",
+        "comment": "Anzahl von MIL Fehlern (DATA A, Byte 6, x111 1111)"
+      },
+      {
+        "name": "STAT_UBW_KOMP",
+        "type": "int",
+        "comment": "Ueberwachung uebriger Komponenten (DATA B, Byte 7, x0xx x1xx)"
+      },
+      {
+        "name": "STAT_UBW_KVS",
+        "type": "int",
+        "comment": "Ueberwachung Kraftstoffversorgung (DATA B, Byte 7, xx0x xx1x)"
+      },
+      {
+        "name": "STAT_UBW_AUS",
+        "type": "int",
+        "comment": "Ueberwachung Verbrennungsaussetzer (DATA B, Byte 7, xxx0 xxx1)"
+      },
+      {
+        "name": "STAT_UBW_LSH",
+        "type": "int",
+        "comment": "Ueberwachung Lambdasondenheizung (DATA C, Byte 8, x1xx xxxx)"
+      },
+      {
+        "name": "STAT_UBW_LS",
+        "type": "int",
+        "comment": "Ueberwachung Lambdasonden (DATA C, Byte 8, xx1x xxxx)"
+      },
+      {
+        "name": "STAT_UBW_SLS",
+        "type": "int",
+        "comment": "Ueberwachung Sekundaerluft (DATA C, Byte 8, xxxx 1xxx)"
+      },
+      {
+        "name": "STAT_UBW_KKV",
+        "type": "int",
+        "comment": "Ueberwachung Katalysator (DATA C, Byte 8, xxxx xxx1)"
+      },
+      {
+        "name": "STAT_RDY_LSH",
+        "type": "int",
+        "comment": "Lambdasondenheizungsueberwachung (DATA D, Byte 9, x1xx xxxx)"
+      },
+      {
+        "name": "STAT_RDY_LS",
+        "type": "int",
+        "comment": "Lambdasondenueberwachung (DATA D, Byte 9, xx1x xxxx)"
+      },
+      {
+        "name": "STAT_RDY_SLS",
+        "type": "int",
+        "comment": "Sekundaeluftdiagnose (DATA D, Byte 9, xxxx 1xxx)"
+      },
+      {
+        "name": "STAT_RDY_KKV",
+        "type": "int",
+        "comment": "Katalysatorueberwachung (DATA D, Byte 9, xxxx xxx1)"
+      },
+      {
+        "name": "STAT_RDY_KOMP",
+        "type": "int",
+        "comment": "Readiness der uebrigen Komponenten (DATA B, Byte 7, x1xx xxxx)"
+      },
+      {
+        "name": "STAT_RDY_KVS",
+        "type": "int",
+        "comment": "Readiness Kraftstoffsystem (DATA B, Byte 7, xx1x xxxx)"
+      },
+      {
+        "name": "STAT_RDY_AUS",
+        "type": "int",
+        "comment": "Readiness Verbrennungsaussetzer (DATA B, Byte 7, xxx1 xxxx)"
+      },
+      {
+        "name": "STAT_UBW_AGR",
+        "type": "int",
+        "comment": "Ueberwachung Abgasrueckfuehrung (DATA C, Byte 8, 1xxx xxxx)"
+      },
+      {
+        "name": "STAT_UBW_KLIMA",
+        "type": "int",
+        "comment": "Ueberwachung Klimaanlage (DATA C, Byte 8, xxx1 xxxx)"
+      },
+      {
+        "name": "STAT_UBW_TES",
+        "type": "int",
+        "comment": "Ueberwachung Tankentlueftungssystem (DATA C, Byte 8, xxxx x1xx)"
+      },
+      {
+        "name": "STAT_UBW_KATHEIZ",
+        "type": "int",
+        "comment": "Ueberwachung Katalysatorheizung (DATA C, Byte 8, xxxx xx1x)"
+      },
+      {
+        "name": "KM_STAND_MIL_AN",
+        "type": "unsigned int",
+        "comment": "Kilometerstand MIL an"
+      }
+    ],
+    "comment": "Status Schalteingaenge"
+  },
+  {
+    "name": "STATUS_MOTORDREHZAHL",
+    "offset": 59774,
+    "end_offset": 60842,
+    "instruction_count": 205,
+    "arg_count": 0,
+    "result_count": 4,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_MOTORDREHZAHL_WERT",
+        "type": "real",
+        "comment": "Ergebnis Motordrehzahl"
+      },
+      {
+        "name": "STATUS_MOTORDREHZAHL_WERT",
+        "type": "real",
+        "comment": "Ergebnis Motordrehzahl"
+      },
+      {
+        "name": "STAT_MOTORDREHZAHL_EINH",
+        "type": "string",
+        "comment": "Einheit Motordrehzahl"
+      }
+    ],
+    "comment": "Motordrehzahl auslesen"
+  },
+  {
+    "name": "STATUS_MOTORTEMPERATUR",
+    "offset": 60842,
+    "end_offset": 61925,
+    "instruction_count": 205,
+    "arg_count": 0,
+    "result_count": 4,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_MOTORTEMPERATUR_WERT",
+        "type": "real",
+        "comment": "Ergebnis Motortemperatur"
+      },
+      {
+        "name": "STATUS_MOTORTEMPERATUR_WERT",
+        "type": "real",
+        "comment": "Ergebnis Motortemperatur"
+      },
+      {
+        "name": "STAT_MOTORTEMPERATUR_EINH",
+        "type": "string",
+        "comment": "Einheit Motortemperatur"
+      }
+    ],
+    "comment": "Motortemperatur auslesen"
+  },
+  {
+    "name": "STATUS_KUEHLW_AUSL_TEMPERATUR",
+    "offset": 61925,
+    "end_offset": 62976,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_KUEHLW_AUSL_TEMPERATUR_WERT",
+        "type": "real",
+        "comment": "Ergebnis Kuehlwasserauslasstemperatur"
+      },
+      {
+        "name": "STAT_KUEHLW_AUSL_TEMPERATUR_EINH",
+        "type": "string",
+        "comment": "Einheit Kuehlwasserauslasstemperatur"
+      }
+    ],
+    "comment": "Kuehlwasserauslasstemperatur auslesen"
+  },
+  {
+    "name": "STATUS_AN_LUFTTEMPERATUR",
+    "offset": 62976,
+    "end_offset": 64065,
+    "instruction_count": 205,
+    "arg_count": 0,
+    "result_count": 4,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_AN_LUFTTEMPERATUR_WERT",
+        "type": "real",
+        "comment": "Ergebnis Ansauglufttemperatur"
+      },
+      {
+        "name": "STATUS_AN_LUFTTEMPERATUR_WERT",
+        "type": "real",
+        "comment": "Nicht verwenden"
+      },
+      {
+        "name": "STAT_AN_LUFTTEMPERATUR_EINH",
+        "type": "string",
+        "comment": "Einheit Ansauglufttemperatur"
+      }
+    ],
+    "comment": "Ansauglufttemperatur auslesen"
+  },
+  {
+    "name": "STATUS_LAST",
+    "offset": 64065,
+    "end_offset": 64992,
+    "instruction_count": 180,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LAST_WERT",
+        "type": "real",
+        "comment": "Ergebnis Lastsignal WRGL"
+      },
+      {
+        "name": "STAT_LAST_EINH",
+        "type": "string",
+        "comment": "Einheit Lastsignal WRGL"
+      }
+    ],
+    "comment": "Lastsignal auslesen"
+  },
+  {
+    "name": "STATUS_UBATT",
+    "offset": 64992,
+    "end_offset": 65950,
+    "instruction_count": 184,
+    "arg_count": 0,
+    "result_count": 4,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_UBATT_WERT",
+        "type": "real",
+        "comment": "Ergebnis Batteriespannung"
+      },
+      {
+        "name": "STATUS_UBATT_WERT",
+        "type": "real",
+        "comment": "Nicht verwenden Dummy"
+      },
+      {
+        "name": "STAT_UBATT_EINH",
+        "type": "string",
+        "comment": "Einheit Batteriespannung"
+      }
+    ],
+    "comment": "Batteriespannung auslesen"
+  },
+  {
+    "name": "STATUS_VERSORGUNG_DKP",
+    "offset": 65950,
+    "end_offset": 66978,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_VERSORGUNG_DKP_WERT",
+        "type": "real",
+        "comment": "Ergebnis Versorgungsspannung DKP"
+      },
+      {
+        "name": "STAT_VERSORGUNG_DKP_EINH",
+        "type": "string",
+        "comment": "Einheit Versorgungsspannung DKP"
+      }
+    ],
+    "comment": "Versorgungsspannung DKP auslesen"
+  },
+  {
+    "name": "STATUS_VERSORGUNG_HFM_TAN_TMO_TKA",
+    "offset": 66978,
+    "end_offset": 68030,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_VERSORGUNG_HFM_TAN_TMO_TKA_WERT",
+        "type": "real",
+        "comment": "Ergebnis Versorgungsspannung HFM_TAN_TMO_TKA"
+      },
+      {
+        "name": "STAT_VERSORGUNG_HFM_TAN_TMO_TKA_EINH",
+        "type": "string",
+        "comment": "Einheit Versorgungsspannung HFM_TAN_TMO_TKA"
+      }
+    ],
+    "comment": "Versorgungsspannung HFM_TAN_TMO_TKA auslesen"
+  },
+  {
+    "name": "STATUS_GESCHWINDIGKEIT",
+    "offset": 68030,
+    "end_offset": 68965,
+    "instruction_count": 180,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_GESCHWINDIGKEIT_WERT",
+        "type": "real",
+        "comment": "Ergebnis Geschwindigkeit"
+      },
+      {
+        "name": "STAT_GESCHWINDIGKEIT_EINH",
+        "type": "string",
+        "comment": "Einheit Geschwindigkeit"
+      }
+    ],
+    "comment": "Geschwindigkeit auslesen"
+  },
+  {
+    "name": "STATUS_DKP_SPANNUNG",
+    "offset": 68965,
+    "end_offset": 69991,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_DKP_SPANNUNG_WERT",
+        "type": "real",
+        "comment": "Ergebnis Drosselklappenspannung"
+      },
+      {
+        "name": "STAT_DKP_SPANNUNG_EINH",
+        "type": "string",
+        "comment": "Einheit DK-Spannung"
+      }
+    ],
+    "comment": "Drosselklappenspannung auslesen"
+  },
+  {
+    "name": "STATUS_DKP_WINKEL",
+    "offset": 69991,
+    "end_offset": 71671,
+    "instruction_count": 338,
+    "arg_count": 0,
+    "result_count": 5,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_DKP_WINKEL_WERT",
+        "type": "real",
+        "comment": "Ergebnis Drosselklappenwinkel"
+      },
+      {
+        "name": "STAT_DKP_WINKEL_EINH",
+        "type": "string",
+        "comment": "Einheit DK-Winkel"
+      },
+      {
+        "name": "STAT_ROHWERT1",
+        "type": "int",
+        "comment": "Ergebnis"
+      },
+      {
+        "name": "STAT_ROHWERT2",
+        "type": "int",
+        "comment": "Ergebnis"
+      }
+    ],
+    "comment": "Drosselklappenwinkel auslesen"
+  },
+  {
+    "name": "STATUS_LMM_SPANNUNG",
+    "offset": 71671,
+    "end_offset": 72697,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LMM_SPANNUNG_WERT",
+        "type": "real",
+        "comment": "Ergebnis Lastsignal SPG"
+      },
+      {
+        "name": "STAT_LMM_SPANNUNG_EINH",
+        "type": "string",
+        "comment": "Einheit Lastsignal"
+      }
+    ],
+    "comment": "Lastsignal Spg auslesen"
+  },
+  {
+    "name": "STATUS_KL15_SPANNUNG",
+    "offset": 72697,
+    "end_offset": 73715,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_KL15_SPANNUNG_WERT",
+        "type": "real",
+        "comment": "Ergebnis Lastsignal SPG"
+      },
+      {
+        "name": "STAT_KL15_SPANNUNG_EINH",
+        "type": "string",
+        "comment": "Einheit Lastsignal"
+      }
+    ],
+    "comment": "Lastsignal Spg auslesen"
+  },
+  {
+    "name": "STATUS_ZUENDWINKEL",
+    "offset": 73715,
+    "end_offset": 74659,
+    "instruction_count": 180,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_ZUENDWINKEL_WERT",
+        "type": "real",
+        "comment": "Ergebnis Zuendwinkel"
+      },
+      {
+        "name": "STAT_ZUENDWINKEL_EINH",
+        "type": "string",
+        "comment": "Einheit Zuendwinkel"
+      }
+    ],
+    "comment": "Zuendwinkel auslesen"
+  },
+  {
+    "name": "STATUS_LS_VKAT_SIGNAL_1",
+    "offset": 74659,
+    "end_offset": 75689,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LS_VKAT_SIGNAL_1_WERT",
+        "type": "real",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LS_VKAT_SIGNAL_1_EINH",
+        "type": "string",
+        "comment": "Einheit V"
+      }
+    ],
+    "comment": "Lambdasondenspannung Sonde 1"
+  },
+  {
+    "name": "STATUS_LS_NKAT_SIGNAL_1",
+    "offset": 75689,
+    "end_offset": 76721,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LS_NKAT_SIGNAL_1_WERT",
+        "type": "real",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LS_NKAT_SIGNAL_1_EINH",
+        "type": "string",
+        "comment": "Einheit V"
+      }
+    ],
+    "comment": "Lambdasondenspannung Sonde 1 nach KAT"
+  },
+  {
+    "name": "STATUS_LAMBDA_INTEGRATOR_1",
+    "offset": 76721,
+    "end_offset": 77679,
+    "instruction_count": 180,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LAMBDA_INTEGRATOR_1_WERT",
+        "type": "real",
+        "comment": "Ergebnis Lambdaregelfaktor"
+      },
+      {
+        "name": "STAT_LAMBDA_INTEGRATOR_1_EINH",
+        "type": "string",
+        "comment": "Einheit Lambdaregelfaktor"
+      }
+    ],
+    "comment": "Lambdaregelfaktor auslesen"
+  },
+  {
+    "name": "STATUS_LAMBDA_MUL_1",
+    "offset": 77679,
+    "end_offset": 78705,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LAMBDA_MUL_1_WERT",
+        "type": "real",
+        "comment": "Ergebnis Adaption Gemisch multiplikativ"
+      },
+      {
+        "name": "STAT_LAMBDA_MUL_1_EINH",
+        "type": "string",
+        "comment": "Einheit Adaption Gemisch multiplikativ"
+      }
+    ],
+    "comment": "Adaption Gemisch multiplikativ auslesen"
+  },
+  {
+    "name": "STATUS_LAMBDA_ADD_1",
+    "offset": 78705,
+    "end_offset": 79726,
+    "instruction_count": 200,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LAMBDA_ADD_1_WERT",
+        "type": "real",
+        "comment": "Ergebnis Adaption Gemisch additiv"
+      },
+      {
+        "name": "STAT_LAMBDA_ADD_1_EINH",
+        "type": "string",
+        "comment": "Einheit Adaption Gemisch additiv"
+      }
+    ],
+    "comment": "Adaption Gemisch additiv auslesen"
+  },
+  {
+    "name": "STATUS_TE_TASTVERHAELTNIS",
+    "offset": 79726,
+    "end_offset": 80678,
+    "instruction_count": 180,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_TE_TASTVERHAELTNIS_WERT",
+        "type": "real",
+        "comment": "Ergebnis TE Tastverhaeltnis"
+      },
+      {
+        "name": "STAT_TE_TASTVERHAELTNIS_EINH",
+        "type": "string",
+        "comment": "Einheit TE_Tastverhaeltnis"
+      }
+    ],
+    "comment": "TE Tastverhaeltnis auslesen"
+  },
+  {
+    "name": "STATUS_EINSPRITZZEIT",
+    "offset": 80678,
+    "end_offset": 81695,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_EINSPRITZZEIT_WERT",
+        "type": "real",
+        "comment": "Ergebnis Einspritzzeit"
+      },
+      {
+        "name": "STAT_EINSPRITZZEIT_EINH",
+        "type": "string",
+        "comment": "Einheit Einspritzzeit"
+      }
+    ],
+    "comment": "Auslesen der Einspritzzeit pro Umdrehung"
+  },
+  {
+    "name": "STATUS_LMM_MASSE",
+    "offset": 81695,
+    "end_offset": 82702,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LMM_MASSE_WERT",
+        "type": "real",
+        "comment": "Ergebnis Masse Luft"
+      },
+      {
+        "name": "STAT_LMM_MASSE_EINH",
+        "type": "string",
+        "comment": "Einheit Masse Luft"
+      }
+    ],
+    "comment": "Luftmasse lesen"
+  },
+  {
+    "name": "STATUS_LL_INTEGRATOR",
+    "offset": 82702,
+    "end_offset": 83721,
+    "instruction_count": 200,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LL_INTEGRATOR_WERT",
+        "type": "real",
+        "comment": "Ergebnis Leerlaufintegrator"
+      },
+      {
+        "name": "STAT_LL_INTEGRATOR_EINH",
+        "type": "string",
+        "comment": "Einheit Leerlaufintegrator"
+      }
+    ],
+    "comment": "Auslesen des Leerlaufintegrators"
+  },
+  {
+    "name": "STATUS_LL_SOLL_LUFTMASSE",
+    "offset": 83721,
+    "end_offset": 84750,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LL_SOLL_LUFTMASSE_WERT",
+        "type": "real",
+        "comment": "Ergebnis LL Soll LM auslesen"
+      },
+      {
+        "name": "STAT_LL_SOLL_LUFTMASSE_EINH",
+        "type": "string",
+        "comment": "Einheit LL Soll LM"
+      }
+    ],
+    "comment": "LL Soll LM auslesen"
+  },
+  {
+    "name": "STATUS_LL_ADAPTION",
+    "offset": 84750,
+    "end_offset": 85757,
+    "instruction_count": 200,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LL_ADAPTION_WERT",
+        "type": "real",
+        "comment": "Ergebnis LL Soll LM auslesen"
+      },
+      {
+        "name": "STAT_LL_ADAPTION_EINH",
+        "type": "string",
+        "comment": "Einheit LL Soll LM"
+      }
+    ],
+    "comment": "LL Soll LM auslesen"
+  },
+  {
+    "name": "STATUS_LL_SOLLDREHZAHL",
+    "offset": 85757,
+    "end_offset": 86785,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LL_SOLLDREHZAHL_WERT",
+        "type": "real",
+        "comment": "Ergebnis Solldrehzahl"
+      },
+      {
+        "name": "STAT_LL_SOLLDREHZAHL_EINH",
+        "type": "string",
+        "comment": "Einheit Solldrehzahl"
+      }
+    ],
+    "comment": "Solldrehzahl Leerlaufregler auslesen"
+  },
+  {
+    "name": "STATUS_DK_ADAPTION",
+    "offset": 86785,
+    "end_offset": 87721,
+    "instruction_count": 180,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_DK_ADAPTION_WERT",
+        "type": "real",
+        "comment": "Ergebnis Adaption DKP"
+      },
+      {
+        "name": "STAT_DK_ADAPTION_EINH",
+        "type": "string",
+        "comment": "Einheit Adaption DKP"
+      }
+    ],
+    "comment": "Adaption Drosselklappenpotentiometer auslesen"
+  },
+  {
+    "name": "STATUS_TE_ADAPTION",
+    "offset": 87721,
+    "end_offset": 88745,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_TE_ADAPTION_WERT",
+        "type": "real",
+        "comment": "Ergebnis Adaption TE"
+      },
+      {
+        "name": "STAT_TE_ADAPTION_EINH",
+        "type": "string",
+        "comment": "Einheit Adaption TE"
+      }
+    ],
+    "comment": "Adaption Tankentlueftung auslesen"
+  },
+  {
+    "name": "STATUS_BSZ",
+    "offset": 88745,
+    "end_offset": 89737,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_BSZ_WERT",
+        "type": "real",
+        "comment": "Ergebnis Batteriespannungr"
+      },
+      {
+        "name": "STAT_BSZ_EINH",
+        "type": "string",
+        "comment": "Einheit Batteriespannung"
+      }
+    ],
+    "comment": "Betriebsstundenzaehlers auslesen"
+  },
+  {
+    "name": "STATUS_E_LUEFTER_TV",
+    "offset": 89737,
+    "end_offset": 90677,
+    "instruction_count": 180,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_E_LUEFTER_TV_WERT",
+        "type": "real",
+        "comment": "Ergebnis Tastverhaeltnis E-Luefter Ansteuerung"
+      },
+      {
+        "name": "STAT_E_LUEFTER_TV_EINH",
+        "type": "string",
+        "comment": "Einheit Tastverhaeltnis E-Luefter Ansteuerung"
+      }
+    ],
+    "comment": "Tastverhaeltnis E-Luefter Ansteuerung auslesen"
+  },
+  {
+    "name": "STATUS_KFK_TV",
+    "offset": 90677,
+    "end_offset": 91593,
+    "instruction_count": 180,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_KFK_TV_WERT",
+        "type": "real",
+        "comment": "Ergebnis Tastverhaeltnis Ansteuerung Kennfeldkuehlung"
+      },
+      {
+        "name": "STAT_KFK_TV_EINH",
+        "type": "string",
+        "comment": "Einheit Tastverhaeltnis Ansteuerung Kennfeldkuehlung"
+      }
+    ],
+    "comment": "Tastverhaeltnis Ansteuerung Kennfeldkuehlung auslesen"
+  },
+  {
+    "name": "STATUS_LS_VKAT_HEIZUNG_TV_1",
+    "offset": 91593,
+    "end_offset": 92631,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LS_VKAT_HEIZUNG_TV_1_WERT",
+        "type": "real",
+        "comment": "Ergebnis Tastverhaeltnis Ansteuerung Lambdasondenheizung"
+      },
+      {
+        "name": "STAT_LS_VKAT_HEIZUNG_TV_1_EINH",
+        "type": "string",
+        "comment": "Einheit Tastverhaeltnis Ansteuerung Lambdasondenheizung"
+      }
+    ],
+    "comment": "Tastverhaeltnis  Lambdasondenheizung vor KAT"
+  },
+  {
+    "name": "STATUS_LS_NKAT_HEIZUNG_TV_1",
+    "offset": 92631,
+    "end_offset": 93669,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LS_NKAT_HEIZUNG_TV_1_WERT",
+        "type": "real",
+        "comment": "Ergebnis Tastverhaeltnis Ansteuerung Lambdasondenheizung nach KAT"
+      },
+      {
+        "name": "STAT_LS_NKAT_HEIZUNG_TV_1_EINH",
+        "type": "string",
+        "comment": "Einheit Tastverhaeltnis Ansteuerung Lambdasondenheizung nach KAT"
+      }
+    ],
+    "comment": "Tastverhaeltnis Ansteuerung Lambdasondenheizung nach KAT"
+  },
+  {
+    "name": "STATUS_LL_STELLER_TV",
+    "offset": 93669,
+    "end_offset": 94691,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_LL_STELLER_TV_WERT",
+        "type": "real",
+        "comment": "Ergebnis Tastverhaeltnis Ansteuerung  LL-Steller"
+      },
+      {
+        "name": "STAT_LL_STELLER_TV_EINH",
+        "type": "string",
+        "comment": "Einheit Tastverhaeltnis Ansteuerung  LL-Steller"
+      }
+    ],
+    "comment": "Tastverhaeltnis Ansteuerung  LL-Steller auslesen"
+  },
+  {
+    "name": "STATUS_SYSTEMCHECK_LAUFUNRUHE",
+    "offset": 94691,
+    "end_offset": 96966,
+    "instruction_count": 441,
+    "arg_count": 0,
+    "result_count": 6,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_SYSTEMCHECK_LAUFUNRUHE_ZYL1_WERT",
+        "type": "real",
+        "comment": ""
+      },
+      {
+        "name": "STAT_SYSTEMCHECK_LAUFUNRUHE_ZYL2_WERT",
+        "type": "real",
+        "comment": ""
+      },
+      {
+        "name": "STAT_SYSTEMCHECK_LAUFUNRUHE_ZYL3_WERT",
+        "type": "real",
+        "comment": ""
+      },
+      {
+        "name": "STAT_SYSTEMCHECK_LAUFUNRUHE_ZYL4_WERT",
+        "type": "real",
+        "comment": ""
+      },
+      {
+        "name": "STAT_SYSTEMCHECK_LAUFUNRUHE_EINH",
+        "type": "string",
+        "comment": "Einheit"
+      }
+    ],
+    "comment": "Systemcheck Laufunruhe lesen"
+  },
+  {
+    "name": "STATUS_DIGITAL",
+    "offset": 96966,
+    "end_offset": 111631,
+    "instruction_count": 2394,
+    "arg_count": 0,
+    "result_count": 44,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_KL15_EIN",
+        "type": "int",
+        "comment": "STAT Klemme 15, 0=Aus / 1=Ein"
+      },
+      {
+        "name": "STAT_START_EIN",
+        "type": "int",
+        "comment": "Start 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_LL_EIN",
+        "type": "int",
+        "comment": "Leerlauf 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_TL_EIN",
+        "type": "int",
+        "comment": "Teillast 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_VL_EIN",
+        "type": "int",
+        "comment": "Beschleunigungsanreicherung 0=Aus / 1=Ein"
+      },
+      {
+        "name": "STAT_SCHUBAB_EIN",
+        "type": "int",
+        "comment": "STAT Schubabschaltung 0=Aus / 1=Ein"
+      },
+      {
+        "name": "STAT_TEV_EIN",
+        "type": "int",
+        "comment": "STAT Tankentlueftungsventil 0=Aus / 1=Ein"
+      },
+      {
+        "name": "STAT_LAMBDAREGELUNG_1_EIN",
+        "type": "int",
+        "comment": "Lambdaregelung 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_EGS_VORHANDEN",
+        "type": "int",
+        "comment": "EGS verbaut 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_ASC_VORHANDEN",
+        "type": "int",
+        "comment": "ASC verbaut 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_KAT_VORHANDEN",
+        "type": "int",
+        "comment": "KAT verbaut 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_KLIMA_VORHANDEN",
+        "type": "int",
+        "comment": "Klima verbaut 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_KO_EIN",
+        "type": "int",
+        "comment": "Klima-Anforderung 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_AC_EIN",
+        "type": "int",
+        "comment": "Anforderung Klimabereitschaft 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_KO_ANSTEUERUNG_EIN",
+        "type": "int",
+        "comment": "Klimakompressor angesteuert 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_DISA_ANSTEUERUNG_EIN",
+        "type": "int",
+        "comment": "Disa-Ansteuerung 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_AD_GUT_EIN",
+        "type": "int",
+        "comment": "Geberradadaption abgeschlossen 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_LU_AKTIV_EIN",
+        "type": "int",
+        "comment": "Laufunruhe aktiv 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_FAHRSTUFE_EIN",
+        "type": "int",
+        "comment": "Fahrstufe EIN 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_KLOPFREGELUNG_EIN",
+        "type": "int",
+        "comment": "Klopfregelung EIN 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_LAMBDASONDENHEIZUNG_EIN",
+        "type": "int",
+        "comment": "Lambdasondenheizung EIN 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_LAMBDASONDENHEIZUNG_GETAKTET_EIN",
+        "type": "int",
+        "comment": "Lambdasondenheizunggetaktet 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_LAMBDASONDENBEREITSCHAFT_EIN",
+        "type": "int",
+        "comment": "Lambdasondenbereitschaft 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_FEHLERLAMPE_EIN",
+        "type": "int",
+        "comment": "Fehlerlampe an 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_ASC_EINGRIFF_EIN",
+        "type": "int",
+        "comment": "ASC Eingriff 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_EKP_ANSTEUERUNG_EIN",
+        "type": "int",
+        "comment": "EKP angesteuert 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_TAUPUNKT",
+        "type": "int",
+        "comment": "Taupunkt ueberschritten 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_EWS_OK",
+        "type": "int",
+        "comment": "EWS ok 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_SSP",
+        "type": "int",
+        "comment": "SSP geschlossen 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_IN_OUT_FZG_TYP",
+        "type": "int",
+        "comment": "EKP angesteuert 0=E46 / 1=E36"
+      },
+      {
+        "name": "STAT_OV_B_AUTOMAT",
+        "type": "int",
+        "comment": "Automat erkannt 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_OV_B_KLIMA",
+        "type": "int",
+        "comment": "Klima erkannt 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_SLV_EIN",
+        "type": "int",
+        "comment": "Automat erkannt 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_SLP_EIN",
+        "type": "int",
+        "comment": "Klima erkannt 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_TAUPUNKT_NKAT",
+        "type": "int",
+        "comment": "Taupunkt nach KAT  ueberschritten 0=Nein / 1=Ja"
+      },
+      {
+        "name": "STAT_SG_JUNGF",
+        "type": "int",
+        "comment": "Status Steuergeraet"
+      },
+      {
+        "name": "STATUS_KO_EIN",
+        "type": "int",
+        "comment": "Nicht verwenden"
+      },
+      {
+        "name": "STATUS_AC_EIN",
+        "type": "int",
+        "comment": "Nicht verwenden"
+      },
+      {
+        "name": "STATUS_LL_EIN",
+        "type": "int",
+        "comment": "Nicht verwenden"
+      },
+      {
+        "name": "STATUS_TL_EIN",
+        "type": "int",
+        "comment": "Nicht verwenden"
+      },
+      {
+        "name": "STATUS_VL_EIN",
+        "type": "int",
+        "comment": "Nicht verwenden"
+      },
+      {
+        "name": "STATUS_MILANSTEUERUNG",
+        "type": "int",
+        "comment": "MIL 0=nicht angest./ 1=angest."
+      },
+      {
+        "name": "STATUS_SLS_TEST",
+        "type": "int",
+        "comment": "SLS 0=nicht angest./ 1=angest."
+      }
+    ],
+    "comment": "Status Schalteingaenge"
+  },
+  {
+    "name": "STATUS_UEBERDREH",
+    "offset": 111631,
+    "end_offset": 113175,
+    "instruction_count": 323,
+    "arg_count": 0,
+    "result_count": 4,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STAT_UEBERDREH_NMAXSP",
+        "type": "real",
+        "comment": ""
+      },
+      {
+        "name": "STAT_UEBERDREH_NMAXBS",
+        "type": "real",
+        "comment": ""
+      },
+      {
+        "name": "STAT_UEBERDREH_NMAXHZ",
+        "type": "real",
+        "comment": ""
+      }
+    ],
+    "comment": ""
+  },
+  {
+    "name": "STATUS_L_SONDE",
+    "offset": 220539,
+    "end_offset": 221555,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STATUS_L_SONDE_WERT",
+        "type": "real",
+        "comment": ""
+      },
+      {
+        "name": "STATUS_L_SONDE_EINH",
+        "type": "string",
+        "comment": "Einheit V"
+      }
+    ],
+    "comment": "Lambdasondenspannung Sonde 1"
+  },
+  {
+    "name": "STATUS_INT",
+    "offset": 221555,
+    "end_offset": 222485,
+    "instruction_count": 180,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STATUS_INT_WERT",
+        "type": "real",
+        "comment": "Ergebnis Lambdaregelfaktor"
+      },
+      {
+        "name": "STATUS_INT_EINH",
+        "type": "string",
+        "comment": "Einheit Lambdaregelfaktor"
+      }
+    ],
+    "comment": "Lambdaregelfaktor auslesen"
+  },
+  {
+    "name": "STATUS_MUL",
+    "offset": 222485,
+    "end_offset": 223497,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STATUS_MUL_WERT",
+        "type": "real",
+        "comment": "Ergebnis Adaption Gemisch multiplikativ"
+      },
+      {
+        "name": "STATUS_MUL_EINH",
+        "type": "string",
+        "comment": "Einheit Adaption Gemisch multiplikativ"
+      }
+    ],
+    "comment": "Adaption Gemisch multiplikativ auslesen"
+  },
+  {
+    "name": "STATUS_ADD",
+    "offset": 223497,
+    "end_offset": 224504,
+    "instruction_count": 200,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STATUS_ADD_WERT",
+        "type": "real",
+        "comment": "Ergebnis Adaption Gemisch additiv"
+      },
+      {
+        "name": "STATUS_ADD_EINH",
+        "type": "string",
+        "comment": "Einheit Adaption Gemisch additiv"
+      }
+    ],
+    "comment": "Adaption Gemisch additiv auslesen"
+  },
+  {
+    "name": "STATUS_LMM",
+    "offset": 224504,
+    "end_offset": 225503,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STATUS_LMM_WERT",
+        "type": "real",
+        "comment": "Ergebnis Masse Luft"
+      },
+      {
+        "name": "STATUS_LMM_EINH",
+        "type": "string",
+        "comment": "Einheit Masse Luft"
+      }
+    ],
+    "comment": "Luftmasse lesen"
+  },
+  {
+    "name": "STATUS_LL_LUFTBEDARF",
+    "offset": 225503,
+    "end_offset": 226522,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STATUS_LL_LUFTBEDARF_WERT",
+        "type": "real",
+        "comment": "Ergebnis Masse Luft"
+      },
+      {
+        "name": "STATUS_LL_LUFTBEDARF_EINH",
+        "type": "string",
+        "comment": "Einheit Masse Luft"
+      }
+    ],
+    "comment": "Luftmasse lesen"
+  },
+  {
+    "name": "STATUS_DKP",
+    "offset": 226522,
+    "end_offset": 227534,
+    "instruction_count": 201,
+    "arg_count": 0,
+    "result_count": 3,
+    "args": [],
+    "results": [
+      {
+        "name": "JOB_STATUS",
+        "type": "string",
+        "comment": ""
+      },
+      {
+        "name": "STATUS_DKP_WERT",
+        "type": "real",
+        "comment": "Ergebnis Drosselklappenspannung"
+      },
+      {
+        "name": "STATUS_DKP_EINH",
+        "type": "string",
+        "comment": "Einheit DK-Spannung"
+      }
+    ],
+    "comment": "Drosselklappenspannung auslesen"
+  }
+]

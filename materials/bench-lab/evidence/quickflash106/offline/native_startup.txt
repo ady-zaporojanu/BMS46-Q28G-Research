@@ -1,0 +1,13 @@
+PROCESS id=16280 path=D:\BMW Lab\evidence\quickflash106\offline\BMS46 Quickflash.exe
+WINDOW name=BMS46 Quickflash v1.06 redacted@example.invalid fad8 class=WindowsForms10.Window.8.app.0.3e799b_r6_ad1 automation_id=Form1
+CONTROL type=ControlType.TabItem name=Read automation_id= enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Identify automation_id=button13 enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Back by small amount automation_id=SmallDecrement enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Forward by small amount automation_id=SmallIncrement enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Read Full automation_id=button3 enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Read Tune automation_id=button1 enabled=False offscreen=False
+CONTROL type=ControlType.TabItem name=Flash automation_id= enabled=False offscreen=False
+CONTROL type=ControlType.TabItem name=Diag automation_id= enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Minimize automation_id=Minimize enabled=True offscreen=False
+CONTROL type=ControlType.Button name=Maximize automation_id=Maximize enabled=False offscreen=False
+CONTROL type=ControlType.Button name=Close automation_id=Close enabled=True offscreen=False

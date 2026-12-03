@@ -1,0 +1,11 @@
+{
+  "operation": "STOPPED_INCOMPLETE",
+  "completed_passes": 1,
+  "validated_blocks": 631,
+  "second_pass_bytes": 7616,
+  "all_validated_data_matches_quickflash": true,
+  "voltage_requests": 0,
+  "last_response_bytes": 21,
+  "final_bin_saved": false,
+  "log": "D:\\BMW Lab\\logs\\identify_20261115_000726_383_c577e1.log"
+}

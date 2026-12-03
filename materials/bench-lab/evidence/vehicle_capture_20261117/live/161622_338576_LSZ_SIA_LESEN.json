@@ -1,0 +1,111 @@
+{
+  "time": "2026-11-17T16:16:22.338576",
+  "ecu": "LSZ",
+  "job": "SIA_LESEN",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.11,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "lsz"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "SIA_LESEN"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "LSZ"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "FG_NR": {
+        "type": 6,
+        "value": "0000002"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "SI_WEGZAEHLER_EINH": {
+        "type": 6,
+        "value": "SI-km"
+      },
+      "SI_WEGZAEHLER_WERT": {
+        "type": 6,
+        "value": "4013"
+      },
+      "SI_LITERZAEHLER_WERT": {
+        "type": 4,
+        "value": "19"
+      },
+      "GESAMTWEGSTRECKE_EINH": {
+        "type": 6,
+        "value": "100 km"
+      },
+      "GESAMTWEGSTRECKE_WERT": {
+        "type": 4,
+        "value": "2797"
+      },
+      "SI_ZEITINSPEKTIONSZAEHLER_EINH": {
+        "type": 6,
+        "value": "SI-Tage"
+      },
+      "SI_ZEITINSPEKTIONSZAEHLER_WERT": {
+        "type": 4,
+        "value": "24"
+      },
+      "SI_LETZTER_SERVICE_WAR_INSPEKTION": {
+        "type": 2,
+        "value": "0"
+      },
+      "SI_LETZTER_SERVICE_WAR_OELSERVICE": {
+        "type": 2,
+        "value": "1"
+      },
+      "SI_WEGSTRECKE_LETZTER_OELSERVICE_EINH": {
+        "type": 6,
+        "value": "SI-km"
+      },
+      "SI_WEGSTRECKE_LETZTER_OELSERVICE_WERT": {
+        "type": 6,
+        "value": "0000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "time": "2026-11-17T16:16:26.941674",
+  "ecu": "SZM46",
+  "job": "STATUS_IO",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.156,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "szm46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_IO"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "SZM46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "TELEGRAMM": {
+        "type": 7,
+        "value": "f517a050030000000000fa7fb9b8b9b9640000000000f1"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "STAT_KLEMME_R_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KLEMME_15_EIN": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KLEMME_50_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KLEMME_30_EINH": {
+        "type": 6,
+        "value": "Volt"
+      },
+      "STAT_KLEMME_30_WERT": {
+        "type": 8,
+        "value": 14.091173537234043
+      },
+      "STAT_SONNENROLLO_AB": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SONNENROLLO_AUF": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LED_SURROUND_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TASTE_SURROUND_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FUNKTION_SURROUND_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TASTE_SONNENROLLO_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SITZHEIZUNG_LINKS_STUFE": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SITZHEIZUNG_RECHTS_STUFE": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MOTORSTROM_SONNENROLLO_EINH": {
+        "type": 6,
+        "value": "Ampere"
+      },
+      "STAT_MOTORSTROM_SONNENROLLO_WERT": {
+        "type": 8,
+        "value": 24.4140625
+      },
+      "STAT_TASTE_SITZHEIZUNG_LINKS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TIST_SITZHEIZUNG_LINKS_EINH": {
+        "type": 6,
+        "value": "Grad C"
+      },
+      "STAT_TIST_SITZHEIZUNG_LINKS_WERT": {
+        "type": 8,
+        "value": 10.4965
+      },
+      "STAT_TASTE_SITZHEIZUNG_RECHTS_EIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TIST_SITZHEIZUNG_RECHTS_EINH": {
+        "type": 6,
+        "value": "Grad C"
+      },
+      "STAT_TIST_SITZHEIZUNG_RECHTS_WERT": {
+        "type": 8,
+        "value": 10.8992
+      },
+      "STAT_LEISTUNG_SITZHEIZUNG_LINKS_EINH": {
+        "type": 6,
+        "value": "%"
+      },
+      "STAT_LEISTUNG_SITZHEIZUNG_LINKS_WERT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LEISTUNG_SITZHEIZUNG_RECHTS_EINH": {
+        "type": 6,
+        "value": "%"
+      },
+      "STAT_LEISTUNG_SITZHEIZUNG_RECHTS_WERT": {
+        "type": 2,
+        "value": "0"
+      }
+    }
+  ]
+}

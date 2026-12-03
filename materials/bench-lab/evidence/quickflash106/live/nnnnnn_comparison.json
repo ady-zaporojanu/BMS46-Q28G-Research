@@ -1,0 +1,21 @@
+{
+  "file": "D:\\BMW Lab\\evidence\\quickflash106\\live\\WBA00000000000001_BMS46_1430940_partialnnnnnn.bin",
+  "bytes": 32768,
+  "identical_to_quickflash_reference": false,
+  "identical_to_nounou": false,
+  "different_bytes_in_overlap": 1,
+  "sha256": "889c5f824b4f7c32cacea5c05733b2feafd1fedb3f2f539ad9a2701c8b9fdb2e",
+  "crc_stored": "E868",
+  "crc_calculated": "670E",
+  "crc_valid": false,
+  "limit": "User reports successful read and suspects closing QuickFlash between reads helps. Exact power/USB/app sequence not explicitly confirmed; no TX/RX capture.",
+  "differences": [
+    {
+      "file_offset": "0x109D",
+      "ecu_address": "0x00909D",
+      "reference": "7A",
+      "new_read": "7B",
+      "xor": "01"
+    }
+  ]
+}

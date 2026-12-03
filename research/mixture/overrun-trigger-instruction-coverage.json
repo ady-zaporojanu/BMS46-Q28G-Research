@@ -1,0 +1,20 @@
+{
+  "native_result": "native-lambda-trigger.json",
+  "native_result_sha256": "205cc8874659b5b46d8f8ff7ce40f37851f316af9782a7a7659d31532b664d40",
+  "coverage": [
+    {
+      "function": "0001C80A",
+      "instructions": 286,
+      "executed": 280,
+      "missing": [
+        "0001c8d4",
+        "0001c8d6",
+        "0001c920",
+        "0001c922",
+        "0001caae",
+        "0001cbfc"
+      ]
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

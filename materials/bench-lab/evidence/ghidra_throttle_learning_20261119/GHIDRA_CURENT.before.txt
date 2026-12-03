@@ -1,0 +1,41 @@
+Ultima continuare Ghidra - 19.11.2026 - temperatura admisie si semnale clapeta
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_intake_throttle_20261119\project\Q28G_Intake_Throttle.gpr
+Program: Q28G_airload_parameters_annotated (nume mostenit; include analiza noua).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_intake_throttle_annotated.gzf
+SHA256: 88d70063c3a26999e010c1bedb1ed0adfcc80fc4fcec25d44b3c8f8d9a16174a
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-uploadesearch\mixture\intake-throttle-signals.md
+Dovezi in research/mixture:
+intake-throttle-evidence.json
+native-intake-throttle.json
+project-intake-throttle-verification.json
+intake-throttle-instruction-coverage.json
+
+17BB0 IntakeTemperature_UpdateFilteredControl: conversie, filtrare si inlocuire IAT.
+182C8 Throttle_UpdateNormalizedPositionAndState: normalizare, stari, istoric, inlocuire.
+Numele vechi raman aliasuri. 17 note noi; toate comentariile precedente pastrate.
+8322: temperatura de control, nominal 0.75*x-48 C; inlocuire132 =>51 C.
+8320: temperatura convertita nefiltrata, folosita de diagnoza; nu este inlocuita.
+Axele9048/8FCE/910E au acum conversie nominala pentru temperatura de control.
+848E: semnal intern relativ clapeta, nu procent sau unghi fizic.
+848F normal=min(254,(355*848E+128)>>8); diagnoza foloseste acest octet.
+Diagnoza clapeta: literal BEST2 0,393701, unitate%; calea de inlocuire scrie255.
+Divizor normalizare zero:8492=0, dar filtrul pastreaza intrarea senzorului brut.
+
+348760 cazuri PASS. Rutine principale53/53 si187/187 instructiuni atinse.
+Filtru33/35; lookup44/45; trei excluderi documentate.
+758 functii,45168 instructiuni si4666 comentarii precedente pastrate.
+Referinte, apeluri, bookmark-uri, date, tipuri si variabile pastrate.
+Arhiva verificata prin reimport; ROM neschimbat; fara acces ECU.
+Validare repository:304 fisiere sursa si364 materiale PASS.
+
+Limite:254CE substituit cu verificarea argumentelor si retur controlat.
+Lookup-ul si filtrul executate real;1E8F6 substituit doar in serializarea raspunsului.
+BEST2 inspectat static, nu executat. Nu sunt validate periferice CPU32 sau senzori reali.
+Urmeaza: sursa/adaptarea9802, pragurile8499/849A, consumatorii starilor si timpii reali.

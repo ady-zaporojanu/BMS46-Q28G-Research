@@ -1,0 +1,33 @@
+PROIECT GHIDRA CURENT — Q28G — 20.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_sap_controller_sessions_20261120/project/Q28G_SAP_Controller_Sessions.gpr
+Păstrează alături directorul Q28G_SAP_Controller_Sessions.rep.
+Program intern: Q28G_SAP_system_test_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_SAP_controller_sessions_annotated.gzf
+SHA-256 arhivă: 3447abeebf44a1abb5ef84c48bad4017b985ad58a089e56fb39512b0819c4fee
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-controller-sessions.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-controller-sessions-project-verification.json
+Situația SAP: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-coverage-and-open-items.md
+
+90 de scenarii integrate; 34.738 de apeluri originale finalizate PASS.
+Un control suplimentar fără confirmare periferică se oprește în așteptare la185CC.
+Opt comentarii noi, fără redenumiri; toate cele758 funcții,45.168 instrucțiuni
+și4.727 comentarii precedente păstrate. Export/reimport separat verificat.
+Validare repository:441 fișiere sursă /378 materiale PASS; git diff --check PASS.
+ROM neschimbat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Confirmări:
+- Încheierea testului șterge cererile; ieșirile sunt preluate la următorul apel al controllerului.
+- După curățarea stării de test, SAP automat poate porni din nou în același apel.
+- La timeout, starea7 poate apărea înaintea apelului care comandă oprirea.
+- Citirea rezultatului consumă starea6/7 la5/0 fără comandă directă de oprire.
+- Override-urile de diagnoză pot împiedica preluarea opririi de către controller.
+
+Limite: scenarii selectate, nu acoperire integrală a controllerului.
+Surse RAM și ordini de apel sintetice; fără scheduler sau producători de senzori executați.
+Confirmarea TPU este modelată la185C4; portulFE60EF este memorie pasivă.
+Fără validare de polaritate, timp fizic, reacție motor, acces ECU sau modificare firmware.
+Fără publicare în acest pas.
+Următorul pas: reconcilierea intrărilor SAP cu producătorii deja analizați;
+apoi integrarea contorului de timp și schedulerului în scenarii controlate.

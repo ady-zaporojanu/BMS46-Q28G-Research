@@ -1,0 +1,581 @@
+{
+  "time": "2026-11-17T16:15:31.749889",
+  "ecu": "MRS3",
+  "job": "_RESULTS",
+  "arguments": "STATUS_LESEN",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.25,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "mrs3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "34"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "MRS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "normalerweise OKAY"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hex-Antwort von SG"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK0"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK1"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK3"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK4"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK5"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK6"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK7"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK8"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK9"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK10"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK11"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK12"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK13"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK14"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_ZK15"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = n.i.O. (externer Fehler), 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SBE"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = belegt, 1 = unbelegt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GURTSCHLOSS_F"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = (nicht da, nicht gesteckt oder defekt), 1 = gesteckt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GURTSCHLOSS_BF"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = (nicht da, nicht gesteckt oder defekt), 1 = gesteckt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SBE_X_FEHLER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = fehlerhaft, 1 = fehlerfrei"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SACSR_FEHLER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = fehlerhaft, 1 = fehlerfrei"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SACSL_FEHLER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = fehlerhaft, 1 = fehlerfrei"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SBE2_KIND"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = Kindersitz, 1 = kein Kindersitz"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SBE2_OOP"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "0 = OOP, 1 = nicht OOP"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_F_LEHNE_NV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "-1 = Information nicht verfuegbar"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "0 = Fahrerlehne verriegelt oder n.i.O."
+      },
+      "RESULTCOMMENT2": {
+        "type": 6,
+        "value": "1 = Fahrerlehne nicht verriegelt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_F_LEHNE_V"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "-1 = Information nicht verfuegbar"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "0 = Fahrerlehne nicht verriegelt oder n.i.O."
+      },
+      "RESULTCOMMENT2": {
+        "type": 6,
+        "value": "1 = Fahrerlehne verriegelt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_F_LEHNE_MODUL_FEHLER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "-1 = Information nicht verfuegbar"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "0 = n.i.O., 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_F_LEHNE_SYSTEM_FEHLER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "-1 = Information nicht verfuegbar"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "0 = n.i.O., 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BF_LEHNE_NV"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "-1 = Information nicht verfuegbar"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "0 = Beifahrerlehne verriegelt oder n.i.O."
+      },
+      "RESULTCOMMENT2": {
+        "type": 6,
+        "value": "1 = Beifahrerlehne nicht verriegelt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BF_LEHNE_V"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "-1 = Information nicht verfuegbar"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "0 = Beifahrerlehne nicht verriegelt oder n.i.O."
+      },
+      "RESULTCOMMENT2": {
+        "type": 6,
+        "value": "1 = Beifahrerlehne verriegelt"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BF_LEHNE_MODUL_FEHLER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "-1 = Information nicht verfuegbar"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "0 = n.i.O., 1 = i.O."
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_BF_LEHNE_SYSTEM_FEHLER"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "-1 = Information nicht verfuegbar"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "0 = n.i.O., 1 = i.O."
+      }
+    }
+  ]
+}

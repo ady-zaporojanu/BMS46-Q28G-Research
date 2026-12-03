@@ -1,0 +1,4 @@
+OFFLINE ONLY
+Transport=D:\bmw lab\evidence\quickflash_partial_write_20261202\run01\FTD2XX.dll
+SHA256=af21e8877ce4836693f9b1b9b681b00dace68e2bb91bb2a68c323d2985307c50
+PID=26188

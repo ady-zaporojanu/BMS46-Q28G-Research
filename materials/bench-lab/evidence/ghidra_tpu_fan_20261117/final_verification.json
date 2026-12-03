@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "new_comments": 11,
+  "previous_comments_preserved": 4502,
+  "unchanged_exports": [
+    "rom_readback.bin",
+    "all_instructions.jsonl",
+    "functions.jsonl",
+    "all_references.jsonl",
+    "symbols.jsonl",
+    "memory.jsonl",
+    "datatypes.jsonl",
+    "defined_data.jsonl",
+    "bookmarks.jsonl",
+    "calls.jsonl"
+  ],
+  "previous_project_files_preserved": 12,
+  "original_project_files_preserved": 12,
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "native_cases": 2880
+}

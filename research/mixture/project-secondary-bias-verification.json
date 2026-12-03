@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4640,
+  "new_notes": 11,
+  "renamed_functions": [
+    {
+      "address": "0002b2ae",
+      "old": "PROVISIONAL_CAL_CONSUMER_02B2AE",
+      "new": "Lambda_UpdateSecondaryBiasState",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "6bd9bfba0429e5f0a39e562b8f70a3d5eb763df0cffa689ee5bf9b81f4c6894c",
+  "fresh_import_verified": true,
+  "native_cases": 23628,
+  "firmware_modified": false,
+  "ecu_access": false
+}

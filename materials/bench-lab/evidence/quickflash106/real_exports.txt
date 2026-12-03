@@ -1,0 +1,124 @@
+Microsoft (R) COFF/PE Dumper Version 14.44.35228.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file C:\Windows\System32\ftd2xx.dll
+
+File Type: DLL
+
+  Section contains the following exports for FTD2XX.dll
+
+    00000000 characteristics
+    FFFFFFFF time date stamp
+        0.00 version
+           1 ordinal base
+          93 number of functions
+          93 number of names
+
+    ordinal hint RVA      name
+
+          2    0 00002982 FT_Close
+         11    1 00003EA4 FT_ClrDtr
+         13    2 000020C7 FT_ClrRts
+         88    3 000041C9 FT_ComPortCancelIdle
+         87    4 00002702 FT_ComPortIdle
+         70    5 00004471 FT_CreateDeviceInfoList
+         69    6 00001F96 FT_CyclePort
+         86    7 00003EEF FT_EEPROM_Program
+         85    8 000014A1 FT_EEPROM_Read
+         37    9 000043E0 FT_EE_Program
+         67    A 000028F1 FT_EE_ProgramEx
+         38    B 00003FF8 FT_EE_Read
+         81    C 000032B0 FT_EE_ReadConfig
+         83    D 0000131B FT_EE_ReadECC
+         68    E 0000447B FT_EE_ReadEx
+         39    F 00002270 FT_EE_UARead
+         40   10 000031A7 FT_EE_UASize
+         41   11 0000152D FT_EE_UAWrite
+         82   12 0000205E FT_EE_WriteConfig
+         34   13 00003D91 FT_EraseEE
+         74   14 00001AAA FT_Finalise
+         32   15 000025EA FT_GetBitMode
+         80   16 00001109 FT_GetComPortNumber
+         61   17 00002455 FT_GetDeviceInfo
+         72   18 00001618 FT_GetDeviceInfoDetail
+         71   19 00001730 FT_GetDeviceInfoList
+         75   1A 00001F14 FT_GetDriverVersion
+         20   1B 00002A3B FT_GetEventStatus
+         30   1C 0000173F FT_GetLatencyTimer
+         76   1D 00003CA6 FT_GetLibraryVersion
+         14   1E 00003648 FT_GetModemStatus
+         18   1F 0000347C FT_GetQueueStatus
+         84   20 00003549 FT_GetQueueStatusEx
+         21   21 000017A8 FT_GetStatus
+         93   22 00001456 FT_Initialise
+          5   23 00002F4F FT_IoCtl
+         28   24 00001564 FT_ListDevices
+          1   25 0000483B FT_Open
+         27   26 00004016 FT_OpenEx
+         16   27 000037C4 FT_Purge
+          3   28 0000155A FT_Read
+         35   29 00003F6C FT_ReadEE
+         79   2A 000024BE FT_Reload
+         78   2B 0000258B FT_Rescan
+          6   2C 00002365 FT_ResetDevice
+         66   2D 00001965 FT_ResetPort
+         64   2E 00001CE9 FT_RestartInTask
+          7   2F 000041D8 FT_SetBaudRate
+         31   30 0000443A FT_SetBitMode
+         23   31 00002BC1 FT_SetBreakOff
+         22   32 00001D8E FT_SetBreakOn
+         15   33 0000204F FT_SetChars
+          8   34 0000427D FT_SetDataCharacteristics
+         73   35 0000268A FT_SetDeadmanTimeout
+         26   36 000023DD FT_SetDivisor
+         10   37 00001D43 FT_SetDtr
+         19   38 00003175 FT_SetEventNotification
+          9   39 00002E9B FT_SetFlowControl
+         29   3A 00002149 FT_SetLatencyTimer
+         65   3B 00002130 FT_SetResetPipeRetryCount
+         12   3C 00003A99 FT_SetRts
+         17   3D 00003A7B FT_SetTimeouts
+         33   3E 00003EA9 FT_SetUSBParameters
+         24   3F 0000489F FT_SetWaitMask
+         63   40 000021B2 FT_StopInTask
+         89   41 000039FE FT_VendorCmdGet
+         91   42 00003BF7 FT_VendorCmdGetEx
+         90   43 00001CB2 FT_VendorCmdSet
+         92   44 0000448A FT_VendorCmdSetEx
+         62   45 00002810 FT_W32_CancelIo
+         47   46 000016C7 FT_W32_ClearCommBreak
+         48   47 000038AA FT_W32_ClearCommError
+         43   48 000012A8 FT_W32_CloseHandle
+         42   49 000041E2 FT_W32_CreateFile
+         49   4A 000014E2 FT_W32_EscapeCommFunction
+         77   4B 00003689 FT_W32_GetCommMask
+         50   4C 00001AD7 FT_W32_GetCommModemStatus
+         51   4D 0000249B FT_W32_GetCommState
+         52   4E 0000190B FT_W32_GetCommTimeouts
+         53   4F 0000349F FT_W32_GetLastError
+         46   50 0000374C FT_W32_GetOverlappedResult
+         54   51 00002CA2 FT_W32_PurgeComm
+         44   52 0000191F FT_W32_ReadFile
+         55   53 000032D8 FT_W32_SetCommBreak
+         56   54 00002FF4 FT_W32_SetCommMask
+         57   55 000046D3 FT_W32_SetCommState
+         58   56 00001339 FT_W32_SetCommTimeouts
+         59   57 000029D2 FT_W32_SetupComm
+         60   58 00004534 FT_W32_WaitCommEvent
+         45   59 0000105F FT_W32_WriteFile
+         25   5A 0000229D FT_WaitOnMask
+          4   5B 0000220C FT_Write
+         36   5C 0000425A FT_WriteEE
+
+  Summary
+
+        1000 .00cfg
+        4000 .data
+        2000 .idata
+        7000 .pdata
+       1A000 .rdata
+        2000 .reloc
+        1000 .rsrc
+       9E000 .text
+        1000 _RDATA

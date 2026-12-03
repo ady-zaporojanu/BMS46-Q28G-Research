@@ -1,0 +1,19 @@
+2026-12-02T22:02:52.7911732+02:00 OBSERVER_READY
+2026-12-02T22:02:57.4672843+02:00 TID=9 System.Xml.XmlException: Name cannot begin with the '​' character, hexadecimal value 0x200B.
+   at System.Xml.XmlConvert.VerifyNCName(String name, ExceptionType exceptionType)
+---
+2026-12-02T22:02:57.5110460+02:00 TID=9 System.Xml.XmlException: Name cannot begin with the '​' character, hexadecimal value 0x200B.
+   at System.Xml.XmlConvert.VerifyNCName(String name, ExceptionType exceptionType)
+---
+2026-12-02T22:03:25.3028309+02:00 TID=1 System.ArgumentOutOfRangeException: Index and length must refer to a location within the string.
+Parameter name: length
+   at System.String.Substring(Int32 startIndex, Int32 length)
+---
+2026-12-02T22:04:22.5135303+02:00 TID=1 System.ArgumentOutOfRangeException: Index and length must refer to a location within the string.
+Parameter name: length
+   at System.String.Substring(Int32 startIndex, Int32 length)
+---
+2026-12-02T22:04:22.8116427+02:00 TID=14 System.Threading.ThreadAbortException: Thread was being aborted.
+   at System.Windows.Forms.SafeNativeMethods.GetWindowTextLength(HandleRef hWnd)
+   at System.Windows.Forms.Control.get_WindowText()
+---

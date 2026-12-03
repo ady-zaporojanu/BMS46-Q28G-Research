@@ -1,0 +1,28 @@
+PROIECT GHIDRA CURENT — Q28G — 19.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_output_sources_20261119/project/Q28G_Output_Sources.gpr
+Păstrează alături directorul Q28G_Output_Sources.rep.
+Program intern: Q28G_output_driver_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_output_sources_annotated.gzf
+SHA-256 arhivă: 5d7d2792367f8f453d4c5d823ea7b7e46f005b6887b6580de7ebe5d1ed0dd1df
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/output-parameter-sources.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/mixture/project-output-sources-verification.json
+
+Etapă: producătorul complet 1C052, opt definiții de calibrare,
+selecția FF84B0, ținta FF84B4 și corecția de tensiune FF84B1;
+secvențe aritmetice selectate din producătorul perioadei FFFFFC.
+396.501 cazuri native/model PASS. Patru instrucțiuni excluse prin
+limitele calibrării canonice; excluderile sunt documentate.
+10 note noi, o funcție redenumită cu aliasul vechi păstrat.
+758 funcții, 45.168 instrucțiuni și 4.705 comentarii anterioare păstrate.
+Exportul și reimportul separat au fost verificate.
+Validare repository: 372 fișiere sursă / 371 materiale PASS; git diff --check PASS.
+ROM nemodificat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Limite: 19F96 este înlocuit în teste cu o funcție care revine imediat;
+argumentele sunt verificate. Producătorul perioadei este testat numai pe
+secvențele aritmetice indicate, nu pe întregul ciclu de sincronizare.
+Unitățile fizice ale ieșirii și temporizarea electrică rămân neverificate.
+Fără acces ECU, scriere firmware sau publicare în acest pas.
+Următorul pas: 19F96, sincronizarea completă a perioadei și configurarea TPU.

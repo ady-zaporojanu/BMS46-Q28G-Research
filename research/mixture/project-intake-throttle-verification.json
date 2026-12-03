@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4666,
+  "new_notes": 17,
+  "renamed_functions": [
+    {
+      "address": "00017bb0",
+      "old": "handler_Engine_IAT",
+      "new": "IntakeTemperature_UpdateFilteredControl",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "000182c8",
+      "old": "get_Engine_Throttle_Pedal",
+      "new": "Throttle_UpdateNormalizedPositionAndState",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "88d70063c3a26999e010c1bedb1ed0adfcc80fc4fcec25d44b3c8f8d9a16174a",
+  "fresh_import_verified": true,
+  "native_cases": 348760,
+  "firmware_modified": false,
+  "ecu_access": false
+}

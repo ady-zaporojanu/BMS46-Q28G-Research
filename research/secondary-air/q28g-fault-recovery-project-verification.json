@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4756,
+  "new_notes": 7,
+  "renamed_functions": [],
+  "gzf_sha256": "7ccbe0031368ddcb3d94e0074b9264f5fa8388027f259c5fad9df6f11ca7dc11",
+  "fresh_import_verified": true,
+  "native_calls": 5328,
+  "native_cases": 5024,
+  "firmware_modified": false,
+  "ecu_access": false
+}

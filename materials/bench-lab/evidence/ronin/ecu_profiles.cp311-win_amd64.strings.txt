@@ -1,0 +1,825 @@
+!This program cannot be run in DOS mode.
+`Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+@SUVWH
+VWATAVAWH
+\$ E3
+x\u~H
+xEugH
+x.uPH
+@A_A^A\_^
+|$@E3
+t$ WH
+t$ WH
+WATAUH
+D9axt
+pA]A\_
+L9g`tB
+pA]A\_
+VAUAVH
+D9qxt
+@A^A]^
+D$hL9p`tB
+@A^A]^
+VATAUH
+D9axt
+@A]A\^
+D$hL9``tB
+@A]A\^
+UVWATAUAVAWH
+PA_A^A]A\_^]
+H;5tz
+t<L;=
+L;5^w
+L;5[u
+t&L;%
+t0L;5
+|$HE3
+L$XE3
+D$hE3
+L$HE3
+L$HE3
+L$HE3
+L$HE3
+L$HE3
+VATAWH
+D$xL+
+\$(E3
+trH;=
+A_A\^
+@USVWAVAWH
+H;=~Y
+A_A^_^[]
+UATAVH
+A^A\]
+t$ WH
+t$@E3
+|$0E3
+t$XH;
+l$PE3
+M9D$ 
+M9D$ 
+@SUVWH
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+SUVAUAWH
+0A_A]^][
+I9N ~\I
+0A_A]^][
+d$HH9C
+L;53,
+L;5a+
+L;=m 
+d$8H9G
+L$PH;K
+t5L;5
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+H9H0u
+t$ UATAUAVAWH
+D$HE3
+D$PE3
+D$HE3
+L$PE3
+L$HE3
+L$PE3
+A_A^A]A\]
+SUVWATAUAVAWH
+A_A^A]A\_^][
+UVWATAUAVAWH
+D$0PZiuf
+D$4wxf
+A_A^A]A\_^]
+|$ E3
+@tZH;
+|$ AVH
+@tbH;
+|$ ATAVAWH
+ A_A^A\
+t$ ATAVAWH
+D$0E3
+T$8E3
+D$0H9
+A_A^A\
+L$ UVWATAUAVAWH
+L$pff
+tTH98tLH
+0A_A^A]A\_^]
+@UAVH
+I94$tNL
+)t$0I;
+(t$0H
+)t$0H
+(t$0H
+H;=Wp
+@UAVH
+\$ UVWATAWH
+ A_A\_^]
+ A_A\_^]
+SVWAUAVH
+`A^A]_^[
+`A^A]_^[
+`A^A]_^[
+\$ VH
+t$ WH
+|$ AVH
+L9Y A
+H;=%L
+UVWATAUAVAWH
+@A_A^A]A\_^]
+SVATAUAVH
+|$xE3
+D$@H;
+L$hH3
+A^A]A\^[
+VATAUAWH
+HA_A]A\^
+l$@L#
+t$xfff
+HA_A]A\^
+VWATAVAWH
+0A_A^A\_^
+@SUWH
+L$@H3
+WATAUAVAWH
+}%9t/
+0A_A^A]A\_
+ _^]H
+@t*L;
+@VWAWH
+ A__^
+ A__^
+ A__^
+tyH;5
+T$ E3
+|$@E3
+tqH;-
+T$ E3
+\$PH9B
+@SWAVH
+ A^_[
+H90t9H
+H;5P(
+ A^_[
+@UWATAWH
+D$0E3
+L$`H3
+A_A\_]
+Fp9Cxu
+VWAUAVAWH
+A_A^A]_^
+AVAWH
+l$Ht1H
+(A_A^
+(A_A^
+|$8H;
+|$ AVH
+VWAVH
+@A^_^
+@SVWH
+t$ WH
+C:\Users\REDACTED\ronin-suite\ecu_profiles.c
+ecu_profiles.py
+ecu_profiles.MemoryRegion.size
+cal_end
+ecu_profiles.EcuMemoryProfile.cal_end
+ecu_profiles.EcuCapabilities.dtc
+capabilities_for
+ecu_profiles.capabilities_for
+get_profile
+ecu_profiles.get_profile
+ecu_id
+detect_profile
+ecu_profiles.detect_profile
+get_profile_evidence
+ecu_profiles.detect_profile.get_profile_evidence
+ecu_profiles.detect_profile.get_profile_evidence.genexpr
+sw_id
+startswith
+'NoneType' object has no attribute '%.30s'
+genexpr
+id_text
+argument of type 'NoneType' is not iterable
+raw_hex
+raw_bytes
+object of type 'NoneType' has no len()
+'NoneType' object is not subscriptable
+sanitize_vin
+ecu_profiles.sanitize_vin
+generate_dump_filename
+ecu_profiles.generate_dump_filename
+op_type
+decode_bmw_packed_vin
+ecu_profiles.decode_bmw_packed_vin
+extract_vin_from_rom
+ecu_profiles.extract_vin_from_rom
+ecu_profiles.extract_vin_from_rom.genexpr
+'NoneType' object is not iterable
+ecu_profiles.__pyx_scope_struct__detect_profile
+ecu_profiles.__pyx_scope_struct_1_genexpr
+ecu_profiles.__pyx_scope_struct_2_genexpr
+ecu_profiles.__pyx_scope_struct_3_genexpr
+ecu_profiles.__pyx_scope_struct_4_extract_vin_from_rom
+ecu_profiles.__pyx_scope_struct_5_genexpr
+ecu_profiles.__pyx_scope_struct_6_genexpr
+ecu_profiles
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+__loader__
+loader
+__file__
+origin
+__package__
+parent
+__path__
+submodule_search_locations
+Module 'ecu_profiles' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+init ecu_profiles
+name '%U' is not defined
+ while calling a Python object
+NULL result without error in PyObject_Call
+CythonUnboundCMethod
+%s() got multiple values for keyword argument '%U'
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+unsupported operand type(s) for %.3s: '%.200s' and '%.200s'
+Expected %.5s, got %.200s
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)%s%U
+Expected %.42s, got %.200s
+local variable '%s' referenced before assignment
+free variable '%s' referenced before assignment in enclosing scope
+generator raised StopIteration
+_cython_3_3_0
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+__module__
+_cython_3_3_0._common_types_metatype
+keywords must be strings
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+__defaults__ must be set to a tuple object
+changes to cyfunction.__defaults__ will not currently affect the values used in function calls
+__kwdefaults__ must be set to a dict object
+changes to cyfunction.__kwdefaults__ will not currently affect the values used in function calls
+__annotations__ must be set to a dict object
+ cyfunction __annotations__.__get__
+__annotate__ must return a dict
+cython __annotate__ called without 'self' argument
+ in cyfunction annotate
+__annotate__ cannot be deleted
+__annotate__ must be callable or None
+%.200s() %s (%zd given)
+%.200s() %s
+func_doc
+__doc__
+func_name
+__name__
+__qualname__
+func_dict
+__dict__
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__annotate__
+__dictoffset__
+__vectorcalloffset__
+__weaklistoffset__
+__annotate_cython__
+Placeholder __annotate__ function to allow 'functools.wraps' to work on Cython functions.
+__reduce__
+Bad call flags for CyFunction
+<cyfunction %U at %p>
+takes no arguments
+takes exactly one argument
+takes no keyword arguments
+unbound method %.200S() needs an argument
+needs an argument
+_cython_3_3_0.cython_function_or_method
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+'%.200s' object is unsliceable
+join() result is too long for a Python string
+cannot create %.200s instances
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+cannot import name %S
+raise: arg 3 must be a traceback or None
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+generator already executing
+generator ignored GeneratorExit
+throw takes between 1 and 3 positional arguments
+cannot pickle '%.200s' object
+send(arg) -> send 'arg' into generator,
+return next yielded value or raise StopIteration.
+throw
+throw(typ[,val[,tb]]) -> raise exception in generator,
+return next yielded value or raise StopIteration.
+close
+close() -> raise GeneratorExit inside generator.
+__reduce_ex__
+gi_yieldfrom
+object being iterated by 'yield from', or None
+gi_code
+name of the generator
+qualified name of the generator
+gi_frame
+Frame of the generator
+gi_running
+_cython_3_3_0.generator
+does not match
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+LZSS string data decompression failed
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__int__ returned non-int (type %.200s)
+an integer is required
+Ronin Suite: Multi-ECU Memory Profile Registry
+Centralized source of truth for read-only memory layouts, flash geometries,
+and fail-closed platform identification across BMW Siemens BMS46, MS43, and MS42.
+    Extract 17-character VIN from a full ROM or partial calibration image.
+    Checks verified UIF/AIF 6-bit packed VIN slots first, then falls back to ASCII calibration slice (+0x78).
+Retrieve verified profile by canonical ECU identifier (case-insensitive).
+    Generate deterministic, collision-safe filename for calibration or logical ROM dump.
+    Format:
+      Calibration: <VIN>_<TAG>_Calibration_<SIZE>.bin
+      Logical ROM: <VIN>_<TAG>_LogicalROM_<SIZE>.bin (or FullROM for BMS46)
+    Decode a 13-byte BMW UIF/AIF 6-bit base-36 packed VIN record into a 17-character ASCII VIN.
+    Returns "" if the 13-byte slice is unprogrammed (0xFF/0x00) or does not form a valid 17-char VIN.
+Sanitize VIN string to alphanumeric characters only, removing any path injection risks.
+    Select an authorized profile based on coherent, documented ECU identification evidence.
+    Evaluates raw DS2 identity telegram, hardware part number, and software identification together.
+    Fails closed on ambiguous, conflicting, unverified, or unrecognized signatures.
+    A generic substring or isolated unverified byte sequence alone is insufficient to authorize operations.
+    Exp
+licit pe
+r-ECU ca
+pability
+ registr
+ flag de
+faults t
+o False.
+may o
+nly be s
+et True 
+when the
+CU-spec
+ific`
+rotoco
+l, memor
+er la
+yout, an
+sponse~}
+coding
+came fro
+ sourc
+at exa
+ly. No
+omatical
+inherit,Q
+..bin008
+10011197
+0051037
+ Valv
+etronic,
+ VANOS, 
+es140646
+41429861
+9991430
+30940
+B256KB32>
+68248*
+750025
+1?157075
+2288375#23
+452]0
+72342
+ Am29BL8
+02C / In
+tel 28F8
+R + MPC5
+ot (t
+ )Bo&
+ectorBos
+ch BMS46
+ME9.2 (
+MEV9 
+2Calibra
+b& Upper
+ Code
+sh sp
+aceDEV O
+NLY: 
+K924) pl
+atform. }Sd
+orts 
+a KWP
+SID $23
+naissanc
+e probe._ Phys
+s unlock
+trictly
+D_evelo
+ader & v
+MLower
+Progra
+B (768 
+TU 1.9L 
+4-Cyl SO
+HC (316i
+, 318i)M
+2.0L-
+2.8L 6"
+4 2.2L-34-
+a.2Main 
+hN42/N+46
+)N42B
+18 / 
+/ E90
+e establ
+ished. O
+safe of
+fline 
+ing ar
+rmitt:
+neNote
+ython is
+ deliber^
+`ly s
+n PEP-48
+jects 
+subclass
+ buil
+ types.
+ If you /need
+the '_annot
+ing' dir
+ective
+al['Ec
+str]PUBL
+IC BETA 
+(READ & 
+DIAGNOST
+Represen
+ segm~ 
+ in an
+ d?atabas
+ (597 
+e/s). 
+s, C167 
+124B 
+y (ms420
+ds0.prg)
+map tra
+cing, DT
+/clear
+PID 0x4?3 adap
+, EWS
+syn/c, S
+Actuator
+ Bench
+ardware-
+#21-en
+dpoint 
+ontinuou
+Cstream
+/uple[
+egion, .
+b pad6
+& User 
+Info Fie?ld (12
+IFVer
+against 
+bms46ds1
+, CPU32
+[A-HJ-NP
+R-Z0-9]{
+17}[^A-Z7a-z
+@_noteby
+tes | 
+FILEDict
+ECU_CAPA
+BILITIES
+MEMORY_
+REGISTRY
+.cal_end
+MME9ME92.
+.sizeN4
+2N46NOO2
+P24P2A
+P2FQ20Q2
+UNKNOW
+_VINX2
+8XXXX__
+*_DEV
+extRef__
+main"
+eparK
+oroutineMa
+taddrasc
+ii_canda
+attery_v
+oltagebi
+gboolcca!l
+/tart
+idatesc
+_forcha[rs
+ebackcl
+_bmw;_p)
+locals>.
+_evid
+rt_num
+refix
+vo_mod
+_ecudisp
+ngineews9_
+Afil]la
+frozen
+Qghas
+texthex
+atity
+icat.
+item}s
+_map_
+me92_4
+ypeop
+timizedw
+ppnpop
+turnromr
+vinsa
+sendset
+swi_thstr
+staging
+throw
+_s{tr
+True only when both dtc_read and dtc_clear are explicitly supported.
+    Return the capability set for an identified profile and execution mode.
+    Fails closed (_NO_CAPABILITIES) when profile is None or unrecognized.
+    Gates DEV-only capabilities (such as BMS46 EWS bypass and ME9.2 K-Line operations)
+    when dev_mode is False.
+ #0?AC@
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.pdata
+.rsrc$01
+.rsrc$02
+ecu_profiles.cp311-win_amd64.pyd
+PyInit_ecu_profiles
+PySequence_List
+PyBaseObject_Type
+_PyDict_NewPresized
+PyGC_Enable
+PyObject_SetAttr
+PyUnicode_InternFromString
+PyCFunction_Type
+PyOS_snprintf
+PyThreadState_Get
+PyExc_Exception
+PyException_GetTraceback
+PyErr_SetObject
+PyDict_SetDefault
+PyCode_NewEmpty
+PyErr_GivenExceptionMatches
+_PyObject_CallFunction_SizeT
+PyErr_WarnEx
+PyExc_RuntimeWarning
+PyThreadState_GetFrame
+PyFrame_New
+PyExc_DeprecationWarning
+_PyDict_SetItem_KnownHash
+Py_LeaveRecursiveCall
+PyBytes_AsString
+PyImport_ImportModuleLevelObject
+PyErr_NormalizeException
+PyObject_SelfIter
+PyErr_Occurred
+PyArg_ValidateKeywordArguments
+PyLong_FromSsize_t
+PyUnicode_DecodeUTF8
+PyObject_GenericGetAttr
+PyTraceBack_Here
+_PyThreadState_UncheckedGet
+PyExc_RuntimeError
+PyMethod_New
+PyObject_SetAttrString
+PyLong_FromLong
+PyObject_GC_UnTrack
+PyObject_Hash
+PyUnicode_Concat
+PyExc_UnboundLocalError
+PyErr_SetNone
+PyDict_GetItemWithError
+PyInterpreterState_GetID
+PyObject_GetAttr
+PyModule_GetName
+PyDict_Contains
+PyUnicode_FromOrdinal
+PyObject_HasAttr
+_Py_NoneStruct
+PyTuple_New
+PySequence_Contains
+PyObject_GenericSetDict
+PyDict_SetItemString
+PyDict_Size
+PyLong_FromLongLong
+PyFloat_FromDouble
+PyGC_Disable
+PyExc_AttributeError
+PyTuple_GetSlice
+PyUnicode_New
+PyNumber_Multiply
+PyErr_SetString
+PyErr_WriteUnraisable
+PyObject_GetIter
+PyNumber_Add
+PyErr_WarnFormat
+PyExc_ValueError
+PyUnicode_InternInPlace
+PyDict_Next
+PyErr_Format
+PyDict_Type
+PyObject_RichCompare
+PyTuple_Type
+_Py_FalseStruct
+PyImport_GetModule
+PyFloat_Type
+PyModule_NewObject
+PyMethod_Type
+PyLong_Type
+PyType_IsSubtype
+PyNumber_Subtract
+PyUnicode_Join
+PyExc_OverflowError
+PyCode_NewWithPosOnlyArgs
+_Py_Dealloc
+PyTuple_GetItem
+PyImport_GetModuleDict
+PyModule_GetDict
+PyObject_Format
+PyErr_ExceptionMatches
+PyUnicode_FindChar
+PyNumber_And
+PyObject_GC_Del
+PyLong_AsLong
+PyObject_GenericGetDict
+PyObject_ClearWeakRefs
+PyObject_Init
+PyObject_Vectorcall
+PyUnicode_FromFormat
+Py_Version
+PyList_New
+PyNumber_Rshift
+PySlice_New
+PyObject_GC_IsFinalized
+PyImport_AddModule
+PyType_Ready
+PyUnicode_Contains
+PyObject_GetAttrString
+PyErr_Clear
+PyList_Append
+PyBytes_Type
+PyObject_RichCompareBool
+PyLong_AsDouble
+PyException_SetTraceback
+_PyObject_GenericGetAttrWithDict
+PyObject_VectorcallDict
+PyDict_SetItem
+PyDict_New
+PyUnicode_Type
+PyObject_CallFinalizerFromDealloc
+_PyDict_GetItem_KnownHash
+PyObject_VectorcallMethod
+PyMem_Free
+PyExc_StopIteration
+PyCMethod_New
+PyList_Type
+PyErr_NoMemory
+PyDict_GetItemString
+PyObject_GetItem
+PyModuleDef_Init
+PyObject_GC_Track
+PyBytes_FromStringAndSize
+_Py_NotImplementedStruct
+PyNumber_Check
+PyDict_DelItem
+PyNumber_Long
+PyUnicode_Compare
+PyObject_IsSubclass
+PyExc_TypeError
+PyUnicode_Tailmatch
+PyType_FromModuleAndSpec
+PyMem_Realloc
+PyObject_IsTrue
+PyObject_Str
+PyExc_NameError
+PyTuple_Pack
+_PyByteArray_empty_string
+_PyUnicode_Ready
+PyCallable_Check
+PyMem_Malloc
+Py_EnterRecursiveCall
+PyExc_ImportError
+_Py_TrueStruct
+PyExc_SystemError
+_PyUnicode_FastCopyCharacters
+PyObject_SetItem
+_PyObject_GC_New
+PyException_SetCause
+PyType_Modified
+PyTraceBack_Type
+PyMethodDescr_Type
+PyExc_GeneratorExit
+PyUnicode_FromString
+PyObject_Size
+PyObject_Call
+PyByteArray_Type
+PyType_Type
+PyUnicode_Substring
+PyUnicode_FromStringAndSize
+PyIter_Check
+python311.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+IsProcessorFeaturePresent
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+DisableThreadLibraryCalls
+InitializeSListHead
+IsDebuggerPresent
+KERNEL32.dll
+strrchr
+__C_specific_handler
+__std_type_info_destroy_list
+memset
+VCRUNTIME140.dll
+_initterm
+_initterm_e
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_execute_onexit_table
+_cexit
+api-ms-win-crt-runtime-l1-1-0.dll
+memcmp
+memcpy
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+</assembly>

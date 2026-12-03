@@ -1,0 +1,76 @@
+{
+  "status": "READBACK_MATCHES_CAPTURED_CALIBRATION_AND_PREVIOUS_READBACK",
+  "provenance": "User reported reset complete; existing QuickFlash window shows Partial read complete, elapsed 01:02. User-saved _last.bin timestamp is after both captured writes. No new read or write was initiated in this verification turn.",
+  "input_comparison": "MISMATCH",
+  "different_bytes_vs_input": 4,
+  "differences": [
+    {
+      "offset": "0x0000",
+      "input": "FF",
+      "readback": "AA"
+    },
+    {
+      "offset": "0x0001",
+      "input": "FF",
+      "readback": "55"
+    },
+    {
+      "offset": "0x0002",
+      "input": "FF",
+      "readback": "AA"
+    },
+    {
+      "offset": "0x0003",
+      "input": "FF",
+      "readback": "55"
+    }
+  ],
+  "matches_prior_readback": true,
+  "matches_captured_fast_payload": true,
+  "matches_captured_standard_payload": true,
+  "files": {
+    "post_reset_readback": {
+      "path": "D:\\BMW Lab\\evidence\\quickflash107_live_write_20261202\\WBA00000000000001_BMS46_1430940_partial_last.bin",
+      "bytes": 32768,
+      "sha256": "cf291dd1b497fdc55fbe165327680d34d75debf86134242e7d98b354c504885f",
+      "modified_local": "2026-12-02T23:41:38.445916+02:00",
+      "crc_stored": "E868",
+      "crc_calculated": "E868",
+      "crc_valid": true,
+      "flash_id": "01119700F000Q28G"
+    },
+    "written_input": {
+      "path": "D:\\BMW Lab\\evidence\\quickflash107_live_write_20261202\\WBA00000000000001_BMS46_1430940_partial.bin",
+      "bytes": 32768,
+      "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+      "modified_local": "2026-12-02T22:37:22.610715+02:00",
+      "crc_stored": "E868",
+      "crc_calculated": "E868",
+      "crc_valid": true,
+      "flash_id": "01119700F000Q28G"
+    },
+    "prior_readback": {
+      "path": "D:\\BMW Lab\\evidence\\quickflash107_live_write_20261202\\USB_CAPTURE_VALIDATION_READ\\WBA00000000000001_BMS46_1430940_partial.bin",
+      "bytes": 32768,
+      "sha256": "cf291dd1b497fdc55fbe165327680d34d75debf86134242e7d98b354c504885f",
+      "modified_local": "2026-12-02T23:25:23.952955+02:00",
+      "crc_stored": "E868",
+      "crc_calculated": "E868",
+      "crc_valid": true,
+      "flash_id": "01119700F000Q28G"
+    },
+    "captured_fast_payload": {
+      "path": "D:\\BMW Lab\\evidence\\usb_capture_tools_20261202\\payload_write5\\observed_calibration_8010_ffff.bin",
+      "bytes": 32752,
+      "sha256": "10e2f4d6f752a9764e943e735bef5d8d7fa7fac634d2d90e01dbbe969b6544b4",
+      "modified_local": "2026-12-02T23:39:17.815637+02:00"
+    },
+    "captured_standard_payload": {
+      "path": "D:\\BMW Lab\\evidence\\usb_capture_tools_20261202\\payload_write6\\observed_calibration_8010_ffff.bin",
+      "bytes": 32752,
+      "sha256": "10e2f4d6f752a9764e943e735bef5d8d7fa7fac634d2d90e01dbbe969b6544b4",
+      "modified_local": "2026-12-02T23:39:38.589897+02:00"
+    }
+  },
+  "scope": "Latest 32 KiB partial only, after user-reported reset following standard QuickFlash write. The first 4 bytes differ from input; this is reported, not normalized. Does not verify full firmware, engine operation, or an independently implemented writer."
+}

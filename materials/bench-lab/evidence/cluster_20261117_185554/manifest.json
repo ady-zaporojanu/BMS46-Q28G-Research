@@ -1,0 +1,127 @@
+[
+  {
+    "path": "AIF_FG_NR_LESEN.json",
+    "bytes": 1400,
+    "sha256": "4483061b8b85c4ccc42bc5b91b5545477127674bb38e733b39a7a091c5a8cee6"
+  },
+  {
+    "path": "AIF_SIA_DATEN_LESEN.json",
+    "bytes": 2783,
+    "sha256": "c28cb96d08c0a5f3af47919c35fc1eea25d3447877a5e4b79e19653d0f25f740"
+  },
+  {
+    "path": "capture.py",
+    "bytes": 664,
+    "sha256": "53a81ed2bc8fed16fc689f3c65cfd1312e1c2f989c82c3699e1527eacdb9d080"
+  },
+  {
+    "path": "capture_status.json",
+    "bytes": 1418,
+    "sha256": "98d1fc96da7df0697fa20cd4ee4ed4f84e7ce6dfd11b3091de48c15123c417a0"
+  },
+  {
+    "path": "CODIERDATEN_LESEN.json",
+    "bytes": 1983,
+    "sha256": "fb001c011f8591a0baadf058e695e44728d91e6690887e4f98c0042f46c84bc4"
+  },
+  {
+    "path": "console.txt",
+    "bytes": 8899,
+    "sha256": "c36abb54d9339c21dbbd8e0141c0f95acc5507a0defbbc02328a684c07969c39"
+  },
+  {
+    "path": "DIAGNOSE_ENDE.json",
+    "bytes": 1225,
+    "sha256": "fd3102800f3bdb94ceee6556b4c1d7f041b59cc27bfe475ce7cef621bb4ec322"
+  },
+  {
+    "path": "FS_LESEN_previous_1850.json",
+    "bytes": 9125,
+    "sha256": "15520fe59e6a80588c658e3c593ed4e3c3399cf8e17a664ed7a8b37b9487024d"
+  },
+  {
+    "path": "IDENT.json",
+    "bytes": 2147,
+    "sha256": "a316c61d2fa3ba0c8359bb6f266ad3757ee40bac00d96d8a24ebb083da230a90"
+  },
+  {
+    "path": "KALIBRIERFAKTOR_VERBRAUCH_LESEN.json",
+    "bytes": 1432,
+    "sha256": "4480f20c8dcd933442a42e133fda4c9e3d408dc991b4c84fcb1a530f2aeb4d7c"
+  },
+  {
+    "path": "TACHO_ENDWERT_LESEN.json",
+    "bytes": 1408,
+    "sha256": "e52b7f8d6061d47feaa470854ae12195014bc04945658e56bd21f96816bbf763"
+  },
+  {
+    "path": "ZCS_LESEN.json",
+    "bytes": 1575,
+    "sha256": "fe7da3c81b263f6c01be3ffff91e8e8718b5da3e321e0ff0e7247cce2303a7b7"
+  },
+  {
+    "path": "raw_responses\\AIF_FG_NR_LESEN_1_ANTWORT.bin",
+    "bytes": 10,
+    "sha256": "eb1cc43ca03ffda44fabc6ad316bd6cc97e86604cfd314a8b3df77e0f2b33304"
+  },
+  {
+    "path": "raw_responses\\AIF_SIA_DATEN_LESEN_1_ANTWORT.bin",
+    "bytes": 15,
+    "sha256": "f2d9285d7b9f2b60bba8cce14d491562947f03d65f9b349fb12af6ed93f87706"
+  },
+  {
+    "path": "raw_responses\\CODIERDATEN_LESEN_1_ANTWORT.bin",
+    "bytes": 20,
+    "sha256": "cce61d79db5de567b9ee629da9059e70893430446c4f361fac720b3faf4af20a"
+  },
+  {
+    "path": "raw_responses\\FS_LESEN_previous_1850_1_F_HEX_CODE.bin",
+    "bytes": 3,
+    "sha256": "87d7f1bf67b5b5ea4599acdd44ea171ad660190f9e50704152721a4249644027"
+  },
+  {
+    "path": "raw_responses\\FS_LESEN_previous_1850_2_F_HEX_CODE.bin",
+    "bytes": 3,
+    "sha256": "99993c1b164ccab1d5be0cf98c45ecaec0b450d553b16577550f2b35a668db60"
+  },
+  {
+    "path": "raw_responses\\FS_LESEN_previous_1850_3_F_HEX_CODE.bin",
+    "bytes": 3,
+    "sha256": "e3253ba65ea844e501411bb6704d7e9bd7be345ea9796f5d53864a066a9092df"
+  },
+  {
+    "path": "raw_responses\\FS_LESEN_previous_1850_4_F_HEX_CODE.bin",
+    "bytes": 3,
+    "sha256": "a136a970caae336199af85de9d272a53db2915db8a7498f0ed6f8acc403e6e49"
+  },
+  {
+    "path": "raw_responses\\FS_LESEN_previous_1850_5_F_HEX_CODE.bin",
+    "bytes": 3,
+    "sha256": "bb3ba26b0d58e6d717e25a9da3fc2747d1d075b33a52a777e1813988340509ca"
+  },
+  {
+    "path": "raw_responses\\KALIBRIERFAKTOR_VERBRAUCH_LESEN_1_ANTWORT.bin",
+    "bytes": 6,
+    "sha256": "d504ebf2d4caab0af6b5f4c32b33dc2cc4df144c53529a3036488bc798ee40d7"
+  },
+  {
+    "path": "raw_responses\\TACHO_ENDWERT_LESEN_1_SG_ANTWORT.bin",
+    "bytes": 6,
+    "sha256": "5f83258a86a6f443d91476200233d0b9dc26ee44f80dbeb41eeda924b4692577"
+  },
+  {
+    "path": "raw_responses\\ZCS_LESEN_1__TEL_ANTWORT.bin",
+    "bytes": 24,
+    "sha256": "51b7345202df0b3b9b22cc048d1eab41066bb7446faffefb3f81f76b20ead552"
+  },
+  {
+    "path": "traces\\api.trc",
+    "bytes": 106928,
+    "sha256": "b89629eb302c022104e7deaef17b33af6b9663e3736aa2074c70ac8f16659c58"
+  },
+  {
+    "path": "traces\\ifh.trc",
+    "bytes": 7167,
+    "sha256": "5fa5f9493503fb7b819897975e85d73fcb42017ad78ee0b389765586d87e9211"
+  }
+]

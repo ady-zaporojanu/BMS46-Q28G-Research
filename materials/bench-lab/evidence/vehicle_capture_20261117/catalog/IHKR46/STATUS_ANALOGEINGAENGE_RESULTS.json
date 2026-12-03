@@ -1,0 +1,323 @@
+{
+  "time": "2026-11-17T16:14:12.175613",
+  "ecu": "IHKR46",
+  "job": "_RESULTS",
+  "arguments": "STATUS_ANALOGEINGAENGE",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.14,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "ihkr46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "19"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "IHKR46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WT_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Waermetauscherfuehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_WT_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'Grad Celsius'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TVERDAMPFER_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Verdampfertemperaturfuehler"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_TVERDAMPFER_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'Grad Celsius'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DRUCKSENSOR_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Drucksensor"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_DRUCKSENSOR_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'bar'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LUFTVERTEILUNG_POTI_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Luftverteilungspoti"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LUFTVERTEILUNG_POTI_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'%'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_LUFTVERTEILUNG_POTI_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'', oben, vorne, unten"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SOLL_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Stellung des Temperatur-Potis"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_SOLL_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'Grad Celsius'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GEBLAESE_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Stellung des Geblaese-Potis"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GEBLAESE_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'%'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_GEBLAESE_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "aus, Stufe 1, Stufe 2, Stufe 3, Stufe 4"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME30_WERT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "real"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Klemme 30"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "STAT_KLEMME30_EINH"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "'Volt'"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "TELEGRAMM"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "TELEGRAMM2"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Antworttelegramm"
+      }
+    }
+  ]
+}

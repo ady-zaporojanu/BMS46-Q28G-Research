@@ -1,0 +1,687 @@
+{
+  "time": "2026-11-17T16:16:15.857182",
+  "ecu": "ZKE5",
+  "job": "STATUS_DIGITAL",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.344,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "zke5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "STATUS_DIGITAL"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ZKE5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "STAT_CS": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ES": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_IB": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_NG": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_OA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SW": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_VA": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_WB": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_WP": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ZS": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ZV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DIB": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_DVA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DWP": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_FZV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_HFK": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_HKK": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_HSK": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_MER": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MHK": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MVR": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MZS": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_RDC": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_RSK": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_SER": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFB": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFF": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SIB": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SRA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SW1": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SW2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SWA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TZV": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_VA2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_WI1": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_WI2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DMER": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DMVR": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DMZS": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DWAL": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ENPU": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ERBT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ERFT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ERHK": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FSIB": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_INRS": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KISI": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KL15": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KL58": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KL_R": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_MFBA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MFBZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MFFA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MFFZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_QFBZ": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_QFFZ": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_REA1": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_REA2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_REA3": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_REE1": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_REE2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_REE3": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFBA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFBH": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFBZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFFA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFFH": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFFZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TKBH": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TKBT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TKFH": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TKFT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_VRBT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_VRFT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_VRHK": {
+        "type": 2,
+        "value": "0"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "STAT_DERHK": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ENEKS": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_FB_ER": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FB_HK": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FB_NR": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_FB_VR": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FSAHK": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_INRS2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KB_KS": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MERHK": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MFBHA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MFBHZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MFFHA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MFFHZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_MVRFT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_QFBHZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_QFFHZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_RERHS": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFBH2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFBHA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFBHZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFFH2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFFHA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFFHZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_STDWA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TOEHK": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TOEHS": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_VERBT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_VERFT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ZV0FS": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_ZV1FS": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_CSMODE": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_CVM_FA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_CVM_FZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DMVRFT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DSTDWA": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_FB_BAT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FUINIT": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FZVKEY": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_FZVSIG": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KB_KOE": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KL30ZV": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_LOBAT1": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LOBAT2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LOBAT3": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_LOBAT4": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SEND_H": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SEND_L": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFBHA2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFBHZ2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFFHA2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFFHZ2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SIRENE": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SOFTON": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TASTE1": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TASTE2": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TASTE3": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_TOEHKI": {
+        "type": 2,
+        "value": "0"
+      },
+      "_TEL_ANTWORT": {
+        "type": 7,
+        "value": "001aa0000288f0000000b10000005c02030223020c0004000007"
+      },
+      "STAT_CVM_VKA": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_CVM_VKZ": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_DIAGMOD": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_ENANGR1": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_EWS_KEY": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KB_FSHD": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KB_VKER": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_KL30BTS": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KL30FHV": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_KL_R_HW": {
+        "type": 2,
+        "value": "1"
+      },
+      "STAT_SW_TEXT": {
+        "type": 6,
+        "value": "AUS"
+      },
+      "STAT_EWS_FREE": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFB_TEXT": {
+        "type": 6,
+        "value": "AUS"
+      },
+      "STAT_SFF_TEXT": {
+        "type": 6,
+        "value": "AUS"
+      },
+      "STAT_FB_SEND_H": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_FB_SEND_L": {
+        "type": 2,
+        "value": "0"
+      },
+      "STAT_SFBH_TEXT": {
+        "type": 6,
+        "value": "AUS"
+      },
+      "STAT_SFFH_TEXT": {
+        "type": 6,
+        "value": "AUS"
+      },
+      "STAT_SFBH2_TEXT": {
+        "type": 6,
+        "value": "AUS"
+      },
+      "STAT_SFFH2_TEXT": {
+        "type": 6,
+        "value": "AUS"
+      },
+      "STAT_VERBT_TEXT": {
+        "type": 6,
+        "value": "RUHE"
+      },
+      "STAT_VERFT_TEXT": {
+        "type": 6,
+        "value": "RUHE"
+      }
+    }
+  ]
+}

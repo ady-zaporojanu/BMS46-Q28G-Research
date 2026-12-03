@@ -1,0 +1,32 @@
+PROIECT GHIDRA CURENT — Q28G — 19.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_sap_system_test_20261119/project/Q28G_SAP_System_Test.gpr
+Păstrează alături directorul Q28G_SAP_System_Test.rep.
+Program intern: Q28G_SAP_actuation_chain_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_SAP_system_test_annotated.gzf
+SHA-256 arhivă: b1692538b210466765d02b488b3981bee19986ed8b2d609cb4f949df9f7f7ae5
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-system-test-chain.md
+Situația SAP: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-coverage-and-open-items.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-system-test-project-verification.json
+
+Etapă: cererile pornire/oprire/citire ale testului de sistem SAP, cu funcțiile reale.
+75.584 verificări native/model PASS; un control suplimentar fără confirmare.
+254 din257 instrucțiuni în cele opt corpuri selectate atinse; trei instrucțiuni
+excluse deoarece85D4.bit4 este setat în ROM-ul canonic.
+Nouă note noi; trei dispatchere redenumite cu aliasurile anterioare păstrate.
+758 funcții,45.168 instrucțiuni și4.727 comentarii anterioare păstrate.
+Export și reimport separat verificate.
+Validare repository:433 fișiere sursă /377 materiale PASS; git diff --check PASS.
+ROM nemodificat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Rezultate: pornirea resetează monitorul și inițializează starea oprită înainte
+de a seta cererile8929/892A. Vechiul rezultat88B1 nu este șters la pornire.
+Oprirea șterge cererile și setează starea5/rezultat0 fără apel direct de ieșire.
+Citirea stărilor6/7 returnează rezultatul și apoi îl consumă; a doua citire dă5/0.
+
+Limite: fără evoluția controllerului, transport serial, microcod TPU sau hardware.
+Confirmarea cererii este modelată explicit la185C4; portulFE60EF este memorie pasivă.
+Fără acces ECU, modificare firmware, SAP OFF sau publicare în acest pas.
+Următorul pas SAP: controllerul preia cererile și produce starea/rezultatul final;
+integrare cu senzori și temporizări controlate, păstrând limitele hardware explicite.

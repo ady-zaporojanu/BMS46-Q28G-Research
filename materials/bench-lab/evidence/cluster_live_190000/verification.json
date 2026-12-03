@@ -1,0 +1,155 @@
+{
+  "checks": [
+    {
+      "job": "IDENT",
+      "state": 1,
+      "error": "0: ",
+      "job_status": [
+        "OKAY"
+      ],
+      "frames": []
+    },
+    {
+      "job": "STATUS_ANALOG_LESEN",
+      "state": 1,
+      "error": "0: ",
+      "job_status": [
+        "OKAY"
+      ],
+      "frames": [
+        {
+          "field": "ANTWORT",
+          "length": 14,
+          "declared_length": 14,
+          "xor": 0
+        }
+      ]
+    },
+    {
+      "job": "STATUS_AUSSENTEMP_LESEN",
+      "state": 1,
+      "error": "0: ",
+      "job_status": [
+        "OKAY"
+      ],
+      "frames": [
+        {
+          "field": "ANTWORT",
+          "length": 5,
+          "declared_length": 5,
+          "xor": 0
+        }
+      ]
+    },
+    {
+      "job": "STATUS_CAN_EINSPRITZMENGE_LESEN",
+      "state": 1,
+      "error": "0: ",
+      "job_status": [
+        "OKAY"
+      ],
+      "frames": [
+        {
+          "field": "ANTWORT",
+          "length": 6,
+          "declared_length": 6,
+          "xor": 0
+        }
+      ]
+    },
+    {
+      "job": "STATUS_CAN_GETRIEBEINFO_LESEN",
+      "state": 1,
+      "error": "0: ",
+      "job_status": [
+        "OKAY"
+      ],
+      "frames": [
+        {
+          "field": "ANTWORT",
+          "length": 10,
+          "declared_length": 10,
+          "xor": 0
+        }
+      ]
+    },
+    {
+      "job": "STATUS_CAN_KUEHLMITTELTEMP_LESEN",
+      "state": 1,
+      "error": "0: ",
+      "job_status": [
+        "OKAY"
+      ],
+      "frames": [
+        {
+          "field": "ANTWORT",
+          "length": 5,
+          "declared_length": 5,
+          "xor": 0
+        }
+      ]
+    },
+    {
+      "job": "STATUS_CAN_MOTORDREHZAHL_LESEN",
+      "state": 1,
+      "error": "0: ",
+      "job_status": [
+        "OKAY"
+      ],
+      "frames": [
+        {
+          "field": "ANTWORT",
+          "length": 6,
+          "declared_length": 6,
+          "xor": 0
+        }
+      ]
+    },
+    {
+      "job": "STATUS_CAN_SIGNALE_LESEN",
+      "state": 3,
+      "error": "13: IFH-0003: DATATRANSMISSION TO INTERFACE DISTURBED",
+      "job_status": [],
+      "frames": []
+    },
+    {
+      "job": "STATUS_IO_LESEN",
+      "state": 1,
+      "error": "0: ",
+      "job_status": [
+        "OKAY"
+      ],
+      "frames": [
+        {
+          "field": "ANTWORT",
+          "length": 11,
+          "declared_length": 11,
+          "xor": 0
+        }
+      ]
+    },
+    {
+      "job": "STATUS_TANKINHALT_LESEN",
+      "state": 1,
+      "error": "0: ",
+      "job_status": [
+        "OKAY"
+      ],
+      "frames": [
+        {
+          "field": "ANTWORT",
+          "length": 27,
+          "declared_length": 27,
+          "xor": 0
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Single diagnostic snapshot, not a continuous stream.",
+    "CAN-derived values are unvalidated on this bench; rpm 5717, coolant -46 C, third gear do not establish valid live CAN reception.",
+    "5V field is raw ADC=121, not a voltage measurement.",
+    "IFH-0003 stopped remaining reads; oil sensor jobs and session-end job were not reached.",
+    "No actuator commands, coding, fault erasure, or reset jobs were sent."
+  ]
+}

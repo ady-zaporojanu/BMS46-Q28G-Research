@@ -1,0 +1,4 @@
+2026-12-03T01:43:04.8578449+02:00 USER EWS PATCH + FAST FULL started: screenshot shows Flashing full, Patch EWS checked, Fast write checked, Time 00:11. No assistant input.
+2026-12-03T01:44:39.5420087+02:00 USER EWS PATCH + FAST FULL COMPLETE: Flash complete / Status Normal operation / Time 01:39. Patch EWS and Fast write checked. No independent readback.
+2026-12-03T01:45:42.8922978+02:00 USER EWS PATCH NORMAL FULL started: Flashing full / Time 00:24; Patch EWS checked, Fast write unchecked. No assistant input. Power cycle not independently observed.
+2026-12-03T01:51:45.5609809+02:00 USER EWS PATCH NORMAL FULL COMPLETE: Flash complete / Status Normal operation / Time 06:28. Patch EWS checked, Fast write unchecked. No independent post-write readback.

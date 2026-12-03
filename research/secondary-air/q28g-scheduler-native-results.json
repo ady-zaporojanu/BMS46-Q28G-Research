@@ -1,0 +1,341 @@
+{
+  "canonical_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "ticks": 1000,
+  "dispatch_counts": {
+    "000108C2": 50,
+    "00010B60": 20,
+    "0001096E": 10,
+    "00010AEA": 1
+  },
+  "events": [
+    {
+      "tick": 20,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 40,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 49,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 60,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 80,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 98,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 98,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 100,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 120,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 140,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 147,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 160,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 180,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 196,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 196,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 200,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 220,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 240,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 245,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 260,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 280,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 294,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 294,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 300,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 320,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 340,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 343,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 360,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 380,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 392,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 392,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 400,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 420,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 440,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 441,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 460,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 480,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 490,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 490,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 500,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 520,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 539,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 540,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 560,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 580,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 588,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 588,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 600,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 620,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 637,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 640,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 660,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 680,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 686,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 686,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 700,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 720,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 735,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 740,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 760,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 780,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 784,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 784,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 800,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 820,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 833,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 840,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 860,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 880,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 882,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 882,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 900,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 920,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 931,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 940,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 960,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 977,
+      "callback": "00010AEA"
+    },
+    {
+      "tick": 980,
+      "callback": "000108C2"
+    },
+    {
+      "tick": 980,
+      "callback": "0001096E"
+    },
+    {
+      "tick": 980,
+      "callback": "00010B60"
+    },
+    {
+      "tick": 1000,
+      "callback": "000108C2"
+    }
+  ],
+  "limits": [
+    "117CC,11300,1138C execute original instructions; 107B0 hardware housekeeping and callback bodies are substituted.",
+    "Timer interrupt exception entry/RTE is not emulated. Timing is measured in calls to the periodic service, not milliseconds.",
+    "Four real descriptors are seeded; tests do not establish behavior with every other scheduled engine job or IRQ interleaving."
+  ]
+}

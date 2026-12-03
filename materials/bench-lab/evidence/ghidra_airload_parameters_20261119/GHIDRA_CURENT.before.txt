@@ -1,0 +1,40 @@
+Ultima continuare Ghidra - 19.11.2026 - acumulare debit si calcul sarcina
+
+Proiect cumulativ:
+D:\BMW Lab\evidence\ghidra_airload_20261119\project\Q28G_Airload.gpr
+Program: Q28G_coolant_signals_annotated (nume mostenit; include noua analiza).
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+
+Arhiva pentru import:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\materials\ghidra\Q28G_airload_annotated.gzf
+SHA256: e342df5dd2e78eedc7de46c7bc7a0eb6ed0b1df0bd4db1b4c76b60453237f47c
+
+Raport:
+D:\BMW Lab\github\BMS46-Q28G-Research-upload\research\mixture\airload-producer.md
+Dovezi in research/mixture:
+airload-evidence.json
+native-airload.json
+project-airload-verification.json
+airload-instruction-coverage.json
+airload-materials-inventory.json
+
+1CECC Airflow_AccumulateSensorSample: tabel cu semn, suma/numar si esantion amanat.
+1CFE8 AirLoad_UpdateMeasuredAndSubstitute: corectie, filtrare, limite si inlocuire.
+FF837C: sarcina raportata3 mg/AS/Zylinder per unitate; nu AFR/cantitate injectata.
+FF8372: debit raportat0.2 kg/h per word; poate fi reconstruit pe ramura alternativa.
+FF8374: limitare la255 pe calea obisnuita, trunchiere pe calea alternativa.
+Exemplu verificat: debit word4700 devine byte38 pe calea alternativa.
+Filtru17FB2 si lookup1557E executate real.
+145975 cazuri PASS plus3 verificari distincte de impartire la zero in stari sintetice invalide.
+Acumulator40/40, calcul sarcina258/260, filtru34/36 instructiuni atinse.
+Patru instructiuni excluse prin limite aritmetice, documentate.
+758 functii,45168 instructiuni si4659 comentarii anterioare pastrate.
+20 note noi,2 redenumiri cu aliasuri vechi pastrate.
+Arhiva verificata prin reimport; ROM neschimbat; fara acces ECU.
+Inventarul repository-ului:282 fisiere sursa si362 materiale verificate.
+
+Limite:254CE diagnostic substituit; senzorFFF3CA furnizat ca RAM.
+Fara simulare hardware/periferice CPU32 sau intreruperi asincrone.
+Nu reprezinta validare pentru scrierea unui BIN pe masina.
+Urmeaza: sursele castigurilor, coeficientilor filtrului si valorilor de inlocuire
+FF838C..FF8396; semnalulFF848E; calibrarea electrica si timpul real de esantionare.

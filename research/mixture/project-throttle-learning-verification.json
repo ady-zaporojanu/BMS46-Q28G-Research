@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4671,
+  "new_notes": 16,
+  "renamed_functions": [
+    {
+      "address": "00018172",
+      "old": "get_TPS",
+      "new": "Throttle_CheckSignalsAndLearnReference",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "00018156",
+      "old": "calculate_required_Throttle_Angle",
+      "new": "Throttle_RefreshStateThresholds",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001813a",
+      "old": "init_Throttle",
+      "new": "Throttle_InitializeThresholdsAndState",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "7776a9bda7cb19f49577a863bdf6c198a2a77b8d480b9d5d54a55193c36019bb",
+  "fresh_import_verified": true,
+  "native_cases": 216484,
+  "firmware_modified": false,
+  "ecu_access": false
+}

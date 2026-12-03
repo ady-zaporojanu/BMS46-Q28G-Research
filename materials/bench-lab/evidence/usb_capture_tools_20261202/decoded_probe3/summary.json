@@ -1,0 +1,22 @@
+{
+  "pcap_sha256": "ad71dc1789d1875bf32fc3c22b1c43cdbb7175e258b7da91280c09f8de0db615",
+  "partial_sha256": "cf291dd1b497fdc55fbe165327680d34d75debf86134242e7d98b354c504885f",
+  "bytes": 32768,
+  "selection": {
+    "bus": 2,
+    "device": 2,
+    "in_endpoint": 129,
+    "out_endpoint": 2,
+    "usb_packet_size": 64
+  },
+  "endpoint_sizes": {
+    "129": 64,
+    "2": 64
+  },
+  "commands": 604,
+  "polls": 256,
+  "usb_errors": [],
+  "matches_reference": true,
+  "reference": "D:\\BMW Lab\\evidence\\quickflash107_live_write_20261202\\POST_USB_PROBE_READ\\WBA00000000000001_BMS46_1430940_partial.bin",
+  "limitation": "Validates this read capture only; not a successful write capture or a validated writer."
+}

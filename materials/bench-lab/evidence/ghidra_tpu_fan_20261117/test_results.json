@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "native_initializer_cases": 64,
+  "native_output_cases": 2048,
+  "native_countdown_cases": 768,
+  "native_instructions_in_evidence": 369,
+  "total_cases": 2880,
+  "rom_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "emulator": "Unicorn 2.1.4 M68020 common instruction subset",
+  "synthetic_service_completion": false,
+  "limits": [
+    "MMIO represented as memory; TPU engine not executed.",
+    "HSR2 remains pending in the emulator when priority becomes 3; real hardware can consume it asynchronously.",
+    "Tests establish CPU writes, branch choices and scoped memory preservation, not PWM or physical frequency.",
+    "M68020 execution is not comprehensive CPU32 conformance.",
+    "No serial, ECU or network access by this script."
+  ]
+}

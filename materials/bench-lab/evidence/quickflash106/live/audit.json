@@ -1,0 +1,47 @@
+{
+  "audit": "PASS",
+  "source": "real QuickFlash 1.06, FTDI DEMO0001, BMS46 bench",
+  "requests": 356,
+  "rx_frames": 712,
+  "all_frames_xor_valid": true,
+  "command_counts": {
+    "00": 3,
+    "0D": 2,
+    "06": 344,
+    "A2": 1,
+    "90": 2,
+    "07": 4
+  },
+  "partial_blocks": 342,
+  "partial_bytes": 32768,
+  "partial_block_retries": 0,
+  "saved_equals_received": true,
+  "saved_equals_previous_quickflash_partial": true,
+  "crc16_arc": "E868",
+  "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+  "memory_receive_pattern": "FT_Read(9) echo, FT_Read(2) header, FT_Read(98/34) remainder",
+  "read_timeout_ms": 3000,
+  "write_timeout_ms": 3000,
+  "initial_receive_threads": [
+    "1584",
+    "17536"
+  ],
+  "memory_receive_threads": [
+    "1584"
+  ],
+  "post_save": {
+    "observed_until_utc": "2026-11-14T23:16:37.656890+00:00",
+    "saved_bin_mtime_utc": "2026-11-14T23:14:16.057844+00:00",
+    "last_logged_line": "2026-11-14T23:13:36.615Z qpc=2582461809681 tid=1584 RX A0 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 00 00 FF FA E8 68 00 55 FF AA 13",
+    "no_tx_after_save": true,
+    "saved_bytes": 32768,
+    "sha256": "9ef1d60dca43a1d66f52cddb70e3027442255693621373585fcd465bb79a270a",
+    "ui_observation": "after_save.txt"
+  },
+  "limits": [
+    "No flash/erase commands sent.",
+    "Normal diagnostic authentication changes volatile session state.",
+    "Observed timing includes logging overhead.",
+    "A successful single QuickFlash read does not identify the cause of earlier reader failures."
+  ]
+}

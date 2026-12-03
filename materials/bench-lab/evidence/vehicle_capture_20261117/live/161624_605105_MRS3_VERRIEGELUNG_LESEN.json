@@ -1,0 +1,75 @@
+{
+  "time": "2026-11-17T16:16:24.605105",
+  "ecu": "MRS3",
+  "job": "VERRIEGELUNG_LESEN",
+  "arguments": "",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.14,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "mrs3"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "VERRIEGELUNG_LESEN"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "MRS3"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "BYTE1": {
+        "type": 2,
+        "value": "0"
+      },
+      "BYTE2": {
+        "type": 2,
+        "value": "0"
+      },
+      "BYTE3": {
+        "type": 2,
+        "value": "0"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      }
+    }
+  ]
+}

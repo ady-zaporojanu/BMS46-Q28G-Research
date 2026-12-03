@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4695,
+  "new_notes": 12,
+  "renamed_functions": [
+    {
+      "address": "0001c346",
+      "old": "PROVISIONAL_CAL_CONSUMER_01C346",
+      "new": "Output_ApplyCorrectionsAndSubmitChannels",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "e4c83a05a8e0fcab91c4edf4ce87e5dde70a91ca6580c8f2281623dd72f89a25",
+  "fresh_import_verified": true,
+  "native_cases": 76239,
+  "firmware_modified": false,
+  "ecu_access": false
+}

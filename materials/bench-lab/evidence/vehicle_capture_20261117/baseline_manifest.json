@@ -1,0 +1,62 @@
+[
+  {
+    "source": "C:\\NCSEXPER\\WORK\\ABLAUF.TRC",
+    "copy": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\baseline\\WORK\\ABLAUF.TRC",
+    "mtime": "2026-11-17T15:37:53.042749",
+    "sha256": "68415957eed88fcf6850dd08a01522c74aebf824ff1d7208f5f001f22a6e27af"
+  },
+  {
+    "source": "C:\\NCSEXPER\\WORK\\ASW.TRC",
+    "copy": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\baseline\\WORK\\ASW.TRC",
+    "mtime": "2026-11-17T15:37:53.231750",
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "source": "C:\\NCSEXPER\\WORK\\ASW1.TRC",
+    "copy": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\baseline\\WORK\\ASW1.TRC",
+    "mtime": "2026-11-17T15:26:17.092832",
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "source": "C:\\NCSEXPER\\WORK\\ASW2.TRC",
+    "copy": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\baseline\\WORK\\ASW2.TRC",
+    "mtime": "2026-11-17T15:37:53.269750",
+    "sha256": "1bf33fb4af2213121f6bdf21bb87d4ce70bf389f843df7709908687c63447150"
+  },
+  {
+    "source": "C:\\NCSEXPER\\WORK\\FSW_PSW.MAN",
+    "copy": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\baseline\\WORK\\FSW_PSW.MAN",
+    "mtime": "2026-11-17T15:34:28.142109",
+    "sha256": "1ef40a8f1c348504161f29bf4b31e14dfb70937314fa127935674f71d7308227"
+  },
+  {
+    "source": "C:\\NCSEXPER\\WORK\\FSW_PSW.TRC",
+    "copy": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\baseline\\WORK\\FSW_PSW.TRC",
+    "mtime": "2026-11-17T15:37:53.563749",
+    "sha256": "1ef40a8f1c348504161f29bf4b31e14dfb70937314fa127935674f71d7308227"
+  },
+  {
+    "source": "C:\\NCSEXPER\\WORK\\NETTODAT.TRC",
+    "copy": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\baseline\\WORK\\NETTODAT.TRC",
+    "mtime": "2026-11-17T15:37:53.560749",
+    "sha256": "39aa8d8279131b2147ac4a1892a76d84e854ec060f2968a95d5bb8d9549deab2"
+  },
+  {
+    "source": "C:\\NCSEXPER\\WORK\\SYSDATEN.TRC",
+    "copy": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\baseline\\WORK\\SYSDATEN.TRC",
+    "mtime": "2026-11-17T15:24:40.653601",
+    "sha256": "8cb390436fbad094efe7412fae20d862065ff584523fe3b163a3b8d481c9ac47"
+  },
+  {
+    "source": "D:\\BMW Lab\\evidence\\gm5_0000002_20261117_152755\\FSW_PSW_original.TRC",
+    "copy": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\baseline\\gm5_0000002_20261117_152755\\FSW_PSW_original.TRC",
+    "mtime": "2026-11-17T15:27:26.878657",
+    "sha256": "574094e235d47e23f43ddc26f2f6032ab237c592213e1ba85b79595858eb601a"
+  },
+  {
+    "source": "D:\\BMW Lab\\evidence\\gm5_0000002_20261117_152755\\FSW_PSW_readback_153816.TRC",
+    "copy": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\baseline\\gm5_0000002_20261117_152755\\FSW_PSW_readback_153816.TRC",
+    "mtime": "2026-11-17T15:37:53.563749",
+    "sha256": "1ef40a8f1c348504161f29bf4b31e14dfb70937314fa127935674f71d7308227"
+  }
+]

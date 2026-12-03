@@ -1,0 +1,45 @@
+{
+  "native_result": "q28g-actuation-chain-native.json",
+  "native_result_sha256": "6cb5962d206d279c2c760fb67a3e2533021fb1025922a872e35fc188a1144fee",
+  "coverage": [
+    {
+      "function": "00025106",
+      "instructions": 60,
+      "executed": 60,
+      "missing": []
+    },
+    {
+      "function": "0002C29E",
+      "instructions": 44,
+      "executed": 41,
+      "missing": [
+        "0002c32e",
+        "0002c330",
+        "0002c334"
+      ]
+    },
+    {
+      "function": "0002C21A",
+      "instructions": 37,
+      "executed": 34,
+      "missing": [
+        "0002c296",
+        "0002c298",
+        "0002c29c"
+      ]
+    },
+    {
+      "function": "000190B6",
+      "instructions": 24,
+      "executed": 24,
+      "missing": []
+    },
+    {
+      "function": "00018C22",
+      "instructions": 23,
+      "executed": 23,
+      "missing": []
+    }
+  ],
+  "scope": "Native dispatcher, SAP callbacks and real output helpers; six canonical-gate exclusions. Internal request chain only, explicit TPU acknowledgement model and passive valve output port."
+}

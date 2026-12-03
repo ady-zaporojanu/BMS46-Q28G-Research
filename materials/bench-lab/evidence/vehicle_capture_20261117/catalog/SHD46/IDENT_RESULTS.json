@@ -1,0 +1,233 @@
+{
+  "time": "2026-11-17T16:14:14.399128",
+  "ecu": "SHD46",
+  "job": "_RESULTS",
+  "arguments": "IDENT",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.094,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "1",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "shd46"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "12"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "_RESULTS"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "SHD46"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "JOB_STATUS"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "OKAY, wenn fehlerfrei"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "table JobResult STATUS_TEXT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ID_BMW_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "BMW-Teilenummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ID_HW_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "BMW-Hardwarenummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ID_COD_INDEX"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Codier-Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ID_DIAG_INDEX"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Diagnose-Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ID_BUS_INDEX"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Bus-Index"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ID_DATUM_KW"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Herstelldatum KW"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ID_DATUM_JAHR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Herstelldatum Jahr"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ID_LIEF_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Lieferanten-Nummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ID_LIEF_TEXT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "string"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Lieferanten-Text"
+      },
+      "RESULTCOMMENT1": {
+        "type": 6,
+        "value": "table Lieferanten LIEF_TEXT"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "ID_SW_NR"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "int"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Softwarenummer"
+      }
+    },
+    {
+      "RESULT": {
+        "type": 6,
+        "value": "_TEL_ANTWORT"
+      },
+      "RESULTTYPE": {
+        "type": 6,
+        "value": "binary"
+      },
+      "RESULTCOMMENT0": {
+        "type": 6,
+        "value": "Hex-Antwort von SG"
+      }
+    }
+  ]
+}

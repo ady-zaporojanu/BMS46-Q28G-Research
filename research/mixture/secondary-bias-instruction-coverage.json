@@ -1,0 +1,13 @@
+{
+  "native_result": "native-secondary-bias-gate.json",
+  "native_result_sha256": "53e3c3f4136b28c8133e2b38adeb9768b9d74f9ed6e44f3336c2da670585d852",
+  "coverage": [
+    {
+      "function": "0002B2AE",
+      "instructions": 117,
+      "executed": 117,
+      "missing": []
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

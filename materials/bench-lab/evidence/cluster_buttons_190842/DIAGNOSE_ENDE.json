@@ -1,0 +1,20 @@
+{
+  "time": "2026-11-17T19:08:44.127415",
+  "ecu": "KOMBI46",
+  "job": "DIAGNOSE_ENDE",
+  "arguments": "",
+  "state": 3,
+  "error": "16: IFH-0006: COMMAND NOT ACCEPTED",
+  "duration_s": 0.015,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\cluster_buttons_190842\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {}
+  ]
+}

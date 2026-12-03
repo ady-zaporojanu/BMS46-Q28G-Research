@@ -1,0 +1,21 @@
+{
+  "mode": "info",
+  "port": "COM7",
+  "bluetooth_mac": "1CA135698DC5",
+  "physical_baud_measured": false,
+  "ds2_tested": false,
+  "success": true,
+  "samples": [],
+  "before": {
+    "ATI": "ELM327 v1.5",
+    "AT@1": "OBDII to RS232 Interpreter",
+    "AT@2": "?",
+    "ATDP": "ISO 9141-2",
+    "ATDPN": "3",
+    "ATRV": "12.8V",
+    "ATIGN": "ON",
+    "ATPPS": "00:FF F  01:FF F  02:FF F  03:32 F\n04:01 F  05:FF F  06:F1 F  07:09 F\n08:FF F  09:00 F  0A:0A F  0B:FF F\n0C:68 F  0D:0D F  0E:FF F  0F:FF F\n10:0D F  11:00 F  12:FF F  13:32 F\n14:FF F  15:FF F  16:FF F  17:92 F\n18:00 F  19:FF F  1A:FF F  1B:FF F\n1C:FF F  1D:FF F  1E:FF F  1F:FF F\n20:FF F  21:FF F  22:FF F  23:FF F\n24:00 F  25:00 F  26:00 F  27:FF F\n28:FF F  29:FF F  2A:FF F  2B:02 F\n2C:E0 F  2D:04 F  2E:80 F  2F:0A F"
+  },
+  "port_closed": true,
+  "session_synchronized": true
+}

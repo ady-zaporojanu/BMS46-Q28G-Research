@@ -1,0 +1,231 @@
+{
+  "time": "2026-11-17T16:16:15.119947",
+  "ecu": "ZKE5",
+  "job": "COD_LESEN",
+  "arguments": "0",
+  "state": 1,
+  "error": "0: ",
+  "duration_s": 0.281,
+  "config": {
+    "Interface": "STD:OBD",
+    "Simulation": "0",
+    "EcuPath": "C:\\EDIABAS\\ECU",
+    "TracePath": "D:\\BMW Lab\\evidence\\vehicle_capture_20261117\\traces",
+    "ApiTrace": "7",
+    "IfhTrace": "3"
+  },
+  "sets": [
+    {
+      "OBJECT": {
+        "type": 6,
+        "value": "zke5"
+      },
+      "SAETZE": {
+        "type": 3,
+        "value": "1"
+      },
+      "JOBNAME": {
+        "type": 6,
+        "value": "COD_LESEN"
+      },
+      "VARIANTE": {
+        "type": 6,
+        "value": "ZKE5"
+      },
+      "JOBSTATUS": {
+        "type": 6,
+        "value": ""
+      },
+      "UBATTCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "UBATTHISTORY": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONCURRENT": {
+        "type": 2,
+        "value": "-1"
+      },
+      "IGNITIONHISTORY": {
+        "type": 2,
+        "value": "-1"
+      }
+    },
+    {
+      "COD_DATEN": {
+        "type": 7,
+        "value": "8010467f83801001001200170f000069ebaa00"
+      },
+      "COD_MIT_FB": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_MIT_IR": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_NG": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_SEL_ER": {
+        "type": 2,
+        "value": "0"
+      },
+      "JOB_STATUS": {
+        "type": 6,
+        "value": "OKAY"
+      },
+      "COD_MIT_AIC": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_DWA": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_MIT_SRA": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_TIPA_BT": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_TIPA_FT": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_TIPA_HI": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_TIPA_ZS": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_TIPZ_BT": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_TIPZ_FT": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_TIPZ_HI": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_TIPZ_ZS": {
+        "type": 2,
+        "value": "0"
+      },
+      "_TEL_ANTWORT": {
+        "type": 7,
+        "value": "0018a08010467f83801001001200170f000069ebaa00aa8b"
+      },
+      "COD_MIT_AUST": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_FH_H": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_FH_V": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_MIT_FIS1": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_FIS2": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_AUT_VR2MIN": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_AUT_VR4KMH": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_EKS_HI": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_EKS_VO": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_MIT_HEULTON": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_OHNE_SWPOTI": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_DAUERTON": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_OHNE_RSCHALT": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_FH_TUER_VO": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_OHNE_FH_NACH_KLR": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_OHNE_FH_TUER_AUF": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_SCHARF_NUR_FB": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_KOMFORTOEFFNEN": {
+        "type": 2,
+        "value": "1"
+      },
+      "DATENSICHERUNG_BLOCK_0": {
+        "type": 6,
+        "value": "korrekt codiert"
+      },
+      "COD_MIT_KOMFORTSCHLIESSEN": {
+        "type": 2,
+        "value": "1"
+      },
+      "COD_OHNE_IB_KLR_AUS_NACH_KL58": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_OPTISCHER_ALARM_FERNLICHT": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_OPTISCHER_ALARM_WARNBLINKER": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_MIT_OPTISCHER_ALARM_ABBLENDLICHT": {
+        "type": 2,
+        "value": "0"
+      },
+      "COD_OHNE_IB_ENTRIEGELN_UEBER_SCHLOSS": {
+        "type": 2,
+        "value": "0"
+      }
+    }
+  ]
+}

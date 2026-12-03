@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+  "functions_preserved": 758,
+  "instructions_preserved": 45168,
+  "previous_comments_preserved": 4664,
+  "new_notes": 16,
+  "renamed_functions": [
+    {
+      "address": "0001d388",
+      "old": "PROVISIONAL_CAL_CONSUMER_01D388",
+      "new": "AirLoad_RefreshCalibrationParameters",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001d3e8",
+      "old": "handler_HFM2",
+      "new": "Airflow_CheckStoppedSensorPlausibility",
+      "old_alias_preserved": true
+    },
+    {
+      "address": "0001cf5c",
+      "old": "handle_Lambda2",
+      "new": "AirLoad_UpdateMappedEstimate",
+      "old_alias_preserved": true
+    }
+  ],
+  "gzf_sha256": "158bb1b79099bf149708ad210ff15c65c670f293ebf1cd542d44b134fb5e57d4",
+  "fresh_import_verified": true,
+  "native_cases": 335233,
+  "firmware_modified": false,
+  "ecu_access": false
+}

@@ -1,0 +1,42 @@
+{
+  "live_records": 79,
+  "successful_records": 77,
+  "negative_or_unconfirmed": [
+    {
+      "source": "live/161555_352930_d_motor_IDENT.json",
+      "ecu": "d_motor",
+      "job": "IDENT",
+      "arguments": "",
+      "state": 3,
+      "error": "19: IFH-0009: NO RESPONSE FROM CONTROLUNIT",
+      "job_statuses": []
+    },
+    {
+      "source": "live/161615_281006_ZKE5_COD_LESEN.json",
+      "ecu": "ZKE5",
+      "job": "COD_LESEN",
+      "arguments": "1",
+      "state": 1,
+      "error": "0: ",
+      "job_statuses": [
+        "ERROR_ECU_PARAMETER"
+      ]
+    }
+  ],
+  "excluded_result_field_count": 24,
+  "diagnostic_modules": 10,
+  "native_coding_modules": 8,
+  "coding_functions": 531,
+  "gm5_matches_collection_baseline": true,
+  "persistent_ediabas_config": [
+    {
+      "source": "C:\\EDIABAS\\Bin\\EDIABAS.INI",
+      "unchanged": true
+    },
+    {
+      "source": "C:\\EDIABAS\\Bin\\obd.ini",
+      "unchanged": true
+    }
+  ],
+  "missing_reference_files": []
+}

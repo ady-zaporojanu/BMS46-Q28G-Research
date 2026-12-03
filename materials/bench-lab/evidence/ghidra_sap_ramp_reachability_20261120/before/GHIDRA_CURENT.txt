@@ -1,0 +1,30 @@
+PROIECT GHIDRA CURENT — Q28G — 20.11.2026
+
+Proiect: D:/BMW Lab/evidence/ghidra_sap_input_links_20261120/project/Q28G_SAP_Input_Links.gpr
+Păstrează alături directorul Q28G_SAP_Input_Links.rep.
+Program intern: Q28G_SAP_controller_sessions_annotated
+Limbaj: 68000:BE:32:CPU32_STATUS_V2
+Arhivă: D:/BMW Lab/github/BMS46-Q28G-Research-upload/materials/ghidra/Q28G_SAP_input_links_annotated.gzf
+SHA-256 arhivă: 7d75983f672b2cc5ebb2f130089bfe84af0d34a2cc58f5583da82a8124b8bc73
+Raport: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-input-links.md
+Verificare: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-input-links-project-verification.json
+Situația SAP: D:/BMW Lab/github/BMS46-Q28G-Research-upload/research/secondary-air/q28g-coverage-and-open-items.md
+
+31.256 de cazuri producător–consumator PASS; fără apeluri înlocuite.
+Nouă comentarii noi; toate cele 758 funcții, 45.168 instrucțiuni și 4.732
+comentarii precedente păstrate. Export și reimport separat verificate.
+Validare repository: 451 fișiere sursă / 379 materiale PASS; git diff --check PASS.
+ROM neschimbat: d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d
+
+Confirmări:
+- Intrarea SAP de tensiune este maximul filtrat al două canale; 169 acceptat, 170 blocat în modul normal.
+- Monitorul folosește temperaturi de control filtrate, distincte de valorile nefiltrate din diagnoză.
+- Semnalul lambda este filtrat înaintea acceptării și calificării eșantioanelor SAP.
+- Rotunjirea turației produce limite diferite de simpla etichetare a binurilor cu 40 rpm.
+- Unitățile sarcinii/debitului sunt reconciliate cu dovezile anterioare, cu limitele căilor alternative păstrate.
+
+Limite: intrări sintetice și secvențe selectate; fără execuția întregului scheduler.
+Căile noi pentru temperatură evită diagnoza/substituția; lambda rulează fără permisiunea buclei active.
+Confirmarea TPU este modelată la185C4; portulFE60EF este memorie pasivă.
+Fără măsurători fizice, acces ECU, modificare firmware sau publicare.
+Urmează integrarea schedulerului și contoarelor, respectiv verificarea accesibilității ramurii de plafonare a rampei SAP.

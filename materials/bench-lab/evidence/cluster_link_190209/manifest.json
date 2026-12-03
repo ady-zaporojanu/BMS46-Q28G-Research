@@ -1,0 +1,30 @@
+[
+  {
+    "path": "console.txt",
+    "sha256": "9676c6f7ddb3ceba370ab58988c1de7b63e4567e99ddc8a24025007047382177"
+  },
+  {
+    "path": "diagnosis.json",
+    "sha256": "ecb5ba98bd7a11a13b7a35cd8a1120249db623caa7179b77bffb98e15ddb587e"
+  },
+  {
+    "path": "IDENT_0.json",
+    "sha256": "44d001bcb61334c20e3926478403048f2c3039e3f9d83df500ae5ab60f9879b6"
+  },
+  {
+    "path": "IDENT_1.json",
+    "sha256": "f7f452377b6639bb27bd3aaf37a1096004e383ab247ddc340f6afaf91a0e399f"
+  },
+  {
+    "path": "probe.py",
+    "sha256": "89d20391493bd65794a3646f413b97e8bf58a7ca607ec227e0b756021c253ca0"
+  },
+  {
+    "path": "traces\\api.trc",
+    "sha256": "234a8ba8646b8ce767f22144d94196a09af87a3cb691b08536a593e12d2256a4"
+  },
+  {
+    "path": "traces\\ifh.trc",
+    "sha256": "889ff322ed9374d28ccbb12f1739cf27a453fd27fdffbbd628016b446761221c"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "source_files": 460,
+  "material_files": 380,
+  "project": "D:\\BMW Lab\\evidence\\ghidra_sap_ramp_reachability_20261120\\project\\Q28G_SAP_Ramp_Reachability.gpr",
+  "verification": {
+    "status": "PASS",
+    "firmware_sha256": "d3c3abb5236240906a9d8851b31802e0751c233ebe0bba58d2c51f66e137679d",
+    "functions_preserved": 758,
+    "instructions_preserved": 45168,
+    "previous_comments_preserved": 4738,
+    "new_notes": 7,
+    "renamed_functions": [],
+    "gzf_sha256": "d6a6833dc4f6c9381fd603265c96aac3b04cf88775eb0f7d3a64f70550c23558",
+    "fresh_import_verified": true,
+    "native_calls": 166445,
+    "arithmetic_words": 65536,
+    "firmware_modified": false,
+    "ecu_access": false
+  },
+  "next": "Trace all84A2 writers and8254 resets; reconcile synthetic cap witnesses with full input producers and callbacks.",
+  "published": false,
+  "ecu_access": false
+}

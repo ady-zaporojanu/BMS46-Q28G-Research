@@ -1,0 +1,54 @@
+{
+  "success": false,
+  "read_only": true,
+  "section": "remaining",
+  "port": "COM7",
+  "pids": {
+    "12": {
+      "raw_hex": "04",
+      "decoded": {
+        "raw_hex": "04",
+        "interpretation": "raw enumeration/bitmask retained"
+      }
+    },
+    "13": {
+      "raw_hex": "03",
+      "decoded": {
+        "raw_hex": "03",
+        "interpretation": "raw enumeration/bitmask retained"
+      }
+    },
+    "14": {
+      "raw_hex": "5d80",
+      "decoded": {
+        "name": "oxygen_sensor_1",
+        "voltage_V": 0.465,
+        "short_term_trim_pct": 0.0
+      }
+    }
+  },
+  "dtc": {},
+  "vehicle_info": {},
+  "adapter_voltage": "12.7V",
+  "supported_pids": [
+    "01",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "0C",
+    "0D",
+    "0E",
+    "0F",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "1C"
+  ],
+  "error": "ValueError: Incomplete frame or unexpected length",
+  "port_closed": true
+}

@@ -1,0 +1,11 @@
+{
+  "log": "D:\\BMW Lab\\logs\\identify_20261115_101027_929_0f5ae1.log",
+  "outcome": "STOPPED_NO_BIN",
+  "incomplete_frame_bytes": 67,
+  "delayed_tail_bytes": 33,
+  "tail_delay_seconds": 5.010073,
+  "reconstructed_original_frame_xor_valid": true,
+  "reconstructed_data_matches_quickflash": true,
+  "retransmission_collided_with_original_tail": true,
+  "fix": "Retain partial COM frame up to 9 seconds without retransmission; abort after final deadline."
+}

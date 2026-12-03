@@ -1,0 +1,15 @@
+{
+  "matches_reference": true,
+  "bytes": 32768,
+  "writes": 512,
+  "log": [
+    [
+      "Starting Bosch BMS46 Calibration Read (32KB)...",
+      "info"
+    ],
+    [
+      "Calibration read complete (32,768 bytes).",
+      "success"
+    ]
+  ]
+}

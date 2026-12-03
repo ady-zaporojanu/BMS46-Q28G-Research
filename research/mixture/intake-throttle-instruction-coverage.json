@@ -1,0 +1,36 @@
+{
+  "native_result": "native-intake-throttle.json",
+  "native_result_sha256": "6cf6719014f18d52c509323b1fad296e8de6c0d13b1f7232b875b509ec88cbe5",
+  "coverage": [
+    {
+      "function": "00017BB0",
+      "instructions": 53,
+      "executed": 53,
+      "missing": []
+    },
+    {
+      "function": "000182C8",
+      "instructions": 187,
+      "executed": 187,
+      "missing": []
+    },
+    {
+      "function": "00017F0E",
+      "instructions": 35,
+      "executed": 33,
+      "missing": [
+        "00017f52",
+        "00017f54"
+      ]
+    },
+    {
+      "function": "00015ABC",
+      "instructions": 45,
+      "executed": 44,
+      "missing": [
+        "00015b06"
+      ]
+    }
+  ],
+  "scope": "Instruction reachability across bounded cases; not exhaustive states or branch edges"
+}

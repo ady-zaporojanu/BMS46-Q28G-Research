@@ -1,0 +1,484 @@
+[
+  {
+    "archive": "BMWLab_20261115_184734_52c5bbed.zip",
+    "sha256": "8101cd2b0ba6bf3531e4487cc42d241eca60f41e59d90023157b1f5dd3ab1a32",
+    "device": "00:00:00:00:00:00",
+    "wire_rows": 822,
+    "sample_rows": 394,
+    "end": "Sesiune încheiată",
+    "validated_obd_frames": 382,
+    "live_samples": 382,
+    "historical_samples": 12,
+    "invalid_obd_frames": {
+      "0114": 1,
+      "0115": 22
+    },
+    "sample_status_counts": {
+      "VALID": 371,
+      "INVALID": 23
+    },
+    "raw_variants": [
+      {
+        "command": "0111",
+        "frame": "486B1241110017",
+        "valid": true,
+        "count": 29
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241146580",
+        "valid": false,
+        "count": 1
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241155E78",
+        "valid": false,
+        "count": 9
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241146380FD",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241146180FB",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241155C76",
+        "valid": false,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241145E80F8",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0115",
+        "frame": "486B124115728C",
+        "valid": false,
+        "count": 2
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241145B80F5",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241145780F1",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241156680",
+        "valid": false,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241145380ED",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241156C86",
+        "valid": false,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241145280EC",
+        "valid": true,
+        "count": 4
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241155D77",
+        "valid": false,
+        "count": 2
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241144E80E8",
+        "valid": true,
+        "count": 5
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241155EFF78",
+        "valid": true,
+        "count": 4
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241144B80E5",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241155DFF77",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241145080EA",
+        "valid": true,
+        "count": 5
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241156FFF89",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241145180EB",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241156D87",
+        "valid": false,
+        "count": 2
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241156E88",
+        "valid": false,
+        "count": 2
+      },
+      {
+        "command": "0111",
+        "frame": "486B1241110118",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0115",
+        "frame": "486B12411575FF8F",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0115",
+        "frame": "486B12411570FF8A",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0115",
+        "frame": "486B124115708A",
+        "valid": false,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241145680F0",
+        "valid": true,
+        "count": 2
+      },
+      {
+        "command": "0115",
+        "frame": "486B1241156F89",
+        "valid": false,
+        "count": 1
+      },
+      {
+        "command": "0115",
+        "frame": "486B12411572FF8C",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0111",
+        "frame": "486B124111152C",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241144D80E7",
+        "valid": true,
+        "count": 2
+      },
+      {
+        "command": "0111",
+        "frame": "486B1241111930",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241144780E1",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241143D80D7",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241143580CF",
+        "valid": true,
+        "count": 1
+      },
+      {
+        "command": "0114",
+        "frame": "486B1241143189D4",
+        "valid": true,
+        "count": 1
+      }
+    ],
+    "values": {
+      "04": [
+        19.607843137254903,
+        20.784313725490197,
+        21.176470588235293,
+        21.96078431372549,
+        22.352941176470587,
+        23.137254901960784,
+        23.529411764705884,
+        24.313725490196077,
+        24.705882352941178,
+        25.098039215686274,
+        25.49019607843137,
+        25.88235294117647,
+        26.666666666666668,
+        27.058823529411764
+      ],
+      "05": [
+        16.0,
+        17.0,
+        18.0,
+        20.0,
+        21.0,
+        22.0,
+        23.0,
+        24.0,
+        25.0,
+        26.0,
+        27.0,
+        28.0,
+        29.0,
+        30.0,
+        31.0,
+        32.0,
+        33.0,
+        34.0,
+        35.0,
+        36.0,
+        37.0,
+        39.0,
+        40.0,
+        41.0
+      ],
+      "06": [
+        0.0,
+        2.34375,
+        9.375
+      ],
+      "07": [
+        20.3125
+      ],
+      "0C": [
+        932.75,
+        949.5,
+        976.25,
+        980.0,
+        983.5,
+        989.75,
+        994.0,
+        998.75,
+        999.0,
+        1000.25,
+        1001.5,
+        1004.75,
+        1009.5,
+        1014.25,
+        1015.75,
+        1017.5,
+        1019.75,
+        1022.5,
+        1027.0,
+        1033.25,
+        1037.75,
+        1053.75,
+        1057.75,
+        1101.25,
+        1109.5,
+        1114.5,
+        1138.5,
+        1223.5,
+        1345.5,
+        1352.5,
+        1979.5,
+        2119.5
+      ],
+      "0D": [
+        0.0
+      ],
+      "0E": [
+        6.0,
+        6.5,
+        8.0,
+        10.5,
+        11.0,
+        12.5,
+        13.5,
+        15.0,
+        15.5,
+        17.0,
+        18.0,
+        25.5,
+        26.0,
+        28.5,
+        32.0,
+        33.5,
+        37.5
+      ],
+      "0F": [
+        11.0,
+        12.0,
+        13.0
+      ],
+      "10": [
+        3.44,
+        3.55,
+        3.66,
+        3.72,
+        3.88,
+        4.0,
+        4.11,
+        4.16,
+        4.22,
+        4.38,
+        4.44,
+        4.55,
+        4.94,
+        7.16,
+        7.94,
+        8.11,
+        9.05,
+        10.44,
+        10.88,
+        11.88
+      ],
+      "11": [
+        0.0,
+        0.39215686274509803,
+        8.235294117647058,
+        9.803921568627452
+      ],
+      "14": [
+        0.245,
+        0.265,
+        0.305,
+        0.355,
+        0.375,
+        0.385,
+        0.39,
+        0.4,
+        0.405,
+        0.41,
+        0.415,
+        0.43,
+        0.435,
+        0.455,
+        0.47,
+        0.485,
+        0.495
+      ],
+      "15": [
+        0.465,
+        0.47,
+        0.555,
+        0.56,
+        0.57,
+        0.585
+      ],
+      "FF_04": [
+        91.76470588235294
+      ],
+      "FF_05": [
+        93.0
+      ],
+      "FF_06": [
+        20.3125
+      ],
+      "FF_07": [
+        20.3125
+      ],
+      "FF_0C": [
+        2887.75
+      ],
+      "FF_0D": [
+        81.0
+      ]
+    },
+    "commands": {
+      "ATI": 1,
+      "ATDPN": 1,
+      "ATPC": 2,
+      "ATIB10": 1,
+      "ATH1": 1,
+      "0100": 1,
+      "0104": 32,
+      "0105": 32,
+      "0106": 32,
+      "0107": 32,
+      "010C": 32,
+      "010D": 32,
+      "010E": 32,
+      "010F": 32,
+      "0110": 32,
+      "0111": 32,
+      "0114": 31,
+      "0115": 31,
+      "0101": 2,
+      "03": 2,
+      "07": 2,
+      "020000": 2,
+      "020200": 2,
+      "020400": 2,
+      "020500": 2,
+      "020600": 2,
+      "020700": 2,
+      "020C00": 2,
+      "020D00": 2
+    },
+    "wire_duration_seconds": 220.551,
+    "live_query_median_seconds": 0.461,
+    "live_query_range_seconds": [
+      0.364,
+      0.695
+    ],
+    "uninterrupted_cycle_count": 29,
+    "live_pid_count": 12,
+    "uninterrupted_cycle_median_seconds": 6.489,
+    "uninterrupted_cycle_range_seconds": [
+      6.017,
+      6.998
+    ],
+    "max_rx_to_next_tx_gap_seconds": 0.072,
+    "diagnostics": "Citire: 2026-11-15T16:50:52.725Z\nFără ștergerea erorilor.\n\nMIL: ON; număr DTC: 3\nMemorate: [P0170, P0130, P0170]\nÎn așteptare: [P0135]\nFreeze frame PID suportate: [2, 3, 4, 5, 6, 7, 12, 13]\nFreeze frame 00: P0170\nValori ISTORICE, nu date live:\nSarcină motor: 91.76 %\nLichid răcire: 93.00 °C\nCorecție scurtă B1: 20.31 %\nCorecție lungă B1: 20.31 %\nTurație: 2888 rpm\nViteză: 81.00 km/h\n",
+    "scope": "User-supplied export. Physical setup and screen state require separate user confirmation; neither is inferred from the app profile label."
+  }
+]
